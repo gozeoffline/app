@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Ready, works offline.</string>
+    <string name="cevir_model_yok">No translation model: Goze home → Models and sharing → Import.</string>
+    <string name="cevir_cok_uzun">The text is too long; try splitting it.</string>
+    <string name="cevrilemedi">Could not translate (error %1$d).</string>
+    <string name="cevir_tamamlandi">Done: %1$.1f s (first part %2$.1f s)</string>
+    <string name="cevir_ipucu">Type the text to translate</string>
+    <string name="hedef_dil">Target language</string>
+    <string name="cevir_dugme">Translate</string>
+    <string name="ceviriyi_durdur">Stop translating</string>
+    <string name="ceviri_durduruldu">Translation stopped</string>
+    <string name="alternatif">Alternative translation</string>
+    <string name="henuz_ceviri_yok">No translation yet</string>
+    <string name="cevriliyor_ilk">Translating… (the model may be loading)</string>
+    <string name="cevriliyor">Translating…</string>
+</resources>

@@ -1,0 +1,30 @@
+Goze
+Copyright 2026 The Goze authors
+
+Goze's source code is licensed under the Apache License, Version 2.0 (see LICENSE).
+For content packages (packages/) we recommend Creative Commons Attribution 4.0 (CC BY 4.0).
+
+This product includes third-party software:
+
+- llama.cpp and ggml (commit 0a59041a37667478c8dd35f5b37ed264455372ef)
+  MIT License. Copyright (c) 2023-2026 The ggml authors.
+  https://github.com/ggml-org/llama.cpp
+  Full text: licenses/llama.cpp-MIT.txt
+
+- Inter typeface
+  SIL Open Font License 1.1. Copyright (c) 2016 The Inter Project Authors.
+  https://github.com/rsms/inter
+  Full text: tema/assets/yazi/INTER_LISANS.txt
+
+Models. The app does not contain models; they are imported or shared between phones as separate files, each
+under its own license:
+
+- Tencent Hy-MT3 1.8B (translation), GGUF Q4_K_M
+  Apache License 2.0.
+  Tencent is pleased to support the community by making Tencent Hy-MT3 available.
+  Copyright (C) 2026 Tencent. All rights reserved.
+  https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF
+
+- Google Gemma 4 E2B-it (chat), GGUF Q4_0 by ggml-org
+  Apache License 2.0.
+  https://huggingface.co/google/gemma-4-E2B-it

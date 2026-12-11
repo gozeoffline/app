@@ -1,0 +1,15 @@
+Goze, tamamen telefonunuzda çalışan ücretsiz bir çeviri ve acil durum yardımcısıdır. Reklam yok, hesap yok, internet gerekmez: yazdıklarınız telefondan çıkmaz.
+
+<b>Sor</b>: önce acil durum ve afet için yapılmış bir sohbet yardımcısı: deprem, yangın, sel, kaza, kaybolma. Önce güvenliği söyler, kısa ve numaralı adımlarla cevap verir. Sohbetler telefonda kalır; cevaplar PDF olarak kaydedilebilir ya da sesli okunabilir. Sesle yazma yalnız cihaz içi ses tanımayı kullanır. Paketler (kod içermeyen JSON ve Markdown) Sor'un neye odaklanacağını değiştirebilir.
+
+<b>Çevir</b>: 13 dil (İngilizce, Türkçe, Arapça, Almanca, Fransızca, İspanyolca, Rusça, Ukraynaca, Farsça, Kürtçe, Japonca, Korece, Çince); Paylaş menüsünden ya da herhangi bir uygulamada metin seçerek.
+
+<b>İnternetsiz, telefondan telefona</b>: Goze'li bir telefon, kendi Wi-Fi erişim noktası üzerinden uygulamayı ve modelleri başkalarına verebilir. Bağlantı koparsa indirme kaldığı yerden sürer, her model kullanılmadan önce denetlenir (SHA-256). Quick Share ve Bluetooth da çalışır.
+
+<b>Geliştiriciler için</b>: başka uygulamalar Goze'nin çeviri ve sohbet servisleri (AIDL) üzerinden cihazdaki modelleri kullanabilir.
+
+<b>Modeller ayrıca indirilir</b> (APK için çok büyükler): çeviri için Hy-MT3 1.8B (yaklaşık 1,35 GB), sohbet için Gemma 4 E2B (yaklaşık 2,84 GB), ikisi de Apache-2.0. Dosyadan içe aktarılabilir ya da yakındaki bir telefondan alınabilir.
+
+64 bit ARM telefon gerekir. İki model birlikte yaklaşık 3,4 GB bellek kullanır; belleği az telefonlarda Goze bir seferde tek model yükler.
+
+Sor yanılabilir. Hayati tehlikede bulunduğunuz ülkenin acil numarasını arayın.

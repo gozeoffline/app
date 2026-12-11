@@ -1,0 +1,5 @@
+İlk herkese açık sürüm.
+• Sor: önce acil durum için internetsiz sohbet yardımcısı; paketler, PDF, sesli okuma, cihaz içi sesle yazma.
+• Çevir: 13 dil, Paylaş menüsü ve metin seçimi.
+• Uygulamanın ve modellerin internetsiz, Wi-Fi ile telefondan telefona paylaşımı.
+• İngilizce ve Türkçe arayüz.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Amblemlerin ortak noktası (30,30) r=5: uygulamada amblemin üstüne turkuaz katman olarak çizilir. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:fillColor="@color/goze_simge_nokta"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

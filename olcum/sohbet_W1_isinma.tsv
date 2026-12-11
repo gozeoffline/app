@@ -1,0 +1,6 @@
+#	etiket=W1	baglam=4096	is=0	isb=0	azami=64	yukleme_ms=3950	pss_kb_yuklu=1741604
+tur	ilk_parca_ms	toplam_ms	parca	parca_sn	yarim	soru	cevap
+#	isinma_ms=4017
+1	506	9919	64	6.8	true	Deprem oldu, şimdi ne yapmalıyım?	Deprem anında yapmanız gerekenler: /  / 1. **Güvenli bir yere gidin.** Mümkünse sağlam bir masa veya masa altına girin. / 2. **Sarsıntılı eşyalardan uzak durun.** Lambalar, ağır dolaplar gibi düşme riski olan şeylerden
+2	557	10187	64	6.6	true	Birinin kanaması var, nasıl durdururum?	Bu bir acil durumdur. Lütfen aşağıdaki adımları uygulayın: /  / 1. **Sakin kalın.** Bu önemlidir. / 2. **Kanayan bölgeyi bulun.** / 3. **Temiz bir bez veya kumaş parçası alın.** / 4. **Yarayı doğrudan ve nazik
+#	pss_kb_en_cok=1885870

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108 dp simge katmanında amblem 60 dp: güvenli alan (66 dp) içinde. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/amblem_core" android:inset="24dp" />

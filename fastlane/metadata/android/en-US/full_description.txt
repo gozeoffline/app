@@ -1,0 +1,15 @@
+Goze is a free translation and emergency assistant that runs entirely on your phone. No ads, no account, no internet needed: what you type never leaves the device.
+
+<b>Ask</b>: a chat assistant built first for emergencies and disasters: earthquake, fire, flood, accident, getting lost. It puts safety first and answers in short, numbered steps. Chats stay on the phone; answers can be saved as PDF or read aloud. Voice input uses only on-device speech recognition. Packages (plain JSON and Markdown, no code) can change what Ask focuses on.
+
+<b>Translate</b>: 13 languages (English, Turkish, Arabic, German, French, Spanish, Russian, Ukrainian, Persian, Kurdish, Japanese, Korean, Chinese), from the share menu or by selecting text in any app.
+
+<b>Phone to phone, without internet</b>: one phone with Goze can give the app and its models to others over its own Wi-Fi hotspot. Downloads resume after a dropped connection and every model is checked (SHA-256) before use. Quick Share and Bluetooth also work.
+
+<b>For developers</b>: other apps can use the on-device models through Goze's translation and chat services (AIDL).
+
+<b>Models are downloaded separately</b> (they are too large for the APK): Hy-MT3 1.8B for translation (about 1.35 GB) and Gemma 4 E2B for chat (about 2.84 GB), both Apache-2.0. Import them from a file or get them from a nearby phone.
+
+Requires a 64-bit ARM phone. Both models together use about 3.4 GB of RAM; on phones with less memory Goze loads one at a time.
+
+Ask can be wrong. In a life-threatening situation, call your local emergency number.

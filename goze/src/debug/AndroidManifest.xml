@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Yalnız debug: ölçüm ekranı bilgisayardan (adb) başlatılır, sürüm APK'sına girmez. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".OlcumActivity"
+            android:exported="true"
+            android:label="Goze ölçüm" />
+        <!-- Bellek kuralı sınaması (BellekPlani) -->
+        <activity android:name=".BellekSinamaActivity" android:exported="true" android:label="Goze bellek" />
+        <!-- Sesler ve alternatif çeviri sınaması -->
+        <activity android:name=".IslevSinamaActivity" android:exported="true" android:label="Goze işlev" />
+        <activity android:name=".PaylasimSinamaActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+        <!-- Sor: silme sınaması (core.goze.ask) -->
+        <activity android:name="core.goze.ask.SilmeSinamaActivity" android:exported="true" />
+        <!-- Sor: paket içe aktarma sınaması (files/sinama/*.zip) -->
+        <activity android:name="core.goze.ask.PaketSinamaActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+    </application>
+</manifest>

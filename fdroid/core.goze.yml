@@ -1,0 +1,36 @@
+# F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml once the source repository is public.
+# TODO before submitting: replace OWNER with the real repository, tag v0.4, check the categories against fdroiddata.
+Categories:
+  - Science & Education
+  - Writing
+License: Apache-2.0
+AuthorName: The Goze authors
+SourceCode: https://github.com/OWNER/goze
+IssueTracker: https://github.com/OWNER/goze/issues
+
+AutoName: Goze
+
+RepoType: git
+Repo: https://github.com/OWNER/goze.git
+
+Builds:
+  - versionName: '0.4'
+    versionCode: 4
+    commit: v0.4
+    subdir: goze
+    # goze/build.gradle asks for the SDK's CMake 3.22.1 (to be checked on the F-Droid build server).
+    prebuild: sdkmanager 'cmake;3.22.1'
+    gradle:
+      - yes
+    # llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT).
+    # Needs srclibs/llama.cpp.yml in fdroiddata (RepoType git, Repo https://github.com/ggml-org/llama.cpp.git).
+    srclibs:
+      - llama.cpp@0a59041a37667478c8dd35f5b37ed264455372ef
+    gradleprops:
+      - goze.llamaSrc=$$llama.cpp$$
+    ndk: 27.0.12077973
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '0.4'
+CurrentVersionCode: 4

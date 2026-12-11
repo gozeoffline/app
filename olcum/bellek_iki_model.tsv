@@ -1,0 +1,16 @@
+# 10 Aralık 2026, Helio G99, 12 GB. BellekSinamaActivity (debug): sohbet modelini yükle (ilk parçada iptal), 15 sn sonra
+# çeviri, 20 sn bekle, çık. PSS KB, dumpsys meminfo TOTAL PSS. A: kural kapalı (12 GB'ta varsayılan). B: tek model
+# kuralı elle açık (files/bellek_tek_model; 7 GiB altı telefonlarda kendiliğinden açık).
+tur	adim	sohbet_pss_kb	ceviri_pss_kb
+A	basladi	16288	-
+A	sohbet_yuklendi	1700970	-
+A	ceviri_basliyor	1698595	260007
+A	ceviri_bitti	1696866	1649586
+A	son	1696865	1649597
+A	cikis	113305	58765
+B	basladi	71261	42961
+B	sohbet_yuklendi	1702801	42961
+B	ceviri_basliyor	140189	1401965
+B	ceviri_bitti	119021	1651513
+B	son	63597	1651342
+B	cikis	63524	58721

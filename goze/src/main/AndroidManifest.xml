@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Yalnızca telefondan telefona Wi-Fi paylaşımı için; Android yerel ağda da bu izni ister. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Cevap/çeviri sürerken bildirimli ön plan servisi (OnPlan): MIUI dondurmasın, yavaş çekirdeğe düşmesin. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Sor'da sesle yazma: yalnız cihaz içi ses tanıma (SesleYazma); ses telefondan çıkmaz. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Servisler arası "modelini bırak" yayını yalnız bu uygulamada kalsın (BellekPlani). -->
+    <permission android:name="core.goze.permission.INTERNAL" android:protectionLevel="signature" />
+    <uses-permission android:name="core.goze.permission.INTERNAL" />
+
+    <queries>
+        <!-- Sor: cihaz içi ses tanıma -->
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <!-- Sor ve Çevir: sesli okuma motoru -->
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <!-- Sohbetler ve modeller bulut yedeğine de, yeni telefona aktarıma da gitmez (Android 12+: veri_aktarim.xml). -->
+    <application
+        android:icon="@mipmap/simge"
+        android:roundIcon="@mipmap/simge" android:label="Goze" android:localeConfig="@xml/diller" android:theme="@style/Goze.Baslangic"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/veri_aktarim"
+        android:fullBackupContent="false">
+        <provider
+            android:name=".PaylasimSaglayici"
+            android:authorities="core.goze.share"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- Tek giriş: Sor, Çevir, Modeller. -->
+        <activity
+            android:name=".AnaEkranActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Simgeye basılı tutunca: Sor, Çevir. -->
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/kisayollar" />
+        </activity>
+
+        <!-- Modeller ve paylaşım (eski Goze Core ekranı). -->
+        <activity
+            android:name=".DurumActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="false"
+            android:label="@string/modeller_ve_paylasim" />
+        <activity android:name=".LisanslarActivity" android:exported="false" android:label="@string/lisanslar" />
+        <!-- Paylaşım sayfasındaki "Goze ile al": goze://receive?a=http://IP:PORT/KOD/ (yalnız özel ağ adresi) -->
+        <activity
+            android:name=".AlActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="true"
+            android:label="@string/al_baslik">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="goze" android:host="receive" />
+            </intent-filter>
+        </activity>
+
+        <!-- Goze Sor (core.goze.ask) -->
+        <!-- Paylaş menüsü: başka uygulamadaki metin Sor'un giriş kutusuna gelir (gönderilmez). -->
+        <activity
+            android:name="core.goze.ask.SohbetActivity"
+            android:exported="true"
+            android:label="@string/sor_adi"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize|stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="core.goze.ask.KartActivity"
+            android:exported="false" />
+        <activity
+            android:name="core.goze.ask.GecmisActivity"
+            android:exported="false"
+            android:label="@string/gecmis" />
+        <!-- Sor ayarları. Paket zip'i dosya yöneticisinden / Quick Share'den doğrudan açılabilir ya da paylaşılabilir;
+             içe aktarma her zaman doğrulanır, seçmek kullanıcının onayıyla. -->
+        <activity
+            android:name="core.goze.ask.AyarlarActivity"
+            android:exported="true"
+            android:label="@string/ayarlar">
+            <intent-filter android:label="@string/paket_olarak_ekle">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-zip-compressed" />
+            </intent-filter>
+            <intent-filter android:label="@string/paket_olarak_ekle">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-zip-compressed" />
+            </intent-filter>
+        </activity>
+
+        <!-- Goze Çevir (core.goze.translate) -->
+        <!-- Paylaş menüsü: metin gelir ve hemen çevrilir. -->
+        <activity
+            android:name="core.goze.translate.AnaActivity"
+            android:exported="true"
+            android:label="@string/cevir_adi">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+
+        <!-- Dış uygulamalar da bağlanabilir (sözleşme: sozlesme/). Ayrı süreçler: bir modelin çökmesi
+             arayüzü düşürmez, iki modelin belleği ayrı sayılır. -->
+        <service android:name=".CeviriServisi" android:exported="true"
+            android:foregroundServiceType="specialUse" android:process=":ceviri">
+            <intent-filter>
+                <action android:name="core.goze.TRANSLATE" />
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="On-device AI inference (translation) requested by the user; runs until the result is complete." />
+        </service>
+
+        <!-- Genel sohbet (Goze Sor). -->
+        <service android:name=".SohbetServisi" android:exported="true"
+            android:foregroundServiceType="specialUse" android:process=":sohbet">
+            <intent-filter>
+                <action android:name="core.goze.CHAT" />
+            </intent-filter>
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="On-device AI inference (chat answer) requested by the user; runs until the answer is complete." />
+        </service>
+
+        <activity
+            android:name=".MetinSecActivity"
+            android:exported="true"
+            android:label="@string/goze_ile_cevir"
+            android:theme="@style/Goze.Pencere">
+            <intent-filter>
+                <action android:name="android.intent.action.PROCESS_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,23 @@
+#	etiket=F_otomatik	acgozlu=true	baglam=4096	is=0	yukleme_ms=4454	pss_kb_yuklu=2836770	cpu=CPU / CPU
+no	dil	ilk_parca_ms	toplam_ms	parca	parca_sn	girdi	ceviri
+1	Turkish	1204	3262	17	8.3	The weather is nice today, let's go for a walk.	Bugün hava güzel, bir yürüyüşe çıkalım.
+2	Turkish	1007	1985	8	8.2	Where is the nearest hospital?	En yakın hastane nerede?
+3	Turkish	1327	3861	21	8.3	My daughter has a high fever and she has been vomiting since last night.	Kızım yüksek ateşte ve dün geceden beri kusuyor.
+4	Turkish	1270	4169	24	8.3	Do not use the elevator during an earthquake; take the stairs instead.	Deprem sırasında asansörü kullanmayın; bunun yerine merdivenleri kullanın.
+5	Turkish	1325	4297	24	8.1	The bridge on the main road collapsed, so please use the northern route.	Ana yol üzerindeki köprü çöktü, lütfen kuzey rotasını kullanın.
+6	Turkish	1325	5149	30	7.8	We need clean drinking water, blankets and baby formula for about forty people.	Kırk kişi için temiz içme suyu, battaniye ve bebek formülüye ihtiyacımız var.
+7	Turkish	1458	5336	31	8.0	Is there anyone trapped under the rubble? Knock three times if you can hear me.	Enkazın altında mahsur kalan var mı? Eğer beni duyabiliyorsan üç kez vur.
+8	Turkish	1328	4601	26	7.9	Take two tablets every eight hours after meals, but no more than six a day.	Yemeklerden sonra sekiz saatte iki tablet al, ancak günde altıdan fazla alma.
+9	Turkish	1014	2137	9	8.0	I am allergic to penicillin.	Penisiline alerjim var.
+10	Turkish	1467	4336	23	8.0	The meeting has been postponed to Thursday, March 5th, at 2:30 p.m.	Toplantı 5 Mart Perşembe günü saat 14:30'a ertelendi.
+11	Turkish	1269	3893	21	8.0	Could you please speak more slowly? I don't understand very well.	Lütfen daha yavaş konuşabilir misiniz? Çok iyi anlamıyorum.
+12	Turkish	1265	3920	21	7.9	It's raining cats and dogs, so we'd better stay home.	Yağmur şimdi yağıyor, bu yüzden evde kalmak daha iyi.
+13	Turkish	1205	3575	19	8.0	He finally decided to bite the bullet and apologize to his brother.	Sonunda dayanıp kardeşine özür dilemeye karar verdi.
+14	Turkish	1276	4015	22	8.0	The train to Ankara leaves from platform 4 in twenty minutes.	Ankara'ya giden tren yirmi dakika sonra 4. platformdan kalkıyor.
+15	Turkish	1320	4323	24	8.0	I lost my passport and my phone; where can I report it?	Pasaportumu ve telefonumu kaybettim; bunları nereye bildirebilirim?
+16	Turkish	1330	4337	24	8.0	The shelter at the school gym is open 24 hours and accepts pets.	Okul spor salonundaki barınak 24 saat açık ve evcil hayvanları kabul ediyor.
+17	Turkish	1487	8161	53	7.9	Although the results were promising, the researchers warned that more data was needed before drawing any conclusions.	Sonuçlar umut verici olsa da araştırmacılar, herhangi bir sonuca varmadan daha fazla veriye ihtiyaç duyulması gerektiği konusunda uyarıda bulundu.
+18	Turkish	1396	7328	46	7.8	Please keep this medicine out of reach of children and store it below 25 degrees Celsius.	Lütfen bu ilacı çocukların ulaşamayacağı bir yere koyun ve onu 25 santigrat dereceden daha düşük sıcaklıkta saklayın.
+19	Turkish	1455	4071	18	6.9	How much does a ticket cost, and can I pay by card?	Bir bilet ne kadar? Kartla ödeyebilir miyim?
+20	Turkish	1370	4761	26	7.7	Thank you for your help; I will never forget your kindness.	Yardımın için teşekkür ederim; nezaketini asla unutmayacağım.
+#	pss_kb_en_cok=2844983

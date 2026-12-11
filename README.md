@@ -1,0 +1,141 @@
+# Goze
+
+**Offline translation and emergency assistant for Android.** Free, no ads, no account. Everything runs on the phone:
+what you type never leaves it, and it keeps working without internet or mobile network.
+
+*Göze* is Turkish for a spring, the place where water comes out of the ground: the source.
+
+> Status: early (0.4). Tested on one phone so far (Helio G99, 12 GB RAM, Android 16). Expect rough edges.
+
+## What it does
+
+One app, three parts that share the same on-device models:
+
+- **Ask**: a chat assistant built first for emergencies and disasters (earthquake, fire, flood, accident, getting
+  lost). It puts safety first, answers in short numbered steps and tells you to call emergency services; it is told
+  never to invent phone numbers or addresses. Chats stay on the phone and can be searched, renamed and deleted.
+  Answers can be saved as PDF or read aloud. Voice input uses only on-device speech recognition (Android 12+).
+  What Ask focuses on comes from a **package** (see below); the built-in one is *Emergency*.
+- **Translate**: 13 languages (English, Turkish, Arabic, German, French, Spanish, Russian, Ukrainian, Persian,
+  Kurdish, Japanese, Korean, Chinese). Works from the share menu and from the text selection menu of other apps.
+  "Alternative translation" gives a different wording on request. Read aloud uses only installed offline voices.
+- **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
+  without internet (see [Phone to phone](#phone-to-phone)).
+
+**Ask can be wrong.** In a life-threatening situation, call your local emergency number.
+
+## Privacy
+
+- Ask and Translate contain no network code. The `INTERNET` permission exists only for the local Wi-Fi sharing
+  server.
+- No analytics, no crash reporting, no account.
+- Cloud backup and device-to-device transfer of app data are turned off. Deleted chats are overwritten in the
+  database (`secure_delete` + `VACUUM`). The keyboard is asked not to learn from what you type in Ask, and the app is
+  hidden in the recent-apps screenshot (Android 13+).
+- Other apps can use the models through Goze's services (see [For app developers](#for-app-developers)); the
+  services keep no history.
+
+## Requirements
+
+- Android 7.0 (API 24) or newer, 64-bit ARM (`arm64-v8a`).
+- Storage: about 1.4 GB for the translation model, 2.9 GB for the chat model.
+- Memory: both models loaded take about 3.4 GB. On phones with less than 7 GB of RAM Goze keeps only one model
+  loaded at a time and swaps when you switch between Ask and Translate.
+
+## Models
+
+The models are not inside the APK. Goze uses [llama.cpp](https://github.com/ggml-org/llama.cpp) with GGUF files:
+
+| Used by | File | Source | Size | License |
+|---|---|---|---|---|
+| Translate | `Hy-MT3-1.8B-Q4_K_M.gguf` | [tencent/Hy-MT3-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | 1.35 GB | Apache-2.0 |
+| Ask | `gemma-4-E2B-it-Q4_0.gguf` | [ggml-org/gemma-4-E2B-it-GGUF](https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF) | 2.84 GB | Apache-2.0 |
+
+To install: download the file, then in Goze open **Models and sharing → Import** on the model's card. Goze compares
+the file's SHA-256 with the official files it knows and shows the result. Or get both from a phone that already has
+them.
+
+## Phone to phone
+
+Built for places where there is no internet: one phone with Goze can give the app and the models to others.
+
+- **Wi-Fi**: in *Models and sharing*, tap *Share over Wi-Fi*. The screen shows an address, a QR code and a 6-digit code.
+  The other phone joins the same Wi-Fi or the first phone's hotspot (no internet needed), opens the address in a
+  browser, installs the APK, then taps *Load the models into Goze*. If that link doesn't open Goze, use
+  **Get from a nearby phone** and type the code. Downloads resume after a dropped connection, and Goze checks every
+  model's SHA-256 before using it; a file that doesn't match a known official model is deleted.
+- **Quick Share / Bluetooth**: sends the APK or a model through the system share sheet. Bluetooth is very slow for
+  models.
+
+The sharing page is plain HTTP on the local network: a browser cannot trust a certificate for a local IP address,
+and a self-signed one shows a full-page warning. Integrity comes from the SHA-256 check inside Goze, not from the
+connection. The page is only reachable with the 6-digit code; share only on networks you trust.
+
+## Ask packages
+
+A package changes what Ask is for: its welcome text, suggested questions, extra instructions for the model and
+information cards that open without the model. Packages contain no code, only JSON and Markdown, and can be
+translated. Format and limits: [packages/README.md](packages/README.md), example in
+[packages/example](packages/example).
+
+## For app developers
+
+Goze exposes its models as bound services, so your app can translate or chat on-device without shipping a model.
+The contract is in [sozlesme/core/goze/api](sozlesme/core/goze/api) (AIDL). New methods are only ever added at the
+end.
+
+| Action | Interface | Callbacks |
+|---|---|---|
+| `core.goze.TRANSLATE` | `ITranslationService`: `translate`, `translateWithOption` (API 2), `cancel`, `isModelReady`, `apiVersion` | `ITranslationCallback`: `onPartial`, `onDone`, `onError` |
+| `core.goze.CHAT` | `IChatService`: `chat(requestId, roles[], contents[], cb)`, `cancel`, `isModelReady`, `apiVersion` | `IChatCallback` |
+
+Copy the `.aidl` files into your project under the same package, declare
+`<queries><package android:name="core.goze" /></queries>` in your manifest and bind with
+`new Intent("core.goze.TRANSLATE").setPackage("core.goze")`. `targetLanguage` is an English language name
+(`"Turkish"`). Text arrives in pieces through `onPartial`. Request ids must be unique per app while a request is running. One request runs at a time; others wait in line. Goze's own
+Translate screen is a working client: [translate/src/main/java/core/goze/translate/AnaActivity.java](translate/src/main/java/core/goze/translate/AnaActivity.java).
+
+## Building
+
+Needs JDK 17, Android SDK 35, the NDK and CMake 3.22.1 (Android Studio's SDK Manager installs them).
+
+```sh
+./gradlew :goze:assembleDebug        # goze/build/outputs/apk/debug/goze-debug.apk
+./gradlew :goze:assembleRelease      # unsigned release APK
+```
+
+llama.cpp is pinned to one commit (`LLAMA_COMMIT` in [goze/src/main/cpp/CMakeLists.txt](goze/src/main/cpp/CMakeLists.txt)).
+By default CMake downloads that commit's source. To build without network, check out the same commit and pass it:
+
+```sh
+./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp
+```
+
+ggml is built for every ARM CPU level and the best one is picked at runtime, so the same APK runs on old phones
+without dot-product instructions and uses them where they exist. Don't add a fixed `-march`.
+
+### Layout
+
+| Folder | What |
+|---|---|
+| `goze/` | The Gradle module: home screen, model services, engine (JNI), sharing |
+| `ask/`, `translate/` | Ask and Translate screens (source folders of `:goze`, not separate modules) |
+| `tema/` | All visual styling: colors, type, spacing, emblems, the web page theme |
+| `sozlesme/` | AIDL contract for other apps |
+| `packages/` | Ask package format and example |
+
+Code names inside the app are Turkish (*Sor* = Ask, *Çevir* = Translate, *tema* = theme, *sözleşme* = contract);
+external contracts (AIDL, package schema) are English.
+
+## Languages
+
+The interface is in English and Turkish and follows the phone's language; it can also be changed in the app (globe
+icon on the home screen) or, on Android 13+, in the system's per-app language settings. To add a language: add
+`values-xx/strings.xml` next to each `values/strings.xml` (in `goze/`, `ask/`, `translate/`), and add the language
+to `Dil.ETIKETLER`/`ADLAR` in `tema/` and to `goze/src/main/res/xml/diller.xml`.
+
+## License
+
+Code: [Apache-2.0](LICENSE). Third-party notices: [NOTICE](NOTICE) and [licenses/](licenses) (llama.cpp MIT, Inter
+SIL OFL). The model weights are not part of this repository and come with their own licenses. For Ask package
+content, CC BY 4.0 is recommended.

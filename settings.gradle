@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'goze-proje'
+// Tek uygulama (core.goze): Sor (ask/) ve Çevir (translate/) kaynak klasörü olarak :goze'ye eklenir.
+include ':goze'

@@ -1,0 +1,8 @@
+.gradle/
+build/
+.cxx/
+local.properties
+*.gguf
+*.apk
+modeller/
+.vscode/

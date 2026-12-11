@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simgeye basılı tutunca: doğrudan Sor ya da Çevir. Altta ana ekran durur, geri tuşu oraya döner.
+     targetPackage uygulama kimliğidir (applicationId); değişirse burası da değişmeli. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/kisayol_sor"
+        android:shortcutId="sor"
+        android:shortcutLongLabel="@string/kisayol_sor_uzun"
+        android:shortcutShortLabel="@string/kisayol_sor_kisa">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="core.goze.AnaEkranActivity"
+            android:targetPackage="core.goze" />
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="core.goze.ask.SohbetActivity"
+            android:targetPackage="core.goze" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/kisayol_cevir"
+        android:shortcutId="cevir"
+        android:shortcutLongLabel="@string/kisayol_cevir_uzun"
+        android:shortcutShortLabel="@string/kisayol_cevir_kisa">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="core.goze.AnaEkranActivity"
+            android:targetPackage="core.goze" />
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="core.goze.translate.AnaActivity"
+            android:targetPackage="core.goze" />
+    </shortcut>
+</shortcuts>

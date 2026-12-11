@@ -1,0 +1,54 @@
+plugins { id 'com.android.application' }
+
+// İnternetsiz derleme (F-Droid): llama.cpp kaynağı yerel klasörden, CMakeLists.txt'teki LLAMA_COMMIT ile aynı commit.
+// ./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp  Verilmezse CMake kaynağı GitHub'dan indirir.
+def llamaSrc = project.findProperty('goze.llamaSrc')
+def cmakeArgs = ['-DCMAKE_BUILD_TYPE=Release', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON']
+if (llamaSrc) cmakeArgs += ["-DFETCHCONTENT_SOURCE_DIR_LLAMA=${file(llamaSrc).absolutePath.replace('\\', '/')}"]
+
+android {
+    namespace 'core.goze'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'core.goze'
+        minSdk 24
+        targetSdk 35
+        versionCode 4
+        versionName '0.4'
+        ndk { abiFilters 'arm64-v8a' }
+        externalNativeBuild {
+            cmake {
+                // Debug derlemede de yerel kod optimize edilsin, yoksa çeviri çok yavaşlar.
+                arguments(*cmakeArgs)
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    externalNativeBuild { cmake { path 'src/main/cpp/CMakeLists.txt'; version '3.22.1' } }
+    buildFeatures { aidl true }
+    // ggml-cpu sürümleri dlopen ile yüklenir; dosya olarak çıkarılmış olmaları gerekir.
+    packaging { jniLibs { useLegacyPackaging true } }
+    // Tek APK: Core (model, motor, paylaşım) + Sor (core.goze.ask) + Çevir (core.goze.translate) + ortak tema.
+    sourceSets {
+        main {
+            aidl.srcDirs += ['../sozlesme']
+            java.srcDirs += ['../tema/java', '../ask/src/main/java', '../translate/src/main/java']
+            // Inter, Sor'un gömülü paketi, lisans metinleri (lisanslariKopyala)
+            assets.srcDirs += ['../tema/assets', '../ask/src/main/assets', "$buildDir/generated/lisanslar"]
+            res.srcDirs += ['../tema/res', '../ask/src/main/res', '../translate/src/main/res']
+        }
+        debug { java.srcDirs += ['../ask/src/debug/java'] }
+    }
+}
+
+// Lisans metinleri uygulamada da durur (Modeller ve paylaşım > Lisanslar): kökteki LICENSE, NOTICE, licenses/.
+tasks.register('lisanslariKopyala', Copy) {
+    from(rootProject.file('LICENSE')) { rename { 'Apache-2.0.txt' } }
+    from rootProject.file('NOTICE')
+    from rootProject.file('licenses')
+    into "$buildDir/generated/lisanslar/lisanslar"
+}
+tasks.named('preBuild') { dependsOn 'lisanslariKopyala' }

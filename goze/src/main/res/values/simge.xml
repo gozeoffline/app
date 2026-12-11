@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama simgesi renkleri (Goze logosu: siyah zemin, beyaz halkalar, turkuaz nokta = Tema.TURKUAZ). -->
+<resources>
+    <color name="goze_simge_zemin">#FF000000</color>
+    <color name="goze_simge_on">#FFFFFFFF</color>
+    <color name="goze_simge_nokta">#FF00C1C8</color>
+</resources>

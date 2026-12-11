@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Hazır, çevrimdışı çalışır.</string>
+    <string name="cevir_model_yok">Çeviri modeli yok: Goze ana ekranı → Modeller ve paylaşım → İçe aktar.</string>
+    <string name="cevir_cok_uzun">Metin çok uzun, bölerek deneyin.</string>
+    <string name="cevrilemedi">Çevrilemedi (hata %1$d).</string>
+    <string name="cevir_tamamlandi">Tamamlandı: %1$.1f sn (ilk parça %2$.1f sn)</string>
+    <string name="cevir_ipucu">Çevrilecek metni yazın</string>
+    <string name="hedef_dil">Hedef dil</string>
+    <string name="cevir_dugme">Çevir</string>
+    <string name="ceviriyi_durdur">Çeviriyi durdur</string>
+    <string name="ceviri_durduruldu">Çeviri durduruldu</string>
+    <string name="alternatif">Alternatif çeviri</string>
+    <string name="henuz_ceviri_yok">Henüz çeviri yok</string>
+    <string name="cevriliyor_ilk">Çevriliyor… (model yükleniyor olabilir)</string>
+    <string name="cevriliyor">Çevriliyor…</string>
+</resources>
