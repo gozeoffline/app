@@ -3,6 +3,7 @@ package core.goze.ask;
 import android.content.Context;
 
 import core.goze.R;
+import core.goze.tema.Dil;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -142,7 +143,7 @@ final class Paket {
     private static JSONObject yerellestir(JSONObject j, Context c) throws Hata {
         JSONObject t = j.optJSONObject("translations");
         if (t == null) return j;
-        JSONObject d = t.optJSONObject(c.getResources().getConfiguration().getLocales().get(0).getLanguage());
+        JSONObject d = t.optJSONObject(Dil.kod(c.getResources().getConfiguration().getLocales().get(0)));
         if (d == null) return j;
         try {
             JSONObject k = new JSONObject(j.toString());

@@ -25,6 +25,7 @@
 
     <!-- Sohbetler ve modeller bulut yedeğine de, yeni telefona aktarıma da gitmez (Android 12+: veri_aktarim.xml). -->
     <application
+        android:supportsRtl="true"
         android:icon="@mipmap/simge"
         android:roundIcon="@mipmap/simge" android:label="Goze" android:localeConfig="@xml/diller" android:theme="@style/Goze.Baslangic"
         android:allowBackup="false"
@@ -123,6 +124,15 @@
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
+        <!-- Köprü (acil iletişim): hazır ifadeler ve tam ekran gösterme. -->
+        <activity
+            android:name="core.goze.translate.KopruActivity"
+            android:exported="false"
+            android:label="@string/kopru_adi" />
+        <activity
+            android:name="core.goze.translate.GosterActivity"
+            android:exported="false"
+            android:label="@string/kopru_adi" />
 
         <!-- Dış uygulamalar da bağlanabilir (sözleşme: sozlesme/). Ayrı süreçler: bir modelin çökmesi
              arayüzü düşürmez, iki modelin belleği ayrı sayılır. -->

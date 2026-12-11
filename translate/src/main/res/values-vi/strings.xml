@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Sẵn sàng, hoạt động không cần internet.</string>
+    <string name="cevir_model_yok">Chưa có mô hình dịch: trang chính Goze → Mô hình và chia sẻ → Nhập.</string>
+    <string name="cevir_cok_uzun">Văn bản quá dài; hãy thử chia nhỏ.</string>
+    <string name="cevrilemedi">Không dịch được (lỗi %1$d).</string>
+    <string name="cevir_tamamlandi">Hoàn tất: %1$.1f giây (phần đầu %2$.1f giây)</string>
+    <string name="cevir_ipucu">Nhập văn bản cần dịch</string>
+    <string name="hedef_dil">Ngôn ngữ đích</string>
+    <string name="cevir_dugme">Dịch</string>
+    <string name="ceviriyi_durdur">Dừng dịch</string>
+    <string name="ceviri_durduruldu">Đã dừng dịch</string>
+    <string name="alternatif">Bản dịch khác</string>
+    <string name="henuz_ceviri_yok">Chưa có bản dịch</string>
+    <string name="cevriliyor_ilk">Đang dịch… (mô hình có thể đang tải)</string>
+    <string name="cevriliyor">Đang dịch…</string>
+    <string name="kopru_adi">Giao tiếp khẩn cấp</string>
+    <string name="ana_kopru_aciklama">Các câu để đưa cho đội cứu hộ và nhân viên y tế xem bằng ngôn ngữ của họ.</string>
+    <string name="kopru_aciklama">Chạm vào một câu để hiển thị chữ lớn bằng ngôn ngữ của họ. Hoạt động không cần internet.</string>
+    <string name="kopru_onlarin_dili">Ngôn ngữ của họ</string>
+    <string name="kopru_kendi_cumlen">Hoặc tự viết câu của bạn</string>
+    <string name="kopru_cevir_goster">Dịch và hiển thị</string>
+    <string name="kopru_once_yaz">Hãy viết một câu trước</string>
+    <string name="kopru_hazir_degil">Chưa sẵn sàng bằng ngôn ngữ này: chạm để dịch.</string>
+    <string name="kopru_hazirlaniyor">Đang chuẩn bị %1$d / %2$d…</string>
+    <string name="kopru_hepsi_hazir">Cả %1$d câu đã sẵn sàng bằng %2$s, kể cả khi không có mô hình.</string>
+    <string name="kopru_eksik">%3$s: đã sẵn sàng %1$d / %2$d câu.</string>
+    <string name="kopru_model_yok">%3$s: đã sẵn sàng %1$d / %2$d câu. Số còn lại cần mô hình dịch (Mô hình và chia sẻ).</string>
+    <string name="kopru_hazirla">Chuẩn bị %1$d câu còn lại</string>
+    <string name="kopru_model_gerek">Cần mô hình dịch</string>
+    <string name="makine_cevirisi">Bản dịch máy</string>
+    <string name="karsiya_cevir">Xoay về phía người đối diện</string>
+    <string name="kapat">Đóng</string>
+</resources>

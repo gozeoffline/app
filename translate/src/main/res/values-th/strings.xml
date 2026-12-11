@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">พร้อมแล้ว ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="cevir_model_yok">ไม่มีโมเดลแปลภาษา: หน้าหลัก Goze → โมเดลและการแชร์ → นำเข้า</string>
+    <string name="cevir_cok_uzun">ข้อความยาวเกินไป ลองแบ่งเป็นส่วน ๆ</string>
+    <string name="cevrilemedi">แปลไม่ได้ (ข้อผิดพลาด %1$d)</string>
+    <string name="cevir_tamamlandi">เสร็จสิ้น: %1$.1f วินาที (ส่วนแรก %2$.1f วินาที)</string>
+    <string name="cevir_ipucu">พิมพ์ข้อความที่จะแปล</string>
+    <string name="hedef_dil">ภาษาปลายทาง</string>
+    <string name="cevir_dugme">แปล</string>
+    <string name="ceviriyi_durdur">หยุดแปล</string>
+    <string name="ceviri_durduruldu">หยุดแปลแล้ว</string>
+    <string name="alternatif">คำแปลอื่น</string>
+    <string name="henuz_ceviri_yok">ยังไม่มีคำแปล</string>
+    <string name="cevriliyor_ilk">กำลังแปล… (อาจกำลังโหลดโมเดล)</string>
+    <string name="cevriliyor">กำลังแปล…</string>
+    <string name="kopru_adi">สื่อสารฉุกเฉิน</string>
+    <string name="ana_kopru_aciklama">ประโยคสำหรับแสดงให้ทีมกู้ภัยและบุคลากรการแพทย์ดูในภาษาของพวกเขา</string>
+    <string name="kopru_aciklama">แตะประโยคเพื่อแสดงตัวใหญ่ในภาษาของอีกฝ่าย ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="kopru_onlarin_dili">ภาษาของอีกฝ่าย</string>
+    <string name="kopru_kendi_cumlen">หรือเขียนประโยคของคุณเอง</string>
+    <string name="kopru_cevir_goster">แปลและแสดง</string>
+    <string name="kopru_once_yaz">เขียนประโยคก่อน</string>
+    <string name="kopru_hazir_degil">ภาษานี้ยังไม่พร้อม: แตะเพื่อแปล</string>
+    <string name="kopru_hazirlaniyor">กำลังเตรียม %1$d จาก %2$d…</string>
+    <string name="kopru_hepsi_hazir">ทั้ง %1$d ประโยคพร้อมเป็นภาษา%2$s แล้ว แม้ไม่มีโมเดล</string>
+    <string name="kopru_eksik">%3$s: พร้อม %1$d จาก %2$d ประโยค</string>
+    <string name="kopru_model_yok">%3$s: พร้อม %1$d จาก %2$d ประโยค ที่เหลือต้องใช้โมเดลแปลภาษา (โมเดลและการแชร์)</string>
+    <string name="kopru_hazirla">เตรียมอีก %1$d ประโยค</string>
+    <string name="kopru_model_gerek">ต้องใช้โมเดลแปลภาษา</string>
+    <string name="makine_cevirisi">แปลด้วยเครื่อง</string>
+    <string name="karsiya_cevir">หันไปทางอีกฝ่าย</string>
+    <string name="kapat">ปิด</string>
+</resources>

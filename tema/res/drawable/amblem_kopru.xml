@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Köprü (acil iletişim) amblemi: Goze noktasından (30,30) dışa altı kol; acil durum yıldızını andırır.
+     Çizgiler temanın rengine, nokta ayrı katmanla turkuaza boyanır (Gorunum.amblem). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:strokeColor="@color/goze_simge_on" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M30,20V5 M30,40V55 M38.66,25L51.65,17.5 M38.66,35L51.65,42.5 M21.34,25L8.35,17.5 M21.34,35L8.35,42.5" />
+    <path android:fillColor="@color/goze_simge_nokta"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

@@ -36,8 +36,9 @@ android {
         main {
             aidl.srcDirs += ['../sozlesme']
             java.srcDirs += ['../tema/java', '../ask/src/main/java', '../translate/src/main/java']
-            // Inter, Sor'un gömülü paketi, lisans metinleri (lisanslariKopyala)
-            assets.srcDirs += ['../tema/assets', '../ask/src/main/assets', "$buildDir/generated/lisanslar"]
+            // Inter, Sor'un gömülü paketi, Köprü ifadeleri, lisans metinleri (lisanslariKopyala)
+            assets.srcDirs += ['../tema/assets', '../ask/src/main/assets', '../translate/src/main/assets',
+                               "$buildDir/generated/lisanslar"]
             res.srcDirs += ['../tema/res', '../ask/src/main/res', '../translate/src/main/res']
         }
         debug { java.srcDirs += ['../ask/src/debug/java'] }

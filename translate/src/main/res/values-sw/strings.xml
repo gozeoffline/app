@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Tayari, inafanya kazi bila intaneti.</string>
+    <string name="cevir_model_yok">Hakuna modeli ya tafsiri: mwanzo wa Goze → Modeli na kushiriki → Leta.</string>
+    <string name="cevir_cok_uzun">Maandishi ni marefu mno; jaribu kuyagawanya.</string>
+    <string name="cevrilemedi">Imeshindwa kutafsiri (hitilafu %1$d).</string>
+    <string name="cevir_tamamlandi">Imekamilika: sek %1$.1f (sehemu ya kwanza sek %2$.1f)</string>
+    <string name="cevir_ipucu">Andika maandishi ya kutafsiri</string>
+    <string name="hedef_dil">Lugha lengwa</string>
+    <string name="cevir_dugme">Tafsiri</string>
+    <string name="ceviriyi_durdur">Acha kutafsiri</string>
+    <string name="ceviri_durduruldu">Tafsiri imesimamishwa</string>
+    <string name="alternatif">Tafsiri nyingine</string>
+    <string name="henuz_ceviri_yok">Bado hakuna tafsiri</string>
+    <string name="cevriliyor_ilk">Inatafsiri… (huenda modeli inapakiwa)</string>
+    <string name="cevriliyor">Inatafsiri…</string>
+    <string name="kopru_adi">Mawasiliano ya dharura</string>
+    <string name="ana_kopru_aciklama">Sentensi za kuonyesha waokoaji na wahudumu wa afya kwa lugha yao.</string>
+    <string name="kopru_aciklama">Gusa sentensi ili kuionyesha kwa herufi kubwa kwa lugha yao. Inafanya kazi bila intaneti.</string>
+    <string name="kopru_onlarin_dili">Lugha yao</string>
+    <string name="kopru_kendi_cumlen">Au andika sentensi yako mwenyewe</string>
+    <string name="kopru_cevir_goster">Tafsiri na uonyeshe</string>
+    <string name="kopru_once_yaz">Andika sentensi kwanza</string>
+    <string name="kopru_hazir_degil">Bado haiko tayari kwa lugha hii: gusa ili kutafsiri.</string>
+    <string name="kopru_hazirlaniyor">Inaandaa %1$d kati ya %2$d…</string>
+    <string name="kopru_hepsi_hazir">Sentensi zote %1$d ziko tayari kwa %2$s, hata bila modeli.</string>
+    <string name="kopru_eksik">%3$s: sentensi %1$d kati ya %2$d ziko tayari.</string>
+    <string name="kopru_model_yok">%3$s: sentensi %1$d kati ya %2$d ziko tayari. Zilizobaki zinahitaji modeli ya tafsiri (Modeli na kushiriki).</string>
+    <string name="kopru_hazirla">Andaa %1$d zilizobaki</string>
+    <string name="kopru_model_gerek">Inahitaji modeli ya tafsiri</string>
+    <string name="makine_cevirisi">Tafsiri ya mashine</string>
+    <string name="karsiya_cevir">Geuza kwa mtu wa upande wa pili</string>
+    <string name="kapat">Funga</string>
+</resources>

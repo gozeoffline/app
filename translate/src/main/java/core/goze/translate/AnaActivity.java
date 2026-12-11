@@ -29,7 +29,6 @@ import android.widget.Spinner;
 import android.widget.TextView;
 
 import java.util.Locale;
-import java.util.Set;
 import java.util.UUID;
 
 import core.goze.R;
@@ -217,7 +216,7 @@ public class AnaActivity extends Activity {
         // Boşluk durdurun solunda: gizliyken Çevir tam genişlikte kalır.
         LinearLayout.LayoutParams kare = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
                 ViewGroup.LayoutParams.MATCH_PARENT);
-        kare.leftMargin = Gorunum.dp(this, Tema.S);
+        kare.setMarginStart(Gorunum.dp(this, Tema.S));
         birinci.addView(durdurDugme, kare);
         ekle(birinci, Tema.L);
         alternatifDugme = Gorunum.dugme(this, Gorunum.Tur.CERCEVELI, getString(R.string.alternatif));
@@ -304,6 +303,12 @@ public class AnaActivity extends Activity {
         LinearLayout ekran = new LinearLayout(this);
         ekran.setOrientation(LinearLayout.VERTICAL);
         Gorunum.UstCubuk ust = new Gorunum.UstCubuk(this);
+        ust.simgeEylem("acil", getString(R.string.kopru_adi), new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(AnaActivity.this, KopruActivity.class));
+            }
+        });
         ekran.addView(ust.gorunum);
         ekran.addView(kaydirma, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
         Gorunum.kenarBosluklari(ekran);
@@ -348,7 +353,7 @@ public class AnaActivity extends Activity {
         Gorunum.simgeDugmeTuru(b, Gorunum.Tur.ETIKET);
         b.setOnClickListener(d);
         LinearLayout.LayoutParams p = (LinearLayout.LayoutParams) b.getLayoutParams();
-        p.rightMargin = Gorunum.dp(this, Tema.S);
+        p.setMarginEnd(Gorunum.dp(this, Tema.S));
         satir.addView(b, p);
         return b;
     }
@@ -398,22 +403,7 @@ public class AnaActivity extends Activity {
             if (okuDugme != null) Gorunum.ipucu(okuDugme, getString(R.string.ses_hazir_degil_kisa));
             return false;
         }
-        String dilKodu = Diller.YEREL[ciktiDili];
-        Voice secilen = null;
-        try {
-            Set<Voice> sesler = ses.getVoices();
-            if (sesler != null) {
-                for (Voice v : sesler) {
-                    if (v.isNetworkConnectionRequired()) continue;
-                    Set<String> ozellik = v.getFeatures();
-                    if (ozellik != null && ozellik.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
-                    if (!dilKodu.equals(v.getLocale().getLanguage())) continue;
-                    if (secilen == null || v.getQuality() > secilen.getQuality()) secilen = v;
-                }
-            }
-        } catch (RuntimeException e) {
-            secilen = null; // bazı motorlar ses listesinde hata verebiliyor
-        }
+        Voice secilen = Sesler.cevrimdisi(ses, Diller.YEREL[ciktiDili]);
         if (secilen == null) {
             durumYazi.setText(getString(R.string.ses_yok, Diller.ad(ciktiDili)));
             if (okuDugme != null) Gorunum.ipucu(okuDugme, getString(R.string.ses_yok_kisa));

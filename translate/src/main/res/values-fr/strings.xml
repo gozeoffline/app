@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Prêt, fonctionne sans internet.</string>
+    <string name="cevir_model_yok">Pas de modèle de traduction : accueil de Goze → Modèles et partage → Importer.</string>
+    <string name="cevir_cok_uzun">Le texte est trop long ; essayez de le découper.</string>
+    <string name="cevrilemedi">Traduction impossible (erreur %1$d).</string>
+    <string name="cevir_tamamlandi">Terminé : %1$.1f s (première partie %2$.1f s)</string>
+    <string name="cevir_ipucu">Saisissez le texte à traduire</string>
+    <string name="hedef_dil">Langue cible</string>
+    <string name="cevir_dugme">Traduire</string>
+    <string name="ceviriyi_durdur">Arrêter la traduction</string>
+    <string name="ceviri_durduruldu">Traduction arrêtée</string>
+    <string name="alternatif">Autre traduction</string>
+    <string name="henuz_ceviri_yok">Pas encore de traduction</string>
+    <string name="cevriliyor_ilk">Traduction… (le modèle est peut-être en cours de chargement)</string>
+    <string name="cevriliyor">Traduction…</string>
+    <string name="kopru_adi">Communication d\'urgence</string>
+    <string name="ana_kopru_aciklama">Des phrases à montrer aux secours et aux équipes médicales dans leur langue.</string>
+    <string name="kopru_aciklama">Touchez une phrase pour l\'afficher en grand dans leur langue. Fonctionne sans internet.</string>
+    <string name="kopru_onlarin_dili">Leur langue</string>
+    <string name="kopru_kendi_cumlen">Ou écrivez votre propre phrase</string>
+    <string name="kopru_cevir_goster">Traduire et afficher</string>
+    <string name="kopru_once_yaz">Écrivez d\'abord une phrase</string>
+    <string name="kopru_hazir_degil">Pas encore prête dans cette langue : touchez pour traduire.</string>
+    <string name="kopru_hazirlaniyor">Préparation %1$d sur %2$d…</string>
+    <string name="kopru_hepsi_hazir">Les %1$d phrases sont prêtes en %2$s, même sans le modèle.</string>
+    <string name="kopru_eksik">%3$s : %1$d phrases sur %2$d prêtes.</string>
+    <string name="kopru_model_yok">%3$s : %1$d phrases sur %2$d prêtes. Les autres nécessitent le modèle de traduction (Modèles et partage).</string>
+    <string name="kopru_hazirla">Préparer les %1$d autres</string>
+    <string name="kopru_model_gerek">Nécessite le modèle de traduction</string>
+    <string name="makine_cevirisi">Traduction automatique</string>
+    <string name="karsiya_cevir">Tourner vers l\'autre personne</string>
+    <string name="kapat">Fermer</string>
+</resources>

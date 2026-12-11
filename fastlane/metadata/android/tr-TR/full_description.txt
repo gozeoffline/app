@@ -2,7 +2,7 @@ Goze, tamamen telefonunuzda çalışan ücretsiz bir çeviri ve acil durum yard�
 
 <b>Sor</b>: önce acil durum ve afet için yapılmış bir sohbet yardımcısı: deprem, yangın, sel, kaza, kaybolma. Önce güvenliği söyler, kısa ve numaralı adımlarla cevap verir. Sohbetler telefonda kalır; cevaplar PDF olarak kaydedilebilir ya da sesli okunabilir. Sesle yazma yalnız cihaz içi ses tanımayı kullanır. Paketler (kod içermeyen JSON ve Markdown) Sor'un neye odaklanacağını değiştirebilir.
 
-<b>Çevir</b>: 13 dil (İngilizce, Türkçe, Arapça, Almanca, Fransızca, İspanyolca, Rusça, Ukraynaca, Farsça, Kürtçe, Japonca, Korece, Çince); Paylaş menüsünden ya da herhangi bir uygulamada metin seçerek.
+<b>Çevir</b>: 30 dil (İngilizce, Çince, Hintçe, İspanyolca, Arapça, Fransızca, Bengalce, Portekizce, Rusça, Endonezce, Urduca, Almanca, Japonca, Türkçe, Vietnamca, Korece, Farsça, İtalyanca, Tayca, Filipince, Svahili, Ukraynaca, Lehçe, Marathi, Telugu, Tamilce, Kürtçe, Peştuca, Nepalce, Amharca); Paylaş menüsünden ya da herhangi bir uygulamada metin seçerek.
 
 <b>İnternetsiz, telefondan telefona</b>: Goze'li bir telefon, kendi Wi-Fi erişim noktası üzerinden uygulamayı ve modelleri başkalarına verebilir. Bağlantı koparsa indirme kaldığı yerden sürer, her model kullanılmadan önce denetlenir (SHA-256). Quick Share ve Bluetooth da çalışır.
 

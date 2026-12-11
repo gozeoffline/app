@@ -11,16 +11,20 @@ what you type never leaves it, and it keeps working without internet or mobile n
 
 ## What it does
 
-One app, three parts that share the same on-device models:
+One app; its parts share the same on-device models:
 
 - **Ask**: a chat assistant built first for emergencies and disasters (earthquake, fire, flood, accident, getting
   lost). It puts safety first, answers in short numbered steps and tells you to call emergency services; it is told
   never to invent phone numbers or addresses. Chats stay on the phone and can be searched, renamed and deleted.
   Answers can be saved as PDF or read aloud. Voice input uses only on-device speech recognition (Android 12+).
   What Ask focuses on comes from a **package** (see below); the built-in one is *Emergency*.
-- **Translate**: 13 languages (English, Turkish, Arabic, German, French, Spanish, Russian, Ukrainian, Persian,
-  Kurdish, Japanese, Korean, Chinese). Works from the share menu and from the text selection menu of other apps.
+- **Translate**: 30 languages (English, Chinese, Hindi, Spanish, Arabic, French, Bengali,
+  Portuguese, Russian, Indonesian, Urdu, German, Japanese, Turkish, Vietnamese, Korean, Persian, Italian, Thai, Filipino, Swahili, Ukrainian, Polish, Marathi, Telugu, Tamil, Kurdish, Pashto, Nepali, Amharic). Works from the share menu and from the text selection menu of other apps.
   "Alternative translation" gives a different wording on request. Read aloud uses only installed offline voices.
+- **Emergency talk**: ready-made phrases (medical, search and rescue, needs, people and places) to show rescue and
+  medical teams in their language, full screen, turned towards them, or read aloud. Languages without a
+  human-written version are machine-translated once on the phone and then work without the model; such phrases are
+  marked as machine translation.
 - **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
   without internet (see [Phone to phone](#phone-to-phone)).
 
@@ -131,10 +135,16 @@ external contracts (AIDL, package schema) are English.
 
 ## Languages
 
-The interface is in English and Turkish and follows the phone's language; it can also be changed in the app (globe
-icon on the home screen) or, on Android 13+, in the system's per-app language settings. To add a language: add
-`values-xx/strings.xml` next to each `values/strings.xml` (in `goze/`, `ask/`, `translate/`), and add the language
-to `Dil.ETIKETLER`/`ADLAR` in `tema/` and to `goze/src/main/res/xml/diller.xml`.
+Goze targets 30 languages in every part: interface, Translate, Emergency talk phrases, the built-in Ask package and
+the store listing. The list lives in one place, `Dil.KODLAR` in `tema/`; `python araclar/dil_kapsami.py` shows what
+each part covers. Translate already covers all 30; the interface is in English and Turkish so far, the other
+translations are being added. Arabic-script languages are laid out right to left.
+
+The interface follows the phone's language; it can also be changed in the app (globe icon on the home screen) or,
+on Android 13+, in the system's per-app language settings. The Wi-Fi sharing page uses the receiving browser's
+language. To add an interface language: add `values-xx/strings.xml` next to each `values/strings.xml` (in `goze/`,
+`ask/`, `translate/`; Indonesian is `values-in`), then add the code to `Dil.ARAYUZ` and to
+`goze/src/main/res/xml/diller.xml`.
 
 ## License
 

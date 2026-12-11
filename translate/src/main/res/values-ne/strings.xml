@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">तयार छ, इन्टरनेटबिना चल्छ।</string>
+    <string name="cevir_model_yok">अनुवाद मोडल छैन: Goze गृहपृष्ठ → मोडल र सेयरिङ → आयात।</string>
+    <string name="cevir_cok_uzun">पाठ धेरै लामो छ; टुक्र्याएर प्रयास गर्नुहोस्।</string>
+    <string name="cevrilemedi">अनुवाद गर्न सकिएन (त्रुटि %1$d)।</string>
+    <string name="cevir_tamamlandi">सकियो: %1$.1f से (पहिलो भाग %2$.1f से)</string>
+    <string name="cevir_ipucu">अनुवाद गर्ने पाठ लेख्नुहोस्</string>
+    <string name="hedef_dil">लक्षित भाषा</string>
+    <string name="cevir_dugme">अनुवाद गर्नुहोस्</string>
+    <string name="ceviriyi_durdur">अनुवाद रोक्नुहोस्</string>
+    <string name="ceviri_durduruldu">अनुवाद रोकियो</string>
+    <string name="alternatif">अर्को अनुवाद</string>
+    <string name="henuz_ceviri_yok">अहिलेसम्म अनुवाद छैन</string>
+    <string name="cevriliyor_ilk">अनुवाद हुँदैछ… (मोडल लोड हुँदै हुन सक्छ)</string>
+    <string name="cevriliyor">अनुवाद हुँदैछ…</string>
+    <string name="kopru_adi">आपतकालीन सञ्चार</string>
+    <string name="ana_kopru_aciklama">उद्धारकर्ता र स्वास्थ्यकर्मीलाई उनीहरूकै भाषामा देखाउन मिल्ने वाक्यहरू।</string>
+    <string name="kopru_aciklama">कुनै वाक्य ट्याप गर्नुहोस्, त्यो उनीहरूको भाषामा ठूलो अक्षरमा देखिन्छ। इन्टरनेटबिना चल्छ।</string>
+    <string name="kopru_onlarin_dili">उनीहरूको भाषा</string>
+    <string name="kopru_kendi_cumlen">वा आफ्नै वाक्य लेख्नुहोस्</string>
+    <string name="kopru_cevir_goster">अनुवाद गरेर देखाउनुहोस्</string>
+    <string name="kopru_once_yaz">पहिले एउटा वाक्य लेख्नुहोस्</string>
+    <string name="kopru_hazir_degil">यो भाषामा अझै तयार छैन: अनुवाद गर्न ट्याप गर्नुहोस्।</string>
+    <string name="kopru_hazirlaniyor">%2$d मध्ये %1$d तयार हुँदैछ…</string>
+    <string name="kopru_hepsi_hazir">सबै %1$d वाक्य %2$s मा तयार छन्, मोडलबिना पनि।</string>
+    <string name="kopru_eksik">%3$s: %2$d मध्ये %1$d वाक्य तयार।</string>
+    <string name="kopru_model_yok">%3$s: %2$d मध्ये %1$d वाक्य तयार। बाँकीका लागि अनुवाद मोडल चाहिन्छ (मोडल र सेयरिङ)।</string>
+    <string name="kopru_hazirla">बाँकी %1$d तयार गर्नुहोस्</string>
+    <string name="kopru_model_gerek">अनुवाद मोडल चाहिन्छ</string>
+    <string name="makine_cevirisi">यान्त्रिक अनुवाद</string>
+    <string name="karsiya_cevir">अगाडिको व्यक्तितिर फर्काउनुहोस्</string>
+    <string name="kapat">बन्द गर्नुहोस्</string>
+</resources>

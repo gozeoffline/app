@@ -14,4 +14,21 @@
     <string name="henuz_ceviri_yok">Henüz çeviri yok</string>
     <string name="cevriliyor_ilk">Çevriliyor… (model yükleniyor olabilir)</string>
     <string name="cevriliyor">Çevriliyor…</string>
+    <string name="kopru_adi">Acil iletişim</string>
+    <string name="ana_kopru_aciklama">Kurtarma ve sağlık ekiplerine onların dilinde gösterilecek ifadeler.</string>
+    <string name="kopru_aciklama">Bir ifadeye dokunun, karşınızdakinin dilinde büyük gösterilsin. İnternetsiz çalışır.</string>
+    <string name="kopru_onlarin_dili">Karşınızdakinin dili</string>
+    <string name="kopru_kendi_cumlen">Ya da kendi cümlenizi yazın</string>
+    <string name="kopru_cevir_goster">Çevir ve göster</string>
+    <string name="kopru_once_yaz">Önce bir cümle yazın</string>
+    <string name="kopru_hazir_degil">Bu dilde henüz hazır değil: çevirmek için dokunun.</string>
+    <string name="kopru_hazirlaniyor">Hazırlanıyor: %1$d / %2$d…</string>
+    <string name="kopru_hepsi_hazir">%1$d ifadenin hepsi %2$s olarak hazır; model olmadan da çalışır.</string>
+    <string name="kopru_eksik">%3$s: %1$d / %2$d ifade hazır.</string>
+    <string name="kopru_model_yok">%3$s: %1$d / %2$d ifade hazır. Gerisi için çeviri modeli gerekir (Modeller ve paylaşım).</string>
+    <string name="kopru_hazirla">Kalan %1$d ifadeyi hazırla</string>
+    <string name="kopru_model_gerek">Çeviri modeli gerekir</string>
+    <string name="makine_cevirisi">Makine çevirisi</string>
+    <string name="karsiya_cevir">Karşıya çevir</string>
+    <string name="kapat">Kapat</string>
 </resources>

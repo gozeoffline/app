@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">جاهز، يعمل دون إنترنت.</string>
+    <string name="cevir_model_yok">لا يوجد نموذج ترجمة: الصفحة الرئيسية لـ Goze ← النماذج والمشاركة ← استيراد.</string>
+    <string name="cevir_cok_uzun">النص طويل جدًا؛ جرّب تقسيمه.</string>
+    <string name="cevrilemedi">تعذّرت الترجمة (خطأ %1$d).</string>
+    <string name="cevir_tamamlandi">اكتمل: %1$.1f ث (الجزء الأول %2$.1f ث)</string>
+    <string name="cevir_ipucu">اكتب النص المراد ترجمته</string>
+    <string name="hedef_dil">اللغة الهدف</string>
+    <string name="cevir_dugme">ترجم</string>
+    <string name="ceviriyi_durdur">أوقف الترجمة</string>
+    <string name="ceviri_durduruldu">توقفت الترجمة</string>
+    <string name="alternatif">ترجمة بديلة</string>
+    <string name="henuz_ceviri_yok">لا توجد ترجمة بعد</string>
+    <string name="cevriliyor_ilk">جارٍ الترجمة… (قد يكون النموذج قيد التحميل)</string>
+    <string name="cevriliyor">جارٍ الترجمة…</string>
+    <string name="kopru_adi">تواصل الطوارئ</string>
+    <string name="ana_kopru_aciklama">عبارات تُعرض على فرق الإنقاذ والفرق الطبية بلغتهم.</string>
+    <string name="kopru_aciklama">اضغط على عبارة لعرضها بخط كبير بلغتهم. يعمل دون إنترنت.</string>
+    <string name="kopru_onlarin_dili">لغتهم</string>
+    <string name="kopru_kendi_cumlen">أو اكتب جملتك الخاصة</string>
+    <string name="kopru_cevir_goster">ترجم واعرض</string>
+    <string name="kopru_once_yaz">اكتب جملة أولًا</string>
+    <string name="kopru_hazir_degil">غير جاهزة بهذه اللغة بعد: اضغط للترجمة.</string>
+    <string name="kopru_hazirlaniyor">جارٍ التجهيز %1$d من %2$d…</string>
+    <string name="kopru_hepsi_hazir">كل العبارات (%1$d) جاهزة بـ %2$s، حتى دون النموذج.</string>
+    <string name="kopru_eksik">%3$s: %1$d من %2$d عبارة جاهزة.</string>
+    <string name="kopru_model_yok">%3$s: %1$d من %2$d عبارة جاهزة. البقية تحتاج إلى نموذج الترجمة (النماذج والمشاركة).</string>
+    <string name="kopru_hazirla">جهّز الـ %1$d الباقية</string>
+    <string name="kopru_model_gerek">يحتاج إلى نموذج الترجمة</string>
+    <string name="makine_cevirisi">ترجمة آلية</string>
+    <string name="karsiya_cevir">اقلب نحو الطرف الآخر</string>
+    <string name="kapat">إغلاق</string>
+</resources>

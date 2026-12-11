@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">ዝግጁ ነው፣ ያለ ኢንተርኔት ይሠራል።</string>
+    <string name="cevir_model_yok">የትርጉም ሞዴል የለም፦ የGoze ዋና ገጽ → ሞዴሎች እና ማጋራት → አስመጣ።</string>
+    <string name="cevir_cok_uzun">ጽሑፉ በጣም ረጅም ነው፤ ከፋፍለው ይሞክሩ።</string>
+    <string name="cevrilemedi">መተርጎም አልተቻለም (ስህተት %1$d)።</string>
+    <string name="cevir_tamamlandi">ተጠናቋል፦ %1$.1f ሰ (የመጀመሪያው ክፍል %2$.1f ሰ)</string>
+    <string name="cevir_ipucu">የሚተረጎመውን ጽሑፍ ይጻፉ</string>
+    <string name="hedef_dil">የዒላማ ቋንቋ</string>
+    <string name="cevir_dugme">ተርጉም</string>
+    <string name="ceviriyi_durdur">ትርጉሙን አቁም</string>
+    <string name="ceviri_durduruldu">ትርጉሙ ቆሟል</string>
+    <string name="alternatif">ሌላ ትርጉም</string>
+    <string name="henuz_ceviri_yok">እስካሁን ትርጉም የለም</string>
+    <string name="cevriliyor_ilk">እየተተረጎመ ነው… (ሞዴሉ እየተጫነ ሊሆን ይችላል)</string>
+    <string name="cevriliyor">እየተተረጎመ ነው…</string>
+    <string name="kopru_adi">የአደጋ ጊዜ ግንኙነት</string>
+    <string name="ana_kopru_aciklama">ለአዳኞች እና ለጤና ባለሙያዎች በራሳቸው ቋንቋ የሚያሳዩዋቸው ዓረፍተ ነገሮች።</string>
+    <string name="kopru_aciklama">አንድ ዓረፍተ ነገር ይንኩ፣ በእነሱ ቋንቋ በትልቅ ፊደል ይታያል። ያለ ኢንተርኔት ይሠራል።</string>
+    <string name="kopru_onlarin_dili">የእነሱ ቋንቋ</string>
+    <string name="kopru_kendi_cumlen">ወይም የራስዎን ዓረፍተ ነገር ይጻፉ</string>
+    <string name="kopru_cevir_goster">ተርጉምና አሳይ</string>
+    <string name="kopru_once_yaz">መጀመሪያ ዓረፍተ ነገር ይጻፉ</string>
+    <string name="kopru_hazir_degil">በዚህ ቋንቋ ገና ዝግጁ አይደለም፦ ለመተርጎም ይንኩ።</string>
+    <string name="kopru_hazirlaniyor">%1$d ከ%2$d በመዘጋጀት ላይ…</string>
+    <string name="kopru_hepsi_hazir">ሁሉም %1$d ዓረፍተ ነገሮች በ%2$s ዝግጁ ናቸው፣ ያለ ሞዴልም።</string>
+    <string name="kopru_eksik">%3$s፦ %1$d ከ%2$d ዓረፍተ ነገሮች ዝግጁ ናቸው።</string>
+    <string name="kopru_model_yok">%3$s፦ %1$d ከ%2$d ዓረፍተ ነገሮች ዝግጁ ናቸው። ለቀሪዎቹ የትርጉም ሞዴል ያስፈልጋል (ሞዴሎች እና ማጋራት)።</string>
+    <string name="kopru_hazirla">ቀሪዎቹን %1$d አዘጋጅ</string>
+    <string name="kopru_model_gerek">የትርጉም ሞዴል ያስፈልጋል</string>
+    <string name="makine_cevirisi">የማሽን ትርጉም</string>
+    <string name="karsiya_cevir">ወደ ፊት ለፊትዎ ላለው ሰው ያዙሩ</string>
+    <string name="kapat">ዝጋ</string>
+</resources>

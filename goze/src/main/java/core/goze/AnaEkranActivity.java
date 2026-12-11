@@ -36,11 +36,13 @@ public class AnaEkranActivity extends Activity {
         LinearLayout icerik = new LinearLayout(this);
         icerik.setOrientation(LinearLayout.VERTICAL);
         icerik.setPadding(dp(Tema.L), dp(Tema.L), dp(Tema.L), dp(Tema.XL));
-        icerik.addView(arac(Tema.Urun.ASK, Tema.Urun.ASK.ad(this), getString(R.string.ana_sor_aciklama),
+        icerik.addView(arac(Tema.Urun.ASK.anahtar, Tema.Urun.ASK.ad(this), getString(R.string.ana_sor_aciklama),
                 core.goze.ask.SohbetActivity.class));
-        icerik.addView(arac(Tema.Urun.TRANSLATE, Tema.Urun.TRANSLATE.ad(this), getString(R.string.ana_cevir_aciklama),
-                core.goze.translate.AnaActivity.class));
-        icerik.addView(arac(Tema.Urun.CORE, getString(R.string.modeller_ve_paylasim),
+        icerik.addView(arac(Tema.Urun.TRANSLATE.anahtar, Tema.Urun.TRANSLATE.ad(this),
+                getString(R.string.ana_cevir_aciklama), core.goze.translate.AnaActivity.class));
+        icerik.addView(arac("kopru", getString(R.string.kopru_adi), getString(R.string.ana_kopru_aciklama),
+                core.goze.translate.KopruActivity.class));
+        icerik.addView(arac(Tema.Urun.CORE.anahtar, getString(R.string.modeller_ve_paylasim),
                 getString(R.string.ana_modeller_aciklama), DurumActivity.class));
         TextView not = Gorunum.yazi(this, Tema.Stil.ACIKLAMA, getString(R.string.ana_not));
         not.setTextColor(Gorunum.t().yaziSoluk);
@@ -52,7 +54,7 @@ public class AnaEkranActivity extends Activity {
         LinearLayout ekran = new LinearLayout(this);
         ekran.setOrientation(LinearLayout.VERTICAL);
         Gorunum.UstCubuk ust = new Gorunum.UstCubuk(this);
-        ust.simgeEylem("simge_dil", getString(R.string.dil), new View.OnClickListener() {
+        ust.simgeEylem("dil", getString(R.string.dil), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 dilSec();
@@ -64,15 +66,15 @@ public class AnaEkranActivity extends Activity {
         setContentView(ekran);
     }
 
-    /** Bir aracın kartı: ürün amblemi, adı ve tek cümlelik açıklama. */
-    private View arac(Tema.Urun urun, String ad, String aciklama, final Class<?> hedef) {
+    /** Bir aracın kartı: amblem (tema/res/drawable/amblem_{amblem}.xml; ürün anahtarı ya da "kopru"), ad, açıklama. */
+    private View arac(String amblem, String ad, String aciklama, final Class<?> hedef) {
         LinearLayout kart = new LinearLayout(this);
         kart.setGravity(Gravity.CENTER_VERTICAL);
         Gorunum.dokunulurKart(kart);
-        ImageView amblem = Gorunum.amblem(this, urun, 40);
-        LinearLayout.LayoutParams ap = (LinearLayout.LayoutParams) amblem.getLayoutParams();
-        ap.rightMargin = dp(Tema.L);
-        kart.addView(amblem, ap);
+        ImageView simge = Gorunum.amblem(this, amblem, 40);
+        LinearLayout.LayoutParams ap = (LinearLayout.LayoutParams) simge.getLayoutParams();
+        ap.setMarginEnd(dp(Tema.L));
+        kart.addView(simge, ap);
 
         LinearLayout yazilar = new LinearLayout(this);
         yazilar.setOrientation(LinearLayout.VERTICAL);
@@ -97,19 +99,19 @@ public class AnaEkranActivity extends Activity {
         return kart;
     }
 
-    /** Dil: sistem dili ya da Dil.ETIKETLER; seçilince açık ekranlar yeni dille kurulur. */
+    /** Dil: sistem dili ya da arayüz çevirisi olan diller (Dil.ARAYUZ); seçilince açık ekranlar yeni dille kurulur. */
     private void dilSec() {
-        final String[] adlar = new String[Dil.ETIKETLER.length + 1];
+        final String[] adlar = new String[Dil.ARAYUZ.length + 1];
         adlar[0] = getString(R.string.dil_sistem);
-        System.arraycopy(Dil.ADLAR, 0, adlar, 1, Dil.ADLAR.length);
+        for (int j = 0; j < Dil.ARAYUZ.length; j++) adlar[j + 1] = Dil.ad(Dil.ARAYUZ[j]);
         String secili = Dil.secili(this);
         int i = 0;
-        for (int j = 0; j < Dil.ETIKETLER.length; j++) if (Dil.ETIKETLER[j].equals(secili)) i = j + 1;
+        for (int j = 0; j < Dil.ARAYUZ.length; j++) if (Dil.ARAYUZ[j].equals(secili)) i = j + 1;
         final int onceki = i;
         Gorunum.goster(Gorunum.diyalog(this).setTitle(R.string.dil)
                 .setSingleChoiceItems(adlar, i, (d, k) -> {
                     d.dismiss();
-                    if (k != onceki) Dil.sec(this, k == 0 ? "" : Dil.ETIKETLER[k - 1]);
+                    if (k != onceki) Dil.sec(this, k == 0 ? "" : Dil.ARAYUZ[k - 1]);
                 })
                 .setNegativeButton(R.string.vazgec, null));
     }

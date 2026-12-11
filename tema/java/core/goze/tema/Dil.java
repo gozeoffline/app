@@ -21,9 +21,23 @@ public final class Dil {
     private Dil() {
     }
 
-    /** Seçilebilir diller (BCP 47) ve kendi dillerindeki adları. Yeni dil: values-xx + buraya + res/xml/diller.xml. */
-    public static final String[] ETIKETLER = {"en", "tr"};
-    public static final String[] ADLAR = {"English", "Türkçe"};
+    /**
+     * Goze'nin dilleri: her işlev (arayüz, çeviri, Köprü ifadeleri, Sor paketi, mağaza metni) bunları hedefler.
+     * Çok konuşulanlar + afet/göç bölgelerinin dilleri; hepsi Hy-MT3 (102 dil) ve Gemma 4'te var. ISO 639-1 kodu ve
+     * çeviri isteminde geçen İngilizce adı (model sayfası tam İngilizce ad istiyor). Kapsam: araclar/dil_kapsami.py.
+     */
+    public static final String[] KODLAR = {"en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja",
+            "tr", "vi", "ko", "fa", "it", "th", "tl", "sw", "uk", "pl", "mr", "te", "ta", "ku", "ps", "ne", "am"};
+    public static final String[] INGILIZCE = {"English", "Chinese", "Hindi", "Spanish", "Arabic", "French", "Bengali",
+            "Portuguese", "Russian", "Indonesian", "Urdu", "German", "Japanese", "Turkish", "Vietnamese", "Korean",
+            "Persian", "Italian", "Thai", "Filipino", "Swahili", "Ukrainian", "Polish", "Marathi", "Telugu", "Tamil",
+            "Kurdish", "Pashto", "Nepali", "Amharic"};
+
+    /**
+     * Arayüz çevirisi olan diller (values-xx; Endonezce values-in): KODLAR'ın alt kümesi, seçicide bunlar görünür.
+     * Yeni çeviri gelince buraya ve res/xml/diller.xml'e eklenir (araclar/dil_kapsami.py denetler).
+     */
+    public static final String[] ARAYUZ = {"en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja", "tr", "vi", "ko", "fa", "it", "th", "tl", "sw", "uk", "pl", "mr", "te", "ta", "ku", "ps", "ne", "am"};
 
     private static final String TERCIH = "dil";
     private static final String ANAHTAR = "dil";
@@ -36,7 +50,7 @@ public final class Dil {
     public static String secili(Context c) {
         if (Build.VERSION.SDK_INT >= 33) {
             LocaleList l = c.getSystemService(LocaleManager.class).getApplicationLocales();
-            return l.isEmpty() ? "" : l.get(0).getLanguage();
+            return l.isEmpty() ? "" : kod(l.get(0));
         }
         return tercih(c).getString(ANAHTAR, "");
     }
@@ -74,6 +88,41 @@ public final class Dil {
     private static Locale istenen(Context c) {
         String e = tercih(c).getString(ANAHTAR, "");
         return e.isEmpty() ? Resources.getSystem().getConfiguration().getLocales().get(0) : Locale.forLanguageTag(e);
+    }
+
+    /**
+     * Dilin ISO 639-1 kodu, KODLAR'daki biçimde. Android eski kodları verir (Endonezce "in", İbranice "iw"),
+     * Filipince "fil" olabilir; karşılaştırmalar hep bundan geçmeli.
+     */
+    public static String kod(Locale l) {
+        String k = l.toLanguageTag();
+        int tire = k.indexOf('-');
+        if (tire > 0) k = k.substring(0, tire);
+        switch (k) {
+            case "in": return "id";
+            case "iw": return "he";
+            case "ji": return "yi";
+            case "fil": return "tl";
+            case "kmr": return "ku";
+            default: return k;
+        }
+    }
+
+    /** KODLAR'daki yeri; yoksa -1. */
+    public static int sira(String kod) {
+        for (int i = 0; i < KODLAR.length; i++) if (KODLAR[i].equals(kod)) return i;
+        return -1;
+    }
+
+    /** Dilin kendi dilindeki adı (seçici için: "Türkçe", "العربية"); bilinmiyorsa İngilizce adı. */
+    public static String ad(String kod) {
+        Locale l = Locale.forLanguageTag(kod);
+        String a = l.getDisplayLanguage(l);
+        if (a.isEmpty() || a.equalsIgnoreCase(kod)) {
+            int i = sira(kod);
+            return i >= 0 ? INGILIZCE[i] : kod;
+        }
+        return a.substring(0, 1).toUpperCase(l) + a.substring(1);
     }
 
     /** Metinlerin gösterildiği dil (ör. "tr"); çeviride ana dil, tarih biçimi için. */

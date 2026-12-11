@@ -2,6 +2,7 @@ package core.goze;
 
 import android.content.Context;
 import android.content.res.AssetManager;
+import android.content.res.Configuration;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -24,6 +25,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.RejectedExecutionException;
 
+import core.goze.tema.Dil;
 import core.goze.tema.Tema;
 import core.goze.tema.WebTema;
 
@@ -42,6 +44,8 @@ public class YerelSunucu {
 
     /** Sayfa ve özet metinleri için (uygulamanın dilinde). */
     private final Context baglam;
+    /** Dil kodu → o dilde kaynaklar (Wi-Fi sayfası alıcının dilinde). */
+    private final Map<String, Context> sayfaBaglamlari = new java.util.concurrent.ConcurrentHashMap<>();
 
     public YerelSunucu(Context c, int port, String kod, Map<String, File> dosyalar) throws IOException {
         this.baglam = c.getApplicationContext();
@@ -92,9 +96,11 @@ public class YerelSunucu {
             String istek = giris.readLine();
             if (istek == null) return;
             String aralik = null;
+            String dilBasligi = "";
             String satir;
             while ((satir = giris.readLine()) != null && !satir.isEmpty()) {
                 if (satir.regionMatches(true, 0, "Range:", 0, 6)) aralik = satir.substring(6).trim();
+                else if (satir.regionMatches(true, 0, "Accept-Language:", 0, 16)) dilBasligi = satir.substring(16).trim();
             }
             String[] p = istek.split(" ");
             if (p.length < 2) return;
@@ -104,7 +110,7 @@ public class YerelSunucu {
             if (!govdesiz && !p[0].equals("GET")) {
                 baslik(cikis, "405 Method Not Allowed", "Content-Length: 0\r\n");
             } else if (p[1].equals(kok)) {
-                sayfa(cikis, govdesiz);
+                sayfa(cikis, govdesiz, sayfaBaglami(dilBasligi));
             } else if (p[1].equals(kok + "durum")) {
                 json(cikis, durum(ip), govdesiz);
             } else if (p[1].equals(kok + "liste")) {
@@ -129,11 +135,36 @@ public class YerelSunucu {
         }
     }
 
+    /**
+     * Sayfa alıcının dilinde: tarayıcının Accept-Language listesinden arayüz çevirisi olan ilk dil (Dil.ARAYUZ),
+     * yoksa İngilizce. Paylaşan telefonun ekranı (ozetMetni) kendi dilinde kalır.
+     */
+    private Context sayfaBaglami(String dilBasligi) {
+        String secilen = "en";
+        for (String parca : dilBasligi.split(",")) {
+            String etiket = parca.split(";")[0].trim();
+            if (etiket.isEmpty() || etiket.equals("*")) continue;
+            String kod = Dil.kod(Locale.forLanguageTag(etiket));
+            if (Arrays.asList(Dil.ARAYUZ).contains(kod)) {
+                secilen = kod;
+                break;
+            }
+        }
+        Context b = sayfaBaglamlari.get(secilen);
+        if (b == null) {
+            Configuration k = new Configuration(baglam.getResources().getConfiguration());
+            k.setLocale(Locale.forLanguageTag(secilen));
+            b = baglam.createConfigurationContext(k);
+            sayfaBaglamlari.put(secilen, b);
+        }
+        return b;
+    }
+
     private static void baslik(OutputStream o, String durum, String ek) throws IOException {
         o.write(("HTTP/1.1 " + durum + "\r\n" + ek + "Connection: close\r\n\r\n").getBytes("ISO-8859-1"));
     }
 
-    private void sayfa(OutputStream o, boolean govdesiz) throws IOException {
+    private void sayfa(OutputStream o, boolean govdesiz, Context yb) throws IOException {
         StringBuilder uygulama = new StringBuilder();
         StringBuilder modeller = new StringBuilder();
         for (Map.Entry<String, File> g : dosyalar.entrySet()) {
@@ -141,64 +172,65 @@ public class YerelSunucu {
             String boy = boyut(g.getValue().length());
             String tur = tur(ad, g.getValue());
             if (tur.equals("apk")) {
-                uygulama.append(dugme("birincil", ad, baglam.getString(R.string.web_apk_indir), null, boy));
+                uygulama.append(dugme("birincil", ad, yb.getString(R.string.web_apk_indir), null, boy));
             } else {
-                modeller.append(oge(ad, etiket(baglam, tur), baglam.getString(tur.equals("sohbet") ? R.string.sor_icin : R.string.ceviri_icin),
+                modeller.append(oge(ad, etiket(yb, tur), yb.getString(tur.equals("sohbet") ? R.string.sor_icin : R.string.ceviri_icin),
                         boy));
             }
         }
-        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + Locale.getDefault().getLanguage()
+        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + Dil.kod(yb.getResources().getConfiguration().getLocales().get(0))
                 + "><head><meta charset=utf-8>"
                 + "<meta name=viewport content='width=device-width,initial-scale=1'>"
-                + "<title>" + baglam.getString(R.string.web_baslik) + "</title><style>")
+                + "<title>" + yb.getString(R.string.web_baslik) + "</title><style>")
                 .append(WebTema.css(Tema.Urun.CORE, "yazi/")).append("</style></head><body><main>")
                 .append("<div class=ust>").append(WebTema.AMBLEM_SVG).append("<span>Goze</span></div>")
-                .append("<h1>").append(baglam.getString(R.string.web_h1)).append("</h1>")
-                .append("<p class=giris>").append(baglam.getString(R.string.web_giris)).append("</p>")
-                .append("<p class=uyari id=kopuk hidden>").append(baglam.getString(R.string.web_kopuk)).append("</p>");
+                .append("<h1>").append(yb.getString(R.string.web_h1)).append("</h1>")
+                .append("<p class=giris>").append(yb.getString(R.string.web_giris)).append("</p>")
+                .append("<p class=uyari id=kopuk hidden>").append(yb.getString(R.string.web_kopuk)).append("</p>");
         int adim = 1;
         if (uygulama.length() > 0) {
             h.append("<section class=kart id=uygulama><div class=etiket>").append(adim++)
-                    .append(" · ").append(baglam.getString(R.string.etiket_uygulama)).append("</div>")
+                    .append(" · ").append(yb.getString(R.string.etiket_uygulama)).append("</div>")
                     .append(uygulama)
-                    .append("<p class=aciklama>").append(baglam.getString(R.string.web_apk_aciklama))
+                    .append("<p class=aciklama>").append(yb.getString(R.string.web_apk_aciklama))
                     .append("</p></section>");
         }
         if (modeller.length() > 0) {
             // Modeller tarayıcıyla sunulmaz: Goze kendisi indirip SHA-256 ile doğrular (AlActivity).
             String kod = kok.substring(1, kok.length() - 1);
             h.append("<section class=kart><div class=etiket>").append(adim).append(" · ")
-                    .append(baglam.getString(R.string.web_modeller)).append("</div>")
+                    .append(yb.getString(R.string.web_modeller)).append("</div>")
                     .append("<a class='dugme birincil' id=al href='#'><span class=ad>")
-                    .append(baglam.getString(R.string.web_modelleri_yukle)).append("</span></a>")
-                    .append("<p class=aciklama>").append(baglam.getString(R.string.web_kod_aciklama, kod))
+                    .append(yb.getString(R.string.web_modelleri_yukle)).append("</span></a>")
+                    .append("<p class=aciklama>").append(yb.getString(R.string.web_kod_aciklama, kod))
                     .append("</p>")
                     .append(modeller)
-                    .append("<p class=aciklama>").append(baglam.getString(R.string.web_model_aciklama))
+                    .append("<p class=aciklama>").append(yb.getString(R.string.web_model_aciklama))
                     .append("</p></section>");
         }
         if (dosyalar.isEmpty()) {
-            h.append("<section class=kart><p class=aciklama>").append(baglam.getString(R.string.web_dosya_yok))
+            h.append("<section class=kart><p class=aciklama>").append(yb.getString(R.string.web_dosya_yok))
                     .append("</p></section>");
         }
-        h.append("<footer>").append(baglam.getString(R.string.web_footer));
+        h.append("<footer>").append(yb.getString(R.string.web_footer));
         for (File f : dosyalar.values()) {
             ModelBilgisi b = f.getName().endsWith(".gguf") ? ModelBilgisi.oku(f) : null;
             if (b == null || b.al("ad").isEmpty()) continue;
-            h.append(' ').append(baglam.getString(f.getName().equals(SohbetServisi.MODEL) ? R.string.model_sohbet
+            h.append(' ').append(yb.getString(f.getName().equals(SohbetServisi.MODEL) ? R.string.model_sohbet
                     : R.string.model_ceviri)).append(": ").append(kacis(b.al("ad")));
             if (!b.al("lisans").isEmpty()) {
-                h.append(", ").append(baglam.getString(R.string.web_lisans, kacis(b.al("lisans"))));
+                h.append(", ").append(yb.getString(R.string.web_lisans, kacis(b.al("lisans"))));
             }
             h.append('.');
         }
-        h.append(' ').append(baglam.getString(R.string.web_yazi)).append("</footer></main><script>")
-                .append(BETIK.replace("@TAMAM@", js(baglam.getString(R.string.web_tamamlandi)))
-                        .replace("@MBSN@", js(baglam.getString(R.string.mb_sn)))
-                        .replace("@DK@", js(baglam.getString(R.string.dk)))
-                        .replace("@DURDU@", js(baglam.getString(R.string.durdu)))
+        h.append(' ').append(yb.getString(R.string.web_yazi)).append("</footer></main><script>")
+                .append(BETIK.replace("@TAMAM@", js(yb.getString(R.string.web_tamamlandi)))
+                        .replace("@MBSN@", js(yb.getString(R.string.mb_sn)))
+                        .replace("@DK@", js(yb.getString(R.string.dk)))
+                        .replace("@DURDU@", js(yb.getString(R.string.durdu)))
                         .replace("@ONDALIK@", js(String.valueOf(
-                                java.text.DecimalFormatSymbols.getInstance().getDecimalSeparator()))))
+                                java.text.DecimalFormatSymbols.getInstance(yb.getResources().getConfiguration().getLocales().get(0))
+                                .getDecimalSeparator()))))
                 .append("</script></body></html>");
         byte[] govde = h.toString().getBytes("UTF-8");
         baslik(o, "200 OK", "Content-Type: text/html; charset=utf-8\r\nCache-Control: no-store\r\n"

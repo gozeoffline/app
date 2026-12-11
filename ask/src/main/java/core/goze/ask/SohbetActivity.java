@@ -42,6 +42,7 @@ import java.util.UUID;
 import core.goze.api.IChatService;
 import core.goze.api.IChatCallback;
 import core.goze.R;
+import core.goze.tema.Dil;
 import core.goze.tema.Gorunum;
 import core.goze.tema.Tema;
 
@@ -159,7 +160,7 @@ public class SohbetActivity extends Activity {
         // Klavye bu metinlerden öğrenmesin (kişisel sözlük, öneriler).
         giris.setImeOptions(EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
         LinearLayout.LayoutParams gp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
-        gp.rightMargin = dp(Tema.S);
+        gp.setMarginEnd(dp(Tema.S));
         alt.addView(giris, gp);
         if (SesleYazma.destekleniyor()) {
             ses = new SesleYazma(this, sesDinleyici);
@@ -176,7 +177,7 @@ public class SohbetActivity extends Activity {
                 }
             });
             LinearLayout.LayoutParams mp = (LinearLayout.LayoutParams) mikrofon.getLayoutParams();
-            mp.rightMargin = dp(Tema.S);
+            mp.setMarginEnd(dp(Tema.S));
             alt.addView(mikrofon, mp);
         }
         gonderDugme = Gorunum.simgeDugme(this, "gonder", getString(R.string.gonder));
@@ -657,7 +658,7 @@ public class SohbetActivity extends Activity {
             p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
                     ViewGroup.LayoutParams.WRAP_CONTENT);
             p.gravity = Gravity.END;
-            p.leftMargin = dp(Tema.X5);
+            p.setMarginStart(dp(Tema.X5));
             p.topMargin = dp(Tema.L);
         } else {
             t.setText(Bicim.bicimle(this, metin));
@@ -726,7 +727,7 @@ public class SohbetActivity extends Activity {
         Gorunum.simgeDugmeTuru(b, Gorunum.Tur.ETIKET);
         b.setOnClickListener(d);
         LinearLayout.LayoutParams p = (LinearLayout.LayoutParams) b.getLayoutParams();
-        p.rightMargin = dp(Tema.S);
+        p.setMarginEnd(dp(Tema.S));
         p.topMargin = dp(Tema.S);
         b.setLayoutParams(p);
         return b;
@@ -869,7 +870,7 @@ public class SohbetActivity extends Activity {
 
     private void oku(String metin) {
         bekleyenOkuma = null;
-        Voice secilen = cevrimdisiSes(Locale.getDefault().getLanguage());
+        Voice secilen = cevrimdisiSes(Dil.kod(Locale.getDefault()));
         if (secilen == null) {
             durum.setText(getString(R.string.ses_yok, Locale.getDefault().getDisplayLanguage()));
             return;
@@ -895,7 +896,7 @@ public class SohbetActivity extends Activity {
                 if (v.isNetworkConnectionRequired()) continue;
                 Set<String> ozellik = v.getFeatures();
                 if (ozellik != null && ozellik.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
-                if (!dil.equals(v.getLocale().getLanguage())) continue;
+                if (!dil.equals(Dil.kod(v.getLocale()))) continue;
                 if (secilen == null || v.getQuality() > secilen.getQuality()) secilen = v;
             }
         } catch (RuntimeException e) {

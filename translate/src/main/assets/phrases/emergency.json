@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "core.goze.phrases.emergency",
+  "note": "Phrases for talking to rescue and medical teams. 'text' holds the shipped versions, one per language of Dil.KODLAR (translated with a reliable model, reviewed where possible). A language missing here is translated on the phone once by the offline model and shown as machine translation. Coverage: araclar/dil_kapsami.py.",
+  "categories": [
+    {
+      "id": "medical",
+      "title": { "en": "Medical", "tr": "Sağlık" },
+      "phrases": [
+        { "id": "injured", "text": { "en": "I am injured.", "tr": "Yaralıyım." } },
+        { "id": "doctor", "text": { "en": "I need a doctor.", "tr": "Doktora ihtiyacım var." } },
+        { "id": "breathe", "text": { "en": "I have trouble breathing.", "tr": "Nefes almakta zorlanıyorum." } },
+        { "id": "bleeding", "text": { "en": "I am bleeding.", "tr": "Kanamam var." } },
+        { "id": "pain_here", "text": { "en": "It hurts here.", "tr": "Burası ağrıyor." } },
+        { "id": "diabetic", "text": { "en": "I have diabetes.", "tr": "Şeker hastasıyım." } },
+        { "id": "allergy", "text": { "en": "I am allergic to some medicines.", "tr": "Bazı ilaçlara alerjim var." } },
+        { "id": "pregnant", "text": { "en": "I am pregnant.", "tr": "Hamileyim." } },
+        { "id": "medication", "text": { "en": "I take medication every day.", "tr": "Her gün ilaç kullanıyorum." } },
+        { "id": "unconscious", "text": { "en": "This person is unconscious.", "tr": "Bu kişi bilinçsiz." } }
+      ]
+    },
+    {
+      "id": "rescue",
+      "title": { "en": "Search and rescue", "tr": "Arama kurtarma" },
+      "phrases": [
+        { "id": "trapped", "text": { "en": "There are people trapped under the rubble.", "tr": "Enkaz altında kalan insanlar var." } },
+        { "id": "voice_here", "text": { "en": "I hear a voice here.", "tr": "Burada ses duyuyorum." } },
+        { "id": "help_here", "text": { "en": "We need help here.", "tr": "Burada yardıma ihtiyacımız var." } },
+        { "id": "child_missing", "text": { "en": "A child is missing.", "tr": "Bir çocuk kayıp." } },
+        { "id": "gas", "text": { "en": "There is a smell of gas.", "tr": "Gaz kokusu var." } },
+        { "id": "fire", "text": { "en": "There is a fire.", "tr": "Yangın var." } },
+        { "id": "unsafe", "text": { "en": "This building is not safe.", "tr": "Bu bina güvenli değil." } }
+      ]
+    },
+    {
+      "id": "needs",
+      "title": { "en": "Needs", "tr": "İhtiyaçlar" },
+      "phrases": [
+        { "id": "water", "text": { "en": "We need drinking water.", "tr": "İçme suyuna ihtiyacımız var." } },
+        { "id": "food", "text": { "en": "We need food.", "tr": "Yiyeceğe ihtiyacımız var." } },
+        { "id": "warm", "text": { "en": "We need blankets and warm clothes.", "tr": "Battaniye ve sıcak giysiye ihtiyacımız var." } },
+        { "id": "shelter", "text": { "en": "We need a place to stay.", "tr": "Kalacak bir yere ihtiyacımız var." } },
+        { "id": "baby", "text": { "en": "We need baby food and diapers.", "tr": "Bebek maması ve bebek bezine ihtiyacımız var." } },
+        { "id": "toilet", "text": { "en": "Where is the toilet?", "tr": "Tuvalet nerede?" } },
+        { "id": "charge", "text": { "en": "Where can I charge my phone?", "tr": "Telefonumu nerede şarj edebilirim?" } }
+      ]
+    },
+    {
+      "id": "people",
+      "title": { "en": "People and places", "tr": "Kişiler ve yerler" },
+      "phrases": [
+        { "id": "family", "text": { "en": "I am looking for my family.", "tr": "Ailemi arıyorum." } },
+        { "id": "elderly", "text": { "en": "This person is elderly and needs help.", "tr": "Bu kişi yaşlı ve yardıma ihtiyacı var." } },
+        { "id": "cannot_walk", "text": { "en": "This person cannot walk.", "tr": "Bu kişi yürüyemiyor." } },
+        { "id": "documents", "text": { "en": "I have lost my documents.", "tr": "Belgelerimi kaybettim." } },
+        { "id": "assembly", "text": { "en": "Where is the assembly area?", "tr": "Toplanma alanı nerede?" } },
+        { "id": "hospital", "text": { "en": "Where is the hospital?", "tr": "Hastane nerede?" } }
+      ]
+    },
+    {
+      "id": "talk",
+      "title": { "en": "Talking", "tr": "Konuşma" },
+      "phrases": [
+        { "id": "yes", "text": { "en": "Yes.", "tr": "Evet." } },
+        { "id": "no", "text": { "en": "No.", "tr": "Hayır." } },
+        { "id": "not_understand", "text": { "en": "I don't understand.", "tr": "Anlamıyorum." } },
+        { "id": "slowly", "text": { "en": "Please speak slowly.", "tr": "Lütfen yavaş konuşun." } },
+        { "id": "write", "text": { "en": "Please write it down.", "tr": "Lütfen yazın." } },
+        { "id": "interpreter", "text": { "en": "I need an interpreter.", "tr": "Tercümana ihtiyacım var." } },
+        { "id": "thanks", "text": { "en": "Thank you.", "tr": "Teşekkür ederim." } }
+      ]
+    }
+  ]
+}

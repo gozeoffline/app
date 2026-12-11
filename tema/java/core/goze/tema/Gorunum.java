@@ -361,7 +361,7 @@ public final class Gorunum {
         x = Math.max(dp(c, Tema.S), Math.min(x, cerceve.getWidth() - gen - dp(c, Tema.S)));
 
         FrameLayout.LayoutParams p = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.START);
+                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.LEFT); // x ekran koordinatı: RTL'de de soldan
         p.leftMargin = x;
         p.topMargin = y;
         v.setAlpha(0f);
@@ -496,8 +496,13 @@ public final class Gorunum {
      * (amblem_nokta.xml, her amblemde aynı yerde) turkuaz. Saydamlıklar (soluklaşan halkalar) korunur.
      */
     public static ImageView amblem(Context c, Tema.Urun u, int boyutDp) {
+        return amblem(c, u.anahtar, boyutDp);
+    }
+
+    /** Ürün dışı amblem (ör. "kopru" → amblem_kopru.xml): aynı boyama, aynı nokta. */
+    public static ImageView amblem(Context c, String anahtar, int boyutDp) {
         ImageView v = new ImageView(c);
-        int kimlik = c.getResources().getIdentifier("amblem_" + u.anahtar, "drawable", c.getPackageName());
+        int kimlik = c.getResources().getIdentifier("amblem_" + anahtar, "drawable", c.getPackageName());
         int nokta = c.getResources().getIdentifier("amblem_nokta", "drawable", c.getPackageName());
         if (kimlik != 0 && nokta != 0) {
             Drawable d = c.getDrawable(kimlik).mutate();
@@ -546,7 +551,7 @@ public final class Gorunum {
             if (baslikMetni == null) {
                 ImageView a = amblem(c, 28);
                 LinearLayout.LayoutParams ap = (LinearLayout.LayoutParams) a.getLayoutParams();
-                ap.rightMargin = dp(c, Tema.S + Tema.XXS);
+                ap.setMarginEnd(dp(c, Tema.S + Tema.XXS));
                 satir.addView(a, ap);
                 baslik = markaYazisi(c, Tema.Stil.MARKA);
             } else {

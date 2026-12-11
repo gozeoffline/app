@@ -1,5 +1,5 @@
 First public version.
 • Ask: offline chat assistant, emergency-first, with packages, PDF, read aloud and on-device voice input.
-• Translate: 13 languages, share menu and text selection.
+• Translate: 30 languages, share menu and text selection.
 • Phone-to-phone sharing of the app and models over Wi-Fi without internet.
 • English and Turkish interface.

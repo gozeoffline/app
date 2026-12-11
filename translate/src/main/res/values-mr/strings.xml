@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">तयार आहे, इंटरनेटशिवाय चालते.</string>
+    <string name="cevir_model_yok">भाषांतर मॉडेल नाही: Goze मुख्यपृष्ठ → मॉडेल आणि शेअरिंग → आयात करा.</string>
+    <string name="cevir_cok_uzun">मजकूर खूप लांब आहे; त्याचे भाग करून पाहा.</string>
+    <string name="cevrilemedi">भाषांतर करता आले नाही (त्रुटी %1$d).</string>
+    <string name="cevir_tamamlandi">पूर्ण: %1$.1f से (पहिला भाग %2$.1f से)</string>
+    <string name="cevir_ipucu">भाषांतरासाठी मजकूर लिहा</string>
+    <string name="hedef_dil">लक्ष्य भाषा</string>
+    <string name="cevir_dugme">भाषांतर करा</string>
+    <string name="ceviriyi_durdur">भाषांतर थांबवा</string>
+    <string name="ceviri_durduruldu">भाषांतर थांबवले</string>
+    <string name="alternatif">दुसरे भाषांतर</string>
+    <string name="henuz_ceviri_yok">अद्याप भाषांतर नाही</string>
+    <string name="cevriliyor_ilk">भाषांतर होत आहे… (मॉडेल लोड होत असू शकते)</string>
+    <string name="cevriliyor">भाषांतर होत आहे…</string>
+    <string name="kopru_adi">आपत्कालीन संवाद</string>
+    <string name="ana_kopru_aciklama">बचाव आणि वैद्यकीय पथकांना त्यांच्या भाषेत दाखवण्यासाठी वाक्ये.</string>
+    <string name="kopru_aciklama">वाक्यावर टॅप करा म्हणजे ते त्यांच्या भाषेत मोठ्या अक्षरांत दिसेल. इंटरनेटशिवाय चालते.</string>
+    <string name="kopru_onlarin_dili">त्यांची भाषा</string>
+    <string name="kopru_kendi_cumlen">किंवा स्वतःचे वाक्य लिहा</string>
+    <string name="kopru_cevir_goster">भाषांतर करा आणि दाखवा</string>
+    <string name="kopru_once_yaz">आधी एक वाक्य लिहा</string>
+    <string name="kopru_hazir_degil">या भाषेत अद्याप तयार नाही: भाषांतरासाठी टॅप करा.</string>
+    <string name="kopru_hazirlaniyor">%2$d पैकी %1$d तयार करत आहे…</string>
+    <string name="kopru_hepsi_hazir">सर्व %1$d वाक्ये %2$s मध्ये तयार आहेत, मॉडेलशिवायही.</string>
+    <string name="kopru_eksik">%3$s: %2$d पैकी %1$d वाक्ये तयार.</string>
+    <string name="kopru_model_yok">%3$s: %2$d पैकी %1$d वाक्ये तयार. उरलेल्यांसाठी भाषांतर मॉडेल हवे (मॉडेल आणि शेअरिंग).</string>
+    <string name="kopru_hazirla">उरलेली %1$d तयार करा</string>
+    <string name="kopru_model_gerek">भाषांतर मॉडेल हवे</string>
+    <string name="makine_cevirisi">यांत्रिक भाषांतर</string>
+    <string name="karsiya_cevir">समोरच्या व्यक्तीकडे फिरवा</string>
+    <string name="kapat">बंद करा</string>
+</resources>

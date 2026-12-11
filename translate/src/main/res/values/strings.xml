@@ -14,4 +14,21 @@
     <string name="henuz_ceviri_yok">No translation yet</string>
     <string name="cevriliyor_ilk">Translating… (the model may be loading)</string>
     <string name="cevriliyor">Translating…</string>
+    <string name="kopru_adi">Emergency talk</string>
+    <string name="ana_kopru_aciklama">Phrases to show rescuers and medical teams in their language.</string>
+    <string name="kopru_aciklama">Tap a phrase to show it large in their language. Works without internet.</string>
+    <string name="kopru_onlarin_dili">Their language</string>
+    <string name="kopru_kendi_cumlen">Or write your own sentence</string>
+    <string name="kopru_cevir_goster">Translate and show</string>
+    <string name="kopru_once_yaz">Write a sentence first</string>
+    <string name="kopru_hazir_degil">Not ready in this language yet: tap to translate.</string>
+    <string name="kopru_hazirlaniyor">Preparing %1$d of %2$d…</string>
+    <string name="kopru_hepsi_hazir">All %1$d phrases are ready in %2$s, also without the model.</string>
+    <string name="kopru_eksik">%3$s: %1$d of %2$d phrases ready.</string>
+    <string name="kopru_model_yok">%3$s: %1$d of %2$d phrases ready. The rest need the translation model (Models and sharing).</string>
+    <string name="kopru_hazirla">Prepare the other %1$d</string>
+    <string name="kopru_model_gerek">Needs the translation model</string>
+    <string name="makine_cevirisi">Machine translation</string>
+    <string name="karsiya_cevir">Turn around</string>
+    <string name="kapat">Close</string>
 </resources>

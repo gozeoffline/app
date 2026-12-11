@@ -377,7 +377,7 @@ public class DurumActivity extends Activity {
         b.setOnClickListener(d);
         LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT);
-        if (satir.getChildCount() > 0) p.leftMargin = Gorunum.dp(this, Tema.S);
+        if (satir.getChildCount() > 0) p.setMarginStart(Gorunum.dp(this, Tema.S));
         satir.addView(b, p);
         return b;
     }

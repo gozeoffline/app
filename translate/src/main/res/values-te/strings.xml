@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">సిద్ధంగా ఉంది, ఇంటర్నెట్ లేకుండా పని చేస్తుంది.</string>
+    <string name="cevir_model_yok">అనువాద మోడల్ లేదు: Goze హోమ్ → మోడల్‌లు మరియు షేరింగ్ → దిగుమతి.</string>
+    <string name="cevir_cok_uzun">వచనం చాలా పొడవుగా ఉంది; భాగాలుగా విభజించి ప్రయత్నించండి.</string>
+    <string name="cevrilemedi">అనువదించలేకపోయింది (లోపం %1$d).</string>
+    <string name="cevir_tamamlandi">పూర్తయింది: %1$.1f సె (మొదటి భాగం %2$.1f సె)</string>
+    <string name="cevir_ipucu">అనువదించాల్సిన వచనం నమోదు చేయండి</string>
+    <string name="hedef_dil">లక్ష్య భాష</string>
+    <string name="cevir_dugme">అనువదించండి</string>
+    <string name="ceviriyi_durdur">అనువాదం ఆపండి</string>
+    <string name="ceviri_durduruldu">అనువాదం ఆగింది</string>
+    <string name="alternatif">మరో అనువాదం</string>
+    <string name="henuz_ceviri_yok">ఇంకా అనువాదం లేదు</string>
+    <string name="cevriliyor_ilk">అనువదిస్తోంది… (మోడల్ లోడ్ అవుతుండవచ్చు)</string>
+    <string name="cevriliyor">అనువదిస్తోంది…</string>
+    <string name="kopru_adi">అత్యవసర సంభాషణ</string>
+    <string name="ana_kopru_aciklama">రక్షణ సిబ్బందికి, వైద్య బృందాలకు వారి భాషలో చూపించడానికి వాక్యాలు.</string>
+    <string name="kopru_aciklama">వారి భాషలో పెద్ద అక్షరాలతో చూపించడానికి ఒక వాక్యాన్ని నొక్కండి. ఇంటర్నెట్ లేకుండా పని చేస్తుంది.</string>
+    <string name="kopru_onlarin_dili">వారి భాష</string>
+    <string name="kopru_kendi_cumlen">లేదా మీ సొంత వాక్యం రాయండి</string>
+    <string name="kopru_cevir_goster">అనువదించి చూపించండి</string>
+    <string name="kopru_once_yaz">ముందుగా ఒక వాక్యం రాయండి</string>
+    <string name="kopru_hazir_degil">ఈ భాషలో ఇంకా సిద్ధంగా లేదు: అనువదించడానికి నొక్కండి.</string>
+    <string name="kopru_hazirlaniyor">%2$d లో %1$d సిద్ధం చేస్తోంది…</string>
+    <string name="kopru_hepsi_hazir">మొత్తం %1$d వాక్యాలు %2$s లో సిద్ధంగా ఉన్నాయి, మోడల్ లేకుండా కూడా.</string>
+    <string name="kopru_eksik">%3$s: %2$d లో %1$d వాక్యాలు సిద్ధం.</string>
+    <string name="kopru_model_yok">%3$s: %2$d లో %1$d వాక్యాలు సిద్ధం. మిగిలినవాటికి అనువాద మోడల్ కావాలి (మోడల్‌లు మరియు షేరింగ్).</string>
+    <string name="kopru_hazirla">మిగిలిన %1$d సిద్ధం చేయండి</string>
+    <string name="kopru_model_gerek">అనువాద మోడల్ కావాలి</string>
+    <string name="makine_cevirisi">యంత్ర అనువాదం</string>
+    <string name="karsiya_cevir">ఎదుటి వ్యక్తి వైపు తిప్పండి</string>
+    <string name="kapat">మూసివేయండి</string>
+</resources>

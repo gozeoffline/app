@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Siap, berfungsi tanpa internet.</string>
+    <string name="cevir_model_yok">Tidak ada model terjemahan: beranda Goze → Model dan berbagi → Impor.</string>
+    <string name="cevir_cok_uzun">Teks terlalu panjang; coba pecah menjadi beberapa bagian.</string>
+    <string name="cevrilemedi">Tidak dapat menerjemahkan (kesalahan %1$d).</string>
+    <string name="cevir_tamamlandi">Selesai: %1$.1f dtk (bagian pertama %2$.1f dtk)</string>
+    <string name="cevir_ipucu">Ketik teks yang akan diterjemahkan</string>
+    <string name="hedef_dil">Bahasa tujuan</string>
+    <string name="cevir_dugme">Terjemahkan</string>
+    <string name="ceviriyi_durdur">Hentikan terjemahan</string>
+    <string name="ceviri_durduruldu">Terjemahan dihentikan</string>
+    <string name="alternatif">Terjemahan lain</string>
+    <string name="henuz_ceviri_yok">Belum ada terjemahan</string>
+    <string name="cevriliyor_ilk">Menerjemahkan… (model mungkin sedang dimuat)</string>
+    <string name="cevriliyor">Menerjemahkan…</string>
+    <string name="kopru_adi">Komunikasi darurat</string>
+    <string name="ana_kopru_aciklama">Kalimat untuk ditunjukkan kepada tim penyelamat dan medis dalam bahasa mereka.</string>
+    <string name="kopru_aciklama">Ketuk kalimat untuk menampilkannya dengan huruf besar dalam bahasa mereka. Berfungsi tanpa internet.</string>
+    <string name="kopru_onlarin_dili">Bahasa mereka</string>
+    <string name="kopru_kendi_cumlen">Atau tulis kalimat Anda sendiri</string>
+    <string name="kopru_cevir_goster">Terjemahkan dan tampilkan</string>
+    <string name="kopru_once_yaz">Tulis kalimat terlebih dahulu</string>
+    <string name="kopru_hazir_degil">Belum siap dalam bahasa ini: ketuk untuk menerjemahkan.</string>
+    <string name="kopru_hazirlaniyor">Menyiapkan %1$d dari %2$d…</string>
+    <string name="kopru_hepsi_hazir">Semua %1$d kalimat siap dalam %2$s, bahkan tanpa model.</string>
+    <string name="kopru_eksik">%3$s: %1$d dari %2$d kalimat siap.</string>
+    <string name="kopru_model_yok">%3$s: %1$d dari %2$d kalimat siap. Sisanya memerlukan model terjemahan (Model dan berbagi).</string>
+    <string name="kopru_hazirla">Siapkan %1$d sisanya</string>
+    <string name="kopru_model_gerek">Memerlukan model terjemahan</string>
+    <string name="makine_cevirisi">Terjemahan mesin</string>
+    <string name="karsiya_cevir">Putar ke arah lawan bicara</string>
+    <string name="kapat">Tutup</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Handa na, gumagana kahit walang internet.</string>
+    <string name="cevir_model_yok">Walang model sa pagsasalin: home ng Goze → Mga model at pagbabahagi → I-import.</string>
+    <string name="cevir_cok_uzun">Masyadong mahaba ang teksto; subukang hatiin ito.</string>
+    <string name="cevrilemedi">Hindi maisalin (error %1$d).</string>
+    <string name="cevir_tamamlandi">Tapos na: %1$.1f s (unang bahagi %2$.1f s)</string>
+    <string name="cevir_ipucu">Ilagay ang tekstong isasalin</string>
+    <string name="hedef_dil">Target na wika</string>
+    <string name="cevir_dugme">Isalin</string>
+    <string name="ceviriyi_durdur">Itigil ang pagsasalin</string>
+    <string name="ceviri_durduruldu">Itinigil ang pagsasalin</string>
+    <string name="alternatif">Ibang salin</string>
+    <string name="henuz_ceviri_yok">Wala pang salin</string>
+    <string name="cevriliyor_ilk">Isinasalin… (maaaring nilo-load pa ang model)</string>
+    <string name="cevriliyor">Isinasalin…</string>
+    <string name="kopru_adi">Pakikipag-usap sa emergency</string>
+    <string name="ana_kopru_aciklama">Mga pangungusap na maipapakita sa mga rescuer at medical team sa kanilang wika.</string>
+    <string name="kopru_aciklama">I-tap ang isang pangungusap para ipakita ito nang malaki sa kanilang wika. Gumagana kahit walang internet.</string>
+    <string name="kopru_onlarin_dili">Kanilang wika</string>
+    <string name="kopru_kendi_cumlen">O isulat ang sarili mong pangungusap</string>
+    <string name="kopru_cevir_goster">Isalin at ipakita</string>
+    <string name="kopru_once_yaz">Magsulat muna ng pangungusap</string>
+    <string name="kopru_hazir_degil">Hindi pa handa sa wikang ito: i-tap para isalin.</string>
+    <string name="kopru_hazirlaniyor">Inihahanda ang %1$d sa %2$d…</string>
+    <string name="kopru_hepsi_hazir">Handa na ang lahat ng %1$d pangungusap sa %2$s, kahit walang model.</string>
+    <string name="kopru_eksik">%3$s: handa na ang %1$d sa %2$d pangungusap.</string>
+    <string name="kopru_model_yok">%3$s: handa na ang %1$d sa %2$d pangungusap. Kailangan ng model sa pagsasalin ang iba (Mga model at pagbabahagi).</string>
+    <string name="kopru_hazirla">Ihanda ang natitirang %1$d</string>
+    <string name="kopru_model_gerek">Kailangan ng model sa pagsasalin</string>
+    <string name="makine_cevirisi">Salin ng makina</string>
+    <string name="karsiya_cevir">Iharap sa kausap</string>
+    <string name="kapat">Isara</string>
+</resources>

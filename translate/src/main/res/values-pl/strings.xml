@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cevir_hazir">Gotowy, działa bez internetu.</string>
+    <string name="cevir_model_yok">Brak modelu tłumaczenia: ekran główny Goze → Modele i udostępnianie → Importuj.</string>
+    <string name="cevir_cok_uzun">Tekst jest za długi; spróbuj go podzielić.</string>
+    <string name="cevrilemedi">Nie udało się przetłumaczyć (błąd %1$d).</string>
+    <string name="cevir_tamamlandi">Gotowe: %1$.1f s (pierwsza część %2$.1f s)</string>
+    <string name="cevir_ipucu">Wpisz tekst do przetłumaczenia</string>
+    <string name="hedef_dil">Język docelowy</string>
+    <string name="cevir_dugme">Przetłumacz</string>
+    <string name="ceviriyi_durdur">Zatrzymaj tłumaczenie</string>
+    <string name="ceviri_durduruldu">Tłumaczenie zatrzymane</string>
+    <string name="alternatif">Inne tłumaczenie</string>
+    <string name="henuz_ceviri_yok">Brak tłumaczenia</string>
+    <string name="cevriliyor_ilk">Tłumaczenie… (model może się wczytywać)</string>
+    <string name="cevriliyor">Tłumaczenie…</string>
+    <string name="kopru_adi">Łączność awaryjna</string>
+    <string name="ana_kopru_aciklama">Zdania do pokazania ratownikom i personelowi medycznemu w ich języku.</string>
+    <string name="kopru_aciklama">Dotknij zdania, aby pokazać je dużymi literami w ich języku. Działa bez internetu.</string>
+    <string name="kopru_onlarin_dili">Ich język</string>
+    <string name="kopru_kendi_cumlen">Lub napisz własne zdanie</string>
+    <string name="kopru_cevir_goster">Przetłumacz i pokaż</string>
+    <string name="kopru_once_yaz">Najpierw napisz zdanie</string>
+    <string name="kopru_hazir_degil">W tym języku jeszcze niegotowe: dotknij, aby przetłumaczyć.</string>
+    <string name="kopru_hazirlaniyor">Przygotowywanie %1$d z %2$d…</string>
+    <string name="kopru_hepsi_hazir">Wszystkie %1$d zdania są gotowe w języku %2$s, nawet bez modelu.</string>
+    <string name="kopru_eksik">%3$s: gotowe %1$d z %2$d zdań.</string>
+    <string name="kopru_model_yok">%3$s: gotowe %1$d z %2$d zdań. Pozostałe wymagają modelu tłumaczenia (Modele i udostępnianie).</string>
+    <string name="kopru_hazirla">Przygotuj pozostałe %1$d</string>
+    <string name="kopru_model_gerek">Wymaga modelu tłumaczenia</string>
+    <string name="makine_cevirisi">Tłumaczenie maszynowe</string>
+    <string name="karsiya_cevir">Obróć do rozmówcy</string>
+    <string name="kapat">Zamknij</string>
+</resources>
