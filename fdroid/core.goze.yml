@@ -1,17 +1,18 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml once the source repository is public.
-# TODO before submitting: replace OWNER with the real repository, tag v0.4, check the categories against fdroiddata.
+# TODO before submitting: tag v0.4, check the categories against fdroiddata, keep WebSite only if gozeoffline.org is live.
 Categories:
   - Science & Education
   - Writing
 License: Apache-2.0
 AuthorName: The Goze authors
-SourceCode: https://github.com/OWNER/goze
-IssueTracker: https://github.com/OWNER/goze/issues
+SourceCode: https://github.com/gozeoffline/app
+WebSite: https://gozeoffline.org
+IssueTracker: https://github.com/gozeoffline/app/issues
 
 AutoName: Goze
 
 RepoType: git
-Repo: https://github.com/OWNER/goze.git
+Repo: https://github.com/gozeoffline/app.git
 
 Builds:
   - versionName: '0.4'
