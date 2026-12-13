@@ -15,14 +15,17 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /**
  * Acil durum ifadeleri (Köprü). İki kaynak:
  * <ul>
- * <li>gömülü çeviriler ({@code assets/phrases/emergency.json}, dil kodu → metin; Dil.KODLAR'ın hepsi hedef);</li>
+ * <li>gömülü çeviriler ({@code assets/phrases/emergency.json}, dil kodu → metin; Dil.KODLAR'ın hepsi). "reviewed"
+ * listesindeki dilleri insan denetledi; ötekiler makine çevirisi diye gösterilir;</li>
  * <li>telefonda bir kez yapılmış makine çevirileri ({@code files/ifadeler/<dil>.json}). Kaynak İngilizce metindir;
  * İngilizce metin sonradan değişirse eski çeviri kullanılmaz.</li>
  * </ul>
@@ -65,12 +68,15 @@ final class Ifadeler {
     }
 
     final List<Bolum> bolumler;
+    /** Gömülü metni insanın denetlediği diller. */
+    private final Set<String> denetlenen;
     private final File klasor;
     /** dil → (ifade kimliği → makine çevirisi); yalnız kaynağı hâlâ geçerli olanlar. */
     private final Map<String, Map<String, String>> makine = new HashMap<>();
 
-    private Ifadeler(List<Bolum> bolumler, File klasor) {
+    private Ifadeler(List<Bolum> bolumler, Set<String> denetlenen, File klasor) {
         this.bolumler = bolumler;
+        this.denetlenen = denetlenen;
         this.klasor = klasor;
     }
 
@@ -93,7 +99,10 @@ final class Ifadeler {
             }
             bolumler.add(new Bolum(bj.getString("id"), harita(bj.getJSONObject("title")), ifadeler));
         }
-        return new Ifadeler(bolumler, new File(c.getFilesDir(), "ifadeler"));
+        Set<String> denetlenen = new HashSet<>();
+        JSONArray d = kok.optJSONArray("reviewed");
+        for (int i = 0; d != null && i < d.length(); i++) denetlenen.add(d.getString(i));
+        return new Ifadeler(bolumler, denetlenen, new File(c.getFilesDir(), "ifadeler"));
     }
 
     /** Gömülü metin ya da önbellekteki makine çevirisi; ikisi de yoksa null. */
@@ -108,8 +117,9 @@ final class Ifadeler {
         return m != null ? m : i.ingilizce();
     }
 
+    /** Metin var ama insan denetlemedi (gömülü ya da telefonda yapılmış çeviri). */
     boolean makineMi(Ifade i, String dil) {
-        return !i.metin.containsKey(dil) && makine(dil).containsKey(i.kimlik);
+        return i.metin.containsKey(dil) ? !denetlenen.contains(dil) : makine(dil).containsKey(i.kimlik);
     }
 
     /** Bu dilde ne gömülü metni ne makine çevirisi olan ifadeler. */

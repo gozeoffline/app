@@ -32,6 +32,17 @@ def dizgiler(yol):
     return {e.get("name"): (e.text or "") for e in ET.parse(yol).getroot() if e.tag == "string"}
 
 
+def paket_durumu(paket, c):
+    """Sor paketinin çevirisi: "tam", "yarım" ya da "-"."""
+    if not c:
+        return "-"
+    tam = (c.get("name") and c.get("description")
+           and set(c.get("welcome", {})) >= set(paket["welcome"])
+           and len(c.get("suggestions", [])) == len(paket["suggestions"])
+           and len(c.get("cards", [])) == len(paket.get("cards", [])))
+    return "tam" if tam else "yarım"
+
+
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -70,16 +81,22 @@ def main():
         if kod in arayuz and len(var) < len(ingilizce):
             sorun.append(f"{kod} Dil.ARAYUZ'da ama arayüzde {len(ingilizce) - len(var)} dizgi eksik")
         kopru = sum(1 for f in tum_ifade if f["text"].get(kod))
-        p = "tam" if kod == "en" else ("var" if kod in paket_ceviri else "-")
+        for b in ifadeler["categories"]:
+            if kopru and not b["title"].get(kod):
+                sorun.append(f"{kod}: Köprü bölüm başlığı eksik: {b['id']}")
+        p = "tam" if kod == "en" else paket_durumu(paket, paket_ceviri.get(kod))
         m = "var" if any(d == kod or d.startswith(kod + "-") for d in magaza) else "-"
         toplam["arayuz"] += len(var) == len(ingilizce)
         toplam["kopru"] += kopru == len(tum_ifade)
-        toplam["paket"] += p != "-"
+        toplam["paket"] += p == "tam"
         toplam["magaza"] += m != "-"
         isaret = "*" if kod in arayuz else " "
         print(f"{kod:<4} {ad:<11} {len(var):>5}/{len(ingilizce)}{isaret:<1} {'tam':>6} "
               f"{kopru:>3}/{len(tum_ifade):<3} {p:>11} {m:>7}")
     n = len(kodlar)
+    denetlenen = ifadeler.get("reviewed", [])
+    print(f"\nKöprü ifadelerini insanın denetlediği diller: {', '.join(denetlenen)} "
+          f"(ötekiler uygulamada \"Makine çevirisi\" etiketiyle)")
     print(f"\nTam olan: arayüz {toplam['arayuz']}/{n}, Çevir {n}/{n}, Köprü {toplam['kopru']}/{n}, "
           f"Sor paketi {toplam['paket']}/{n}, mağaza {toplam['magaza']}/{n}.  * = seçicide (Dil.ARAYUZ)")
     for s in sorun:

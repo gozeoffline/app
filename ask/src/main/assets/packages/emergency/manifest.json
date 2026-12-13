@@ -4,7 +4,7 @@
   "name": "Emergency",
   "description": "Offline guidance for earthquakes, fires, floods, accidents or getting lost; also answers other questions.",
   "publisher": "Goze",
-  "version": "2",
+  "version": "3",
   "capabilities": [
     "chat"
   ],
@@ -22,6 +22,186 @@
   ],
   "cards": [],
   "translations": {
+    "zh": {
+      "name": "紧急情况",
+      "description": "无需网络，在地震、火灾、洪水、事故或迷路时提供指导，也可回答其他问题。",
+      "welcome": {
+        "title": "有什么可以帮您？",
+        "text": "在地震、火灾、洪水、事故或迷路时，无需网络即可提供指导。如有生命危险，请先拨打急救电话（112）；回答可能有误。"
+      },
+      "suggestions": [
+        "发生地震了，我现在该怎么办？",
+        "有人在流血，怎么止血？",
+        "我在野外迷路了，该怎么办？",
+        "家里着火了，怎样安全逃出去？",
+        "洪水在上涨，我该怎么办？"
+      ]
+    },
+    "hi": {
+      "name": "आपातकाल",
+      "description": "भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन, और किसी भी अन्य सवाल के जवाब।",
+      "welcome": {
+        "title": "मैं कैसे मदद करूँ?",
+        "text": "भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन। अगर किसी की जान खतरे में है, तो पहले आपातकालीन नंबर (112) पर कॉल करें; जवाब गलत हो सकते हैं।"
+      },
+      "suggestions": [
+        "भूकंप आया है। अब मुझे क्या करना चाहिए?",
+        "किसी का खून बह रहा है। उसे कैसे रोकूँ?",
+        "जंगल में रास्ता नहीं मिल रहा। मुझे क्या करना चाहिए?",
+        "घर में आग लगी है। सुरक्षित बाहर कैसे निकलूँ?",
+        "बाढ़ का पानी बढ़ रहा है। मुझे क्या करना चाहिए?"
+      ]
+    },
+    "es": {
+      "name": "Emergencia",
+      "description": "Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes, y para cualquier otra pregunta.",
+      "welcome": {
+        "title": "¿Cómo puedo ayudarte?",
+        "text": "Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes. Si hay una vida en peligro, llama primero al número de emergencias (112); las respuestas pueden ser incorrectas."
+      },
+      "suggestions": [
+        "Ha habido un terremoto. ¿Qué hago ahora?",
+        "Alguien está sangrando. ¿Cómo detengo la hemorragia?",
+        "Me he perdido en la naturaleza. ¿Qué hago?",
+        "Hay un incendio en casa. ¿Cómo salgo sin peligro?",
+        "El agua de la inundación está subiendo. ¿Qué hago?"
+      ]
+    },
+    "ar": {
+      "name": "الطوارئ",
+      "description": "إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع، ولأي سؤال آخر.",
+      "welcome": {
+        "title": "كيف يمكنني المساعدة؟",
+        "text": "إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع. إذا كانت حياة في خطر، فاتصل أولًا برقم الطوارئ (112)؛ وقد تكون الإجابات خاطئة."
+      },
+      "suggestions": [
+        "وقع زلزال. ماذا أفعل الآن؟",
+        "شخص ينزف. كيف أوقف النزيف؟",
+        "ضللت الطريق في الطبيعة. ماذا أفعل؟",
+        "هناك حريق في المنزل. كيف أخرج بأمان؟",
+        "مياه الفيضان ترتفع. ماذا أفعل؟"
+      ]
+    },
+    "fr": {
+      "name": "Urgence",
+      "description": "Des conseils sans internet en cas de séisme, d'incendie, d'inondation, d'accident ou si vous êtes perdu, et pour toute autre question.",
+      "welcome": {
+        "title": "Comment puis-je aider ?",
+        "text": "Des conseils sans internet en cas de séisme, d'incendie, d'inondation, d'accident ou si vous êtes perdu. Si une vie est en danger, appelez d'abord le numéro d'urgence (112) ; les réponses peuvent être fausses."
+      },
+      "suggestions": [
+        "Il y a eu un séisme. Que dois-je faire maintenant ?",
+        "Quelqu'un saigne. Comment arrêter le saignement ?",
+        "Je ne retrouve plus mon chemin dans la nature. Que dois-je faire ?",
+        "Il y a le feu à la maison. Comment sortir en sécurité ?",
+        "L'eau monte à cause de l'inondation. Que dois-je faire ?"
+      ]
+    },
+    "bn": {
+      "name": "জরুরি অবস্থা",
+      "description": "ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা, এবং অন্য যেকোনো প্রশ্নের উত্তর।",
+      "welcome": {
+        "title": "কীভাবে সাহায্য করতে পারি?",
+        "text": "ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা। কারও জীবন বিপদে থাকলে আগে জরুরি নম্বরে (112) কল করুন; উত্তর ভুল হতে পারে।"
+      },
+      "suggestions": [
+        "ভূমিকম্প হয়েছে। এখন আমি কী করব?",
+        "একজনের রক্তপাত হচ্ছে। কীভাবে থামাব?",
+        "আমি বনে পথ হারিয়েছি। কী করব?",
+        "বাড়িতে আগুন লেগেছে। নিরাপদে কীভাবে বের হব?",
+        "বন্যার পানি বাড়ছে। আমি কী করব?"
+      ]
+    },
+    "pt": {
+      "name": "Emergência",
+      "description": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder, e para qualquer outra pergunta.",
+      "welcome": {
+        "title": "Como posso ajudar?",
+        "text": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder. Se houver risco de vida, ligue primeiro para o número de emergência (112); as respostas podem estar erradas."
+      },
+      "suggestions": [
+        "Houve um terremoto. O que devo fazer agora?",
+        "Alguém está sangrando. Como estancar o sangue?",
+        "Eu me perdi na mata. O que devo fazer?",
+        "A casa está pegando fogo. Como sair em segurança?",
+        "A água da enchente está subindo. O que devo fazer?"
+      ]
+    },
+    "ru": {
+      "name": "Экстренная помощь",
+      "description": "Помощь без интернета при землетрясении, пожаре, наводнении, аварии или если вы заблудились, а также ответы на любые другие вопросы.",
+      "welcome": {
+        "title": "Чем могу помочь?",
+        "text": "Помощь без интернета при землетрясении, пожаре, наводнении, аварии или если вы заблудились. Если жизнь в опасности, сначала позвоните в экстренную службу (112); ответы могут быть неверными."
+      },
+      "suggestions": [
+        "Произошло землетрясение. Что мне сейчас делать?",
+        "У человека кровотечение. Как его остановить?",
+        "Я в лесу и не могу найти дорогу. Что мне делать?",
+        "Дома пожар. Как безопасно выйти?",
+        "Вода при наводнении поднимается. Что мне делать?"
+      ]
+    },
+    "id": {
+      "name": "Darurat",
+      "description": "Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat, juga untuk pertanyaan lainnya.",
+      "welcome": {
+        "title": "Ada yang bisa saya bantu?",
+        "text": "Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat. Jika ada nyawa dalam bahaya, hubungi nomor darurat (112) terlebih dahulu; jawaban bisa salah."
+      },
+      "suggestions": [
+        "Ada gempa bumi. Apa yang harus saya lakukan sekarang?",
+        "Ada orang berdarah. Bagaimana cara menghentikannya?",
+        "Saya tersesat di alam. Apa yang harus saya lakukan?",
+        "Ada kebakaran di rumah. Bagaimana keluar dengan selamat?",
+        "Air banjir terus naik. Apa yang harus saya lakukan?"
+      ]
+    },
+    "ur": {
+      "name": "ہنگامی حالت",
+      "description": "زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی، اور کسی بھی دوسرے سوال کا جواب۔",
+      "welcome": {
+        "title": "میں کیسے مدد کروں؟",
+        "text": "زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی۔ اگر کسی کی جان خطرے میں ہو تو پہلے ایمرجنسی نمبر (112) پر کال کریں؛ جوابات غلط ہو سکتے ہیں۔"
+      },
+      "suggestions": [
+        "زلزلہ آیا ہے۔ اب مجھے کیا کرنا چاہیے؟",
+        "کسی کا خون بہہ رہا ہے۔ اسے کیسے روکوں؟",
+        "جنگل میں راستہ نہیں مل رہا۔ مجھے کیا کرنا چاہیے؟",
+        "گھر میں آگ لگی ہے۔ محفوظ طریقے سے باہر کیسے نکلوں؟",
+        "سیلاب کا پانی بڑھ رہا ہے۔ مجھے کیا کرنا چاہیے؟"
+      ]
+    },
+    "de": {
+      "name": "Notfall",
+      "description": "Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben – und bei allen anderen Fragen.",
+      "welcome": {
+        "title": "Wie kann ich helfen?",
+        "text": "Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben. Wenn ein Leben in Gefahr ist, rufen Sie zuerst den Notruf (112) an; Antworten können falsch sein."
+      },
+      "suggestions": [
+        "Es gab ein Erdbeben. Was soll ich jetzt tun?",
+        "Jemand blutet. Wie stoppe ich die Blutung?",
+        "Ich habe mich in der Natur verirrt. Was soll ich tun?",
+        "Zu Hause brennt es. Wie komme ich sicher hinaus?",
+        "Das Hochwasser steigt. Was soll ich tun?"
+      ]
+    },
+    "ja": {
+      "name": "緊急時",
+      "description": "地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。ほかの質問にも答えます。",
+      "welcome": {
+        "title": "何かお手伝いできますか？",
+        "text": "地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。命に危険があるときは、まず緊急番号（112）に電話してください。回答は間違っていることがあります。"
+      },
+      "suggestions": [
+        "地震がありました。今どうすればいいですか？",
+        "出血している人がいます。どうやって止血しますか？",
+        "自然の中で道に迷いました。どうすればいいですか？",
+        "家が火事です。どうすれば安全に外へ出られますか？",
+        "洪水で水位が上がっています。どうすればいいですか？"
+      ]
+    },
     "tr": {
       "name": "Acil durum",
       "description": "Deprem, yangın, sel, kaza ya da kaybolmada internetsiz yol gösterir; başka sorulara da cevap verir.",
@@ -35,6 +215,246 @@
         "Doğada kayboldum, ne yapmalıyım?",
         "Evde yangın çıktı, nasıl güvenle çıkarım?",
         "Sel suyu yükseliyor, ne yapmalıyım?"
+      ]
+    },
+    "vi": {
+      "name": "Khẩn cấp",
+      "description": "Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc, và trả lời mọi câu hỏi khác.",
+      "welcome": {
+        "title": "Tôi có thể giúp gì?",
+        "text": "Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc. Nếu có người gặp nguy hiểm đến tính mạng, hãy gọi số khẩn cấp (112) trước; câu trả lời có thể sai."
+      },
+      "suggestions": [
+        "Vừa có động đất. Bây giờ tôi nên làm gì?",
+        "Có người đang chảy máu. Làm sao để cầm máu?",
+        "Tôi bị lạc ngoài thiên nhiên. Tôi nên làm gì?",
+        "Nhà đang cháy. Làm sao để thoát ra an toàn?",
+        "Nước lũ đang dâng. Tôi nên làm gì?"
+      ]
+    },
+    "ko": {
+      "name": "긴급 상황",
+      "description": "지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내하고, 다른 질문에도 답합니다.",
+      "welcome": {
+        "title": "무엇을 도와드릴까요?",
+        "text": "지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내합니다. 생명이 위험하면 먼저 긴급 번호(112)로 전화하세요. 답변이 틀릴 수 있습니다."
+      },
+      "suggestions": [
+        "지진이 났습니다. 지금 어떻게 해야 하나요?",
+        "누군가 피를 흘리고 있습니다. 어떻게 지혈하나요?",
+        "산에서 길을 잃었습니다. 어떻게 해야 하나요?",
+        "집에 불이 났습니다. 어떻게 안전하게 나가나요?",
+        "홍수로 물이 차오르고 있습니다. 어떻게 해야 하나요?"
+      ]
+    },
+    "fa": {
+      "name": "اضطراری",
+      "description": "راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن، و پاسخ به هر پرسش دیگر.",
+      "welcome": {
+        "title": "چه کمکی از دستم برمی‌آید؟",
+        "text": "راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری (112) تماس بگیرید؛ پاسخ‌ها ممکن است اشتباه باشند."
+      },
+      "suggestions": [
+        "زلزله آمده است. الان چه کار کنم؟",
+        "کسی خونریزی دارد. چطور جلوی آن را بگیرم؟",
+        "در طبیعت گم شده‌ام. چه کار کنم؟",
+        "خانه آتش گرفته است. چطور سالم بیرون بروم؟",
+        "آب سیل بالا می‌آید. چه کار کنم؟"
+      ]
+    },
+    "it": {
+      "name": "Emergenza",
+      "description": "Indicazioni senza internet in caso di terremoto, incendio, alluvione, incidente o se ti sei perso, e per qualsiasi altra domanda.",
+      "welcome": {
+        "title": "Come posso aiutarti?",
+        "text": "Indicazioni senza internet in caso di terremoto, incendio, alluvione, incidente o se ti perdi. Se una vita è in pericolo, chiama prima il numero di emergenza (112); le risposte possono essere sbagliate."
+      },
+      "suggestions": [
+        "C'è stato un terremoto. Cosa devo fare adesso?",
+        "Una persona sanguina. Come fermo il sangue?",
+        "Non trovo più la strada in mezzo alla natura. Cosa devo fare?",
+        "C'è un incendio in casa. Come esco in sicurezza?",
+        "L'acqua dell'alluvione sta salendo. Cosa devo fare?"
+      ]
+    },
+    "th": {
+      "name": "เหตุฉุกเฉิน",
+      "description": "คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง และตอบคำถามอื่น ๆ ได้ด้วย",
+      "welcome": {
+        "title": "ให้ช่วยอะไรดี",
+        "text": "คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง หากมีชีวิตตกอยู่ในอันตราย ให้โทรหมายเลขฉุกเฉิน (112) ก่อน คำตอบอาจผิดได้"
+      },
+      "suggestions": [
+        "เกิดแผ่นดินไหว ตอนนี้ฉันควรทำอย่างไร",
+        "มีคนเลือดออก จะห้ามเลือดอย่างไร",
+        "ฉันหลงทางในป่า ควรทำอย่างไร",
+        "ไฟไหม้บ้าน จะออกไปอย่างปลอดภัยได้อย่างไร",
+        "น้ำท่วมกำลังสูงขึ้น ฉันควรทำอย่างไร"
+      ]
+    },
+    "tl": {
+      "name": "Emergency",
+      "description": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka, at para sa iba pang tanong.",
+      "welcome": {
+        "title": "Paano ako makakatulong?",
+        "text": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka. Kung may buhay na nasa panganib, tumawag muna sa emergency number (112); maaaring mali ang mga sagot."
+      },
+      "suggestions": [
+        "Lumindol. Ano ang dapat kong gawin ngayon?",
+        "May nagdurugo. Paano ko ito mapapatigil?",
+        "Naligaw ako sa gubat. Ano ang dapat kong gawin?",
+        "May sunog sa bahay. Paano ako ligtas na makakalabas?",
+        "Tumataas ang tubig-baha. Ano ang dapat kong gawin?"
+      ]
+    },
+    "sw": {
+      "name": "Dharura",
+      "description": "Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea, na majibu ya maswali mengine yoyote.",
+      "welcome": {
+        "title": "Nikusaidie nini?",
+        "text": "Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea. Maisha yakiwa hatarini, piga kwanza namba ya dharura (112); majibu yanaweza kuwa na makosa."
+      },
+      "suggestions": [
+        "Kumetokea tetemeko la ardhi. Nifanye nini sasa?",
+        "Kuna mtu anatokwa na damu. Nitaizuiaje?",
+        "Nimepotea porini. Nifanye nini?",
+        "Kuna moto nyumbani. Nitatokaje kwa usalama?",
+        "Maji ya mafuriko yanapanda. Nifanye nini?"
+      ]
+    },
+    "uk": {
+      "name": "Екстрена допомога",
+      "description": "Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали, а також відповіді на будь-які інші запитання.",
+      "welcome": {
+        "title": "Чим можу допомогти?",
+        "text": "Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали. Якщо життя в небезпеці, спершу зателефонуйте на екстрений номер (112); відповіді можуть бути хибними."
+      },
+      "suggestions": [
+        "Стався землетрус. Що мені зараз робити?",
+        "У людини кровотеча. Як її зупинити?",
+        "Я в лісі й не можу знайти дорогу. Що мені робити?",
+        "Удома пожежа. Як безпечно вийти?",
+        "Вода під час повені піднімається. Що мені робити?"
+      ]
+    },
+    "pl": {
+      "name": "Sytuacja awaryjna",
+      "description": "Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz, a także odpowiedzi na inne pytania.",
+      "welcome": {
+        "title": "Jak mogę pomóc?",
+        "text": "Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz. Jeśli czyjeś życie jest zagrożone, najpierw zadzwoń na numer alarmowy (112); odpowiedzi mogą być błędne."
+      },
+      "suggestions": [
+        "Było trzęsienie ziemi. Co mam teraz zrobić?",
+        "Ktoś krwawi. Jak zatamować krwawienie?",
+        "Nie mogę znaleźć drogi w lesie. Co mam robić?",
+        "W domu jest pożar. Jak bezpiecznie wyjść?",
+        "Woda powodziowa się podnosi. Co mam robić?"
+      ]
+    },
+    "mr": {
+      "name": "आपत्कालीन",
+      "description": "भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन, आणि इतर कोणत्याही प्रश्नांची उत्तरे.",
+      "welcome": {
+        "title": "मी कशी मदत करू?",
+        "text": "भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन. एखाद्याचा जीव धोक्यात असल्यास आधी आपत्कालीन क्रमांकावर (112) कॉल करा; उत्तरे चुकीची असू शकतात."
+      },
+      "suggestions": [
+        "भूकंप झाला आहे. आता मी काय करावे?",
+        "कोणाला तरी रक्तस्राव होत आहे. तो कसा थांबवू?",
+        "जंगलात वाट सापडत नाही. मी काय करावे?",
+        "घरात आग लागली आहे. सुरक्षित बाहेर कसे पडावे?",
+        "पुराचे पाणी वाढत आहे. मी काय करावे?"
+      ]
+    },
+    "te": {
+      "name": "అత్యవసరం",
+      "description": "భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం, ఇతర ఏ ప్రశ్నలకైనా సమాధానాలు.",
+      "welcome": {
+        "title": "నేను ఎలా సహాయపడగలను?",
+        "text": "భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం. ఎవరి ప్రాణమైనా ప్రమాదంలో ఉంటే ముందుగా అత్యవసర నంబర్‌కు (112) కాల్ చేయండి; సమాధానాలు తప్పు కావచ్చు."
+      },
+      "suggestions": [
+        "భూకంపం వచ్చింది. ఇప్పుడు నేను ఏం చేయాలి?",
+        "ఒకరికి రక్తం కారుతోంది. దాన్ని ఎలా ఆపాలి?",
+        "నేను అడవిలో దారి తప్పాను. నేను ఏం చేయాలి?",
+        "ఇంట్లో మంటలు అంటుకున్నాయి. సురక్షితంగా ఎలా బయటపడాలి?",
+        "వరద నీరు పెరుగుతోంది. నేను ఏం చేయాలి?"
+      ]
+    },
+    "ta": {
+      "name": "அவசரநிலை",
+      "description": "நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல், மற்ற எந்தக் கேள்விக்கும் பதில்கள்.",
+      "welcome": {
+        "title": "எப்படி உதவலாம்?",
+        "text": "நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல். ஒருவரின் உயிர் ஆபத்தில் இருந்தால் முதலில் அவசர எண்ணை (112) அழைக்கவும்; பதில்கள் தவறாக இருக்கலாம்."
+      },
+      "suggestions": [
+        "நிலநடுக்கம் ஏற்பட்டது. இப்போது நான் என்ன செய்ய வேண்டும்?",
+        "ஒருவருக்கு இரத்தம் வடிகிறது. அதை எப்படி நிறுத்துவது?",
+        "நான் காட்டில் வழி தவறிவிட்டேன். என்ன செய்ய வேண்டும்?",
+        "வீட்டில் தீப்பிடித்துள்ளது. பாதுகாப்பாக எப்படி வெளியேறுவது?",
+        "வெள்ள நீர் உயர்கிறது. நான் என்ன செய்ய வேண்டும்?"
+      ]
+    },
+    "ku": {
+      "name": "Rewşa acîl",
+      "description": "Di erdhej, agir, lehî, qeza an winda bûnê de bê înternet rêberî dike, û bersiva pirsên din jî dide.",
+      "welcome": {
+        "title": "Ez çawa dikarim alîkariyê bikim?",
+        "text": "Di erdhej, agir, lehî, qeza an windabûnê de bê înternet rêberî dike. Heke jiyana kesekî di xeterê de be, pêşî li hejmara acîl (112) bigere; bersiv dikarin şaş bin."
+      },
+      "suggestions": [
+        "Erdhej çêbû. Niha divê ez çi bikim?",
+        "Xwîn ji kesekî diçe. Ez çawa rawestînim?",
+        "Ez di xwezayê de winda bûme. Divê ez çi bikim?",
+        "Li malê agir ketiye. Ez çawa bi ewlehî derkevim?",
+        "Ava lehiyê bilind dibe. Divê ez çi bikim?"
+      ]
+    },
+    "ps": {
+      "name": "بیړنی حالت",
+      "description": "د زلزلې، اور، سیلاب، پېښې یا ورکېدو پر مهال له انټرنېټ پرته لارښوونه، او نورو پوښتنو ته ځوابونه.",
+      "welcome": {
+        "title": "څنګه مرسته کولای شم؟",
+        "text": "په زلزله، اور، سېلاب، پېښه یا د لارې ورکېدو پر مهال له انټرنېټ پرته لارښوونه. که د چا ژوند په خطر کې وي، لومړی بیړنۍ شمېرې (112) ته زنګ ووهئ؛ ځوابونه ښايي ناسم وي."
+      },
+      "suggestions": [
+        "زلزله وشوه. اوس باید څه وکړم؟",
+        "د چا وینه بهیږي. څنګه یې ودروم؟",
+        "په غره کې مې لاره ورکه کړې. څه باید وکړم؟",
+        "په کور کې اور لګېدلی. څنګه په خوندي توګه ووځم؟",
+        "د سېلاب اوبه لوړېږي. څه باید وکړم؟"
+      ]
+    },
+    "ne": {
+      "name": "आपतकाल",
+      "description": "भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन, र अन्य जुनसुकै प्रश्नको जवाफ।",
+      "welcome": {
+        "title": "म कसरी मद्दत गरूँ?",
+        "text": "भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन। कसैको ज्यान खतरामा छ भने पहिले आपतकालीन नम्बर (112) मा फोन गर्नुहोस्; जवाफ गलत हुन सक्छन्।"
+      },
+      "suggestions": [
+        "भूकम्प आयो। अब मैले के गर्नुपर्छ?",
+        "कसैको रगत बगिरहेको छ। कसरी रोक्ने?",
+        "म जंगलमा बाटो बिराएँ। मैले के गर्नुपर्छ?",
+        "घरमा आगो लागेको छ। सुरक्षित रूपमा कसरी बाहिर निस्कने?",
+        "बाढीको पानी बढिरहेको छ। मैले के गर्नुपर्छ?"
+      ]
+    },
+    "am": {
+      "name": "አደጋ ጊዜ",
+      "description": "በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ፤ ለሌሎች ጥያቄዎችም መልስ።",
+      "welcome": {
+        "title": "እንዴት ልርዳዎ?",
+        "text": "በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ የአደጋ ጊዜ ቁጥርን (112) ይደውሉ፤ መልሶች ስህተት ሊሆኑ ይችላሉ።"
+      },
+      "suggestions": [
+        "የመሬት መንቀጥቀጥ ተከስቷል። አሁን ምን ላድርግ?",
+        "አንድ ሰው እየደማ ነው። ደሙን እንዴት ላቁም?",
+        "በጫካ ውስጥ መንገድ ጠፍቶብኛል። ምን ላድርግ?",
+        "ቤት ውስጥ እሳት ተነስቷል። በደህና እንዴት ልውጣ?",
+        "የጎርፉ ውኃ እየጨመረ ነው። ምን ላድርግ?"
       ]
     }
   }
