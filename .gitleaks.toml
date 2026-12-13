@@ -1,0 +1,37 @@
+# Secret scanning rules for Goze. Used by scripts/verify-release.py, the Git hooks and CI.
+# Keep allowlists narrow: one file or one value, with the reason. Never add a real secret here.
+title = "Goze"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "android-signing-password"
+description = "Android signing password written in a build file"
+regex = '''(?i)\b(?:storePassword|keyPassword|signingPassword)\b\s*[=:(]?\s*["']([^"'\s$]{4,})["']'''
+secretGroup = 1
+keywords = ["storepassword", "keypassword", "signingpassword"]
+
+[[rules]]
+id = "password-literal"
+description = "Password or passphrase assigned as a literal"
+regex = '''(?i)\b(?:password|passwd|passphrase|parola|sifre)\b["']?\s*[=:]\s*["']([^"'\s$<>{}]{6,})["']'''
+secretGroup = 1
+keywords = ["password", "passwd", "passphrase", "parola", "sifre"]
+
+[[rules]]
+id = "local-home-path"
+description = "Path containing a local user name"
+regex = '''(?i)(?:\b[a-z]:[\\/]+users[\\/]+|/users/|/home/)([a-z0-9._-]+)[\\/]'''
+secretGroup = 1
+keywords = ["users", "/home/"]
+[[rules.allowlists]]
+description = "Placeholder names in documentation and the CI runner account"
+regexes = ['''(?i)^(?:you|user|username|name|runner|vagrant)$''']
+
+[[rules]]
+id = "personal-email"
+description = "Address at a personal mail provider"
+regex = '''(?i)\b([a-z0-9._%+-]+@(?:gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail|yandex|gmx)\.(?:com|net|org|me|ru|de|com\.tr))\b'''
+secretGroup = 1
+keywords = ["@"]

@@ -1,0 +1,3 @@
+#!/bin/sh
+# Secrets, private files and basic code checks on what is staged.
+exec "$(dirname "$0")/run" --staged

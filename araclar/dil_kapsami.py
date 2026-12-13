@@ -10,7 +10,7 @@ Kullanım: python araclar/dil_kapsami.py   (depo kökünden ya da herhangi bir y
 import json
 import re
 import sys
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET  # yalnız deponun kendi dosyaları. nosemgrep: python.lang.security.use-defused-xml.use-defused-xml
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
@@ -29,6 +29,7 @@ def dizi(java, ad):
 def dizgiler(yol):
     if not yol.exists():
         return {}
+    # nosemgrep: python.lang.security.use-defused-xml-parse.use-defused-xml-parse
     return {e.get("name"): (e.text or "") for e in ET.parse(yol).getroot() if e.tag == "string"}
 
 

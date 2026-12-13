@@ -22,9 +22,8 @@ One app; its parts share the same on-device models:
   Portuguese, Russian, Indonesian, Urdu, German, Japanese, Turkish, Vietnamese, Korean, Persian, Italian, Thai, Filipino, Swahili, Ukrainian, Polish, Marathi, Telugu, Tamil, Kurdish, Pashto, Nepali, Amharic). Works from the share menu and from the text selection menu of other apps.
   "Alternative translation" gives a different wording on request. Read aloud uses only installed offline voices.
 - **Emergency talk**: ready-made phrases (medical, search and rescue, needs, people and places) to show rescue and
-  medical teams in their language, full screen, turned towards them, or read aloud. Languages without a
-  human-written version are machine-translated once on the phone and then work without the model; such phrases are
-  marked as machine translation.
+  medical teams in their language, full screen, turned towards them, or read aloud. They are built in for all 30
+  languages and need no model; phrases no person has reviewed are marked as machine translation.
 - **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
   without internet (see [Phone to phone](#phone-to-phone)).
 
@@ -129,6 +128,9 @@ without dot-product instructions and uses them where they exist. Don't add a fix
 | `tema/` | All visual styling: colors, type, spacing, emblems, the web page theme |
 | `sozlesme/` | AIDL contract for other apps |
 | `packages/` | Ask package format and example |
+| `docs/` | [Architecture](docs/architecture.md) and the reasons behind it |
+| `olcum/` | Raw speed, memory and quality measurements |
+| `scripts/`, `.githooks/` | Release gate and Git hooks |
 
 Code names inside the app are Turkish (*Sor* = Ask, *Çevir* = Translate, *tema* = theme, *sözleşme* = contract);
 external contracts (AIDL, package schema) are English.
@@ -137,17 +139,21 @@ external contracts (AIDL, package schema) are English.
 
 Goze targets 30 languages in every part: interface, Translate, Emergency talk phrases, the built-in Ask package and
 the store listing. The list lives in one place, `Dil.KODLAR` in `tema/`; `python araclar/dil_kapsami.py` shows what
-each part covers. Translate already covers all 30; the interface is in English and Turkish so far, the other
-translations are being added. Arabic-script languages are laid out right to left.
+each part covers. Everything except the store listing (English and Turkish) is complete. Languages other than English
+and Turkish were translated by machine and still need review by native speakers, above all Amharic, Pashto, Kurdish,
+Nepali, Marathi, Telugu, Tamil and Swahili. Arabic-script languages are laid out right to left.
 
 The interface follows the phone's language; it can also be changed in the app (globe icon on the home screen) or,
 on Android 13+, in the system's per-app language settings. The Wi-Fi sharing page uses the receiving browser's
-language. To add an interface language: add `values-xx/strings.xml` next to each `values/strings.xml` (in `goze/`,
-`ask/`, `translate/`; Indonesian is `values-in`), then add the code to `Dil.ARAYUZ` and to
-`goze/src/main/res/xml/diller.xml`.
+language. To correct or add translations, see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
+
+## Contributing
+
+[CONTRIBUTING.md](CONTRIBUTING.md) explains setup, checks and translations. Report security problems privately, as
+described in [SECURITY.md](SECURITY.md). What may be published here is set out in
+[PUBLISHING_RULES.md](PUBLISHING_RULES.md).
 
 ## License
 
-Code: [Apache-2.0](LICENSE). Third-party notices: [NOTICE](NOTICE) and [licenses/](licenses) (llama.cpp MIT, Inter
-SIL OFL). The model weights are not part of this repository and come with their own licenses. For Ask package
+Code: [Apache-2.0](LICENSE). Third-party components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The model weights are not part of this repository and come with their own licenses. For Ask package
 content, CC BY 4.0 is recommended.

@@ -1,0 +1,10 @@
+#!/bin/sh
+# Shared by the hooks: finds Python and runs the gate. Nothing is skipped silently when Python is missing.
+cd "$(git rev-parse --show-toplevel)" || exit 1
+for p in python3 python py; do
+    if "$p" -c 'import sys; sys.exit(sys.version_info < (3, 9))' >/dev/null 2>&1; then
+        exec "$p" scripts/verify-release.py "$@"
+    fi
+done
+echo "Goze hooks: Python 3.9 or newer is required (see CONTRIBUTING.md)." >&2
+exit 1

@@ -10,7 +10,7 @@ Dil tamamlanınca Dil.ARAYUZ'a ve res/xml/diller.xml'e eklenir (seçicide görü
 import json
 import re
 import sys
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET  # yalnız deponun kendi dosyaları. nosemgrep: python.lang.security.use-defused-xml.use-defused-xml
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent

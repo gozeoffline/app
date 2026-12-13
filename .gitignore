@@ -1,9 +1,91 @@
+# Build output
 .gradle/
 build/
 .cxx/
-local.properties
-*.gguf
+.externalNativeBuild/
+captures/
 *.apk
+*.aab
+*.idsig
+*.map
+
+# Machine-specific configuration
+local.properties
+.env
+.env.*
+!.env.example
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+keystore.properties
+signing.properties
+google-services.json
+service-account*.json
+credentials*.json
+
+# Model weights (downloaded separately)
+*.gguf
+*.safetensors
 modeller/
-.vscode/
+
+# Release gate tools and Python caches
+.tools/
 __pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs, dumps, databases, temporary files
+*.log
+*.hprof
+*.dmp
+*.trace
+*.db
+*.sqlite*
+*.part
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# Archives and office files (often carry metadata)
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.docx
+*.xlsx
+*.pptx
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration, notes and records of development assistants (any vendor)
+.claude/
+.cursor/
+.cursorrules
+.codex/
+.gemini/
+.aider*
+.continue/
+.windsurf/
+.mcp.json
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+copilot-instructions.md
+HANDOFF*.md
