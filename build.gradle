@@ -1,1 +1,25 @@
+// Derleme araçlarının sürümleri kilitli (buildscript-gradle.lockfile); güncellemek için:
+// ./gradlew :goze:dependencies buildEnvironment --write-locks
+buildscript {
+    configurations.classpath { resolutionStrategy.activateDependencyLocking() }
+    // Android Gradle eklentisinin dolaylı bağımlılıklarında bilinen açıkların düzeltildiği sürümler. Yalnız derleme
+    // sırasında kullanılır, uygulamaya girmez. Eklenti yükseltilince gereksizleşenleri kaldır.
+    dependencies {
+        classpath platform('io.netty:netty-bom:4.1.137.Final')
+        constraints {
+            classpath 'com.google.guava:guava:33.7.2-jre'
+            classpath 'com.google.protobuf:protobuf-java:3.25.5'
+            classpath 'com.google.protobuf:protobuf-java-util:3.25.5'
+            classpath 'commons-io:commons-io:2.14.0'
+            classpath 'org.apache.commons:commons-compress:1.26.0'
+            classpath 'org.apache.commons:commons-lang3:3.18.0'
+            classpath 'org.bitbucket.b_c:jose4j:0.9.6'
+            classpath 'org.bouncycastle:bcpkix-jdk18on:1.85'
+            classpath 'org.bouncycastle:bcprov-jdk18on:1.85'
+            classpath 'org.bouncycastle:bcutil-jdk18on:1.85'
+            classpath 'org.jdom:jdom2:2.0.6.1'
+        }
+    }
+}
+
 plugins { id 'com.android.application' version '8.7.3' apply false }
