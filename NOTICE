@@ -10,11 +10,18 @@ This product includes third-party software:
   MIT License. Copyright (c) 2023-2026 The ggml authors.
   https://github.com/ggml-org/llama.cpp
   Full text: licenses/llama.cpp-MIT.txt
+  It contains parts under their own notices:
+  - llamafile matrix kernels. MIT License. Copyright 2024 Mozilla Foundation. licenses/llamafile-MIT.txt
+  - YaRN. MIT License. Copyright (c) 2023 Jeffrey Quesnelle and Bowen Peng. licenses/yarn-MIT.txt
 
 - Inter typeface
   SIL Open Font License 1.1. Copyright (c) 2016 The Inter Project Authors.
   https://github.com/rsms/inter
   Full text: tema/assets/yazi/INTER_LISANS.txt
+
+- Material Icons (most of the small icons, as vector drawables; colors changed)
+  Apache License 2.0. Copyright Google LLC.
+  https://github.com/google/material-design-icons
 
 Models. The app does not contain models; they are imported or shared between phones as separate files, each
 under its own license:
