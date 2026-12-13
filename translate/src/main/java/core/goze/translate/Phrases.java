@@ -162,7 +162,8 @@ final class Phrases {
         if (!temporary.renameTo(new File(folder, language + ".json"))) throw new IOException("rename");
     }
 
-    private Phrase find(String id) {
+    /** The phrase with this id; null if there is none. */
+    Phrase find(String id) {
         for (Section b : sections) for (Phrase i : b.phrases) if (i.id.equals(id)) return i;
         return null;
     }

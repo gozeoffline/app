@@ -31,13 +31,18 @@ import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
 /**
- * Emergency talk: ready phrases for talking with rescue and medical teams without a network. A tap shows the phrase
- * large in the other person's language (ShowPhraseActivity). Languages without a built-in text are prepared once with
- * the translation model and stored on the phone; after that they work without loading the model. The model is reached
- * only through the core.goze.TRANSLATE service (which applies the memory rule); without a model no translation is
- * requested (the service falls back to the test engine, and fake translations must not get into the cache).
+ * Emergency talk: ready phrases for talking with rescue and medical teams without a network. A tap opens Face to face
+ * with the phrase (FaceToFaceActivity), also if the language of the other person is not known: that person chooses it
+ * there. The language counts for this visit only; it is not the target language of Translate. Languages without a
+ * built-in text are prepared once with the translation model and stored on the phone; after that they work without
+ * loading the model. The model is reached only through the core.goze.TRANSLATE service (which applies the memory rule);
+ * without a model no translation is requested (the service falls back to the test engine, and fake translations must
+ * not get into the cache).
  */
 public class EmergencyTalkActivity extends Activity {
+
+    private static final String LANGUAGE = "language";
+    private static final int FACE_TO_FACE = 1;
 
     private Phrases phrases;
     private ITranslationService service;
@@ -58,10 +63,7 @@ public class EmergencyTalkActivity extends Activity {
     /** The next phrases of a batch. */
     private final ArrayDeque<Phrases.Phrase> queue = new ArrayDeque<>();
     private int queueTotal;
-    /** The phrase being translated; null for free text. */
     private Phrases.Phrase activePhrase;
-    private String activeSource;
-    private boolean showWhenDone;
     /** The language selected when the request starts: the result is saved for this language. */
     private AppLocale requestLanguage;
 
@@ -154,12 +156,11 @@ public class EmergencyTalkActivity extends Activity {
         TextView languageLabel = Ui.label(this, Theme.Style.OVERLINE, getString(R.string.emergency_talk_their_language));
         languageLabel.setTextColor(Ui.t().textMuted);
         add(root, languageLabel, Theme.L);
-        language = new LanguageSpinner(this);
-        language.select(TranslationLanguages.other(this));
+        language = new LanguageSpinner(this, getString(R.string.face_to_face_unknown));
+        language.select(saved == null ? null : AppLocale.byTag(saved.getString(LANGUAGE)));
         language.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> top, View v, int i, long id) {
-                TranslationLanguages.selected(EmergencyTalkActivity.this, language.selected());
                 if (activeRequest != null) stop();
                 drawList();
                 refreshStatus();
@@ -216,8 +217,10 @@ public class EmergencyTalkActivity extends Activity {
         return TranslationLanguages.main(this).tag;
     }
 
+    /** Null if the language of the other person is not known. */
     private String targetLanguage() {
-        return language.selected().tag;
+        AppLocale l = language.selected();
+        return l == null ? null : l.tag;
     }
 
     private void drawList() {
@@ -248,7 +251,7 @@ public class EmergencyTalkActivity extends Activity {
                 card.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        phraseTapped(v, i);
+                        openFaceToFace(i.id, null);
                     }
                 });
                 add(list, card, Theme.S);
@@ -259,6 +262,9 @@ public class EmergencyTalkActivity extends Activity {
     private void writeRow(Phrases.Phrase i, String target) {
         TextView[] s = lines.get(i.id);
         if (s == null) return;
+        s[0].setVisibility(target == null ? View.GONE : View.VISIBLE);
+        s[1].setVisibility(View.GONE);
+        if (target == null) return;
         String m = phrases.text(i, target);
         if (m != null) {
             s[0].setText(m);
@@ -272,13 +278,17 @@ public class EmergencyTalkActivity extends Activity {
 
     private void refreshStatus() {
         String target = targetLanguage();
+        state.setVisibility(target == null ? View.GONE : View.VISIBLE);
+        if (target == null) {
+            prepareButton.setVisibility(View.GONE);
+            return;
+        }
         int missing = phrases.missing(target).size();
         int total = phrases.total();
         String name = TranslationLanguages.name(language.selected());
-        if (activeRequest != null && activePhrase != null && queueTotal > 0) {
+        boolean preparing = activeRequest != null;
+        if (preparing) {
             state.setText(getString(R.string.emergency_talk_preparing, queueTotal - queue.size(), queueTotal));
-        } else if (activeRequest != null) {
-            state.setText(R.string.translate_working);
         } else if (missing == 0) {
             state.setText(getString(R.string.emergency_talk_all_ready, total,
                     TranslationLanguages.nameInSentence(language.selected())));
@@ -289,25 +299,27 @@ public class EmergencyTalkActivity extends Activity {
         } else {
             state.setText(getString(R.string.emergency_talk_partly_ready, total - missing, total, name));
         }
-        boolean preparing = activeRequest != null && queueTotal > 0;
         prepareButton.setVisibility(preparing || (missing > 0 && modelReady && service != null) ? View.VISIBLE
                 : View.GONE);
         prepareButton.setText(preparing ? getString(R.string.action_stop)
                 : getString(R.string.emergency_talk_prepare, missing));
     }
 
-    private void phraseTapped(View v, Phrases.Phrase i) {
-        String target = targetLanguage();
-        String m = phrases.text(i, target);
-        AppLocale d = language.selected();
-        if (m != null) {
-            startActivity(ShowPhraseActivity.intent(this, m, phrases.own(i, ownLanguage()), d,
-                    phrases.isMachine(i, target)));
-            return;
-        }
-        if (!canTranslate(v)) return;
-        queueTotal = 0;
-        translate(i, i.english(), true);
+    private void openFaceToFace(String phrase, String text) {
+        startActivityForResult(FaceToFaceActivity.intent(this, phrase, text, language.selected()), FACE_TO_FACE);
+    }
+
+    /** The language that was chosen in Face to face stays for the next phrase. */
+    @Override
+    protected void onActivityResult(int request, int result, Intent data) {
+        if (request != FACE_TO_FACE || result != RESULT_OK || data == null) return;
+        language.select(AppLocale.byTag(data.getStringExtra(FaceToFaceActivity.LANGUAGE)));
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle b) {
+        super.onSaveInstanceState(b);
+        b.putString(LANGUAGE, targetLanguage());
     }
 
     private void freeText(View v) {
@@ -316,26 +328,9 @@ public class EmergencyTalkActivity extends Activity {
             Ui.hint(v, getString(R.string.emergency_talk_write_first));
             return;
         }
-        if (!canTranslate(v)) return;
-        queueTotal = 0;
-        translate(null, text, true);
-    }
-
-    /** Can a translation be requested; if not, shows the reason above the button. */
-    private boolean canTranslate(View v) {
-        if (service == null) {
-            Ui.hint(v, getString(R.string.service_connecting));
-            return false;
-        }
-        if (!modelReady) {
-            Ui.hint(v, getString(R.string.emergency_talk_needs_model));
-            return false;
-        }
-        if (activeRequest != null) {
-            Ui.hint(v, getString(R.string.service_busy));
-            return false;
-        }
-        return true;
+        if (service == null) Ui.hint(v, getString(R.string.service_connecting));
+        else if (!modelReady) Ui.hint(v, getString(R.string.emergency_talk_needs_model));
+        else openFaceToFace(null, text);
     }
 
     private void startPreparing() {
@@ -353,23 +348,19 @@ public class EmergencyTalkActivity extends Activity {
             refreshStatus();
             return;
         }
-        translate(i, i.english(), false);
+        translate(i);
     }
 
-    /**
-     * If phrase is null it is free text. The English text of the phrase is the source (it gives the best translation).
-     */
-    private void translate(Phrases.Phrase phrase, String source, boolean show) {
+    /** The English text of the phrase is the source (it gives the best translation). */
+    private void translate(Phrases.Phrase phrase) {
         activePhrase = phrase;
-        activeSource = source;
-        showWhenDone = show;
         requestLanguage = language.selected();
         part.setLength(0);
         activeRequest = UUID.randomUUID().toString();
         refreshStatus();
         requestForeground();
         try {
-            service.translate(activeRequest, source, requestLanguage.prompt, result);
+            service.translate(activeRequest, phrase.english(), requestLanguage.prompt, result);
         } catch (RemoteException e) {
             abandonWork();
             refreshStatus();
@@ -380,11 +371,9 @@ public class EmergencyTalkActivity extends Activity {
     private void done() {
         String t = part.toString().trim();
         Phrases.Phrase phrase = activePhrase;
-        String source = activeSource;
-        boolean show = showWhenDone;
         AppLocale d = requestLanguage;
         activeRequest = null;
-        if (!t.isEmpty() && phrase != null) {
+        if (!t.isEmpty()) {
             try {
                 phrases.addMachine(d.tag, phrase, t);
             } catch (java.io.IOException e) {
@@ -392,12 +381,7 @@ public class EmergencyTalkActivity extends Activity {
             }
             if (d == language.selected()) writeRow(phrase, d.tag);
         }
-        if (show && !t.isEmpty()) {
-            String own = phrase != null ? phrases.own(phrase, ownLanguage()) : source;
-            startActivity(ShowPhraseActivity.intent(this, t, own, d, true));
-        }
-        if (queueTotal > 0) next();
-        else refreshStatus();
+        next();
     }
 
     private void stop() {

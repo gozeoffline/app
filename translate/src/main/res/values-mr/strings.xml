@@ -16,7 +16,7 @@
     <string name="translate_working">भाषांतर होत आहे…</string>
     <string name="emergency_talk_title">आपत्कालीन संवाद</string>
     <string name="home_emergency_talk_description">बचाव आणि वैद्यकीय पथकांना त्यांच्या भाषेत दाखवण्यासाठी वाक्ये.</string>
-    <string name="emergency_talk_description">वाक्यावर टॅप करा म्हणजे ते त्यांच्या भाषेत मोठ्या अक्षरांत दिसेल. इंटरनेटशिवाय चालते.</string>
+    <string name="emergency_talk_description">वाक्यावर टॅप करा आणि फोन तुमच्या दोघांमध्ये ठेवा: प्रत्येक जण आपल्या भाषेत वाचतो आणि उत्तर देतो. इंटरनेटशिवाय चालते.</string>
     <string name="emergency_talk_their_language">त्यांची भाषा</string>
     <string name="emergency_talk_own_sentence">किंवा स्वतःचे वाक्य लिहा</string>
     <string name="emergency_talk_translate_and_show">भाषांतर करा आणि दाखवा</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">उरलेली %1$d तयार करा</string>
     <string name="emergency_talk_needs_model">भाषांतर मॉडेल हवे</string>
     <string name="machine_translation">यांत्रिक भाषांतर</string>
-    <string name="phrase_turn_around">समोरच्या व्यक्तीकडे फिरवा</string>
+    <string name="face_to_face_title">समोरासमोर</string>
+    <string name="face_to_face_own">तुमचा संदेश</string>
+    <string name="face_to_face_incoming">आलेला संदेश</string>
+    <string name="face_to_face_speak">बोला</string>
+    <string name="face_to_face_phrases">वाक्ये</string>
+    <string name="face_to_face_show">दाखवा</string>
+    <string name="face_to_face_unknown">मला त्यांची भाषा माहीत नाही</string>
+    <string name="face_to_face_other_speaking">समोरची व्यक्ती बोलत आहे…</string>
+    <string name="face_to_face_finish">झाले</string>
+    <string name="face_to_face_no_speech">या फोनवर या भाषेत बोलता येत नाही. वाक्ये वापरा.</string>
+    <string name="face_to_face_speech_failed">जमले नाही. पुन्हा बोला किंवा वाक्ये वापरा.</string>
+    <string name="face_to_face_not_available">हा संदेश या भाषेत उपलब्ध नाही.</string>
+    <string name="face_to_face_yes">होय</string>
+    <string name="face_to_face_no">नाही</string>
+    <string name="face_to_face_not_understood">मला समजत नाही</string>
+    <string name="face_to_face_listening">ऐकत आहे…</string>
+    <string name="face_to_face_not_translated">भाषांतर करता आले नाही.</string>
     <string name="action_close">बंद करा</string>
 </resources>

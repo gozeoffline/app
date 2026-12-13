@@ -43,10 +43,28 @@ rearranged into their own memory for the CPU, and keeping both made some phones 
 - While an answer is being written the service runs in the foreground with a notification. Some phones freeze background
   processes after a few seconds.
 
+## Face to face
+
+`FaceToFaceActivity` shows two `PersonPanel`s, the upper one rotated by 180°. `Conversation` holds the state without
+any Android code, so its rules have unit tests (`ConversationTest`):
+
+- One message at a time. It changes only when the next one is complete; until then, and after an error, the last one
+  stays.
+- One microphone. The side that opened it is the sender, whatever language is recognized.
+- Every piece of work has a ticket. A new one, a cancellation, a changed language or leaving the screen makes older
+  tickets invalid, so a late result is dropped.
+- A ready phrase is kept by its id and looked up in the language of each side. Free text is always translated from what
+  was said, never from a translation.
+
+`SpeechInput` uses only `createOnDeviceSpeechRecognizer`. `TranslationClient` is an ordinary client of the translation
+service. Debug builds contain `FaceToFaceCheckActivity`, which replaces both by stand-ins with a delay or an error.
+
 ## Privacy
 
 - `INTERNET` is declared only for Wi-Fi sharing. Ask, Translate and Emergency talk contain no network code.
 - Voice input and reading aloud use only on-device recognition and voices that are installed and work offline.
+- What is said in Face to face is neither stored nor logged. It is in the memory of the screen, and in the state
+  Android keeps while it rebuilds the screen.
 - Chats live in the app's private database. Deleting overwrites the data (`secure_delete`, then `VACUUM`). Backup and
   device transfer are off.
 

@@ -16,7 +16,7 @@
     <string name="translate_working">Đang dịch…</string>
     <string name="emergency_talk_title">Giao tiếp khẩn cấp</string>
     <string name="home_emergency_talk_description">Các câu để đưa cho đội cứu hộ và nhân viên y tế xem bằng ngôn ngữ của họ.</string>
-    <string name="emergency_talk_description">Chạm vào một câu để hiển thị chữ lớn bằng ngôn ngữ của họ. Hoạt động không cần internet.</string>
+    <string name="emergency_talk_description">Chạm vào một câu và đặt điện thoại giữa hai người: mỗi người đọc và trả lời bằng ngôn ngữ của mình. Hoạt động không cần internet.</string>
     <string name="emergency_talk_their_language">Ngôn ngữ của họ</string>
     <string name="emergency_talk_own_sentence">Hoặc tự viết câu của bạn</string>
     <string name="emergency_talk_translate_and_show">Dịch và hiển thị</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Chuẩn bị %1$d câu còn lại</string>
     <string name="emergency_talk_needs_model">Cần mô hình dịch</string>
     <string name="machine_translation">Bản dịch máy</string>
-    <string name="phrase_turn_around">Xoay về phía người đối diện</string>
+    <string name="face_to_face_title">Mặt đối mặt</string>
+    <string name="face_to_face_own">Tin nhắn của bạn</string>
+    <string name="face_to_face_incoming">Tin nhắn đến</string>
+    <string name="face_to_face_speak">Nói</string>
+    <string name="face_to_face_phrases">Câu có sẵn</string>
+    <string name="face_to_face_show">Hiển thị</string>
+    <string name="face_to_face_unknown">Tôi không biết ngôn ngữ của họ</string>
+    <string name="face_to_face_other_speaking">Người đối diện đang nói…</string>
+    <string name="face_to_face_finish">Xong</string>
+    <string name="face_to_face_no_speech">Điện thoại này không hỗ trợ nói bằng ngôn ngữ này. Hãy dùng các câu có sẵn.</string>
+    <string name="face_to_face_speech_failed">Không thành công. Hãy nói lại hoặc dùng các câu có sẵn.</string>
+    <string name="face_to_face_not_available">Tin nhắn này không có trong ngôn ngữ này.</string>
+    <string name="face_to_face_yes">Vâng</string>
+    <string name="face_to_face_no">Không</string>
+    <string name="face_to_face_not_understood">Tôi không hiểu</string>
+    <string name="face_to_face_listening">Đang nghe…</string>
+    <string name="face_to_face_not_translated">Không dịch được.</string>
     <string name="action_close">Đóng</string>
 </resources>

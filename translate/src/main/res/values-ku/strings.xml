@@ -16,7 +16,7 @@
     <string name="translate_working">Tê wergerandin…</string>
     <string name="emergency_talk_title">Têkiliya acîl</string>
     <string name="home_emergency_talk_description">Hevokên ku bi zimanê wan nîşanî rizgarker û karmendên tenduristiyê bidî.</string>
-    <string name="emergency_talk_description">Hevokekê bitikîne da ku bi zimanê wan mezin were nîşandan. Bê înternet dixebite.</string>
+    <string name="emergency_talk_description">Hevokekê bitikîne û telefonê deyne navbera xwe: her yek bi zimanê xwe dixwîne û bersivê dide. Bê înternet dixebite.</string>
     <string name="emergency_talk_their_language">Zimanê wan</string>
     <string name="emergency_talk_own_sentence">An hevoka xwe binivîse</string>
     <string name="emergency_talk_translate_and_show">Wergerîne û nîşan bide</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">%1$d yên mayî amade bike</string>
     <string name="emergency_talk_needs_model">Modela wergerê pêwîst e</string>
     <string name="machine_translation">Wergera makîneyê</string>
-    <string name="phrase_turn_around">Ber bi kesê hember ve bizivirîne</string>
+    <string name="face_to_face_title">Rû bi rû</string>
+    <string name="face_to_face_own">Peyama we</string>
+    <string name="face_to_face_incoming">Peyama hatî</string>
+    <string name="face_to_face_speak">Biaxive</string>
+    <string name="face_to_face_phrases">Hevok</string>
+    <string name="face_to_face_show">Nîşan bide</string>
+    <string name="face_to_face_unknown">Ez zimanê wî/wê nizanim</string>
+    <string name="face_to_face_other_speaking">Kesê li hember diaxive…</string>
+    <string name="face_to_face_finish">Qediya</string>
+    <string name="face_to_face_no_speech">Li ser vê telefonê axaftin bi vî zimanî nabe. Hevokan bi kar bînin.</string>
+    <string name="face_to_face_speech_failed">Nebû. Dîsa biaxivin an jî hevokan bi kar bînin.</string>
+    <string name="face_to_face_not_available">Ev peyam bi vî zimanî tune.</string>
+    <string name="face_to_face_yes">Erê</string>
+    <string name="face_to_face_no">Na</string>
+    <string name="face_to_face_not_understood">Ez fêm nakim</string>
+    <string name="face_to_face_listening">Guhdarî dikim…</string>
+    <string name="face_to_face_not_translated">Nehat wergerandin.</string>
     <string name="action_close">Bigire</string>
 </resources>

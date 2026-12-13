@@ -16,7 +16,7 @@
     <string name="translate_working">Isinasalin…</string>
     <string name="emergency_talk_title">Pakikipag-usap sa emergency</string>
     <string name="home_emergency_talk_description">Mga pangungusap na maipapakita sa mga rescuer at medical team sa kanilang wika.</string>
-    <string name="emergency_talk_description">I-tap ang isang pangungusap para ipakita ito nang malaki sa kanilang wika. Gumagana kahit walang internet.</string>
+    <string name="emergency_talk_description">I-tap ang isang pangungusap at ilagay ang telepono sa pagitan ninyo: bawat isa ay magbabasa at sasagot sa sariling wika. Gumagana kahit walang internet.</string>
     <string name="emergency_talk_their_language">Kanilang wika</string>
     <string name="emergency_talk_own_sentence">O isulat ang sarili mong pangungusap</string>
     <string name="emergency_talk_translate_and_show">Isalin at ipakita</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Ihanda ang natitirang %1$d</string>
     <string name="emergency_talk_needs_model">Kailangan ng model sa pagsasalin</string>
     <string name="machine_translation">Salin ng makina</string>
-    <string name="phrase_turn_around">Iharap sa kausap</string>
+    <string name="face_to_face_title">Harapan</string>
+    <string name="face_to_face_own">Ang mensahe mo</string>
+    <string name="face_to_face_incoming">Dumating na mensahe</string>
+    <string name="face_to_face_speak">Magsalita</string>
+    <string name="face_to_face_phrases">Mga pangungusap</string>
+    <string name="face_to_face_show">Ipakita</string>
+    <string name="face_to_face_unknown">Hindi ko alam ang wika nila</string>
+    <string name="face_to_face_other_speaking">Nagsasalita ang kausap mo…</string>
+    <string name="face_to_face_finish">Tapos na</string>
+    <string name="face_to_face_no_speech">Hindi magagamit ang pagsasalita sa wikang ito sa teleponong ito. Gamitin ang mga pangungusap.</string>
+    <string name="face_to_face_speech_failed">Hindi gumana. Magsalita ulit o gamitin ang mga pangungusap.</string>
+    <string name="face_to_face_not_available">Walang bersiyon ng mensaheng ito sa wikang ito.</string>
+    <string name="face_to_face_yes">Oo</string>
+    <string name="face_to_face_no">Hindi</string>
+    <string name="face_to_face_not_understood">Hindi ko naiintindihan</string>
+    <string name="face_to_face_listening">Nakikinig…</string>
+    <string name="face_to_face_not_translated">Hindi maisalin.</string>
     <string name="action_close">Isara</string>
 </resources>

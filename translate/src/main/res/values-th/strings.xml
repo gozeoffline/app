@@ -16,7 +16,7 @@
     <string name="translate_working">กำลังแปล…</string>
     <string name="emergency_talk_title">สื่อสารฉุกเฉิน</string>
     <string name="home_emergency_talk_description">ประโยคสำหรับแสดงให้ทีมกู้ภัยและบุคลากรการแพทย์ดูในภาษาของพวกเขา</string>
-    <string name="emergency_talk_description">แตะประโยคเพื่อแสดงตัวใหญ่ในภาษาของอีกฝ่าย ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="emergency_talk_description">แตะประโยคแล้ววางโทรศัพท์ไว้ระหว่างทั้งสองคน ต่างคนต่างอ่านและตอบในภาษาของตัวเอง ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต</string>
     <string name="emergency_talk_their_language">ภาษาของอีกฝ่าย</string>
     <string name="emergency_talk_own_sentence">หรือเขียนประโยคของคุณเอง</string>
     <string name="emergency_talk_translate_and_show">แปลและแสดง</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">เตรียมอีก %1$d ประโยค</string>
     <string name="emergency_talk_needs_model">ต้องใช้โมเดลแปลภาษา</string>
     <string name="machine_translation">แปลด้วยเครื่อง</string>
-    <string name="phrase_turn_around">หันไปทางอีกฝ่าย</string>
+    <string name="face_to_face_title">ตัวต่อตัว</string>
+    <string name="face_to_face_own">ข้อความของคุณ</string>
+    <string name="face_to_face_incoming">ข้อความจากอีกฝ่าย</string>
+    <string name="face_to_face_speak">พูด</string>
+    <string name="face_to_face_phrases">ประโยค</string>
+    <string name="face_to_face_show">แสดง</string>
+    <string name="face_to_face_unknown">ฉันไม่รู้ภาษาของอีกฝ่าย</string>
+    <string name="face_to_face_other_speaking">อีกฝ่ายกำลังพูด…</string>
+    <string name="face_to_face_finish">เสร็จแล้ว</string>
+    <string name="face_to_face_no_speech">โทรศัพท์เครื่องนี้พูดด้วยภาษานี้ไม่ได้ โปรดใช้ประโยคที่เตรียมไว้</string>
+    <string name="face_to_face_speech_failed">ไม่สำเร็จ โปรดพูดอีกครั้งหรือใช้ประโยคที่เตรียมไว้</string>
+    <string name="face_to_face_not_available">ไม่มีข้อความนี้ในภาษานี้</string>
+    <string name="face_to_face_yes">ใช่</string>
+    <string name="face_to_face_no">ไม่ใช่</string>
+    <string name="face_to_face_not_understood">ฉันไม่เข้าใจ</string>
+    <string name="face_to_face_listening">กำลังฟัง…</string>
+    <string name="face_to_face_not_translated">แปลไม่ได้</string>
     <string name="action_close">ปิด</string>
 </resources>

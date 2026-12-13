@@ -16,7 +16,7 @@
     <string name="translate_working">翻訳中…</string>
     <string name="emergency_talk_title">緊急コミュニケーション</string>
     <string name="home_emergency_talk_description">救助隊や医療スタッフに相手の言語で見せるための文。</string>
-    <string name="emergency_talk_description">文をタップすると、相手の言語で大きく表示します。インターネットなしで使えます。</string>
+    <string name="emergency_talk_description">文をタップして、スマホを二人の間に置いてください。それぞれが自分の言語で読んで答えられます。インターネットなしで使えます。</string>
     <string name="emergency_talk_their_language">相手の言語</string>
     <string name="emergency_talk_own_sentence">または自分で文を書く</string>
     <string name="emergency_talk_translate_and_show">翻訳して表示</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">残り %1$d 件を準備</string>
     <string name="emergency_talk_needs_model">翻訳モデルが必要です</string>
     <string name="machine_translation">機械翻訳</string>
-    <string name="phrase_turn_around">相手に向ける</string>
+    <string name="face_to_face_title">対面</string>
+    <string name="face_to_face_own">あなたのメッセージ</string>
+    <string name="face_to_face_incoming">相手からのメッセージ</string>
+    <string name="face_to_face_speak">話す</string>
+    <string name="face_to_face_phrases">例文</string>
+    <string name="face_to_face_show">見せる</string>
+    <string name="face_to_face_unknown">相手の言語がわからない</string>
+    <string name="face_to_face_other_speaking">相手が話しています…</string>
+    <string name="face_to_face_finish">完了</string>
+    <string name="face_to_face_no_speech">このスマホでは、この言語で話す機能は使えません。例文を使ってください。</string>
+    <string name="face_to_face_speech_failed">うまくいきませんでした。もう一度話すか、例文を使ってください。</string>
+    <string name="face_to_face_not_available">このメッセージはこの言語にはありません。</string>
+    <string name="face_to_face_yes">はい</string>
+    <string name="face_to_face_no">いいえ</string>
+    <string name="face_to_face_not_understood">わかりません</string>
+    <string name="face_to_face_listening">聞いています…</string>
+    <string name="face_to_face_not_translated">翻訳できません。</string>
     <string name="action_close">閉じる</string>
 </resources>

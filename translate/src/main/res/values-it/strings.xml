@@ -16,7 +16,7 @@
     <string name="translate_working">Traduzione in corso…</string>
     <string name="emergency_talk_title">Comunicazione d\'emergenza</string>
     <string name="home_emergency_talk_description">Frasi da mostrare ai soccorritori e al personale sanitario nella loro lingua.</string>
-    <string name="emergency_talk_description">Tocca una frase per mostrarla in grande nella loro lingua. Funziona senza internet.</string>
+    <string name="emergency_talk_description">Tocca una frase e metti il telefono tra di voi: ognuno legge e risponde nella propria lingua. Funziona senza internet.</string>
     <string name="emergency_talk_their_language">La loro lingua</string>
     <string name="emergency_talk_own_sentence">Oppure scrivi una tua frase</string>
     <string name="emergency_talk_translate_and_show">Traduci e mostra</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Prepara le altre %1$d</string>
     <string name="emergency_talk_needs_model">Richiede il modello di traduzione</string>
     <string name="machine_translation">Traduzione automatica</string>
-    <string name="phrase_turn_around">Gira verso l\'altra persona</string>
+    <string name="face_to_face_title">Faccia a faccia</string>
+    <string name="face_to_face_own">Il tuo messaggio</string>
+    <string name="face_to_face_incoming">Messaggio ricevuto</string>
+    <string name="face_to_face_speak">Parla</string>
+    <string name="face_to_face_phrases">Frasi</string>
+    <string name="face_to_face_show">Mostra</string>
+    <string name="face_to_face_unknown">Non conosco la sua lingua</string>
+    <string name="face_to_face_other_speaking">L\'altra persona sta parlando…</string>
+    <string name="face_to_face_finish">Fatto</string>
+    <string name="face_to_face_no_speech">Su questo telefono non si può parlare in questa lingua. Usa le frasi.</string>
+    <string name="face_to_face_speech_failed">Non ha funzionato. Parla di nuovo o usa le frasi.</string>
+    <string name="face_to_face_not_available">Questo messaggio non è disponibile in questa lingua.</string>
+    <string name="face_to_face_yes">Sì</string>
+    <string name="face_to_face_no">No</string>
+    <string name="face_to_face_not_understood">Non capisco</string>
+    <string name="face_to_face_listening">Ti ascolto…</string>
+    <string name="face_to_face_not_translated">Impossibile tradurre.</string>
     <string name="action_close">Chiudi</string>
 </resources>

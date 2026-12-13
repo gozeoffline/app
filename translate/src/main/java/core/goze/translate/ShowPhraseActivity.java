@@ -3,6 +3,7 @@ package core.goze.translate;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
+import android.os.Build;
 import android.os.Bundle;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.Voice;
@@ -11,37 +12,33 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
-import android.widget.ScrollView;
 import android.widget.TextView;
 
 import core.goze.R;
 import core.goze.theme.AppLocale;
-import core.goze.theme.Ui;
+import core.goze.theme.LargeText;
 import core.goze.theme.Theme;
+import core.goze.theme.Ui;
 
 /**
- * Emergency talk: shows a phrase to the other person. Large text, screen on and at full brightness, 180° rotation (for
- * someone across the table), offline reading aloud. Does not connect to the model: the text arrives ready.
+ * Face to face → Show: the message for the person across on the whole screen, upright, for holding up the phone. Screen
+ * on and at full brightness, in the language of the reader, offline reading aloud. The text arrives ready; closing
+ * leads back to the same message.
  */
 public class ShowPhraseActivity extends Activity {
 
     private static final String TEXT = "text";
-    private static final String SOURCE = "source";
     private static final String LANGUAGE = "language";
     private static final String MACHINE = "machine";
 
     private TextToSpeech tts;
-    private boolean ttsReady;
-    private boolean flipped;
 
-    /**
-     * language: index in TranslationLanguages; machine: the text was translated by a machine, not a person (stated on
-     * the screen).
-     */
-    static Intent intent(Context c, String text, String source, AppLocale language, boolean machine) {
-        return new Intent(c, ShowPhraseActivity.class).putExtra(TEXT, text).putExtra(SOURCE, source)
-                .putExtra(LANGUAGE, language.tag).putExtra(MACHINE, machine);
+    /** machine: the text was translated by a machine and not checked by a person (stated on the screen). */
+    static Intent intent(Context c, String text, AppLocale language, boolean machine) {
+        return new Intent(c, ShowPhraseActivity.class).putExtra(TEXT, text).putExtra(LANGUAGE, language.tag)
+                .putExtra(MACHINE, machine);
     }
 
     @Override
@@ -52,115 +49,69 @@ public class ShowPhraseActivity extends Activity {
         WindowManager.LayoutParams window = getWindow().getAttributes();
         window.screenBrightness = WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_FULL; // readable outdoors too
         getWindow().setAttributes(window);
+        if (Build.VERSION.SDK_INT >= 33) setRecentsScreenshotEnabled(false);
 
         Intent n = getIntent();
         AppLocale asked = AppLocale.byTag(n.getStringExtra(LANGUAGE));
         final AppLocale language = asked != null ? asked : AppLocale.ENGLISH;
         final String text = n.getStringExtra(TEXT) != null ? n.getStringExtra(TEXT) : "";
-        String source = n.getStringExtra(SOURCE);
-
-        LinearLayout content = new LinearLayout(this);
-        content.setOrientation(LinearLayout.VERTICAL);
-        content.setGravity(Gravity.CENTER_VERTICAL);
-        int space = Ui.dp(this, Theme.XL);
-        content.setPadding(space, space, space, space);
-
-        String label = TranslationLanguages.name(language);
-        if (n.getBooleanExtra(MACHINE, false)) label += " · " + getString(R.string.machine_translation);
-        TextView languageText = Ui.label(this, Theme.Style.OVERLINE, label);
-        languageText.setTextColor(Ui.t().textMuted);
-        content.addView(languageText);
-
-        TextView large = Ui.label(this, Theme.Style.DISPLAY_L, text);
-        Ui.useContentDirection(large);
-        large.setTextColor(Ui.t().textStrong);
-        large.setTextIsSelectable(true);
-        large.setPadding(0, Ui.dp(this, Theme.M), 0, 0);
-        content.addView(large);
-
-        if (source != null && !source.equals(text)) {
-            TextView small = Ui.label(this, Theme.Style.BODY_L, source);
-            Ui.useContentDirection(small);
-            small.setTextColor(Ui.t().textSecondary);
-            small.setPadding(0, Ui.dp(this, Theme.XL), 0, 0);
-            content.addView(small);
-        }
-
-        final ScrollView scroll = new ScrollView(this);
-        scroll.setFillViewport(true);
-        scroll.addView(content, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.MATCH_PARENT));
-
-        LinearLayout actions = new LinearLayout(this);
-        int margin = Ui.dp(this, Theme.L);
-        actions.setPadding(margin, Ui.dp(this, Theme.S), margin, margin);
-        final Button read = button(actions, getString(R.string.action_read_aloud));
-        read.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                read(v, text, language);
-            }
-        });
-        button(actions, getString(R.string.phrase_turn_around)).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                flipped = !flipped;
-                scroll.setRotation(flipped ? 180f : 0f);
-            }
-        });
-        button(actions, getString(R.string.action_close)).setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                finish();
-            }
-        });
+        Context c = Ui.inLanguage(this, language, PersonPanel.controlScale(this));
 
         LinearLayout screen = new LinearLayout(this);
         screen.setOrientation(LinearLayout.VERTICAL);
-        screen.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-        screen.addView(actions);
+        screen.setLayoutDirection(language.isRightToLeft() ? View.LAYOUT_DIRECTION_RTL : View.LAYOUT_DIRECTION_LTR);
+        int edge = Ui.dp(this, Theme.L);
+
+        LinearLayout bar = new LinearLayout(c);
+        bar.setGravity(Gravity.CENTER_VERTICAL);
+        bar.setPaddingRelative(edge, Ui.dp(this, Theme.S), Ui.dp(this, Theme.S), 0);
+        TextView label = Ui.label(c, Theme.Style.BODY_S_STRONG);
+        label.setTextColor(Ui.t().textSecondary);
+        Ui.iconText(label, "language", n.getBooleanExtra(MACHINE, false)
+                ? language.autonym + " · " + c.getString(R.string.machine_translation) : language.autonym);
+        bar.addView(label, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        // for the one who holds the phone: its name is in the language of the app
+        ImageButton close = Ui.iconButton(this, "close", getString(R.string.action_close));
+        close.setMinimumWidth(Ui.dp(this, Theme.TOUCH));
+        close.setMinimumHeight(Ui.dp(this, Theme.TOUCH));
+        close.setOnClickListener(v -> finish());
+        bar.addView(close);
+        screen.addView(bar);
+
+        LargeText large = new LargeText(c, getResources().getConfiguration().fontScale, 88);
+        large.setText(text);
+        large.setPadding(edge, edge, edge, edge);
+        screen.addView(large, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+
+        final Button read = Ui.button(c, Ui.Kind.OUTLINED, "");
+        Ui.iconText(read, "read_aloud", c.getString(R.string.action_read_aloud));
+        read.setMinHeight(Ui.dp(this, Theme.TOUCH));
+        read.setVisibility(View.GONE); // until the phone is known to have an offline voice for this language
+        read.setOnClickListener(v -> tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "goze-show"));
+        LinearLayout.LayoutParams rp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        rp.setMargins(edge, 0, edge, edge);
+        screen.addView(read, rp);
         Ui.applyInsets(screen);
         setContentView(screen);
 
-        tts = new TextToSpeech(this, new TextToSpeech.OnInitListener() {
-            @Override
-            public void onInit(int state) {
-                ttsReady = state == TextToSpeech.SUCCESS;
-            }
+        tts = new TextToSpeech(this, state -> {
+            Voice v = state == TextToSpeech.SUCCESS ? Voices.offline(tts, language) : null;
+            if (v == null) return;
+            tts.setVoice(v);
+            read.setVisibility(View.VISIBLE);
         });
-    }
-
-    private Button button(LinearLayout line, String name) {
-        Button b = Ui.button(this, Ui.Kind.OUTLINED, name);
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
-        if (line.getChildCount() > 0) p.setMarginStart(Ui.dp(this, Theme.S));
-        line.addView(b, p);
-        return b;
-    }
-
-    private void read(View anchor, String text, AppLocale language) {
-        if (tts == null || !ttsReady) {
-            Ui.hint(anchor, getString(R.string.voice_not_ready_short));
-            return;
-        }
-        Voice v = Voices.offline(tts, language);
-        if (v == null) {
-            Ui.hint(anchor, getString(R.string.voice_missing_short));
-            return;
-        }
-        tts.setVoice(v);
-        tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "goze-show");
     }
 
     @Override
     protected void onStop() {
-        if (tts != null) tts.stop();
+        tts.stop();
         super.onStop();
     }
 
     @Override
     protected void onDestroy() {
-        if (tts != null) tts.shutdown();
+        tts.shutdown();
         super.onDestroy();
     }
 }

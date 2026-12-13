@@ -16,7 +16,7 @@
     <string name="translate_working">እየተተረጎመ ነው…</string>
     <string name="emergency_talk_title">የአደጋ ጊዜ ግንኙነት</string>
     <string name="home_emergency_talk_description">ለአዳኞች እና ለጤና ባለሙያዎች በራሳቸው ቋንቋ የሚያሳዩዋቸው ዓረፍተ ነገሮች።</string>
-    <string name="emergency_talk_description">አንድ ዓረፍተ ነገር ይንኩ፣ በእነሱ ቋንቋ በትልቅ ፊደል ይታያል። ያለ ኢንተርኔት ይሠራል።</string>
+    <string name="emergency_talk_description">አንድ ዓረፍተ ነገር ይንኩ እና ስልኩን በመካከላችሁ ያስቀምጡ፦ እያንዳንዳችሁ በራሳችሁ ቋንቋ ታነባላችሁ፣ ትመልሳላችሁ። ያለ ኢንተርኔት ይሠራል።</string>
     <string name="emergency_talk_their_language">የእነሱ ቋንቋ</string>
     <string name="emergency_talk_own_sentence">ወይም የራስዎን ዓረፍተ ነገር ይጻፉ</string>
     <string name="emergency_talk_translate_and_show">ተርጉምና አሳይ</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">ቀሪዎቹን %1$d አዘጋጅ</string>
     <string name="emergency_talk_needs_model">የትርጉም ሞዴል ያስፈልጋል</string>
     <string name="machine_translation">የማሽን ትርጉም</string>
-    <string name="phrase_turn_around">ወደ ፊት ለፊትዎ ላለው ሰው ያዙሩ</string>
+    <string name="face_to_face_title">ፊት ለፊት</string>
+    <string name="face_to_face_own">የእርስዎ መልእክት</string>
+    <string name="face_to_face_incoming">የመጣ መልእክት</string>
+    <string name="face_to_face_speak">ይናገሩ</string>
+    <string name="face_to_face_phrases">ዓረፍተ ነገሮች</string>
+    <string name="face_to_face_show">አሳይ</string>
+    <string name="face_to_face_unknown">ቋንቋቸውን አላውቅም</string>
+    <string name="face_to_face_other_speaking">ከፊትዎ ያለው ሰው እየተናገረ ነው…</string>
+    <string name="face_to_face_finish">ጨርሻለሁ</string>
+    <string name="face_to_face_no_speech">በዚህ ስልክ ላይ በዚህ ቋንቋ መናገር አይቻልም። ዓረፍተ ነገሮቹን ይጠቀሙ።</string>
+    <string name="face_to_face_speech_failed">አልተሳካም። እንደገና ይናገሩ ወይም ዓረፍተ ነገሮቹን ይጠቀሙ።</string>
+    <string name="face_to_face_not_available">ይህ መልእክት በዚህ ቋንቋ የለም።</string>
+    <string name="face_to_face_yes">አዎ</string>
+    <string name="face_to_face_no">አይ</string>
+    <string name="face_to_face_not_understood">አልገባኝም</string>
+    <string name="face_to_face_listening">እያዳመጥኩ ነው…</string>
+    <string name="face_to_face_not_translated">መተርጎም አልተቻለም።</string>
     <string name="action_close">ዝጋ</string>
 </resources>
