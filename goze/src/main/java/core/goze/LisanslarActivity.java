@@ -22,8 +22,10 @@ import core.goze.tema.Tema;
 public class LisanslarActivity extends Activity {
     private static final String[][] METINLER = {
             {"NOTICE", "lisanslar/NOTICE"},
-            {"Apache License 2.0 · Goze, Hy-MT3, Gemma 4", "lisanslar/Apache-2.0.txt"},
+            {"Apache License 2.0 · Goze, Material Icons, Hy-MT3, Gemma 4", "lisanslar/Apache-2.0.txt"},
             {"MIT · llama.cpp, ggml", "lisanslar/llama.cpp-MIT.txt"},
+            {"MIT · llamafile", "lisanslar/llamafile-MIT.txt"},
+            {"MIT · YaRN", "lisanslar/yarn-MIT.txt"},
             {"SIL Open Font License 1.1 · Inter", "yazi/INTER_LISANS.txt"},
     };
 

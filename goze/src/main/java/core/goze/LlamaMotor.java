@@ -7,6 +7,7 @@ import java.nio.CharBuffer;
 import java.nio.charset.Charset;
 import java.nio.charset.CharsetDecoder;
 import java.nio.charset.CodingErrorAction;
+import java.nio.charset.StandardCharsets;
 
 /** llama.cpp ile gerçek çeviri. */
 public class LlamaMotor implements CeviriMotoru {
@@ -187,11 +188,13 @@ public class LlamaMotor implements CeviriMotoru {
 
     private static native String cpuSurumu();
 
-    private static native String modelBilgisi(byte[] yol);
+    private static native byte[] modelBilgisi(byte[] yol);
 
     /** GGUF başlığındaki bilgiler ("anahtar=değer" satırları); okunamazsa boş metin. */
     static String baslikOku(File dosya) {
-        return KUTUPHANE && dosya.exists() ? modelBilgisi(utf8(dosya.getPath())) : "";
+        if (!KUTUPHANE || !dosya.exists()) return "";
+        byte[] b = modelBilgisi(utf8(dosya.getPath()));
+        return b == null ? "" : new String(b, StandardCharsets.UTF_8);
     }
 
     private static native int uret(long tutamac, byte[] istem, Utf8Akis akis, boolean alternatif);

@@ -6,11 +6,10 @@ import android.content.res.Configuration;
 import android.text.TextUtils;
 import android.view.View;
 
-import java.io.BufferedReader;
+import java.io.BufferedInputStream;
 import java.io.File;
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
 import java.io.OutputStream;
 import java.io.RandomAccessFile;
 import java.net.ServerSocket;
@@ -41,6 +40,9 @@ public class YerelSunucu {
     private final String kok;
     private final Map<String, File> dosyalar;
     private final ExecutorService havuz = Executors.newFixedThreadPool(16);
+    /** Aynı anda açık bağlantı ve istek başına başlık satırı sınırı: ağdaki biri telefonun belleğini dolduramasın. */
+    private static final int AZAMI_BAGLANTI = 64;
+    private static final int AZAMI_BASLIK = 100;
     private final Set<Socket> acik =
             Collections.newSetFromMap(new ConcurrentHashMap<Socket, Boolean>());
 
@@ -52,7 +54,8 @@ public class YerelSunucu {
     public YerelSunucu(Context c, int port, String kod, Map<String, File> dosyalar) throws IOException {
         this.baglam = c.getApplicationContext();
         this.varliklar = c.getApplicationContext().getAssets();
-        this.soket = new ServerSocket(port);
+        // Yerel ağda şifresiz HTTP bilinçli: yerel IP'ye güvenilir sertifika verilmez, bütünlüğü SHA-256 sağlar.
+        this.soket = new ServerSocket(port); // nosemgrep: java.lang.security.audit.crypto.unencrypted-socket.unencrypted-socket
         this.kok = "/" + kod + "/";
         this.dosyalar = dosyalar;
         new Thread(new Runnable() {
@@ -77,6 +80,10 @@ public class YerelSunucu {
         while (!soket.isClosed()) {
             try {
                 final Socket s = soket.accept();
+                if (acik.size() >= AZAMI_BAGLANTI || !AgKurallari.kabul(s)) {
+                    s.close();
+                    continue;
+                }
                 acik.add(s);
                 havuz.execute(new Runnable() {
                     @Override
@@ -93,14 +100,14 @@ public class YerelSunucu {
     private void hizmet(Socket s) {
         try (Socket baglanti = s) {
             baglanti.setSoTimeout(15000);
-            BufferedReader giris = new BufferedReader(
-                    new InputStreamReader(baglanti.getInputStream(), "ISO-8859-1"));
-            String istek = giris.readLine();
-            if (istek == null) return;
+            InputStream giris = new BufferedInputStream(baglanti.getInputStream());
+            String istek = AgKurallari.satir(giris);
             String aralik = null;
             String dilBasligi = "";
             String satir;
-            while ((satir = giris.readLine()) != null && !satir.isEmpty()) {
+            int satirSayisi = 0;
+            while (!(satir = AgKurallari.satir(giris)).isEmpty()) {
+                if (++satirSayisi > AZAMI_BASLIK) return;
                 if (satir.regionMatches(true, 0, "Range:", 0, 6)) aralik = satir.substring(6).trim();
                 else if (satir.regionMatches(true, 0, "Accept-Language:", 0, 16)) dilBasligi = satir.substring(16).trim();
             }

@@ -43,6 +43,14 @@ android {
         }
         debug { java.srcDirs += ['../ask/src/debug/java'] }
     }
+    testOptions { unitTests.returnDefaultValues = true }
+}
+
+// Uygulamada dış kütüphane yok; JUnit yalnız bilgisayardaki sınamalar için.
+dependencies { testImplementation 'junit:junit:4.13.2' }
+// Sürümler kilitli (gradle.lockfile). Eklentinin öykünücü sınaması için açtığı iç yapılandırmalar kullanılmıyor.
+configurations.configureEach {
+    if (name ==~ /(debug|release).*(Compile|Runtime)Classpath/) resolutionStrategy.activateDependencyLocking()
 }
 
 // Lisans metinleri uygulamada da durur (Modeller ve paylaşım > Lisanslar): kökteki LICENSE, NOTICE, licenses/.

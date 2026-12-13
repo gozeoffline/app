@@ -11,7 +11,7 @@ import android.content.res.Configuration;
  * Etkin tema {@link #sec(Context)} içinde seçilir: Goze logosu (11 Aralık 2026: siyah, beyaz, turkuaz nokta),
  * açık/koyu telefonun gece moduna göre. Ürünlerin ayrı rengi yok; ürün amblemle ayrılır. Turkuaz yalnız vurgu:
  * koyu zeminde düğme ve bağlantı; açık zeminde (beyazda okunmadığı için) düğme siyah, bağlantı derin turkuaz.
- * Yapı (çerçeveli gölgesiz kart, Inter, aralık ölçeği) VoltAgent DESIGN.md'den gelir. Başka temaya geçiş: yeni bir
+ * Yapı (çerçeveli gölgesiz kart, Inter, aralık ölçeği) ilk koyu temadan (VOLT) kaldı. Başka temaya geçiş: yeni bir
  * tanım (Kurucu) ve sec() içinde onu döndürmek.
  */
 public final class Tema {
@@ -151,7 +151,7 @@ public final class Tema {
         ustEtiketKod = k.ustEtiketKod;
     }
 
-    /** Yeni tema tanımlamak için: alanları doldurup kur(). Varsayılanlar VoltAgent DESIGN.md'dir. */
+    /** Yeni tema tanımlamak için: alanları doldurup kur(). Varsayılanlar ilk koyu temanınkiler (VOLT). */
     public static final class Kurucu {
         public boolean karanlik = true;
         public Urun urun = Urun.CORE;
@@ -184,7 +184,7 @@ public final class Tema {
         }
     }
 
-    /** VoltAgent DESIGN.md (önceki tema; örnek olarak duruyor). */
+    /** İlk koyu tema; tema tanımına örnek olarak duruyor. */
     public static final Tema VOLT = new Kurucu().kur();
 
     /** Goze: koyu zemin saf siyah (logo; OLED'de pil kazandırır), açık zemin beyaz; nokta ikisinde de turkuaz. */

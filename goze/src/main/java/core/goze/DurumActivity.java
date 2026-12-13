@@ -212,7 +212,7 @@ public class DurumActivity extends Activity {
         try {
             for (NetworkInterface ag : Collections.list(NetworkInterface.getNetworkInterfaces())) {
                 // mobil veri ve VPN arayüzlerini gösterme
-                if (!ag.isUp() || ag.getName().matches("(rmnet|ccmni|tun|ppp).*")) continue;
+                if (!ag.isUp() || ag.getName().matches(AgKurallari.YEREL_OLMAYAN_AG)) continue;
                 for (InetAddress a : Collections.list(ag.getInetAddresses())) {
                     if (a instanceof Inet4Address && a.isSiteLocalAddress()) {
                         adresListesi.add("http://" + a.getHostAddress() + ":" + PORT + "/" + kod + "/");

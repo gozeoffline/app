@@ -127,13 +127,9 @@ public class AlActivity extends Activity {
         if (a == null) return false;
         Uri u = Uri.parse(a);
         String h = u.getHost();
-        if (!"http".equals(u.getScheme()) || h == null || !h.matches("\\d{1,3}(\\.\\d{1,3}){3}")) return false;
-        String[] p = h.split("\\.");
-        int a0 = Integer.parseInt(p[0]), a1 = Integer.parseInt(p[1]);
-        for (String x : p) if (Integer.parseInt(x) > 255) return false;
-        boolean ozel = a0 == 10 || (a0 == 172 && a1 >= 16 && a1 <= 31) || (a0 == 192 && a1 == 168);
+        if (!"http".equals(u.getScheme()) || !AgKurallari.ozelIpv4(h)) return false;
         String yol = u.getPath();
-        if (!ozel || u.getPort() < 1024 || yol == null || !yol.matches("/\\d{6}/")) return false;
+        if (u.getPort() < 1024 || yol == null || !yol.matches("/\\d{6}/")) return false;
         host = h;
         port = u.getPort();
         kokYol = yol;
@@ -191,7 +187,7 @@ public class AlActivity extends Activity {
         List<String> adaylar = new ArrayList<>();
         try {
             for (NetworkInterface ag : Collections.list(NetworkInterface.getNetworkInterfaces())) {
-                if (!ag.isUp() || ag.isLoopback() || ag.getName().matches("(rmnet|ccmni|tun|ppp).*")) continue;
+                if (!ag.isUp() || ag.isLoopback() || ag.getName().matches(AgKurallari.YEREL_OLMAYAN_AG)) continue;
                 for (InterfaceAddress ia : ag.getInterfaceAddresses()) {
                     InetAddress a = ia.getAddress();
                     if (!(a instanceof Inet4Address) || !a.isSiteLocalAddress()) continue;
@@ -426,11 +422,11 @@ public class AlActivity extends Activity {
         try (Socket k = baglan(host, 5000)) {
             istekGonder(k, kokYol + s.ad, bas);
             InputStream g = new BufferedInputStream(k.getInputStream(), 1 << 16);
-            String durum = satir(g);
+            String durum = AgKurallari.satir(g);
             boolean kismi = durum.startsWith("HTTP/1.1 206");
             if (!kismi && !durum.startsWith("HTTP/1.1 200")) throw new IOException("sunucu: " + durum);
             String h;
-            while (!(h = satir(g)).isEmpty()) {
+            while (!(h = AgKurallari.satir(g)).isEmpty()) {
                 if (kismi && h.regionMatches(true, 0, "Content-Range:", 0, 14)
                         && !h.substring(14).trim().startsWith("bytes " + bas + "-")) {
                     throw new IOException("unexpected range");
@@ -474,7 +470,7 @@ public class AlActivity extends Activity {
     }
 
     private Socket baglan(String h, int zamanAsimi) throws IOException {
-        Socket k = new Socket();
+        Socket k = new Socket(); // nosemgrep: java.lang.security.audit.crypto.unencrypted-socket.unencrypted-socket
         try {
             k.connect(new InetSocketAddress(h, port), zamanAsimi);
             k.setSoTimeout(20000);
@@ -498,9 +494,9 @@ public class AlActivity extends Activity {
         try (Socket k = baglan(h, zamanAsimi)) {
             istekGonder(k, yol, 0);
             InputStream g = new BufferedInputStream(k.getInputStream());
-            String durum = satir(g);
+            String durum = AgKurallari.satir(g);
             if (!durum.startsWith("HTTP/1.1 200")) throw new IOException("sunucu: " + durum);
-            while (!satir(g).isEmpty()) {
+            while (!AgKurallari.satir(g).isEmpty()) {
                 // başlıkları atla
             }
             ByteArrayOutputStream b = new ByteArrayOutputStream();
@@ -512,17 +508,6 @@ public class AlActivity extends Activity {
             }
             return b.toByteArray();
         }
-    }
-
-    private static String satir(InputStream g) throws IOException {
-        StringBuilder s = new StringBuilder();
-        int c;
-        while ((c = g.read()) != -1 && c != '\n') {
-            if (c != '\r') s.append((char) c);
-            if (s.length() > 8192) throw new IOException("header too long");
-        }
-        if (c == -1 && s.length() == 0) throw new IOException("connection closed");
-        return s.toString();
     }
 
     // ---------------------------------------------------------------- yardımcı

@@ -79,14 +79,14 @@ void arkaUclariYukle() {
 }  // namespace
 
 // Modeli yüklemeden GGUF başlığını okur; "anahtar=değer" satırları döndürür, okunamazsa boş metin.
-extern "C" JNIEXPORT jstring JNICALL
+extern "C" JNIEXPORT jbyteArray JNICALL
 Java_core_goze_LlamaMotor_modelBilgisi(JNIEnv * env, jclass, jbyteArray yol) {
     ggml_context * meta = nullptr;
     gguf_init_params p{};
     p.no_alloc = true;
     p.ctx = &meta;
     gguf_context * g = gguf_init_from_file(metne(env, yol).c_str(), p);
-    if (g == nullptr) return env->NewStringUTF("");
+    if (g == nullptr) return env->NewByteArray(0);
 
     std::string s;
     auto metin = [&](const char * ad, const std::string & anahtar) {
@@ -123,14 +123,15 @@ Java_core_goze_LlamaMotor_modelBilgisi(JNIEnv * env, jclass, jbyteArray yol) {
     metin("mimari", "general.architecture");
     sayi("dosya_turu", "general.file_type");
     const int64_t mi = gguf_find_key(g, "general.architecture");
-    const std::string mimari = mi >= 0 ? gguf_get_val_str(g, mi) : "";
+    // Tür denetimi şart: yanlış türde alan ggml'de GGML_ASSERT ile süreci düşürür (bozuk ya da kötü niyetli dosya).
+    const std::string mimari = mi >= 0 && gguf_get_kv_type(g, mi) == GGUF_TYPE_STRING ? gguf_get_val_str(g, mi) : "";
     sayi("katman", mimari + ".block_count");
     sayi("gomme", mimari + ".embedding_length");
     sayi("baslik", mimari + ".attention.head_count");
     sayi("baslik_kv", mimari + ".attention.head_count_kv");
     sayi("baglam", mimari + ".context_length");
     const int64_t ti = gguf_find_key(g, "tokenizer.ggml.tokens");
-    if (ti >= 0) s += "sozluk=" + std::to_string(gguf_get_arr_n(g, ti)) + "\n";
+    if (ti >= 0 && gguf_get_kv_type(g, ti) == GGUF_TYPE_ARRAY) s += "sozluk=" + std::to_string(gguf_get_arr_n(g, ti)) + "\n";
 
     long long parametre = 0;
     if (meta != nullptr) {
@@ -143,7 +144,11 @@ Java_core_goze_LlamaMotor_modelBilgisi(JNIEnv * env, jclass, jbyteArray yol) {
 
     gguf_free(g);
     if (meta != nullptr) ggml_free(meta);
-    return env->NewStringUTF(s.c_str());
+    // Bayt olarak: dosyadaki metin geçerli UTF-8 olmayabilir, NewStringUTF bunu kaldırmaz.
+    const jsize n = static_cast<jsize>(s.size());
+    jbyteArray cikis = env->NewByteArray(n);
+    if (cikis != nullptr) env->SetByteArrayRegion(cikis, 0, n, reinterpret_cast<const jbyte *>(s.data()));
+    return cikis;
 }
 
 extern "C" JNIEXPORT jstring JNICALL
