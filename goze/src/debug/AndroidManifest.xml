@@ -12,6 +12,9 @@
         <activity android:name=".IslevSinamaActivity" android:exported="true" android:label="Goze işlev" />
         <activity android:name=".PaylasimSinamaActivity" android:exported="true"
             android:theme="@android:style/Theme.NoDisplay" />
+        <!-- Bozuk model başlığı ve bozuk uzun metin; süreç düşerse uygulamanın kendisi etkilenmez -->
+        <activity android:name=".BozukGirdiSinamaActivity" android:exported="true" android:process=":sinama"
+            android:theme="@android:style/Theme.NoDisplay" />
         <!-- Sor: silme sınaması (core.goze.ask) -->
         <activity android:name="core.goze.ask.SilmeSinamaActivity" android:exported="true" />
         <!-- Sor: paket içe aktarma sınaması (files/sinama/*.zip) -->

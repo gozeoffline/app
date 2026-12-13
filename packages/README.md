@@ -27,7 +27,7 @@ cards/
 - Only `manifest.json` and `cards/*.md` are accepted. A package with any other file (images, code…) is rejected.
 - Everything may sit inside one top-level folder (this is what Windows "Compressed folder" produces).
 - Card file names: letters, digits, `-`, `_`; at most 64 characters; extension `.md`.
-- Unpacked size at most 2 MB and 64 files; each card at most 256 KB.
+- Unpacked size at most 2 MB and 64 files; each card at most 64 KB.
 - All text is UTF-8.
 
 ## manifest.json

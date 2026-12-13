@@ -29,9 +29,21 @@ final class Bicim {
     private static final String DUGME_SONU = "</button>";
     private static final Set<String> HTML = new HashSet<>(Arrays.asList("a", "b", "i", "u", "em", "strong", "span",
             "div", "p", "br", "font", "center", "form", "button"));
-    private static final int E = Spanned.SPAN_EXCLUSIVE_EXCLUSIVE;
 
     private Bicim() {
+    }
+
+    /**
+     * Android'de yerleşim, biçim sayısının karesiyle yavaşlar (G99'da 10 bin biçim 11 sn). Sıradan bir metin sınıra
+     * yaklaşmaz; aşanda gerisi düz yazı olarak görünür.
+     */
+    private static final class Yazi extends SpannableStringBuilder {
+        private static final int AZAMI = 1000;
+        private int sayi;
+
+        void bicim(Object b, int bas, int son) {
+            if (sayi++ < AZAMI) setSpan(b, bas, son, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        }
     }
 
     static CharSequence bicimle(Context c, CharSequence metin) {
@@ -40,7 +52,7 @@ final class Bicim {
 
     /** Belirli temayla (ör. PDF için açık tema). */
     static CharSequence bicimle(Context c, CharSequence metin, Tema tm) {
-        SpannableStringBuilder s = new SpannableStringBuilder();
+        Yazi s = new Yazi();
         String[] satirlar = metin.toString().split("\n", -1);
         boolean kod = false;
         for (int i = 0; i < satirlar.length; i++) {
@@ -64,11 +76,11 @@ final class Bicim {
                 if (b.matches()) {
                     satirIci(c, tm, s, bastanKirp(b.group(1)));
                     kalin(c, s, bas);
-                    s.setSpan(new RelativeSizeSpan(1.15f), bas, s.length(), E);
-                    s.setSpan(new ForegroundColorSpan(tm.yaziGuclu), bas, s.length(), E);
+                    s.bicim(new RelativeSizeSpan(1.15f), bas, s.length());
+                    s.bicim(new ForegroundColorSpan(tm.yaziGuclu), bas, s.length());
                 } else if (m.matches()) {
                     s.append(m.group(1)).append("•  ");
-                    s.setSpan(new ForegroundColorSpan(tm.yaziSoluk), s.length() - 3, s.length() - 2, E);
+                    s.bicim(new ForegroundColorSpan(tm.yaziSoluk), s.length() - 3, s.length() - 2);
                     satirIci(c, tm, s, bastanKirp(m.group(2)));
                 } else {
                     satirIci(c, tm, s, satir);
@@ -127,47 +139,46 @@ final class Bicim {
         return s.substring(i);
     }
 
-    private static void kalin(Context c, SpannableStringBuilder s, int bas) {
+    private static void kalin(Context c, Yazi s, int bas) {
         if (Build.VERSION.SDK_INT >= 28) {
-            s.setSpan(new TypefaceSpan(Gorunum.yaziTipi(c, 600, false)), bas, s.length(), E);
+            s.bicim(new TypefaceSpan(Gorunum.yaziTipi(c, 600, false)), bas, s.length());
         } else {
-            s.setSpan(new StyleSpan(Typeface.BOLD), bas, s.length(), E);
+            s.bicim(new StyleSpan(Typeface.BOLD), bas, s.length());
         }
     }
 
-    private static void kodBicimi(Tema t, SpannableStringBuilder s, int bas) {
-        s.setSpan(new TypefaceSpan(t.kodAilesi), bas, s.length(), E);
-        s.setSpan(new BackgroundColorSpan(t.zeminYumusak), bas, s.length(), E);
-        s.setSpan(new ForegroundColorSpan(t.kodYazi), bas, s.length(), E);
-        s.setSpan(new RelativeSizeSpan(13f / 16f), bas, s.length(), E);
+    private static void kodBicimi(Tema t, Yazi s, int bas) {
+        s.bicim(new TypefaceSpan(t.kodAilesi), bas, s.length());
+        s.bicim(new BackgroundColorSpan(t.zeminYumusak), bas, s.length());
+        s.bicim(new ForegroundColorSpan(t.kodYazi), bas, s.length());
+        s.bicim(new RelativeSizeSpan(13f / 16f), bas, s.length());
     }
 
-    private static void satirIci(Context c, Tema tm, SpannableStringBuilder s, String t) {
+    private static void satirIci(Context c, Tema tm, Yazi s, String t) {
+        int duz = 0; // henüz eklenmemiş düz parçanın başı; harf harf eklemek uzun metinde yavaştı
         int i = 0;
         while (i < t.length()) {
-            if (t.startsWith("**", i)) {
-                int j = t.indexOf("**", i + 2);
-                if (j > i + 2) {
+            boolean kalin = t.startsWith("**", i);
+            if (kalin || t.charAt(i) == '`') {
+                int boy = kalin ? 2 : 1;
+                int j = t.indexOf(kalin ? "**" : "`", i + boy);
+                if (j > i + boy) {
+                    s.append(t, duz, i);
                     int bas = s.length();
-                    s.append(t, i + 2, j);
-                    kalin(c, s, bas);
-                    s.setSpan(new ForegroundColorSpan(tm.yaziGuclu), bas, s.length(), E);
-                    i = j + 2;
+                    s.append(t, i + boy, j);
+                    if (kalin) {
+                        kalin(c, s, bas);
+                        s.bicim(new ForegroundColorSpan(tm.yaziGuclu), bas, s.length());
+                    } else {
+                        kodBicimi(tm, s, bas);
+                    }
+                    i = j + boy;
+                    duz = i;
                     continue;
                 }
             }
-            if (t.charAt(i) == '`') {
-                int j = t.indexOf('`', i + 1);
-                if (j > i + 1) {
-                    int bas = s.length();
-                    s.append(t, i + 1, j);
-                    kodBicimi(tm, s, bas);
-                    i = j + 1;
-                    continue;
-                }
-            }
-            s.append(t.charAt(i));
             i++;
         }
+        s.append(t, duz, t.length());
     }
 }

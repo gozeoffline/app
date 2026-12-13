@@ -27,6 +27,7 @@ import java.util.regex.Pattern;
 final class Paket {
     static final int SEMA = 1;
     static final Pattern KIMLIK = Pattern.compile("[a-z][a-z0-9]*(\\.[a-z0-9_-]+){1,5}");
+    private static final int AZAMI_KART = 64 * 1024;
     static final Pattern KART_DOSYASI = Pattern.compile("cards/[A-Za-z0-9_-]{1,64}\\.md");
     /** Bu sürümün sağlayabildiği yetenekler. */
     private static final String[] YETENEKLER = {"chat"};
@@ -179,7 +180,7 @@ final class Paket {
         InputStream g = dizin != null ? new FileInputStream(new File(dizin, k.dosya))
                 : c.getAssets().open(varlik + "/" + k.dosya);
         try {
-            return oku(g, 256 * 1024);
+            return oku(g, AZAMI_KART);
         } finally {
             g.close();
         }

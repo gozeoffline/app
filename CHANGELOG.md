@@ -22,5 +22,6 @@ First public version.
 
 - Wi-Fi sharing accepts connections from the local network only and limits open connections and request size.
 - A damaged or malicious model file can no longer crash the models screen through fields of the wrong type.
-- A chat answer or a package card with thousands of broken HTML tags can no longer freeze the screen.
+- A chat answer or a package card with broken HTML or thousands of styled words can no longer freeze the screen.
+  Cards are limited to 64 KB.
 - The app no longer contains folder names of the computer it was built on.
