@@ -22,9 +22,6 @@ jobs:
     name: Release gate
     runs-on: ubuntu-24.04
     timeout-minutes: 90
-    env:
-      # Maven Central sometimes answers the shared runners with 429. Keep trying for about two minutes.
-      GRADLE_OPTS: -Dorg.gradle.internal.repository.max.tentatives=8
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -34,7 +31,8 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-          # Downloaded libraries only, no build results. Only main writes the cache and releases never read it.
+          # Maven Central sometimes answers the shared runners with 429. Downloaded libraries only, no build results;
+          # only main writes the cache and releases never read it.
           cache: ${{ !startsWith(github.ref, 'refs/tags/') && 'gradle' || '' }}
           cache-read-only: ${{ github.ref != 'refs/heads/main' }}
           cache-path: |
