@@ -62,6 +62,15 @@ class Attribution(unittest.TestCase):
         self.assertEqual([], vr.message_findings("m", "Fix the Users table", None))
 
 
+class Addresses(unittest.TestCase):
+    def test_only_github_addresses_are_hidden(self):
+        for a in ("1+ada@users.noreply.github.com", "ada@users.noreply.github.com", "noreply@github.com"):
+            self.assertTrue(vr.hidden_address(a), a)
+        for a in ("ada@example.com", "ada@evilnoreply.github.com", "ada@users.noreply.github.com.example.com",
+                  "ada@xusers.noreply.github.com", "noreply.github.com", "@users.noreply.github.com", ""):
+            self.assertFalse(vr.hidden_address(a), a)
+
+
 class Content(unittest.TestCase):
     def test_private_patterns_report_only_the_line_number(self):
         import re

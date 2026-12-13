@@ -627,6 +627,12 @@ def message(report, path):
                    + ["message: " + x.rsplit(": ", 1)[-1] for x in leaks], error)
 
 
+def hidden_address(address):
+    """GitHub's own addresses: <id>+<login>@users.noreply.github.com, and noreply@github.com for merges on the site."""
+    user, _, domain = address.lower().rpartition("@")
+    return bool(user) and (domain == "users.noreply.github.com" or address.lower() == "noreply@github.com")
+
+
 def push(report, lines):
     patterns = private_patterns()
     any_address = git("config", "--type=bool", "--get", "goze.allowPublicEmail", check=False).strip() == "true"
@@ -637,7 +643,7 @@ def push(report, lines):
         messages, files, count = history_findings(revs, patterns)
         leaks, error = gitleaks(["git", ".", "--log-opts=" + " ".join(revs)]) if count else ([], None)
         addresses = set(git("log", "--format=%ae%n%ce", *revs).split())
-        if not any_address and any(not a.endswith("noreply.github.com") and a != "noreply@github.com" for a in addresses):
+        if not any_address and not all(hidden_address(a) for a in addresses):
             messages.append("commit address is not a GitHub noreply address (see CONTRIBUTING.md)")
         report.outcome(f"Push to {remote}", messages + files + leaks, error, f"{count} new commits")
         if remote.startswith("refs/tags/v"):
