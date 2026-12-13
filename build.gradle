@@ -5,7 +5,7 @@ buildscript {
     // Android Gradle eklentisinin dolaylı bağımlılıklarında bilinen açıkların düzeltildiği sürümler. Yalnız derleme
     // sırasında kullanılır, uygulamaya girmez. Eklenti yükseltilince gereksizleşenleri kaldır.
     dependencies {
-        classpath platform('io.netty:netty-bom:4.1.137.Final')
+        classpath platform('io.netty:netty-bom:4.2.22.Final')
         constraints {
             classpath 'com.google.guava:guava:33.7.2-jre'
             classpath 'com.google.protobuf:protobuf-java:3.25.5'
