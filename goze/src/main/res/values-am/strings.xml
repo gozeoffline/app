@@ -17,6 +17,10 @@
     <string name="chats_title">ውይይቶች</string>
     <string name="language_title">ቋንቋ</string>
     <string name="language_system_default">የስልኩ ቋንቋ</string>
+    <string name="language_first_run">የGozeን ቋንቋ ይምረጡ። በኋላ በመነሻ ማያው ላይ ባለው የሉል አዝራር መቀየር ይችላሉ።</string>
+    <string name="language_continue">በአማርኛ ይቀጥሉ</string>
+    <string name="language_search">ቋንቋ ይፈልጉ</string>
+    <string name="language_no_match">ምንም ቋንቋ አልተገኘም።</string>
     <string name="action_cancel">ይቅር</string>
     <string name="action_ok">እሺ</string>
     <string name="home_ask_description">በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ፤ ለሌሎች ጥያቄዎችም መልስ።</string>

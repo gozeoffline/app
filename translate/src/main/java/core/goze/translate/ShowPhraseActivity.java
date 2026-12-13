@@ -16,6 +16,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 import core.goze.R;
+import core.goze.theme.AppLocale;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
@@ -38,9 +39,9 @@ public class ShowPhraseActivity extends Activity {
      * language: index in TranslationLanguages; machine: the text was translated by a machine, not a person (stated on
      * the screen).
      */
-    static Intent intent(Context c, String text, String source, int language, boolean machine) {
+    static Intent intent(Context c, String text, String source, AppLocale language, boolean machine) {
         return new Intent(c, ShowPhraseActivity.class).putExtra(TEXT, text).putExtra(SOURCE, source)
-                .putExtra(LANGUAGE, language).putExtra(MACHINE, machine);
+                .putExtra(LANGUAGE, language.tag).putExtra(MACHINE, machine);
     }
 
     @Override
@@ -53,7 +54,8 @@ public class ShowPhraseActivity extends Activity {
         getWindow().setAttributes(window);
 
         Intent n = getIntent();
-        final int language = n.getIntExtra(LANGUAGE, 0);
+        AppLocale asked = AppLocale.byTag(n.getStringExtra(LANGUAGE));
+        final AppLocale language = asked != null ? asked : AppLocale.ENGLISH;
         final String text = n.getStringExtra(TEXT) != null ? n.getStringExtra(TEXT) : "";
         String source = n.getStringExtra(SOURCE);
 
@@ -136,12 +138,12 @@ public class ShowPhraseActivity extends Activity {
         return b;
     }
 
-    private void read(View anchor, String text, int language) {
+    private void read(View anchor, String text, AppLocale language) {
         if (tts == null || !ttsReady) {
             Ui.hint(anchor, getString(R.string.voice_not_ready_short));
             return;
         }
-        Voice v = Voices.offline(tts, TranslationLanguages.LOCAL[language]);
+        Voice v = Voices.offline(tts, language);
         if (v == null) {
             Ui.hint(anchor, getString(R.string.voice_missing_short));
             return;

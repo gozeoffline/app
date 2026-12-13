@@ -17,6 +17,10 @@
     <string name="chats_title">گفتگوها</string>
     <string name="language_title">زبان</string>
     <string name="language_system_default">زبان گوشی</string>
+    <string name="language_first_run">زبان Goze را انتخاب کنید. بعداً می‌توانید آن را با دکمهٔ کرهٔ زمین در صفحهٔ اصلی تغییر دهید.</string>
+    <string name="language_continue">ادامه به فارسی</string>
+    <string name="language_search">جست‌وجوی زبان</string>
+    <string name="language_no_match">زبانی پیدا نشد.</string>
     <string name="action_cancel">لغو</string>
     <string name="action_ok">تأیید</string>
     <string name="home_ask_description">راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن، و پاسخ به هر پرسش دیگر.</string>

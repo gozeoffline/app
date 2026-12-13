@@ -3,6 +3,7 @@ package core.goze.translate;
 import android.content.Context;
 
 import core.goze.StoredNames;
+import core.goze.theme.AppLocale;
 
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -26,10 +27,11 @@ import java.util.Set;
 /**
  * Emergency phrases (Emergency talk). Two sources:
  * <ul>
- * <li>built-in translations ({@code assets/phrases/emergency.json}, language code → text; all of AppLanguage.CODES).
- * Languages in the "reviewed" list were reviewed by a person; the others are shown as machine translations;</li>
- * <li>machine translations made once on the phone ({@code files/ifadeler/<language>.json}). Their source is the English
- * text; if the English text changes later, the old translation is not used.</li>
+ * <li>built-in translations ({@code assets/phrases/emergency.json}, language tag → text; all of AppLocale.ALL).
+ * Languages in the "reviewed" list were checked by a qualified person (docs/localization.md); the others are shown as
+ * machine translations;</li>
+ * <li>machine translations made once on the phone ({@link StoredNames#PHRASES_FOLDER}/language.json). Their source is
+ * the English text; if the English text changes later, the old translation is not used.</li>
  * </ul>
  *
  * So phrases are shown without loading the model and without spending battery and memory.
@@ -40,7 +42,7 @@ final class Phrases {
 
     static final class Phrase {
         final String id;
-        /** TranslationLanguages.LOCAL code → built-in text. "en" always exists. */
+        /** Language tag → built-in text. "en" always exists. */
         final Map<String, String> text;
 
         Phrase(String id, Map<String, String> text) {
@@ -172,7 +174,12 @@ final class Phrases {
         m = new HashMap<>();
         machine.put(language, m);
         File f = new File(folder, language + ".json");
-        if (!f.isFile()) return m;
+        if (!f.isFile()) { // written by a version that used another key for this language
+            AppLocale l = AppLocale.byTag(language);
+            if (l == null || l.oldTag() == null) return m;
+            f = new File(folder, l.oldTag() + ".json");
+            if (!f.isFile()) return m;
+        }
         try (InputStream g = new FileInputStream(f)) {
             JSONObject root = new JSONObject(read(g));
             for (Iterator<String> it = root.keys(); it.hasNext(); ) {

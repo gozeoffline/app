@@ -17,6 +17,10 @@
     <string name="chats_title">कुराकानीहरू</string>
     <string name="language_title">भाषा</string>
     <string name="language_system_default">फोनको भाषा</string>
+    <string name="language_first_run">Goze को भाषा छान्नुहोस्। पछि गृह स्क्रिनमा रहेको ग्लोब बटनबाट यसलाई बदल्न सकिन्छ।</string>
+    <string name="language_continue">नेपालीमा जारी राख्नुहोस्</string>
+    <string name="language_search">भाषा खोज्नुहोस्</string>
+    <string name="language_no_match">कुनै भाषा भेटिएन।</string>
     <string name="action_cancel">रद्द गर्नुहोस्</string>
     <string name="action_ok">ठीक छ</string>
     <string name="home_ask_description">भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन, र अन्य जुनसुकै प्रश्नको जवाफ।</string>

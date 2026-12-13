@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Writes interface translations into the values-xx/strings.xml files.
+"""Writes interface translations into the strings.xml files of a language.
 
-    python scripts/import-translations.py CODE file.json
+    python scripts/import-translations.py TAG file.json
 
-file.json: {"key": "translated text", ...}  (plain text; the Android escaping is done here)
+TAG: a language of AppLocale.ALL, or a new one ("nl", "sr-Latn"). file.json: {"key": "translated text", ...}  (plain
+text; the Android escaping is done here)
 
 Each key goes to the resource folder of its English text (goze/, ask/ or translate/). Existing translations stay and the
 new ones replace them. Unknown keys are rejected, and so are texts whose placeholders (%1$s…) or HTML tags differ from
-English. When a language is complete it is added to AppLanguage.UI and to res/xml/locales_config.xml, so that it shows
-up in the language picker. Coverage: scripts/verify-i18n.py. How to contribute: docs/localization.md.
+English. Then run scripts/verify-i18n.py. How to add a language: docs/localization.md.
 """
 import importlib.util
 import json
@@ -44,7 +44,11 @@ def main(argv):
     if len(argv) != 2:
         print(__doc__)
         return 2
-    code, new = argv[0], json.loads(Path(argv[1]).read_text(encoding="utf-8"))
+    tag, new = argv[0], json.loads(Path(argv[1]).read_text(encoding="utf-8"))
+    if not i18n.TAG.fullmatch(tag) or tag == "en":
+        print(f"{tag}: not a BCP 47 tag of a translation (nl, pt-BR, sr-Latn)")
+        return 1
+    language = i18n.Locale(tag, "", "", "", "")
     english = {}  # key -> (resource folder, text)
     for r in RES:
         for key, text in i18n.strings(ROOT / r / "values/strings.xml").items():
@@ -64,7 +68,7 @@ def main(argv):
 
     missing = 0
     for r in RES:
-        path = ROOT / r / i18n.folder(code) / "strings.xml"
+        path = ROOT / r / language.folder / "strings.xml"
         texts = {k: unescape(t) for k, t in i18n.strings(path).items()}
         texts.update({k: t for k, t in new.items() if english[k][0] == r})
         keys = [k for k in english if english[k][0] == r]
@@ -74,28 +78,10 @@ def main(argv):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text('<?xml version="1.0" encoding="utf-8"?>\n<resources>\n' + "".join(lines) + "</resources>\n",
                             encoding="utf-8", newline="\n")
-    print(f"{code}: {len(new)} texts written, {missing} missing")
-    if not missing:
-        enable(code)
+    print(f"{tag}: {len(new)} texts written, {missing} missing")
+    if not missing and tag not in [x.tag for x in i18n.registry(ROOT)]:
+        print("All texts are there. Next: the emergency phrases, the built-in package, AppLocale.ALL (docs/localization.md)")
     return 0
-
-
-def enable(code):
-    """Adds the language to the picker (AppLanguage.UI, in the order of CODES) and to locales_config.xml."""
-    source = ROOT / i18n.REGISTRY
-    java = source.read_text(encoding="utf-8")
-    ui = i18n.array(java, "UI")
-    if code in ui:
-        return
-    ui = [c for c in i18n.array(java, "CODES") if c in ui or c == code]
-    m = re.search(r"(\bUI\s*=\s*\{)([^}]*)(\})", java)
-    source.write_text(java[:m.start(2)] + ", ".join(f'"{c}"' for c in ui) + java[m.end(2):], encoding="utf-8", newline="\n")
-    config = ROOT / i18n.LOCALES_CONFIG
-    x = config.read_text(encoding="utf-8")
-    x = x[:x.index("<locale ")] + "\n    ".join(f'<locale android:name="{i18n.TAGS.get(c, c)}" />' for c in ui) + "\n" \
-        + x[x.index("</locale-config>"):]
-    config.write_text(x, encoding="utf-8", newline="\n")
-    print(f"{code}: added to the picker ({len(ui)} languages)")
 
 
 if __name__ == "__main__":

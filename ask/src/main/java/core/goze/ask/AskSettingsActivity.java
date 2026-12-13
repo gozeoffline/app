@@ -3,9 +3,6 @@ package core.goze.ask;
 import android.app.Activity;
 import android.content.DialogInterface;
 import android.content.Intent;
-import android.content.res.ColorStateList;
-import android.graphics.Color;
-import android.graphics.drawable.RippleDrawable;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
@@ -16,7 +13,9 @@ import android.widget.TextView;
 
 import java.io.InputStream;
 
+import core.goze.LanguageActivity;
 import core.goze.R;
+import core.goze.theme.AppLanguage;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
@@ -85,6 +84,23 @@ public class AskSettingsActivity extends Activity {
         content.addView(options);
         fill();
 
+        TextView languageTitle = Ui.label(this, Theme.Style.OVERLINE, getString(R.string.language_title));
+        languageTitle.setTextColor(Ui.t().textMuted);
+        languageTitle.setPadding(0, dp(Theme.X3), 0, dp(Theme.M));
+        content.addView(languageTitle);
+        Button language = Ui.button(this, Ui.Kind.OUTLINED, AppLanguage.active(this).autonym);
+        language.setContentDescription(getString(R.string.language_title) + ": " + language.getText());
+        language.setCompoundDrawablesRelativeWithIntrinsicBounds(Ui.smallIcon(this, "language"), null, null, null);
+        language.setCompoundDrawablePadding(dp(Theme.S));
+        language.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(AskSettingsActivity.this, LanguageActivity.class));
+            }
+        });
+        content.addView(language, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT));
+
         ScrollView scroll = new ScrollView(this);
         scroll.addView(content);
         root.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
@@ -102,17 +118,12 @@ public class AskSettingsActivity extends Activity {
             boolean self = u[0].equals(selected);
             LinearLayout card = new LinearLayout(this);
             card.setOrientation(LinearLayout.VERTICAL);
-            card.setPadding(dp(Theme.L), dp(Theme.M), dp(Theme.L), dp(Theme.M));
-            card.setBackground(new RippleDrawable(ColorStateList.valueOf((t.text & 0x00FFFFFF) | 0x22000000),
-                    Ui.shape(this, self ? t.backgroundSoft : t.background, self ? t.accent : t.line, t.cardCorner),
-                    Ui.shape(this, Color.WHITE, Color.TRANSPARENT, t.cardCorner)));
-            TextView name = Ui.label(this, Theme.Style.BODY_STRONG, self ? u[1] + "  ✓" : u[1]);
-            name.setTextColor(self ? t.accentSoft : t.textStrong);
-            card.addView(name);
+            Ui.choiceCard(card, self);
+            card.addView(Ui.choiceName(this, u[1], self));
             TextView detail = Ui.label(this, Theme.Style.CAPTION, u[2]);
             detail.setTextColor(t.textSecondary);
             card.addView(detail);
-            card.setContentDescription(u[1] + (self ? ", " + getString(R.string.state_selected) : "") + ". " + u[2]);
+            card.setContentDescription(u[1] + ". " + u[2]);
             card.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
@@ -136,13 +147,8 @@ public class AskSettingsActivity extends Activity {
             boolean self = p.id.equals(selected);
             LinearLayout card = new LinearLayout(this);
             card.setOrientation(LinearLayout.VERTICAL);
-            card.setPadding(dp(Theme.L), dp(Theme.M), dp(Theme.L), dp(Theme.M));
-            card.setBackground(new RippleDrawable(ColorStateList.valueOf((t.text & 0x00FFFFFF) | 0x22000000),
-                    Ui.shape(this, self ? t.backgroundSoft : t.background, self ? t.accent : t.line, t.cardCorner),
-                    Ui.shape(this, Color.WHITE, Color.TRANSPARENT, t.cardCorner)));
-            TextView name = Ui.label(this, Theme.Style.BODY_STRONG, self ? p.name + "  ✓" : p.name);
-            name.setTextColor(self ? t.accentSoft : t.textStrong);
-            card.addView(name);
+            Ui.choiceCard(card, self);
+            card.addView(Ui.choiceName(this, p.name, self));
             TextView origin = Ui.label(this, Theme.Style.CAPTION_STRONG, p.origin(this));
             origin.setTextColor(t.textSecondary);
             card.addView(origin);
@@ -166,9 +172,7 @@ public class AskSettingsActivity extends Activity {
                 kp.topMargin = dp(Theme.S);
                 card.addView(remove, kp);
             }
-            card.setContentDescription(p.name + (self ? ", " + getString(R.string.state_selected) : "") + ". "
-                    + p.origin(this) + ". "
-                    + p.description);
+            card.setContentDescription(p.name + ". " + p.origin(this) + ". " + p.description);
             card.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {

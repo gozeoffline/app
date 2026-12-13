@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Reescribiendo la respuesta</string>
     <string name="ask_retrying">Reintentando</string>
     <string name="ask_answer_file_name">respuesta</string>
+    <string name="ask_question_title">Pregunta</string>
     <string name="ask_answer_title">Respuesta</string>
     <string name="ask_save_screen_missing">No se pudo abrir la pantalla de guardado</string>
     <string name="ask_pdf_saved">PDF guardado</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Se permiten como máximo 30 tarjetas.</string>
     <string name="package_error_card_list">La lista de tarjetas está dañada.</string>
     <string name="package_error_card_name">Un archivo de tarjeta debe tener la forma \"cards/name.md\": \"%1$s\".</string>
-    <string name="package_error_card_unreadable">No se pudo leer el archivo de tarjeta (falta o supera 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">No se pudo leer el archivo de tarjeta (falta o supera 64 KB): %1$s</string>
     <string name="package_error_field_missing">El paquete no tiene el campo \"%1$s\".</string>
     <string name="package_error_field_too_long">\"%1$s\" puede tener como máximo %2$d caracteres.</string>
     <string name="package_error_json">No se pudo leer manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">No se pudo abrir el selector de archivos</string>
     <string name="answer_length_title">Longitud de la respuesta</string>
     <string name="answer_length_description">En este teléfono el modelo escribe unos 6–7 fragmentos de palabra por segundo; una respuesta corta termina antes. Si quieres detalles, dilo en tu pregunta.</string>
-    <string name="state_selected">seleccionado</string>
     <string name="settings_saved">Guardado: %1$s</string>
     <string name="action_remove">Quitar</string>
     <string name="package_selected">Paquete seleccionado: %1$s</string>

@@ -23,17 +23,27 @@ import core.goze.theme.Theme;
  */
 public class HomeActivity extends Activity {
 
+    private static boolean permissionRequested;
+
+    /**
+     * For the notification shown while an answer or a translation is running (ForegroundMode). Work goes on without the
+     * permission; only the notification is missing. Asked once per start, and not before the language of a first run.
+     */
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (Build.VERSION.SDK_INT < 33 || permissionRequested || AppLanguage.mustAsk(this)
+                || checkSelfPermission("android.permission.POST_NOTIFICATIONS") == PackageManager.PERMISSION_GRANTED) {
+            return;
+        }
+        permissionRequested = true;
+        requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
+    }
+
     @Override
     protected void onCreate(Bundle state) {
         Ui.activity(this);
         super.onCreate(state);
-        // For the notification shown while an answer or a translation is running (ForegroundMode). Work goes on without
-        // the permission; only the notification is missing.
-        if (Build.VERSION.SDK_INT >= 33 && state == null
-                && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
-        }
-
         LinearLayout content = new LinearLayout(this);
         content.setOrientation(LinearLayout.VERTICAL);
         content.setPadding(dp(Theme.L), dp(Theme.L), dp(Theme.L), dp(Theme.XL));
@@ -60,7 +70,7 @@ public class HomeActivity extends Activity {
         top.iconAction("language", getString(R.string.language_title), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                pickLanguage();
+                startActivity(new Intent(HomeActivity.this, LanguageActivity.class));
             }
         });
         screen.addView(top.view);
@@ -103,26 +113,6 @@ public class HomeActivity extends Activity {
         p.bottomMargin = dp(Theme.M);
         card.setLayoutParams(p);
         return card;
-    }
-
-    /**
-     * Language: the system language or a language with an interface translation; open screens are rebuilt in the new
-     * language.
-     */
-    private void pickLanguage() {
-        final String[] names = new String[AppLanguage.UI.length + 1];
-        names[0] = getString(R.string.language_system_default);
-        for (int j = 0; j < AppLanguage.UI.length; j++) names[j + 1] = AppLanguage.name(AppLanguage.UI[j]);
-        String selected = AppLanguage.selected(this);
-        int i = 0;
-        for (int j = 0; j < AppLanguage.UI.length; j++) if (AppLanguage.UI[j].equals(selected)) i = j + 1;
-        final int previous = i;
-        Ui.show(Ui.dialog(this).setTitle(R.string.language_title)
-                .setSingleChoiceItems(names, i, (d, k) -> {
-                    d.dismiss();
-                    if (k != previous) AppLanguage.select(this, k == 0 ? "" : AppLanguage.UI[k - 1]);
-                })
-                .setNegativeButton(R.string.action_cancel, null));
     }
 
     private int dp(float x) {

@@ -28,6 +28,7 @@
     <string name="ask_rewriting">መልሱ እንደገና እየተጻፈ ነው</string>
     <string name="ask_retrying">እንደገና እየተሞከረ ነው</string>
     <string name="ask_answer_file_name">መልስ</string>
+    <string name="ask_question_title">ጥያቄ</string>
     <string name="ask_answer_title">መልስ</string>
     <string name="ask_save_screen_missing">የማስቀመጫ ማያ ገጹን መክፈት አልተቻለም</string>
     <string name="ask_pdf_saved">PDF ተቀምጧል</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">ቢበዛ 30 ካርዶች ይፈቀዳሉ።</string>
     <string name="package_error_card_list">የካርዶች ዝርዝር ተበላሽቷል።</string>
     <string name="package_error_card_name">የካርድ ፋይል «cards/name.md» ቅርጽ ሊኖረው ይገባል፦ «%1$s»።</string>
-    <string name="package_error_card_unreadable">የካርድ ፋይሉን ማንበብ አልተቻለም (የለም ወይም ከ256 KB በላይ ነው)፦ %1$s</string>
+    <string name="package_error_card_unreadable">የካርድ ፋይሉን ማንበብ አልተቻለም (የለም ወይም ከ64 KB በላይ ነው)፦ %1$s</string>
     <string name="package_error_field_missing">ጥቅሉ «%1$s» መስክ የለውም።</string>
     <string name="package_error_field_too_long">«%1$s» ቢበዛ %2$d ቁምፊዎች ሊሆን ይችላል።</string>
     <string name="package_error_json">manifest.jsonን ማንበብ አልተቻለም፦ %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">የፋይል መምረጫውን መክፈት አልተቻለም</string>
     <string name="answer_length_title">የመልስ ርዝመት</string>
     <string name="answer_length_description">በዚህ ስልክ ላይ ሞዴሉ በሰከንድ ከ6–7 የሚሆኑ የቃል ክፍሎችን ይጽፋል፤ አጭር መልሶች በፍጥነት ያልቃሉ። ዝርዝር ከፈለጉ በጥያቄዎ ውስጥ ይግለጹ።</string>
-    <string name="state_selected">የተመረጠ</string>
     <string name="settings_saved">ተቀምጧል፦ %1$s</string>
     <string name="action_remove">አስወግድ</string>
     <string name="package_selected">ጥቅል ተመርጧል፦ %1$s</string>

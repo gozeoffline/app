@@ -17,6 +17,10 @@
     <string name="chats_title">المحادثات</string>
     <string name="language_title">اللغة</string>
     <string name="language_system_default">لغة الهاتف</string>
+    <string name="language_first_run">اختر لغة Goze. يمكنك تغييرها لاحقًا من زر الكرة الأرضية في الشاشة الرئيسية.</string>
+    <string name="language_continue">المتابعة بالعربية</string>
+    <string name="language_search">البحث عن لغة</string>
+    <string name="language_no_match">لم يتم العثور على لغة.</string>
     <string name="action_cancel">إلغاء</string>
     <string name="action_ok">حسنًا</string>
     <string name="home_ask_description">إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع، ولأي سؤال آخر.</string>

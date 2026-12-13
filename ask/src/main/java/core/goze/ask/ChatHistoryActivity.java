@@ -7,6 +7,7 @@ import android.graphics.drawable.ColorDrawable;
 import android.os.Build;
 import android.os.Bundle;
 import android.text.Editable;
+import android.text.TextUtils;
 import android.text.TextWatcher;
 import android.text.format.DateUtils;
 import android.view.View;
@@ -24,6 +25,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import core.goze.R;
+import core.goze.theme.Texts;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
@@ -228,8 +230,10 @@ public class ChatHistoryActivity extends Activity {
                 title = Ui.label(ChatHistoryActivity.this, Theme.Style.BODY_STRONG);
                 Ui.useContentDirection(title);
                 title.setSingleLine(true);
+                title.setEllipsize(TextUtils.TruncateAt.END);
                 preview = Ui.label(ChatHistoryActivity.this, Theme.Style.BODY_S);
                 preview.setSingleLine(true);
+                preview.setEllipsize(TextUtils.TruncateAt.END);
                 preview.setTextColor(Ui.t().textMuted);
                 line.addView(title);
                 line.addView(preview);
@@ -242,8 +246,8 @@ public class ChatHistoryActivity extends Activity {
             title.setText(s.title);
             CharSequence time = DateUtils.getRelativeTimeSpanString(s.updated,
                     System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS);
-            String last = s.last.length() > 200 ? s.last.substring(0, 200) : s.last;
-            preview.setText(time + " · " + last.replaceAll("\\s+", " "));
+            String last = Markdown.format(ChatHistoryActivity.this, Texts.start(s.last, 200)).toString();
+            preview.setText(time + " · " + Ui.isolate(last.replaceAll("\\s+", " ")));
             return line;
         }
     }

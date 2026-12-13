@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Inaandika jibu upya</string>
     <string name="ask_retrying">Inajaribu tena</string>
     <string name="ask_answer_file_name">jibu</string>
+    <string name="ask_question_title">Swali</string>
     <string name="ask_answer_title">Jibu</string>
     <string name="ask_save_screen_missing">Imeshindwa kufungua skrini ya kuhifadhi</string>
     <string name="ask_pdf_saved">PDF imehifadhiwa</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Kadi zisizidi 30.</string>
     <string name="package_error_card_list">Orodha ya kadi imeharibika.</string>
     <string name="package_error_card_name">Faili ya kadi lazima iwe katika muundo “cards/name.md”: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Imeshindwa kusoma faili ya kadi (haipo au ni kubwa kuliko KB 256): %1$s</string>
+    <string name="package_error_card_unreadable">Imeshindwa kusoma faili ya kadi (haipo au ni kubwa kuliko KB 64): %1$s</string>
     <string name="package_error_field_missing">Kifurushi hakina sehemu ya “%1$s”.</string>
     <string name="package_error_field_too_long">“%1$s” isizidi herufi %2$d.</string>
     <string name="package_error_json">Imeshindwa kusoma manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Imeshindwa kufungua kichagua faili</string>
     <string name="answer_length_title">Urefu wa jibu</string>
     <string name="answer_length_description">Kwenye simu hii, modeli huandika takriban vipande 6–7 vya maneno kwa sekunde; jibu fupi humalizika haraka. Ukitaka maelezo zaidi, sema hivyo kwenye swali lako.</string>
-    <string name="state_selected">imechaguliwa</string>
     <string name="settings_saved">Imehifadhiwa: %1$s</string>
     <string name="action_remove">Ondoa</string>
     <string name="package_selected">Kifurushi kimechaguliwa: %1$s</string>

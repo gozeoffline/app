@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Ponowne pisanie odpowiedzi</string>
     <string name="ask_retrying">Ponawianie</string>
     <string name="ask_answer_file_name">odpowiedź</string>
+    <string name="ask_question_title">Pytanie</string>
     <string name="ask_answer_title">Odpowiedź</string>
     <string name="ask_save_screen_missing">Nie udało się otworzyć ekranu zapisu</string>
     <string name="ask_pdf_saved">Zapisano PDF</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Dozwolonych jest najwyżej 30 kart.</string>
     <string name="package_error_card_list">Lista kart jest uszkodzona.</string>
     <string name="package_error_card_name">Plik karty musi mieć postać „cards/name.md”: „%1$s”.</string>
-    <string name="package_error_card_unreadable">Nie udało się odczytać pliku karty (brak lub większy niż 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Nie udało się odczytać pliku karty (brak lub większy niż 64 KB): %1$s</string>
     <string name="package_error_field_missing">Pakiet nie ma pola „%1$s”.</string>
     <string name="package_error_field_too_long">„%1$s” może mieć najwyżej %2$d znaków.</string>
     <string name="package_error_json">Nie udało się odczytać manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Nie udało się otworzyć wyboru plików</string>
     <string name="answer_length_title">Długość odpowiedzi</string>
     <string name="answer_length_description">Na tym telefonie model pisze około 6–7 fragmentów słów na sekundę; krótka odpowiedź kończy się szybciej. Jeśli chcesz szczegółów, napisz to w pytaniu.</string>
-    <string name="state_selected">wybrano</string>
     <string name="settings_saved">Zapisano: %1$s</string>
     <string name="action_remove">Usuń</string>
     <string name="package_selected">Wybrano pakiet: %1$s</string>

@@ -22,7 +22,7 @@
   ],
   "cards": [],
   "translations": {
-    "zh": {
+    "zh-Hans": {
       "name": "紧急情况",
       "description": "无需网络，在地震、火灾、洪水、事故或迷路时提供指导，也可回答其他问题。",
       "welcome": {
@@ -112,7 +112,7 @@
         "বন্যার পানি বাড়ছে। আমি কী করব?"
       ]
     },
-    "pt": {
+    "pt-BR": {
       "name": "Emergência",
       "description": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder, e para qualquer outra pergunta.",
       "welcome": {
@@ -292,7 +292,7 @@
         "น้ำท่วมกำลังสูงขึ้น ฉันควรทำอย่างไร"
       ]
     },
-    "tl": {
+    "fil": {
       "name": "Emergency",
       "description": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka, at para sa iba pang tanong.",
       "welcome": {

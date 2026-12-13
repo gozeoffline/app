@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Goze release gate: checks everything PUBLISHING_RULES.md asks for that a machine can check.
+"""Goze release gate: checks everything PUBLISHING_RULES.md and INTERNATIONALIZATION_RULES.md ask for that a machine
+can check.
 
     python scripts/verify-release.py             full gate (needed before every release)
     python scripts/verify-release.py --staged    pre-commit hook: what is staged
@@ -17,6 +18,7 @@ project names) can be set with  git config goze.privatePatterns /path/to/file  ;
 import argparse
 import fnmatch
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -35,6 +37,10 @@ OUT = ROOT / "build" / "release"
 TOOLS_DIR = ROOT / ".tools"
 PASS, FAIL, NOT_VERIFIED, NA = "PASS", "FAIL", "NOT VERIFIED", "NOT APPLICABLE"
 SHOWN = 12  # findings listed per check
+
+_spec = importlib.util.spec_from_file_location("verify_i18n", Path(__file__).resolve().parent / "verify-i18n.py")
+i18n = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(i18n)
 
 # ---------------------------------------------------------------- rules
 
@@ -456,13 +462,22 @@ def gradle(*tasks):
     return r.returncode, sorted(lines, key=lambda s: "part of the dependency lock state" in s)
 
 
+def check_languages(report):
+    """INTERNATIONALIZATION_RULES.md, the part that needs no phone."""
+    for name, check in i18n.CHECKS:
+        report.outcome("14 " + name, i18n.findings(check, ROOT))
+
+
+def check_phone(report):
+    failed, missing = i18n.check_device(ROOT)
+    report.outcome("14 Languages: checked on a phone", failed, "; ".join(missing), f"{len(i18n.DEVICE_CHECKS)} checks")
+
+
 def check_tests(report):
     r = run([sys.executable, "-m", "unittest", "discover", "-s", "scripts/tests"])
     report.add("11 Tests: release gate", FAIL if r.returncode else PASS,
                r.stderr.strip().splitlines()[-SHOWN:] if r.returncode else ())
-    r = run([sys.executable, "-I", "scripts/verify-i18n.py"], env={**os.environ, "PYTHONIOENCODING": "utf-8"})
-    report.add("11 Tests: languages and placeholders", FAIL if r.returncode else PASS,
-               (r.stdout + r.stderr).strip().splitlines()[-SHOWN:] if r.returncode else ())
+    check_languages(report)
     results = ROOT / "goze/build/test-results/testDebugUnitTest"
     shutil.rmtree(results, ignore_errors=True)
     code, errors = gradle(":goze:testDebugUnitTest")
@@ -556,7 +571,7 @@ def check_package(report, patterns, dirty):
     code, errors = gradle(":goze:assembleRelease")
     if code or not built.is_file():
         report.add("10 Release build", FAIL, errors or "no APK was produced")
-        for n in ("12 Package contents", "13 Package integrity"):
+        for n in ("12 Package contents", "13 Package integrity", "14 Languages: package"):
             report.add(n, NOT_VERIFIED, "no package")
         return
     report.add("10 Release build", PASS)
@@ -569,6 +584,7 @@ def check_package(report, patterns, dirty):
         leaks, error = scan_contents({f"{i}-{Path(n).name}": z.read(n) for i, n in enumerate(z.namelist())})
     report.outcome("12 Package contents", apk_findings(apk, patterns) + leaks, error,
                    f"{apk.name}, {apk.stat().st_size // 1000} KB")
+    report.outcome("14 Languages: package", *i18n.check_apk(ROOT, apk), f"{len(i18n.registry(ROOT))} languages")
     bom = OUT / f"goze-{name}.cdx.json"
     bom.write_text(json.dumps(sbom(name, number), indent=2) + "\n", encoding="utf-8")
     sums = {f.name: sha256(f) for f in (apk, bom)}
@@ -593,6 +609,7 @@ def full(report):
     check_sast(report)
     check_package(report, patterns, dirty)
     check_tests(report)
+    check_phone(report)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "report.json").write_text(json.dumps({
         "commit": git("rev-parse", "HEAD").strip(), "clean": not dirty, "exit": report.exit_code(),
@@ -619,6 +636,7 @@ def staged(report):
     report.outcome("Staged files", found, None, f"{len(names)} files")
     report.outcome("Staged secrets", *scan_contents(data))
     report.outcome("Pinned sources", pin_findings())
+    check_languages(report)
 
 
 def message(report, path):

@@ -28,6 +28,7 @@
     <string name="ask_rewriting">正在重写回答</string>
     <string name="ask_retrying">正在重试</string>
     <string name="ask_answer_file_name">回答</string>
+    <string name="ask_question_title">问题</string>
     <string name="ask_answer_title">回答</string>
     <string name="ask_save_screen_missing">无法打开保存页面</string>
     <string name="ask_pdf_saved">PDF 已保存</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">最多允许 30 张卡片。</string>
     <string name="package_error_card_list">卡片列表已损坏。</string>
     <string name="package_error_card_name">卡片文件必须是“cards/name.md”格式：“%1$s”。</string>
-    <string name="package_error_card_unreadable">无法读取卡片文件（缺失或大于 256 KB）：%1$s</string>
+    <string name="package_error_card_unreadable">无法读取卡片文件（缺失或大于 64 KB）：%1$s</string>
     <string name="package_error_field_missing">数据包缺少“%1$s”字段。</string>
     <string name="package_error_field_too_long">“%1$s”最多 %2$d 个字符。</string>
     <string name="package_error_json">无法读取 manifest.json：%1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">无法打开文件选择器</string>
     <string name="answer_length_title">回答长度</string>
     <string name="answer_length_description">在这部手机上，模型每秒大约写 6–7 个词片；简短回答完成得更快。如需详细内容，请在问题中说明。</string>
-    <string name="state_selected">已选择</string>
     <string name="settings_saved">已保存：%1$s</string>
     <string name="action_remove">移除</string>
     <string name="package_selected">已选择数据包：%1$s</string>

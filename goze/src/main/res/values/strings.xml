@@ -16,7 +16,11 @@
     <string name="settings_title">Settings</string>
     <string name="chats_title">Chats</string>
     <string name="language_title">Language</string>
-    <string name="language_system_default">Phone language</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_first_run">Choose the language of Goze. You can change it later with the globe button on the home screen.</string>
+    <string name="language_continue">Continue in English</string>
+    <string name="language_search">Search languages</string>
+    <string name="language_no_match">No language found.</string>
     <string name="action_cancel">Cancel</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Offline guidance for earthquakes, fires, floods, accidents or getting lost, and for any other question.</string>

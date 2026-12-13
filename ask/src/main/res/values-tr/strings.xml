@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Cevap yeniden yazılıyor</string>
     <string name="ask_retrying">Yeniden deneniyor</string>
     <string name="ask_answer_file_name">cevap</string>
+    <string name="ask_question_title">Soru</string>
     <string name="ask_answer_title">Cevap</string>
     <string name="ask_save_screen_missing">Dosya kaydetme ekranı açılamadı</string>
     <string name="ask_pdf_saved">PDF kaydedildi</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">En çok 30 kart olabilir.</string>
     <string name="package_error_card_list">Kart listesi bozuk.</string>
     <string name="package_error_card_name">Kart dosyası \"cards/name.md\" biçiminde olmalı: \"%1$s\".</string>
-    <string name="package_error_card_unreadable">Kart dosyası okunamadı (yok ya da 256 KB\'tan büyük): %1$s</string>
+    <string name="package_error_card_unreadable">Kart dosyası okunamadı (yok ya da 64 KB\'tan büyük): %1$s</string>
     <string name="package_error_field_missing">Pakette \"%1$s\" alanı yok.</string>
     <string name="package_error_field_too_long">\"%1$s\" en çok %2$d karakter olabilir.</string>
     <string name="package_error_json">manifest.json okunamadı: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Dosya seçici açılamadı</string>
     <string name="answer_length_title">Cevap uzunluğu</string>
     <string name="answer_length_description">Model bu telefonda saniyede yaklaşık 6–7 kelime parçası yazar; kısa cevap daha çabuk biter. Ayrıntı isterseniz soruda söylemeniz yeter.</string>
-    <string name="state_selected">seçili</string>
     <string name="settings_saved">Kaydedildi: %1$s</string>
     <string name="action_remove">Kaldır</string>
     <string name="package_selected">Paket seçildi: %1$s</string>

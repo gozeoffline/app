@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Bersiv ji nû ve tê nivîsandin</string>
     <string name="ask_retrying">Dîsa tê ceribandin</string>
     <string name="ask_answer_file_name">bersiv</string>
+    <string name="ask_question_title">Pirs</string>
     <string name="ask_answer_title">Bersiv</string>
     <string name="ask_save_screen_missing">Ekrana tomarkirinê venebû</string>
     <string name="ask_pdf_saved">PDF hat tomarkirin</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Herî zêde 30 kart destûr in.</string>
     <string name="package_error_card_list">Lîsteya kartan xera ye.</string>
     <string name="package_error_card_name">Divê pela kartê bi şêweya “cards/name.md” be: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Pela kartê nehat xwendin (tune ye an ji 256 KB mezintir e): %1$s</string>
+    <string name="package_error_card_unreadable">Pela kartê nehat xwendin (tune ye an ji 64 KB mezintir e): %1$s</string>
     <string name="package_error_field_missing">Di pakêtê de qada “%1$s” tune.</string>
     <string name="package_error_field_too_long">“%1$s” herî zêde dikare %2$d tîp be.</string>
     <string name="package_error_json">manifest.json nehat xwendin: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Hilbijêrê pelan venebû</string>
     <string name="answer_length_title">Dirêjahiya bersivê</string>
     <string name="answer_length_description">Li ser vê telefonê model di çirkeyê de nêzîkî 6–7 perçeyên peyvan dinivîse; bersiva kurt zûtir diqede. Heke hûrgulî dixwazî, di pirsa xwe de bibêje.</string>
-    <string name="state_selected">hilbijartî</string>
     <string name="settings_saved">Hat tomarkirin: %1$s</string>
     <string name="action_remove">Rake</string>
     <string name="package_selected">Pakêt hat hilbijartin: %1$s</string>

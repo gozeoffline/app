@@ -15,6 +15,9 @@ First public version.
 - **Emergency talk**: 37 phrases in 5 groups to show or play to rescuers and medical staff. Ready in 30 languages;
   machine translations are marked.
 - Interface and built-in emergency package in 30 languages, including right-to-left layouts.
+- Language screen with search: English first, then every language under its own name and in its own script, whatever
+  the language of the app. It opens by itself on the first start if Goze has none of the phone's languages, with English
+  selected. "System default" follows the phone's whole language list. It works without internet.
 - Phone-to-phone sharing of the app and the models over Wi-Fi, without internet, with SHA-256 checks.
 - `core.goze.TRANSLATE` and `core.goze.CHAT` services for other apps.
 
@@ -24,6 +27,26 @@ First public version.
   earlier build keeps chats, settings, packages, phrases and models (`StoredNames.java`).
 - The address list of a Wi-Fi share is `/CODE/files` and the progress `/CODE/status`. The old list `/CODE/liste` still
   answers, so earlier builds can receive from this one, and this one from them.
+- English is the language of the project and the fallback of the app; Turkish is one of the 30 languages. With an English
+  interface, Translate now suggests Spanish as the other language instead of Turkish.
+- Languages have BCP 47 tags with script or region where it matters: `zh-Hans`, `pt-BR`, `fil`. A phone in Traditional
+  Chinese gets English instead of Simplified Chinese. Saved choices, packages and prepared phrases with the old tags
+  (`zh`, `pt`, `tl`) are still read.
+- Turkish emergency phrases are marked as machine translations like the others, because no review by a qualified person
+  is on record. See [docs/localization.md](docs/localization.md#reviews).
+
+### Fixed
+
+- PDF: the headings above the question and the answer were always Turkish; date, page number and direction follow the
+  language of the app; a long footer is no longer cut.
+- With a large system font, language lists and screen titles are no longer cut.
+- After changing from a right-to-left language, texts could stay aligned to the right until the next restart.
+- Android 7–12: a newly chosen language now applies to the screens behind the language screen too, not only to new ones.
+- Android 7–8.0, light theme: the navigation buttons were white on white.
+- Chat list: long titles end with "…", and a preview in another script no longer mixes up the line.
+- Names of languages inside a sentence are written as the language requires ("em alemão", not "em Alemão").
+- A shortened title or preview no longer cuts an emoji or a combined letter in half.
+- Screen reader: after a language is chosen, the focus stays on it instead of jumping to the top.
 
 ### Security
 

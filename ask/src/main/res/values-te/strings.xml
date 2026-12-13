@@ -28,6 +28,7 @@
     <string name="ask_rewriting">సమాధానం మళ్లీ రాస్తోంది</string>
     <string name="ask_retrying">మళ్లీ ప్రయత్నిస్తోంది</string>
     <string name="ask_answer_file_name">సమాధానం</string>
+    <string name="ask_question_title">ప్రశ్న</string>
     <string name="ask_answer_title">సమాధానం</string>
     <string name="ask_save_screen_missing">సేవ్ స్క్రీన్ తెరవలేకపోయింది</string>
     <string name="ask_pdf_saved">PDF సేవ్ అయింది</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">గరిష్ఠంగా 30 కార్డులు అనుమతించబడతాయి.</string>
     <string name="package_error_card_list">కార్డుల జాబితా పాడైంది.</string>
     <string name="package_error_card_name">కార్డు ఫైల్ “cards/name.md” రూపంలో ఉండాలి: “%1$s”.</string>
-    <string name="package_error_card_unreadable">కార్డు ఫైల్ చదవలేకపోయింది (లేదు లేదా 256 KB కంటే పెద్దది): %1$s</string>
+    <string name="package_error_card_unreadable">కార్డు ఫైల్ చదవలేకపోయింది (లేదు లేదా 64 KB కంటే పెద్దది): %1$s</string>
     <string name="package_error_field_missing">ప్యాకేజీలో “%1$s” ఫీల్డ్ లేదు.</string>
     <string name="package_error_field_too_long">“%1$s” గరిష్ఠంగా %2$d అక్షరాలు ఉండవచ్చు.</string>
     <string name="package_error_json">manifest.json చదవలేకపోయింది: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">ఫైల్ ఎంపికను తెరవలేకపోయింది</string>
     <string name="answer_length_title">సమాధానం పొడవు</string>
     <string name="answer_length_description">ఈ ఫోన్‌లో మోడల్ సెకనుకు సుమారు 6–7 పద భాగాలు రాస్తుంది; చిన్న సమాధానం త్వరగా పూర్తవుతుంది. వివరాలు కావాలంటే ప్రశ్నలో చెప్పండి.</string>
-    <string name="state_selected">ఎంచుకోబడింది</string>
     <string name="settings_saved">సేవ్ అయింది: %1$s</string>
     <string name="action_remove">తీసివేయండి</string>
     <string name="package_selected">ప్యాకేజీ ఎంచుకోబడింది: %1$s</string>

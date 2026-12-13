@@ -14,6 +14,10 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.text.Collator;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.Locale;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.zip.ZipEntry;
@@ -21,8 +25,8 @@ import java.util.zip.ZipInputStream;
 
 /**
  * Where Ask packages are stored and which one is selected. The built-in package is in assets/packages/emergency; those
- * added from outside are in files/paketler/{id}. No network: a package is read from a file the user picked (downloaded,
- * received through Quick Share…).
+ * added from outside are in {@link StoredNames#PACKAGES_FOLDER}/{id}. No network: a package is read from a file the
+ * user picked (downloaded, received through Quick Share…).
  */
 final class PackageStore {
     static final String BUILT_IN = "core.goze.emergency";
@@ -69,10 +73,11 @@ final class PackageStore {
                 }
             }
         }
-        java.util.Collections.sort(outside, new java.util.Comparator<AskPackage>() {
+        final Collator order = Collator.getInstance(Locale.getDefault());
+        Collections.sort(outside, new Comparator<AskPackage>() {
             @Override
             public int compare(AskPackage a, AskPackage b) {
-                return a.name.compareToIgnoreCase(b.name);
+                return order.compare(a.name, b.name);
             }
         });
         l.addAll(outside);

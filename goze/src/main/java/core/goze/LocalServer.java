@@ -5,6 +5,7 @@ import android.content.res.AssetManager;
 import android.content.res.Configuration;
 import android.text.TextUtils;
 import android.view.View;
+import android.os.SystemClock;
 
 import java.io.BufferedInputStream;
 import java.io.File;
@@ -27,6 +28,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.RejectedExecutionException;
 
 import core.goze.theme.AppLanguage;
+import core.goze.theme.AppLocale;
 import core.goze.theme.Theme;
 import core.goze.theme.WebTheme;
 
@@ -92,8 +94,12 @@ public class LocalServer {
                         serve(s);
                     }
                 });
-            } catch (IOException | RejectedExecutionException e) {
-                return;
+            } catch (RejectedExecutionException e) {
+                return; // stopped
+            } catch (IOException e) {
+                // One connection failed (for example, the receiver gave up meanwhile): the others must still get in.
+                // The pause keeps a lasting error from using up the battery.
+                SystemClock.sleep(50);
             }
         }
     }
@@ -155,22 +161,22 @@ public class LocalServer {
      * language.
      */
     private Context pageContext(String languageHeader) {
-        String chosen = "en";
+        AppLocale chosen = AppLocale.ENGLISH;
         for (String part : languageHeader.split(",")) {
-            String label = part.split(";")[0].trim();
-            if (label.isEmpty() || label.equals("*")) continue;
-            String code = AppLanguage.code(Locale.forLanguageTag(label));
-            if (Arrays.asList(AppLanguage.UI).contains(code)) {
-                chosen = code;
+            String tag = part.split(";")[0].trim();
+            if (tag.isEmpty() || tag.equals("*")) continue;
+            AppLocale known = AppLanguage.match(Locale.forLanguageTag(tag));
+            if (known != null) {
+                chosen = known;
                 break;
             }
         }
-        Context b = pageContexts.get(chosen);
+        Context b = pageContexts.get(chosen.tag);
         if (b == null) {
             Configuration k = new Configuration(context.getResources().getConfiguration());
-            k.setLocale(Locale.forLanguageTag(AppLanguage.label(chosen)));
+            k.setLocale(chosen.locale());
             b = context.createConfigurationContext(k);
-            pageContexts.put(chosen, b);
+            pageContexts.put(chosen.tag, b);
         }
         return b;
     }
@@ -198,7 +204,7 @@ public class LocalServer {
             }
         }
         boolean rtl = TextUtils.getLayoutDirectionFromLocale(language) == View.LAYOUT_DIRECTION_RTL;
-        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + AppLanguage.code(language)
+        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + language.toLanguageTag()
                 + (rtl ? " dir=rtl" : "")
                 + "><head><meta charset=utf-8>"
                 + "<meta name=viewport content='width=device-width,initial-scale=1'>"

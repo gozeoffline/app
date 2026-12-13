@@ -17,6 +17,10 @@
     <string name="chats_title">会話</string>
     <string name="language_title">言語</string>
     <string name="language_system_default">スマホの言語</string>
+    <string name="language_first_run">Goze の言語を選んでください。後からホーム画面の地球ボタンで変更できます。</string>
+    <string name="language_continue">日本語で続ける</string>
+    <string name="language_search">言語を検索</string>
+    <string name="language_no_match">言語が見つかりません。</string>
     <string name="action_cancel">キャンセル</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。ほかの質問にも答えます。</string>

@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Reescrevendo a resposta</string>
     <string name="ask_retrying">Tentando de novo</string>
     <string name="ask_answer_file_name">resposta</string>
+    <string name="ask_question_title">Pergunta</string>
     <string name="ask_answer_title">Resposta</string>
     <string name="ask_save_screen_missing">Não foi possível abrir a tela de salvar</string>
     <string name="ask_pdf_saved">PDF salvo</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">São permitidos no máximo 30 cartões.</string>
     <string name="package_error_card_list">A lista de cartões está corrompida.</string>
     <string name="package_error_card_name">Um arquivo de cartão deve ter a forma “cards/name.md”: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Não foi possível ler o arquivo de cartão (ausente ou maior que 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Não foi possível ler o arquivo de cartão (ausente ou maior que 64 KB): %1$s</string>
     <string name="package_error_field_missing">O pacote não tem o campo “%1$s”.</string>
     <string name="package_error_field_too_long">“%1$s” pode ter no máximo %2$d caracteres.</string>
     <string name="package_error_json">Não foi possível ler manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Não foi possível abrir o seletor de arquivos</string>
     <string name="answer_length_title">Tamanho da resposta</string>
     <string name="answer_length_description">Neste celular, o modelo escreve cerca de 6–7 pedaços de palavras por segundo; uma resposta curta termina mais rápido. Se quiser detalhes, diga isso na pergunta.</string>
-    <string name="state_selected">selecionado</string>
     <string name="settings_saved">Salvo: %1$s</string>
     <string name="action_remove">Remover</string>
     <string name="package_selected">Pacote selecionado: %1$s</string>

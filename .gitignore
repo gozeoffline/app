@@ -32,7 +32,7 @@ credentials*.json
 # Model weights (downloaded separately)
 *.gguf
 *.safetensors
-modeller/
+/models/
 
 # Release gate tools and Python caches
 .tools/

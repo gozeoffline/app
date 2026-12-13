@@ -29,9 +29,10 @@ public final class StoredNames {
     public static final String STORE_PREFS = "depo";
     public static final String SECURE_DELETION_DONE = "guvenli_silme_1";
 
-    /** Language of the app on Android 7–12. */
+    /** Language of the app on Android 7–12, and whether the language screen has been answered. */
     public static final String LANGUAGE_PREFS = "dil";
     public static final String LANGUAGE = "dil";
+    public static final String LANGUAGE_ASKED = "asked";
 
     /** The other language of translation. */
     public static final String TRANSLATION_PREFS = "ceviri";

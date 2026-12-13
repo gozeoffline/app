@@ -17,6 +17,10 @@
     <string name="chats_title">কথোপকথন</string>
     <string name="language_title">ভাষা</string>
     <string name="language_system_default">ফোনের ভাষা</string>
+    <string name="language_first_run">Goze-এর ভাষা বেছে নিন। পরে হোম স্ক্রিনের গ্লোব বোতাম দিয়ে এটি বদলাতে পারবেন।</string>
+    <string name="language_continue">বাংলায় চালিয়ে যান</string>
+    <string name="language_search">ভাষা খুঁজুন</string>
+    <string name="language_no_match">কোনো ভাষা পাওয়া যায়নি।</string>
     <string name="action_cancel">বাতিল</string>
     <string name="action_ok">ঠিক আছে</string>
     <string name="home_ask_description">ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা, এবং অন্য যেকোনো প্রশ্নের উত্তর।</string>

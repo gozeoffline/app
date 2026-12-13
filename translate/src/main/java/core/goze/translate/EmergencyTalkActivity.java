@@ -12,12 +12,10 @@ import android.os.RemoteException;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.AdapterView;
-import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
-import android.widget.Spinner;
 import android.widget.TextView;
 
 import java.util.ArrayDeque;
@@ -28,6 +26,7 @@ import java.util.UUID;
 import core.goze.R;
 import core.goze.api.ITranslationCallback;
 import core.goze.api.ITranslationService;
+import core.goze.theme.AppLocale;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
@@ -45,7 +44,7 @@ public class EmergencyTalkActivity extends Activity {
     private boolean connected;
     private boolean modelReady;
 
-    private Spinner language;
+    private LanguageSpinner language;
     private TextView state;
     private Button prepareButton;
     private EditText input;
@@ -64,7 +63,7 @@ public class EmergencyTalkActivity extends Activity {
     private String activeSource;
     private boolean showWhenDone;
     /** The language selected when the request starts: the result is saved for this language. */
-    private int requestLanguage;
+    private AppLocale requestLanguage;
 
     private final ServiceConnection connection = new ServiceConnection() {
         @Override
@@ -155,24 +154,12 @@ public class EmergencyTalkActivity extends Activity {
         TextView languageLabel = Ui.label(this, Theme.Style.OVERLINE, getString(R.string.emergency_talk_their_language));
         languageLabel.setTextColor(Ui.t().textMuted);
         add(root, languageLabel, Theme.L);
-        language = new Spinner(this, Spinner.MODE_DROPDOWN);
-        language.setAdapter(new ArrayAdapter<String>(this, android.R.layout.simple_spinner_dropdown_item,
-                TranslationLanguages.names()) {
-            @Override
-            public View getView(int i, View old, ViewGroup top) {
-                return Ui.pickerRow(super.getView(i, old, top));
-            }
-
-            @Override
-            public View getDropDownView(int i, View old, ViewGroup top) {
-                return Ui.pickerRow(super.getDropDownView(i, old, top));
-            }
-        });
-        language.setSelection(TranslationLanguages.other(this));
+        language = new LanguageSpinner(this);
+        language.select(TranslationLanguages.other(this));
         language.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> top, View v, int i, long id) {
-                TranslationLanguages.selected(EmergencyTalkActivity.this, i);
+                TranslationLanguages.selected(EmergencyTalkActivity.this, language.selected());
                 if (activeRequest != null) stop();
                 drawList();
                 refreshStatus();
@@ -198,6 +185,7 @@ public class EmergencyTalkActivity extends Activity {
         add(root, prepareButton, Theme.S);
 
         input = Ui.input(this, getString(R.string.emergency_talk_own_sentence));
+        input.setId(R.id.emergency_talk_input);
         add(root, input, Theme.L);
         Button show = Ui.button(this, Ui.Kind.PRIMARY, getString(R.string.emergency_talk_translate_and_show));
         show.setOnClickListener(new View.OnClickListener() {
@@ -225,11 +213,11 @@ public class EmergencyTalkActivity extends Activity {
     }
 
     private String ownLanguage() {
-        return TranslationLanguages.LOCAL[TranslationLanguages.main(this)];
+        return TranslationLanguages.main(this).tag;
     }
 
     private String targetLanguage() {
-        return TranslationLanguages.LOCAL[language.getSelectedItemPosition()];
+        return language.selected().tag;
     }
 
     private void drawList() {
@@ -286,13 +274,14 @@ public class EmergencyTalkActivity extends Activity {
         String target = targetLanguage();
         int missing = phrases.missing(target).size();
         int total = phrases.total();
-        String name = TranslationLanguages.name(language.getSelectedItemPosition());
+        String name = TranslationLanguages.name(language.selected());
         if (activeRequest != null && activePhrase != null && queueTotal > 0) {
             state.setText(getString(R.string.emergency_talk_preparing, queueTotal - queue.size(), queueTotal));
         } else if (activeRequest != null) {
             state.setText(R.string.translate_working);
         } else if (missing == 0) {
-            state.setText(getString(R.string.emergency_talk_all_ready, total, name));
+            state.setText(getString(R.string.emergency_talk_all_ready, total,
+                    TranslationLanguages.nameInSentence(language.selected())));
         } else if (service == null) {
             state.setText(R.string.service_connecting);
         } else if (!modelReady) {
@@ -310,7 +299,7 @@ public class EmergencyTalkActivity extends Activity {
     private void phraseTapped(View v, Phrases.Phrase i) {
         String target = targetLanguage();
         String m = phrases.text(i, target);
-        int d = language.getSelectedItemPosition();
+        AppLocale d = language.selected();
         if (m != null) {
             startActivity(ShowPhraseActivity.intent(this, m, phrases.own(i, ownLanguage()), d,
                     phrases.isMachine(i, target)));
@@ -374,13 +363,13 @@ public class EmergencyTalkActivity extends Activity {
         activePhrase = phrase;
         activeSource = source;
         showWhenDone = show;
-        requestLanguage = language.getSelectedItemPosition();
+        requestLanguage = language.selected();
         part.setLength(0);
         activeRequest = UUID.randomUUID().toString();
         refreshStatus();
         requestForeground();
         try {
-            service.translate(activeRequest, source, TranslationLanguages.CODES[requestLanguage], result);
+            service.translate(activeRequest, source, requestLanguage.prompt, result);
         } catch (RemoteException e) {
             abandonWork();
             refreshStatus();
@@ -393,15 +382,15 @@ public class EmergencyTalkActivity extends Activity {
         Phrases.Phrase phrase = activePhrase;
         String source = activeSource;
         boolean show = showWhenDone;
-        int d = requestLanguage;
+        AppLocale d = requestLanguage;
         activeRequest = null;
         if (!t.isEmpty() && phrase != null) {
             try {
-                phrases.addMachine(TranslationLanguages.LOCAL[d], phrase, t);
+                phrases.addMachine(d.tag, phrase, t);
             } catch (java.io.IOException e) {
                 state.setText(R.string.model_save_failed);
             }
-            if (d == language.getSelectedItemPosition()) writeRow(phrase, TranslationLanguages.LOCAL[d]);
+            if (d == language.selected()) writeRow(phrase, d.tag);
         }
         if (show && !t.isEmpty()) {
             String own = phrase != null ? phrases.own(phrase, ownLanguage()) : source;

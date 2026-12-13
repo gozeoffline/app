@@ -17,6 +17,10 @@
     <string name="chats_title">సంభాషణలు</string>
     <string name="language_title">భాష</string>
     <string name="language_system_default">ఫోన్ భాష</string>
+    <string name="language_first_run">Goze భాషను ఎంచుకోండి. తర్వాత హోమ్ స్క్రీన్‌లోని గ్లోబ్ బటన్‌తో దాన్ని మార్చవచ్చు.</string>
+    <string name="language_continue">తెలుగులో కొనసాగించండి</string>
+    <string name="language_search">భాషను వెతకండి</string>
+    <string name="language_no_match">ఏ భాషా కనబడలేదు.</string>
     <string name="action_cancel">రద్దు చేయండి</string>
     <string name="action_ok">సరే</string>
     <string name="home_ask_description">భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం, ఇతర ఏ ప్రశ్నలకైనా సమాధానాలు.</string>

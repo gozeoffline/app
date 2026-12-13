@@ -75,9 +75,9 @@ Ask labels added ones as independent.
 
 ## Languages
 
-`AppLanguage.CODES` is the single list of the 30 languages. English is the default resource language. Text whose language can
-differ from the interface (chat, translations, phrases, addresses) gets its own text direction.
-`scripts/verify-i18n.py` reports what each function covers and fails on missing strings or broken placeholders.
+`AppLocale.ALL` is the single list of languages, `AppLanguage` decides which one is used, `LanguageActivity` lets the user
+choose. English is the source and the last fallback. Text whose language can differ from the interface (chat,
+translations, phrases, addresses) gets its own text direction. Details: [localization.md](localization.md).
 
 ## Appearance
 

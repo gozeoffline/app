@@ -28,6 +28,7 @@
     <string name="ask_rewriting">जवाब फिर से लिखा जा रहा है</string>
     <string name="ask_retrying">फिर कोशिश हो रही है</string>
     <string name="ask_answer_file_name">जवाब</string>
+    <string name="ask_question_title">सवाल</string>
     <string name="ask_answer_title">जवाब</string>
     <string name="ask_save_screen_missing">सहेजने की स्क्रीन नहीं खुल सकी</string>
     <string name="ask_pdf_saved">PDF सहेजा गया</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">अधिकतम 30 कार्ड की अनुमति है।</string>
     <string name="package_error_card_list">कार्ड सूची खराब है।</string>
     <string name="package_error_card_name">कार्ड फ़ाइल “cards/name.md” के रूप में होनी चाहिए: “%1$s”।</string>
-    <string name="package_error_card_unreadable">कार्ड फ़ाइल पढ़ी नहीं जा सकी (नहीं है या 256 KB से बड़ी है): %1$s</string>
+    <string name="package_error_card_unreadable">कार्ड फ़ाइल पढ़ी नहीं जा सकी (नहीं है या 64 KB से बड़ी है): %1$s</string>
     <string name="package_error_field_missing">पैकेज में “%1$s” फ़ील्ड नहीं है।</string>
     <string name="package_error_field_too_long">“%1$s” अधिकतम %2$d अक्षर का हो सकता है।</string>
     <string name="package_error_json">manifest.json पढ़ा नहीं जा सका: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">फ़ाइल चुनने वाला नहीं खुल सका</string>
     <string name="answer_length_title">जवाब की लंबाई</string>
     <string name="answer_length_description">इस फ़ोन पर मॉडल प्रति सेकंड लगभग 6–7 शब्द-अंश लिखता है; छोटा जवाब जल्दी पूरा होता है। अगर विस्तार चाहिए तो सवाल में बताएँ।</string>
-    <string name="state_selected">चुना गया</string>
     <string name="settings_saved">सहेजा गया: %1$s</string>
     <string name="action_remove">हटाएँ</string>
     <string name="package_selected">पैकेज चुना गया: %1$s</string>

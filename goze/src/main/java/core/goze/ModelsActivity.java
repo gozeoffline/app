@@ -390,11 +390,11 @@ public class ModelsActivity extends Activity {
     }
 
     private void showModelState(final ModelCard m, final File f, final String product, final boolean isTranslation) {
-        boolean var = f.exists();
-        Ui.statusChip(m.label, getString(var ? R.string.model_state_ready : R.string.model_state_missing), var);
-        m.verify.setVisibility(var ? View.VISIBLE : View.GONE);
-        m.detailsButton.setVisibility(var ? View.VISIBLE : View.GONE);
-        if (!var) {
+        boolean present = f.exists();
+        Ui.statusChip(m.label, getString(present ? R.string.model_state_ready : R.string.model_state_missing), present);
+        m.verify.setVisibility(present ? View.VISIBLE : View.GONE);
+        m.detailsButton.setVisibility(present ? View.VISIBLE : View.GONE);
+        if (!present) {
             m.details.setVisibility(View.GONE);
             m.digest.setText(getString(isTranslation ? R.string.model_missing_translation : R.string.model_missing_chat,
                     product));

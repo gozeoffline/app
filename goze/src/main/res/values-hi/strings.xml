@@ -17,6 +17,10 @@
     <string name="chats_title">बातचीत</string>
     <string name="language_title">भाषा</string>
     <string name="language_system_default">फ़ोन की भाषा</string>
+    <string name="language_first_run">Goze की भाषा चुनें। बाद में आप इसे होम स्क्रीन पर ग्लोब बटन से बदल सकते हैं।</string>
+    <string name="language_continue">हिन्दी में जारी रखें</string>
+    <string name="language_search">भाषा खोजें</string>
+    <string name="language_no_match">कोई भाषा नहीं मिली।</string>
     <string name="action_cancel">रद्द करें</string>
     <string name="action_ok">ठीक है</string>
     <string name="home_ask_description">भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन, और किसी भी अन्य सवाल के जवाब।</string>

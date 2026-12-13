@@ -8,6 +8,9 @@
             android:label="Goze benchmark" />
         <!-- Check of the memory rule (MemoryPolicy) -->
         <activity android:name=".MemoryCheckActivity" android:exported="true" android:label="Goze memory" />
+        <!-- Which language Goze picks for a locale (AppLanguage) -->
+        <activity android:name=".LanguageCheckActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
         <!-- Check of voices and alternative translation -->
         <activity android:name=".FeatureCheckActivity" android:exported="true" android:label="Goze features" />
         <activity android:name=".SharingCheckActivity" android:exported="true"

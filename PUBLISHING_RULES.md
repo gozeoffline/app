@@ -34,6 +34,7 @@ of the project owner, recorded in the pull request that needs it.
 - [ ] The build succeeds.
 - [ ] The tests pass.
 - [ ] The documentation is up to date.
+- [ ] Every language meets the [internationalization rules](INTERNATIONALIZATION_RULES.md).
 
 **Releases**
 
@@ -50,6 +51,7 @@ of the project owner, recorded in the pull request that needs it.
 | `git push` | `.githooks/pre-push` | every commit being sent, then the tests |
 | pull request, `main` | [.github/workflows/verify.yml](.github/workflows/verify.yml) | the full release gate, dependency review |
 | before a release | `python scripts/verify-release.py` | the full release gate |
+| any time | `python scripts/verify-i18n.py` | the language checks alone; every row above runs them too |
 
 The gate reports each check as **PASS**, **FAIL**, **NOT VERIFIED** or **NOT APPLICABLE**. A check that could not run is
 NOT VERIFIED and blocks the release like a failure. There is no option to skip a check.
@@ -63,6 +65,7 @@ The author and the reviewer answer for these:
 
 - Does the change collect, store or send anything it does not need?
 - Do the documentation, the changelog and the screenshots still match the app?
+- Does a translation say the same as the English text? Is a claim that somebody reviewed it true?
 - Is every new image, icon, text or data set allowed to be published under a compatible license?
 - Does a text give away a plan, a person or an organization that is not public?
 

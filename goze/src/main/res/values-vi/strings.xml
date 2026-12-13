@@ -17,6 +17,10 @@
     <string name="chats_title">Cuộc trò chuyện</string>
     <string name="language_title">Ngôn ngữ</string>
     <string name="language_system_default">Ngôn ngữ của điện thoại</string>
+    <string name="language_first_run">Chọn ngôn ngữ của Goze. Bạn có thể đổi lại sau bằng nút quả địa cầu trên màn hình chính.</string>
+    <string name="language_continue">Tiếp tục bằng tiếng Việt</string>
+    <string name="language_search">Tìm ngôn ngữ</string>
+    <string name="language_no_match">Không tìm thấy ngôn ngữ nào.</string>
     <string name="action_cancel">Hủy</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc, và trả lời mọi câu hỏi khác.</string>

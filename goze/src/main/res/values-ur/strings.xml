@@ -17,6 +17,10 @@
     <string name="chats_title">گفتگوئیں</string>
     <string name="language_title">زبان</string>
     <string name="language_system_default">فون کی زبان</string>
+    <string name="language_first_run">Goze کی زبان منتخب کریں۔ آپ اسے بعد میں ہوم اسکرین پر گلوب کے بٹن سے بدل سکتے ہیں۔</string>
+    <string name="language_continue">اردو میں جاری رکھیں</string>
+    <string name="language_search">زبان تلاش کریں</string>
+    <string name="language_no_match">کوئی زبان نہیں ملی۔</string>
     <string name="action_cancel">منسوخ کریں</string>
     <string name="action_ok">ٹھیک ہے</string>
     <string name="home_ask_description">زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی، اور کسی بھی دوسرے سوال کا جواب۔</string>

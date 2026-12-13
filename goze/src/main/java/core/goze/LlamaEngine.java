@@ -99,12 +99,12 @@ public class LlamaEngine implements TranslationEngine {
     synchronized void loadIfNeeded() {
         if (handle == 0 || version != model.lastModified()) {
             close();
-            int is = threads > 0 ? threads : fastCoreCount();
+            int generating = threads > 0 ? threads : fastCoreCount();
             // Generation is limited by memory speed: the fast cores are enough, and adding slow ones makes it slower
             // (6.5 → 5.3 tokens/s). Prompt processing is limited by arithmetic: all cores (Helio G99, instructions of
             // Ask: 7.0 → 4.3 s).
-            int batch = batchThreads > 0 ? batchThreads : (threads > 0 ? is : allCores());
-            handle = load(utf8(model.getPath()), is, batch, context);
+            int batch = batchThreads > 0 ? batchThreads : (threads > 0 ? generating : allCores());
+            handle = load(utf8(model.getPath()), generating, batch, context);
             if (handle == 0) throw new IllegalStateException("model could not be loaded");
             version = model.lastModified();
             isLoaded = true;

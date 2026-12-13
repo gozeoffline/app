@@ -28,6 +28,7 @@
     <string name="ask_rewriting">답변을 다시 쓰는 중</string>
     <string name="ask_retrying">다시 시도하는 중</string>
     <string name="ask_answer_file_name">답변</string>
+    <string name="ask_question_title">질문</string>
     <string name="ask_answer_title">답변</string>
     <string name="ask_save_screen_missing">저장 화면을 열 수 없습니다</string>
     <string name="ask_pdf_saved">PDF를 저장했습니다</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">카드는 최대 30개까지 허용됩니다.</string>
     <string name="package_error_card_list">카드 목록이 손상되었습니다.</string>
     <string name="package_error_card_name">카드 파일은 \"cards/name.md\" 형식이어야 합니다: \"%1$s\".</string>
-    <string name="package_error_card_unreadable">카드 파일을 읽을 수 없습니다(없거나 256 KB 초과): %1$s</string>
+    <string name="package_error_card_unreadable">카드 파일을 읽을 수 없습니다(없거나 64 KB 초과): %1$s</string>
     <string name="package_error_field_missing">패키지에 \"%1$s\" 항목이 없습니다.</string>
     <string name="package_error_field_too_long">\"%1$s\"은(는) 최대 %2$d자입니다.</string>
     <string name="package_error_json">manifest.json을 읽을 수 없습니다: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">파일 선택기를 열 수 없습니다</string>
     <string name="answer_length_title">답변 길이</string>
     <string name="answer_length_description">이 휴대폰에서 모델은 초당 약 6~7개의 단어 조각을 씁니다. 짧은 답변일수록 빨리 끝납니다. 자세한 내용이 필요하면 질문에 그렇게 쓰세요.</string>
-    <string name="state_selected">선택됨</string>
     <string name="settings_saved">저장됨: %1$s</string>
     <string name="action_remove">삭제</string>
     <string name="package_selected">패키지 선택됨: %1$s</string>

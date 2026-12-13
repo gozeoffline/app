@@ -17,6 +17,10 @@
     <string name="chats_title">对话</string>
     <string name="language_title">语言</string>
     <string name="language_system_default">手机语言</string>
+    <string name="language_first_run">选择 Goze 的语言。以后可以用主屏幕上的地球按钮更改。</string>
+    <string name="language_continue">使用简体中文继续</string>
+    <string name="language_search">搜索语言</string>
+    <string name="language_no_match">未找到语言。</string>
     <string name="action_cancel">取消</string>
     <string name="action_ok">确定</string>
     <string name="home_ask_description">无需网络，在地震、火灾、洪水、事故或迷路时提供指导，也可回答其他问题。</string>

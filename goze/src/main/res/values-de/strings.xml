@@ -17,6 +17,10 @@
     <string name="chats_title">Unterhaltungen</string>
     <string name="language_title">Sprache</string>
     <string name="language_system_default">Sprache des Telefons</string>
+    <string name="language_first_run">Wählen Sie die Sprache von Goze. Sie können sie später mit der Globus-Taste auf dem Startbildschirm ändern.</string>
+    <string name="language_continue">Auf Deutsch fortfahren</string>
+    <string name="language_search">Sprachen suchen</string>
+    <string name="language_no_match">Keine Sprache gefunden.</string>
     <string name="action_cancel">Abbrechen</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben – und bei allen anderen Fragen.</string>

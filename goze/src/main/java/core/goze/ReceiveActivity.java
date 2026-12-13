@@ -52,9 +52,9 @@ import core.goze.theme.Theme;
  * Goze itself gets the models from the Wi-Fi sharing of a nearby phone: through "Load the models into Goze" on the
  * sharing page (goze://receive?a=http://IP:PORT/CODE/) or Models and sharing → Get from a nearby phone (the user types
  * the code and the sharing phone is searched for on the local network). Connects only to private network addresses. An
- * interrupted download resumes (files/indirme/*.part). At the end the SHA-256 is compared with the known official
- * files; a file that does not match is deleted. Where the file goes (translation/chat) is decided by the kind listed
- * for its digest, not by what the server says.
+ * interrupted download resumes ({@link StoredNames#DOWNLOADS_FOLDER}/*.part). At the end the SHA-256 is compared with
+ * the known official files; a file that does not match is deleted. Where the file goes (translation/chat) is decided by
+ * the kind listed for its digest, not by what the server says.
  */
 public class ReceiveActivity extends Activity {
     private static final int MAX_ATTEMPTS = 8;

@@ -28,6 +28,7 @@
     <string name="ask_rewriting">回答を書き直しています</string>
     <string name="ask_retrying">再試行中</string>
     <string name="ask_answer_file_name">回答</string>
+    <string name="ask_question_title">質問</string>
     <string name="ask_answer_title">回答</string>
     <string name="ask_save_screen_missing">保存画面を開けません</string>
     <string name="ask_pdf_saved">PDF を保存しました</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">カードは最大 30 枚までです。</string>
     <string name="package_error_card_list">カード一覧が壊れています。</string>
     <string name="package_error_card_name">カードファイルは「cards/name.md」の形式にしてください:「%1$s」。</string>
-    <string name="package_error_card_unreadable">カードファイルを読み込めません（存在しないか 256 KB を超えています）: %1$s</string>
+    <string name="package_error_card_unreadable">カードファイルを読み込めません（存在しないか 64 KB を超えています）: %1$s</string>
     <string name="package_error_field_missing">パッケージに「%1$s」項目がありません。</string>
     <string name="package_error_field_too_long">「%1$s」は最大 %2$d 文字です。</string>
     <string name="package_error_json">manifest.json を読み込めません: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">ファイル選択画面を開けません</string>
     <string name="answer_length_title">回答の長さ</string>
     <string name="answer_length_description">このスマホでは、モデルは 1 秒に約 6〜7 語片を書きます。短い回答ほど早く終わります。詳しく知りたいときは質問でそう伝えてください。</string>
-    <string name="state_selected">選択中</string>
     <string name="settings_saved">保存しました: %1$s</string>
     <string name="action_remove">削除</string>
     <string name="package_selected">パッケージを選択しました: %1$s</string>

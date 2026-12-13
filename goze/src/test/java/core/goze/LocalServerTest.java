@@ -64,10 +64,42 @@ public class LocalServerTest {
         server.stop();
     }
 
+    /** On a slow computer the system refuses connections while 50 wait to be accepted: then later again. */
     private Socket connect() throws IOException {
-        Socket s = new Socket(InetAddress.getLoopbackAddress(), port);
-        s.setSoTimeout(10000);
-        return s;
+        for (int attempt = 0; ; attempt++) {
+            try {
+                Socket s = new Socket(InetAddress.getLoopbackAddress(), port);
+                s.setSoTimeout(10000);
+                return s;
+            } catch (java.net.ConnectException e) {
+                if (attempt == 50) throw e;
+                pause(100);
+            }
+        }
+    }
+
+    private static void pause(int ms) {
+        try {
+            Thread.sleep(ms);
+        } catch (InterruptedException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    /** How many of the connections the server has closed. */
+    private static int closedBy(List<Socket> open) throws IOException {
+        int cut = 0;
+        for (Socket s : open) {
+            s.setSoTimeout(5);
+            try {
+                if (s.getInputStream().read() == -1) cut++;
+            } catch (java.net.SocketTimeoutException e) {
+                // stays open
+            } catch (java.net.SocketException e) {
+                cut++;
+            }
+        }
+        return cut;
     }
 
     private static byte[] read(Socket s) throws IOException {
@@ -158,28 +190,17 @@ public class LocalServerTest {
     public void connectionCountIsLimited() throws Exception {
         List<Socket> open = new ArrayList<>();
         try {
-            for (int i = 0; i < 100; i++) {
-                open.add(connect());
-                // stay below the system's connection backlog (50); what is measured is the server's own limit
-                Thread.sleep(20);
-            }
-            Thread.sleep(500);
+            for (int i = 0; i < 100; i++) open.add(connect());
             int cut = 0;
-            for (Socket s : open) {
-                s.setSoTimeout(50);
-                try {
-                    if (s.getInputStream().read() == -1) cut++;
-                } catch (java.net.SocketTimeoutException e) {
-                    // stays open
-                } catch (java.net.SocketException e) {
-                    cut++;
-                }
+            for (int i = 0; i < 50 && cut < 100 - 64; i++) { // until the server has seen all of them
+                pause(200);
+                cut = closedBy(open);
             }
             assertEquals(100 - 64, cut);
         } finally {
             for (Socket s : open) s.close();
         }
-        Thread.sleep(500);
+        pause(500);
         assertEquals("closed connections must free their places", "HTTP/1.1 200 OK",
                 statusLine("GET /" + CODE + "/files HTTP/1.1"));
     }
