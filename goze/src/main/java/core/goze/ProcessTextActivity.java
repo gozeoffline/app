@@ -47,7 +47,7 @@ public class ProcessTextActivity extends Activity {
             sent = true;
             try {
                 ITranslationService.Stub.asInterface(binder).translate("selection", text,
-                        TranslationLanguages.CODES[TranslationLanguages.target(ProcessTextActivity.this, text)], result);
+                        TranslationLanguages.target(ProcessTextActivity.this, text).prompt, result);
             } catch (RemoteException e) {
                 add(getString(R.string.service_unreachable));
             }

@@ -63,7 +63,7 @@ cards/
 | `instructions` | no | 3000 | Added to the model's instructions (English works best). Goze's own rules (language, PDF, honesty, answer length) still apply. |
 | `suggestions` | no | 8 × 200 | Questions sent as soon as they are tapped. |
 | `cards` | no | 30 | `{ "title", "file" }`. A card opens without the model and without internet. |
-| `translations` | no | | Per-language overrides, keyed by language code (`"tr"`, `"de"`…). See below. |
+| `translations` | no | | Per-language overrides, keyed by BCP 47 tag (`"tr"`, `"pt-BR"`, `"zh-Hans"`…). See below. |
 
 ### Translations
 

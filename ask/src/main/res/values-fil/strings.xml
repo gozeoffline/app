@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Isinusulat muli ang sagot</string>
     <string name="ask_retrying">Sinusubukang muli</string>
     <string name="ask_answer_file_name">sagot</string>
+    <string name="ask_question_title">Tanong</string>
     <string name="ask_answer_title">Sagot</string>
     <string name="ask_save_screen_missing">Hindi mabuksan ang screen ng pag-save</string>
     <string name="ask_pdf_saved">Na-save ang PDF</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Hanggang 30 card lang ang pinapayagan.</string>
     <string name="package_error_card_list">Sira ang listahan ng mga card.</string>
     <string name="package_error_card_name">Dapat nasa anyong “cards/name.md” ang card file: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Hindi mabasa ang card file (wala o mas malaki sa 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Hindi mabasa ang card file (wala o mas malaki sa 64 KB): %1$s</string>
     <string name="package_error_field_missing">Walang field na “%1$s” ang package.</string>
     <string name="package_error_field_too_long">Hanggang %2$d character lang ang “%1$s”.</string>
     <string name="package_error_json">Hindi mabasa ang manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Hindi mabuksan ang file picker</string>
     <string name="answer_length_title">Haba ng sagot</string>
     <string name="answer_length_description">Sa teleponong ito, mga 6–7 piraso ng salita bawat segundo ang naisusulat ng model; mas mabilis matapos ang maikling sagot. Kung gusto mo ng detalye, sabihin ito sa tanong mo.</string>
-    <string name="state_selected">napili</string>
     <string name="settings_saved">Na-save: %1$s</string>
     <string name="action_remove">Alisin</string>
     <string name="package_selected">Napiling package: %1$s</string>

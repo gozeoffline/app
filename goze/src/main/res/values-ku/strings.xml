@@ -17,6 +17,10 @@
     <string name="chats_title">Axaftin</string>
     <string name="language_title">Ziman</string>
     <string name="language_system_default">Zimanê telefonê</string>
+    <string name="language_first_run">Zimanê Goze hilbijêre. Tu dikarî paşê wî bi bişkoka gogê ya li ser ekrana sereke biguherînî.</string>
+    <string name="language_continue">Bi kurdî berdewam bike</string>
+    <string name="language_search">Li zimanan bigere</string>
+    <string name="language_no_match">Ziman nehat dîtin.</string>
     <string name="action_cancel">Betal bike</string>
     <string name="action_ok">Baş e</string>
     <string name="home_ask_description">Di erdhej, agir, lehî, qeza an winda bûnê de bê înternet rêberî dike, û bersiva pirsên din jî dide.</string>

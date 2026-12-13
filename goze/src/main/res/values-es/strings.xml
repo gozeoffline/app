@@ -17,6 +17,10 @@
     <string name="chats_title">Conversaciones</string>
     <string name="language_title">Idioma</string>
     <string name="language_system_default">Idioma del teléfono</string>
+    <string name="language_first_run">Elige el idioma de Goze. Puedes cambiarlo más tarde con el botón del globo en la pantalla de inicio.</string>
+    <string name="language_continue">Continuar en español</string>
+    <string name="language_search">Buscar idiomas</string>
+    <string name="language_no_match">No se encontró ningún idioma.</string>
     <string name="action_cancel">Cancelar</string>
     <string name="action_ok">Aceptar</string>
     <string name="home_ask_description">Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes, y para cualquier otra pregunta.</string>

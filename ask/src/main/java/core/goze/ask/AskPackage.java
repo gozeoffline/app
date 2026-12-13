@@ -4,6 +4,7 @@ import android.content.Context;
 
 import core.goze.R;
 import core.goze.theme.AppLanguage;
+import core.goze.theme.AppLocale;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -88,10 +89,10 @@ final class AskPackage {
         JSONArray y = j.optJSONArray("capabilities");
         if (y != null) {
             for (int i = 0; i < y.length(); i++) {
-                String ye = y.optString(i, "");
-                boolean var = false;
-                for (String s : CAPABILITIES) var |= s.equals(ye);
-                if (!var) throw new PackageException(c.getString(R.string.package_error_capability, ye));
+                String capability = y.optString(i, "");
+                boolean known = false;
+                for (String s : CAPABILITIES) known |= s.equals(capability);
+                if (!known) throw new PackageException(c.getString(R.string.package_error_capability, capability));
             }
         }
 
@@ -145,11 +146,17 @@ final class AskPackage {
     /**
      * "translations": {"tr": {"name", "description", "welcome", "suggestions", "cards"}}. If there is an entry for the
      * app's language, it replaces these fields; id, publisher, version, instructions and capabilities do not change.
+     * The key is the language tag; a tag without region or script ("pt", "zh") is accepted too. Without an entry the
+     * package shows its own texts.
      */
     private static JSONObject localize(JSONObject j, Context c) throws PackageException {
         JSONObject t = j.optJSONObject("translations");
         if (t == null) return j;
-        JSONObject d = t.optJSONObject(AppLanguage.code(c.getResources().getConfiguration().getLocales().get(0)));
+        AppLocale l = AppLanguage.active(c);
+        JSONObject d = null;
+        for (String key : new String[]{l.tag, l.language(), l.oldTag()}) {
+            if (d == null && key != null) d = t.optJSONObject(key);
+        }
         if (d == null) return j;
         try {
             JSONObject k = new JSONObject(j.toString());

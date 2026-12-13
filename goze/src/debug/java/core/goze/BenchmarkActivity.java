@@ -37,17 +37,17 @@ public class BenchmarkActivity extends Activity {
                 ? "benchmark" : getIntent().getStringExtra("label");
         final boolean greedy = getIntent().getBooleanExtra("greedy", false);
         final int context = getIntent().getIntExtra("context", LlamaEngine.DEFAULT_CONTEXT);
-        final int is = getIntent().getIntExtra("threads", 0);
+        final int threads = getIntent().getIntExtra("threads", 0);
         final File directory = getFilesDir();
 
         new Thread(new Runnable() {
             @Override
             public void run() {
                 final String result = getIntent().getBooleanExtra("chat", false)
-                        ? measureChat(directory, label, context, is, getIntent().getIntExtra("batch", 0),
+                        ? measureChat(directory, label, context, threads, getIntent().getIntExtra("batch", 0),
                                 getIntent().getIntExtra("max", 1024), getIntent().getStringExtra("system"),
                                 getIntent().getStringExtra("model"), getIntent().getStringExtra("input"))
-                        : measure(directory, label, greedy, context, is);
+                        : measure(directory, label, greedy, context, threads);
                 runOnUiThread(new Runnable() {
                     @Override
                     public void run() {
@@ -58,9 +58,9 @@ public class BenchmarkActivity extends Activity {
         }, "goze-benchmark").start();
     }
 
-    private static String measure(File directory, String label, boolean greedy, int context, int is) {
+    private static String measure(File directory, String label, boolean greedy, int context, int threads) {
         File outputFile = new File(directory, "benchmark_" + label + ".tsv");
-        LlamaEngine engine = new LlamaEngine(new File(directory, ShareProvider.MODEL), context, is);
+        LlamaEngine engine = new LlamaEngine(new File(directory, ShareProvider.MODEL), context, threads);
         try (PrintWriter output = new PrintWriter(new OutputStreamWriter(
                 new FileOutputStream(outputFile), "UTF-8"))) {
             List<String[]> lines = readInput(new File(directory, "benchmark_input.txt"));
@@ -70,7 +70,7 @@ public class BenchmarkActivity extends Activity {
             long loading = SystemClock.elapsedRealtime() - t0;
             output.printf(Locale.ROOT,
                     "#\tlabel=%s\tgreedy=%b\tcontext=%d\tthreads=%d\tload_ms=%d\tpss_kb_loaded=%d\tcpu=%s%n",
-                    label, greedy, context, is, loading, Debug.getPss(), LlamaEngine.cpuInfo());
+                    label, greedy, context, threads, loading, Debug.getPss(), LlamaEngine.cpuInfo());
             output.println("no\tlanguage\tfirst_part_ms\ttotal_ms\tparts\tparts_per_s\tinput\ttranslation");
 
             int no = 0;
@@ -129,11 +129,11 @@ public class BenchmarkActivity extends Activity {
      * batch: threads for prompt processing (0: same as generation); max: token limit of an answer; system: file with
      * the instructions.
      */
-    private static String measureChat(File directory, String label, int context, int is, int batchThreads, int max,
+    private static String measureChat(File directory, String label, int context, int threads, int batchThreads, int max,
                                     String systemFile, String modelName, String input) {
         File outputFile = new File(directory, "benchmark_" + label + ".tsv");
         LlamaEngine engine = new LlamaEngine(new File(directory, modelName != null ? modelName : ChatService.MODEL),
-                context, is, batchThreads);
+                context, threads, batchThreads);
         try (PrintWriter output = new PrintWriter(new OutputStreamWriter(
                 new FileOutputStream(outputFile), "UTF-8"));
              BufferedReader r = new BufferedReader(new InputStreamReader(
@@ -142,7 +142,7 @@ public class BenchmarkActivity extends Activity {
             engine.loadIfNeeded();
             output.printf(Locale.ROOT,
                     "#\tlabel=%s\tcontext=%d\tthreads=%d\tbatch=%d\tmax=%d\tload_ms=%d\tpss_kb_loaded=%d%n",
-                    label, context, is, batchThreads, max, SystemClock.elapsedRealtime() - t0, Debug.getPss());
+                    label, context, threads, batchThreads, max, SystemClock.elapsedRealtime() - t0, Debug.getPss());
             output.println("turn\tfirst_part_ms\ttotal_ms\tparts\tparts_per_s\ttruncated\tquestion\tanswer");
             List<String> roles = new ArrayList<>();
             List<String> content = new ArrayList<>();

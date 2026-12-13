@@ -28,6 +28,7 @@
     <string name="ask_rewriting">در حال بازنویسی پاسخ</string>
     <string name="ask_retrying">در حال تلاش دوباره</string>
     <string name="ask_answer_file_name">پاسخ</string>
+    <string name="ask_question_title">پرسش</string>
     <string name="ask_answer_title">پاسخ</string>
     <string name="ask_save_screen_missing">صفحهٔ ذخیره باز نشد</string>
     <string name="ask_pdf_saved">PDF ذخیره شد</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">حداکثر ۳۰ کارت مجاز است.</string>
     <string name="package_error_card_list">فهرست کارت‌ها خراب است.</string>
     <string name="package_error_card_name">فایل کارت باید به شکل «cards/name.md» باشد: «%1$s».</string>
-    <string name="package_error_card_unreadable">فایل کارت خوانده نشد (وجود ندارد یا بزرگ‌تر از ۲۵۶ کیلوبایت است): %1$s</string>
+    <string name="package_error_card_unreadable">فایل کارت خوانده نشد (وجود ندارد یا بزرگ‌تر از ۶۴ کیلوبایت است): %1$s</string>
     <string name="package_error_field_missing">بسته فیلد «%1$s» را ندارد.</string>
     <string name="package_error_field_too_long">«%1$s» حداکثر می‌تواند %2$d نویسه باشد.</string>
     <string name="package_error_json">manifest.json خوانده نشد: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">انتخابگر فایل باز نشد</string>
     <string name="answer_length_title">طول پاسخ</string>
     <string name="answer_length_description">روی این گوشی، مدل در هر ثانیه حدود ۶ تا ۷ پاره‌واژه می‌نویسد؛ پاسخ کوتاه زودتر تمام می‌شود. اگر جزئیات می‌خواهید، در پرسش بگویید.</string>
-    <string name="state_selected">انتخاب‌شده</string>
     <string name="settings_saved">ذخیره شد: %1$s</string>
     <string name="action_remove">حذف</string>
     <string name="package_selected">بسته انتخاب شد: %1$s</string>

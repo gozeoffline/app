@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Đang viết lại câu trả lời</string>
     <string name="ask_retrying">Đang thử lại</string>
     <string name="ask_answer_file_name">câu trả lời</string>
+    <string name="ask_question_title">Câu hỏi</string>
     <string name="ask_answer_title">Câu trả lời</string>
     <string name="ask_save_screen_missing">Không mở được màn hình lưu</string>
     <string name="ask_pdf_saved">Đã lưu PDF</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Chỉ cho phép tối đa 30 thẻ.</string>
     <string name="package_error_card_list">Danh sách thẻ bị hỏng.</string>
     <string name="package_error_card_name">Tệp thẻ phải có dạng “cards/name.md”: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Không đọc được tệp thẻ (không có hoặc lớn hơn 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Không đọc được tệp thẻ (không có hoặc lớn hơn 64 KB): %1$s</string>
     <string name="package_error_field_missing">Gói không có trường “%1$s”.</string>
     <string name="package_error_field_too_long">“%1$s” tối đa %2$d ký tự.</string>
     <string name="package_error_json">Không đọc được manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Không mở được trình chọn tệp</string>
     <string name="answer_length_title">Độ dài câu trả lời</string>
     <string name="answer_length_description">Trên điện thoại này, mô hình viết khoảng 6–7 mảnh từ mỗi giây; câu trả lời ngắn xong nhanh hơn. Nếu muốn chi tiết, hãy nói rõ trong câu hỏi.</string>
-    <string name="state_selected">đã chọn</string>
     <string name="settings_saved">Đã lưu: %1$s</string>
     <string name="action_remove">Gỡ</string>
     <string name="package_selected">Đã chọn gói: %1$s</string>

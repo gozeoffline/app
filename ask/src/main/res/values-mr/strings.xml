@@ -28,6 +28,7 @@
     <string name="ask_rewriting">उत्तर पुन्हा लिहीत आहे</string>
     <string name="ask_retrying">पुन्हा प्रयत्न करत आहे</string>
     <string name="ask_answer_file_name">उत्तर</string>
+    <string name="ask_question_title">प्रश्न</string>
     <string name="ask_answer_title">उत्तर</string>
     <string name="ask_save_screen_missing">जतन करण्याची स्क्रीन उघडता आली नाही</string>
     <string name="ask_pdf_saved">PDF जतन झाले</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">जास्तीत जास्त 30 कार्डांना परवानगी आहे.</string>
     <string name="package_error_card_list">कार्डांची यादी बिघडली आहे.</string>
     <string name="package_error_card_name">कार्ड फाइल “cards/name.md” स्वरूपात असावी: “%1$s”.</string>
-    <string name="package_error_card_unreadable">कार्ड फाइल वाचता आली नाही (नाही किंवा 256 KB पेक्षा मोठी): %1$s</string>
+    <string name="package_error_card_unreadable">कार्ड फाइल वाचता आली नाही (नाही किंवा 64 KB पेक्षा मोठी): %1$s</string>
     <string name="package_error_field_missing">पॅकेजमध्ये “%1$s” फील्ड नाही.</string>
     <string name="package_error_field_too_long">“%1$s” जास्तीत जास्त %2$d अक्षरांचे असू शकते.</string>
     <string name="package_error_json">manifest.json वाचता आले नाही: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">फाइल निवडक उघडता आला नाही</string>
     <string name="answer_length_title">उत्तराची लांबी</string>
     <string name="answer_length_description">या फोनवर मॉडेल प्रति सेकंद सुमारे 6–7 शब्दांश लिहिते; लहान उत्तर लवकर पूर्ण होते. तपशील हवा असल्यास प्रश्नात तसे सांगा.</string>
-    <string name="state_selected">निवडलेले</string>
     <string name="settings_saved">जतन झाले: %1$s</string>
     <string name="action_remove">काढा</string>
     <string name="package_selected">पॅकेज निवडले: %1$s</string>

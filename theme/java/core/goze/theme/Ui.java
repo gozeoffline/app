@@ -18,9 +18,11 @@ import android.graphics.drawable.RippleDrawable;
 import android.graphics.drawable.StateListDrawable;
 import android.os.Build;
 import android.os.Bundle;
+import android.text.Layout;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
+import android.text.TextPaint;
 import android.text.TextUtils;
 import android.util.TypedValue;
 import android.view.Gravity;
@@ -28,18 +30,20 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowInsets;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.RadioButton;
 import android.widget.TextView;
 
+import core.goze.LanguageActivity;
+
 import java.lang.ref.WeakReference;
-import java.util.Arrays;
 import java.util.HashMap;
-import java.util.Locale;
 import java.util.Map;
 
 /** Applies the theme tokens to Android views. Screens use these helpers instead of colors and sizes. */
@@ -63,6 +67,7 @@ public final class Ui {
 
     /** Call BEFORE super.onCreate: base theme, window background, system bars. */
     public static void activity(Activity a) {
+        AppLanguage.moveOldChoice(a);
         AppLanguage.apply(a);
         Theme t = Theme.select(a);
         watchTheme(a);
@@ -71,7 +76,8 @@ public final class Ui {
         Window w = a.getWindow();
         w.setBackgroundDrawable(new ColorDrawable(t.background));
         w.setStatusBarColor(t.background);
-        w.setNavigationBarColor(t.background);
+        // Android 7–8.0 draws the navigation buttons white only
+        w.setNavigationBarColor(!t.dark && Build.VERSION.SDK_INT < 27 ? Color.BLACK : t.background);
         if (!t.dark) {
             int flags = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
             if (Build.VERSION.SDK_INT >= 27) flags |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
@@ -93,7 +99,11 @@ public final class Ui {
             @Override
             public void onActivityResumed(Activity x) {
                 Theme.select(x);
-                if (AppLanguage.isOutdated(x)) x.recreate();
+                if (AppLanguage.isOutdated(x)) {
+                    x.recreate();
+                } else if (!x.getWindow().isFloating() && !(x instanceof LanguageActivity) && AppLanguage.mustAsk(x)) {
+                    x.startActivity(LanguageActivity.firstRun(x));
+                }
             }
 
             @Override
@@ -137,15 +147,15 @@ public final class Ui {
         final int right = root.getPaddingRight(), bottom = root.getPaddingBottom();
         root.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
             @Override
-            public WindowInsets onApplyWindowInsets(View v, WindowInsets ic) {
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets all) {
                 if (Build.VERSION.SDK_INT >= 30) {
-                    Insets i = ic.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
+                    Insets i = all.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.ime());
                     v.setPadding(left + i.left, top + i.top, right + i.right, bottom + i.bottom);
                 } else {
-                    v.setPadding(left + ic.getSystemWindowInsetLeft(), top + ic.getSystemWindowInsetTop(),
-                            right + ic.getSystemWindowInsetRight(), bottom + ic.getSystemWindowInsetBottom());
+                    v.setPadding(left + all.getSystemWindowInsetLeft(), top + all.getSystemWindowInsetTop(),
+                            right + all.getSystemWindowInsetRight(), bottom + all.getSystemWindowInsetBottom());
                 }
-                return ic;
+                return all;
             }
         });
     }
@@ -202,6 +212,32 @@ public final class Ui {
         return "\u2068" + s + "\u2069";
     }
 
+    /**
+     * Makes a one-line text smaller (down to 60 %) instead of cutting it: titles are longer in some languages, with a
+     * large system font or on a narrow screen.
+     */
+    private static void shrinkToFit(final TextView v) {
+        final float size = v.getTextSize();
+        v.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
+            @Override
+            public void onLayoutChange(View view, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+                int width = r - l - v.getPaddingLeft() - v.getPaddingRight();
+                if (width <= 0) return;
+                TextPaint p = new TextPaint(v.getPaint());
+                p.setTextSize(size);
+                float needed = Layout.getDesiredWidth(v.getText(), p);
+                final float fitting = size * Math.max(0.6f, Math.min(1f, (width - 1) / needed));
+                if (Math.abs(fitting - v.getTextSize()) < 0.5f) return;
+                v.post(new Runnable() { // the size cannot change while the screen is being laid out
+                    @Override
+                    public void run() {
+                        v.setTextSize(TypedValue.COMPLEX_UNIT_PX, fitting);
+                    }
+                });
+            }
+        });
+    }
+
     /** Size, weight, line height, letter spacing, direction (interface language) and default color. */
     public static void style(TextView v, Theme.Style s) {
         Context c = v.getContext();
@@ -213,11 +249,14 @@ public final class Ui {
         } else {
             v.setLineSpacing(0f, Math.max(1f, s.line / (s.size * 1.2f)));
         }
-        boolean joined = Arrays.asList(AppLanguage.JOINED).contains(AppLanguage.code(Locale.getDefault()));
-        v.setLetterSpacing(joined ? 0f : s.letterSpacing / s.size);
+        v.setLetterSpacing(AppLanguage.active(c).isJoined() ? 0f : s.letterSpacing / s.size);
         // an Arabic sentence that starts with "Goze" must run from right to left too; for content see
         // useContentDirection
-        if (!(v instanceof EditText)) v.setTextDirection(View.TEXT_DIRECTION_LOCALE);
+        // (TEXT_DIRECTION_LOCALE depends on the locale of the process, which may change after the screen is built)
+        if (!(v instanceof EditText)) {
+            v.setTextDirection(AppLanguage.active(c).isRightToLeft()
+                    ? View.TEXT_DIRECTION_RTL : View.TEXT_DIRECTION_LTR);
+        }
         v.setAllCaps(s.upperCase);
         v.setTextColor(t().text);
         v.setLinkTextColor(t().accentDeep);
@@ -310,6 +349,13 @@ public final class Ui {
         return b;
     }
 
+    /** An icon next to the text of a button (20 dp, in the color of the text). */
+    public static Drawable smallIcon(Context c, String name) {
+        Drawable d = c.getDrawable(c.getResources().getIdentifier("icon_" + name, "drawable", c.getPackageName())).mutate();
+        d.setTint(t().text);
+        return d;
+    }
+
     /** Changes the icon of an icon button (for example send ↔ stop); the description is for screen readers. */
     public static void icon(ImageButton b, String name, CharSequence description) {
         Context c = b.getContext();
@@ -390,9 +436,9 @@ public final class Ui {
         x = Math.max(dp(c, Theme.S), Math.min(x, border.getWidth() - width - dp(c, Theme.S)));
 
         FrameLayout.LayoutParams p = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
-                // x is a screen coordinate: from the left in RTL too
-                ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.LEFT);
-        p.leftMargin = x;
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        p.gravity = Gravity.TOP | Gravity.LEFT; // i18n-ok: x is a screen coordinate, from the left in RTL too
+        p.leftMargin = x; // i18n-ok: as above
         p.topMargin = y;
         v.setAlpha(0f);
         border.addView(v, p);
@@ -435,6 +481,9 @@ public final class Ui {
             t.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
             t.setPadding(dp(v.getContext(), Theme.L), dp(v.getContext(), Theme.M), dp(v.getContext(), Theme.L),
                     dp(v.getContext(), Theme.M));
+            // Android's own row has a fixed height that cuts large system fonts
+            t.setMinHeight(dp(v.getContext(), Ui.t().buttonHeight));
+            if (v.getLayoutParams() != null) v.getLayoutParams().height = ViewGroup.LayoutParams.WRAP_CONTENT;
         }
         return v;
     }
@@ -443,7 +492,9 @@ public final class Ui {
         Theme t = t();
         EditText e = new EditText(c);
         style(e, Theme.Style.BODY);
-        e.setHint(hint);
+        // what the user writes decides the direction of the field, but the hint is interface text: with a mark in front,
+        // one that starts with "Goze" runs from right to left too
+        e.setHint(AppLanguage.active(c).isRightToLeft() ? "\u200F" + hint : hint);
         e.setHintTextColor(t.textMuted);
         StateListDrawable background = new StateListDrawable();
         background.addState(new int[]{android.R.attr.state_focused},
@@ -473,6 +524,32 @@ public final class Ui {
         Context c = v.getContext();
         v.setBackground(ripple(c, shape(c, t().background, t().line, t().cardCorner), t().cardCorner,
                 withAlpha(t().text, 0x22)));
+    }
+
+    /** One of several choices (language, answer length, package): the selected one has the accent border. */
+    public static void choiceCard(View v, final boolean selected) {
+        Context c = v.getContext();
+        Theme t = t();
+        v.setPadding(dp(c, Theme.L), dp(c, Theme.M), dp(c, Theme.L), dp(c, Theme.M));
+        v.setBackground(ripple(c, shape(c, selected ? t.backgroundSoft : t.background, selected ? t.accent : t.line,
+                t.cardCorner), t.cardCorner, withAlpha(t.text, 0x22)));
+        v.setFocusable(true);
+        v.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+            @Override
+            public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo n) {
+                super.onInitializeAccessibilityNodeInfo(host, n);
+                n.setClassName(RadioButton.class.getName());
+                n.setCheckable(true);
+                n.setChecked(selected);
+            }
+        });
+    }
+
+    /** Name in a {@link #choiceCard}. */
+    public static TextView choiceName(Context c, String name, boolean selected) {
+        TextView v = label(c, Theme.Style.BODY_STRONG, selected ? name + "  ✓" : name);
+        v.setTextColor(selected ? t().accentSoft : t().textStrong);
+        return v;
     }
 
     /** A box with a soft background (input field, code block, user's bubble). */
@@ -605,6 +682,7 @@ public final class Ui {
             line.setPaddingRelative(dp(c, Theme.L), dp(c, Theme.S), dp(c, Theme.S), dp(c, Theme.S));
             if (titleText == null) {
                 ImageView a = emblem(c, 28);
+                a.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO); // the title says the same
                 LinearLayout.LayoutParams ap = (LinearLayout.LayoutParams) a.getLayoutParams();
                 ap.setMarginEnd(dp(c, Theme.S + Theme.XXS));
                 line.addView(a, ap);
@@ -615,6 +693,7 @@ public final class Ui {
             }
             title.setSingleLine(true);
             title.setEllipsize(android.text.TextUtils.TruncateAt.END);
+            shrinkToFit(title);
             line.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             actions = new LinearLayout(c);
             actions.setGravity(Gravity.CENTER_VERTICAL);
@@ -630,11 +709,23 @@ public final class Ui {
             view.addView(divider(c));
         }
 
+        /** An icon before a plain title, so that the screen is recognizable without reading it. */
+        public void leadingIcon(String name) {
+            Context c = view.getContext();
+            ImageView v = new ImageView(c);
+            v.setImageDrawable(c.getDrawable(c.getResources().getIdentifier("icon_" + name, "drawable",
+                    c.getPackageName())).mutate());
+            v.setColorFilter(t().accentSoft);
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(dp(c, 24), dp(c, 24));
+            p.setMarginEnd(dp(c, Theme.S));
+            ((LinearLayout) title.getParent()).addView(v, 0, p);
+        }
+
         /** Second line below the bar (for example the title of the open chat); hidden if null or empty. */
         public void setSubtitle(CharSequence text) {
-            boolean var = text != null && text.length() > 0;
-            bottom.setText(var ? text : "");
-            bottom.setVisibility(var ? View.VISIBLE : View.GONE);
+            boolean shown = text != null && text.length() > 0;
+            bottom.setText(shown ? text : "");
+            bottom.setVisibility(shown ? View.VISIBLE : View.GONE);
         }
 
         /**

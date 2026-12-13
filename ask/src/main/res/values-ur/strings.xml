@@ -28,6 +28,7 @@
     <string name="ask_rewriting">جواب دوبارہ لکھا جا رہا ہے</string>
     <string name="ask_retrying">دوبارہ کوشش ہو رہی ہے</string>
     <string name="ask_answer_file_name">جواب</string>
+    <string name="ask_question_title">سوال</string>
     <string name="ask_answer_title">جواب</string>
     <string name="ask_save_screen_missing">محفوظ کرنے کی اسکرین نہیں کھل سکی</string>
     <string name="ask_pdf_saved">PDF محفوظ ہو گیا</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">زیادہ سے زیادہ 30 کارڈز کی اجازت ہے۔</string>
     <string name="package_error_card_list">کارڈز کی فہرست خراب ہے۔</string>
     <string name="package_error_card_name">کارڈ فائل “cards/name.md” کی شکل میں ہونی چاہیے: “%1$s”۔</string>
-    <string name="package_error_card_unreadable">کارڈ فائل پڑھی نہیں جا سکی (موجود نہیں یا 256 KB سے بڑی ہے): %1$s</string>
+    <string name="package_error_card_unreadable">کارڈ فائل پڑھی نہیں جا سکی (موجود نہیں یا 64 KB سے بڑی ہے): %1$s</string>
     <string name="package_error_field_missing">پیکج میں “%1$s” فیلڈ نہیں ہے۔</string>
     <string name="package_error_field_too_long">“%1$s” زیادہ سے زیادہ %2$d حروف کا ہو سکتا ہے۔</string>
     <string name="package_error_json">manifest.json پڑھا نہیں جا سکا: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">فائل منتخب کرنے والا نہیں کھل سکا</string>
     <string name="answer_length_title">جواب کی لمبائی</string>
     <string name="answer_length_description">اس فون پر ماڈل فی سیکنڈ تقریباً 6–7 لفظی ٹکڑے لکھتا ہے؛ مختصر جواب جلد مکمل ہوتا ہے۔ اگر تفصیل چاہیے تو سوال میں بتائیں۔</string>
-    <string name="state_selected">منتخب</string>
     <string name="settings_saved">محفوظ ہو گیا: %1$s</string>
     <string name="action_remove">ہٹائیں</string>
     <string name="package_selected">پیکج منتخب ہوا: %1$s</string>

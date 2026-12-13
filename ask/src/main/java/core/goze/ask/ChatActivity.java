@@ -36,13 +36,14 @@ import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
-import java.util.Set;
 import java.util.UUID;
 
 import core.goze.api.IChatService;
 import core.goze.api.IChatCallback;
 import core.goze.R;
 import core.goze.theme.AppLanguage;
+import core.goze.theme.Texts;
+import core.goze.translate.Voices;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
@@ -155,6 +156,7 @@ public class ChatActivity extends Activity {
         inputBar.setBaselineAligned(false);
         inputBar.setPadding(dp(Theme.M), dp(Theme.S), dp(Theme.M), dp(Theme.M));
         input = Ui.input(this, getString(R.string.ask_input_hint));
+        input.setId(R.id.ask_input); // keeps the draft when the screen is rebuilt
         input.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
                 | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
         input.setMaxLines(6);
@@ -776,7 +778,7 @@ public class ChatActivity extends Activity {
         String t = text.replaceAll("\\s+", " ").trim();
         if (t.length() <= 40) return t;
         int cut = t.lastIndexOf(' ', 40);
-        return t.substring(0, cut > 20 ? cut : 40) + "…";
+        return (cut > 20 ? t.substring(0, cut) : Texts.start(t, 40)) + "…";
     }
 
     private int dp(int x) {
@@ -895,9 +897,10 @@ public class ChatActivity extends Activity {
 
     private void read(String text) {
         pendingReading = null;
-        Voice chosen = offlineVoice(AppLanguage.code(Locale.getDefault()));
+        Voice chosen = Voices.offline(reader, AppLanguage.active(this));
         if (chosen == null) {
-            state.setText(getString(R.string.voice_missing, Locale.getDefault().getDisplayLanguage()));
+            state.setText(getString(R.string.voice_missing,
+                    AppLanguage.nameInSentence(AppLanguage.active(this), Locale.getDefault())));
             return;
         }
         reader.setVoice(chosen);
@@ -913,24 +916,6 @@ public class ChatActivity extends Activity {
                 getString(R.string.reading_active));
     }
 
-    private Voice offlineVoice(String language) {
-        Voice chosen = null;
-        try {
-            Set<Voice> voices = reader.getVoices();
-            if (voices == null) return null;
-            for (Voice v : voices) {
-                if (v.isNetworkConnectionRequired()) continue;
-                Set<String> feature = v.getFeatures();
-                if (feature != null && feature.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
-                if (!language.equals(AppLanguage.code(v.getLocale()))) continue;
-                if (chosen == null || v.getQuality() > chosen.getQuality()) chosen = v;
-            }
-        } catch (RuntimeException e) {
-            return null; // some engines fail when listing voices
-        }
-        return chosen;
-    }
-
     /** For the engine's text limit: splits at ends of lines and sentences, otherwise at the limit. */
     private static List<String> split(String text, int limit) {
         List<String> parts = new ArrayList<>();
@@ -941,8 +926,9 @@ public class ChatActivity extends Activity {
                 p.setLength(0);
             }
             while (sentence.length() > limit) {
-                parts.add(sentence.substring(0, limit));
-                sentence = sentence.substring(limit);
+                String start = Texts.start(sentence, limit);
+                parts.add(start);
+                sentence = sentence.substring(start.length());
             }
             p.append(sentence);
         }
@@ -1034,8 +1020,7 @@ public class ChatActivity extends Activity {
         if (text == null || text.toString().trim().isEmpty()) return;
         if (chatId != 0 || !messages.isEmpty()) newChat();
         String m = text.toString().trim();
-        if (m.length() > 8000) m = m.substring(0, 8000);
-        input.setText(m);
+        input.setText(Texts.start(m, 8000));
         input.setSelection(input.getText().length());
         input.requestFocus();
         state.setText(R.string.ask_shared_text_added);

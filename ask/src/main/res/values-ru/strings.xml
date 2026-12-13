@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Ответ переписывается</string>
     <string name="ask_retrying">Повторная попытка</string>
     <string name="ask_answer_file_name">ответ</string>
+    <string name="ask_question_title">Вопрос</string>
     <string name="ask_answer_title">Ответ</string>
     <string name="ask_save_screen_missing">Не удалось открыть экран сохранения</string>
     <string name="ask_pdf_saved">PDF сохранён</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Допускается не более 30 карточек.</string>
     <string name="package_error_card_list">Список карточек повреждён.</string>
     <string name="package_error_card_name">Файл карточки должен иметь вид «cards/name.md»: «%1$s».</string>
-    <string name="package_error_card_unreadable">Не удалось прочитать файл карточки (отсутствует или больше 256 КБ): %1$s</string>
+    <string name="package_error_card_unreadable">Не удалось прочитать файл карточки (отсутствует или больше 64 КБ): %1$s</string>
     <string name="package_error_field_missing">В пакете нет поля «%1$s».</string>
     <string name="package_error_field_too_long">«%1$s» может содержать не более %2$d символов.</string>
     <string name="package_error_json">Не удалось прочитать manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Не удалось открыть выбор файлов</string>
     <string name="answer_length_title">Длина ответа</string>
     <string name="answer_length_description">На этом телефоне модель пишет примерно 6–7 частей слов в секунду; короткий ответ готов быстрее. Если нужны подробности, скажите об этом в вопросе.</string>
-    <string name="state_selected">выбрано</string>
     <string name="settings_saved">Сохранено: %1$s</string>
     <string name="action_remove">Удалить</string>
     <string name="package_selected">Выбран пакет: %1$s</string>

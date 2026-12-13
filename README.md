@@ -18,12 +18,14 @@ One app; its parts share the same on-device models:
   never to invent phone numbers or addresses. Chats stay on the phone and can be searched, renamed and deleted.
   Answers can be saved as PDF or read aloud. Voice input uses only on-device speech recognition (Android 12+).
   What Ask focuses on comes from a **package** (see below); the built-in one is *Emergency*.
-- **Translate**: 30 languages (English, Chinese, Hindi, Spanish, Arabic, French, Bengali,
-  Portuguese, Russian, Indonesian, Urdu, German, Japanese, Turkish, Vietnamese, Korean, Persian, Italian, Thai, Filipino, Swahili, Ukrainian, Polish, Marathi, Telugu, Tamil, Kurdish, Pashto, Nepali, Amharic). Works from the share menu and from the text selection menu of other apps.
+- **Translate**: 30 languages (Amharic, Arabic, Bengali, Chinese, English, Filipino, French, German, Hindi,
+  Indonesian, Italian, Japanese, Korean, Kurdish, Marathi, Nepali, Pashto, Persian, Polish, Portuguese, Russian,
+  Spanish, Swahili, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Vietnamese). Works from the share menu and from the text selection menu of other apps.
   "Alternative translation" gives a different wording on request. Read aloud uses only installed offline voices.
 - **Emergency talk**: ready-made phrases (medical, search and rescue, needs, people and places) to show rescue and
   medical teams in their language, full screen, turned towards them, or read aloud. They are built in for all 30
-  languages and need no model; phrases no person has reviewed are marked as machine translation.
+  languages and need no model. No translation has been reviewed by a qualified person yet, so all are marked as machine
+  translation.
 - **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
   without internet (see [Phone to phone](#phone-to-phone)).
 
@@ -128,27 +130,29 @@ without dot-product instructions and uses them where they exist. Don't add a fix
 | `theme/` | All visual styling: colors, type, spacing, emblems, the web page theme |
 | `contract/` | AIDL contract for other apps |
 | `packages/` | Ask package format and example |
-| `docs/` | [Architecture](docs/architecture.md) and the reasons behind it |
+| `docs/` | [Architecture](docs/architecture.md) and the reasons behind it, [localization](docs/localization.md), [checks on a phone](docs/device-checks.md) |
 | `benchmarks/` | Raw speed, memory and quality measurements |
 | `scripts/`, `.githooks/` | Release gate, translation tools and Git hooks |
 
 ## Languages
 
-Goze targets 30 languages in every part: interface, Translate, Emergency talk phrases, the built-in Ask package and
-the store listing. The list lives in one place, `AppLanguage.CODES` in `theme/`; `python scripts/verify-i18n.py`
-shows what each part covers. Everything except the store listing (English and Turkish) is complete. Languages other than English
-and Turkish were translated by machine and still need review by native speakers, above all Amharic, Pashto, Kurdish,
-Nepali, Marathi, Telugu, Tamil and Swahili. Arabic-script languages are laid out right to left.
+English is the source language. The interface, Translate, the Emergency talk phrases and the built-in Ask package are
+complete in 30 languages; the store listing exists in English and Turkish. All translations were drafted by machine and
+still need native speakers, above all Amharic, Pashto, Kurdish, Nepali, Marathi, Telugu, Tamil and Swahili.
 
-The interface follows the phone's language; it can also be changed in the app (globe icon on the home screen) or,
-on Android 13+, in the system's per-app language settings. The Wi-Fi sharing page uses the receiving browser's
-language. To correct or add translations, see [CONTRIBUTING.md](CONTRIBUTING.md#translations).
+Goze follows the languages of the phone, in the user's order. If it has none of them it asks once, on the first start.
+The globe button on the home screen changes the language at any time, and so do the per-app language settings of
+Android 13 and later. Languages are listed under their own names. The Wi-Fi sharing page uses the language of the
+receiving browser.
+
+How this works, and how to correct or add a language: [docs/localization.md](docs/localization.md).
 
 ## Contributing
 
 [CONTRIBUTING.md](CONTRIBUTING.md) explains setup, checks and translations. Report security problems privately, as
 described in [SECURITY.md](SECURITY.md). What may be published here is set out in
-[PUBLISHING_RULES.md](PUBLISHING_RULES.md).
+[PUBLISHING_RULES.md](PUBLISHING_RULES.md), the language rules in
+[INTERNATIONALIZATION_RULES.md](INTERNATIONALIZATION_RULES.md).
 
 ## License
 

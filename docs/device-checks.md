@@ -1,0 +1,56 @@
+# Checks on a phone
+
+What no script can judge is tried on a phone or an emulator before every version, with the package that is to be
+published. `python scripts/verify-i18n.py` and the release gate read the table of the version in `goze/build.gradle`:
+a missing row or any result other than `PASS` or `NOT APPLICABLE` blocks the release.
+
+Write only what was really done. A check that was not done is `NOT VERIFIED`; one that failed is `FAIL` until the fault
+is fixed and the check repeated. Do not copy the results of an earlier version.
+
+## What to try
+
+| Check | Expected |
+|---|---|
+| `first-run-supported` | The phone has a language of Goze: the app starts in it and asks nothing. |
+| `first-run-unsupported` | It has none: the language screen opens, English is selected, "back" continues in English. |
+| `first-run-no-language` | The phone names no language: the same. |
+| `ordered-list` | The first language of the phone is missing in Goze, the second is there: the app starts in the second. |
+| `explicit-choice` | A chosen language applies to every open screen and stays after a restart and a change of the phone's language. |
+| `system-default` | Choosing "System default" follows the phone again; the question does not come back. |
+| `region-and-script` | `es-MX` gives Spanish; Traditional Chinese does not give Simplified Chinese. Debug builds: `LanguageCheckActivity`. |
+| `android-12-or-older` | The above on a phone where the app, not Android, keeps the choice (Android 7–12). |
+| `offline` | All of this in airplane mode. |
+| `upgrade` | Installed over the previous build: chats, settings, models, packages and language are still there. |
+| `rtl` | A right-to-left language: layout, mixed texts, numbers; then back to a left-to-right one. |
+| `font-scale` | Largest system font: nothing cut, every button reachable. |
+| `native-names` | Names on the language screen are the same, in the same order, in several languages of the app. |
+| `screen-reader` | TalkBack: order, names, selected state; the focus stays on the chosen language. |
+| `formats` | Dates, numbers and percentages as written in the language, also in the PDF. |
+
+## Version 0.4
+
+Where: **A16** is an Android 16 emulator (API 36, 720 × 1600, Google image), **A7** an Android 7.0 emulator (API 24). The
+A7 image cannot run arm64 code, so its package was the same build without the native libraries. No physical phone was
+used for this table.
+
+| Check | What was done | Result | Where | Date |
+|---|---|---|---|---|
+| `first-run-supported` | Fresh installation with `es-MX`: Spanish, no question | PASS | A16 | 2026-12-14 |
+| `first-run-unsupported` | Fresh installation with `fi-FI` and `zh-TW`: question, English selected; "back" gives English | PASS | A16, A7 | 2026-12-14 |
+| `first-run-no-language` | Fresh installation with the locale list `und`: question, English selected | PASS | A16 | 2026-12-14 |
+| `ordered-list` | `fi-FI, de-DE`: German, no question | PASS | A16, A7 | 2026-12-14 |
+| `explicit-choice` | Arabic, German, Korean, Japanese chosen; kept after a restart; screens behind the language screen changed too | PASS | A16, A7 | 2026-12-14 |
+| `system-default` | With `fi-FI`: English, no new question; after changing the phone to `ur-PK`: Urdu | PASS | A16, A7 | 2026-12-14 |
+| `region-and-script` | `LanguageCheckActivity`: 26 locales, none wrong | PASS | A16, A7 | 2026-12-14 |
+| `android-12-or-older` | The rows marked A7; an old saved `tl` opens in Filipino | PASS | A7 | 2026-12-14 |
+| `offline` | Every check on A16 was made in airplane mode | PASS | A16 | 2026-12-14 |
+| `upgrade` | Over the build before the English names: chat, answer length, target language (`tl`), model files, language (`pt`, `tr`) kept; a choice saved by Android 12 moves to the system | PASS | A16 | 2026-12-14 |
+| `rtl` | Arabic and Urdu: home, Ask, chats, Emergency talk, language screen; Persian and Arabic PDF; Urdu to Chinese six times | PASS | A16 | 2026-12-14 |
+| `font-scale` | 200 % in German: home, Translate, Emergency talk, Models and sharing, language screen; in Urdu: language screen, Ask | PASS | A16 | 2026-12-14 |
+| `native-names` | Accessibility tree compared with the registry in English, Turkish, Japanese, Arabic, Kurdish and Chinese | PASS | A16 | 2026-12-14 |
+| `screen-reader` | TalkBack gestures on the first-run and the normal language screen | PASS | A16 | 2026-12-14 |
+| `formats` | PDF in German, Arabic, Persian, Tamil and French; sharing page for 11 `Accept-Language` headers | PASS | A16 | 2026-12-14 |
+
+Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
+in every language. Whether a translation is right is not judged here; see
+[localization.md](localization.md#reviews).

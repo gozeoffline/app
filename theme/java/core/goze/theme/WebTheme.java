@@ -1,7 +1,5 @@
 package core.goze.theme;
 
-import android.text.TextUtils;
-
 import java.util.Locale;
 
 /**
@@ -103,8 +101,7 @@ public final class WebTheme {
                 .append(";padding:").append(px(Theme.XXS)).append(' ').append(px(Theme.XS)).append(';')
                 .append(fontCss(Theme.Style.CODE)).append('}')
                 .append("[hidden]{display:none!important}")
-                .append(":lang(").append(TextUtils.join("),:lang(", AppLanguage.JOINED))
-                        .append("){letter-spacing:0!important}")
+                .append(joinedLanguages()).append("{letter-spacing:0!important}")
                 .append(".item{display:flex;justify-content:space-between;align-items:center;gap:")
                 .append(px(Theme.M)).append(";margin-top:").append(px(Theme.M)).append(";padding-top:")
                 .append(px(Theme.M)).append(";border-top:").append(px(a.lineWidth))
@@ -122,5 +119,14 @@ public final class WebTheme {
                 .append("footer{margin-top:").append(px(Theme.X3)).append(";color:var(--muted);")
                 .append(fontCss(Theme.Style.CAPTION)).append('}');
         return c.toString();
+    }
+
+    /** CSS selector of the languages whose letters must not be spaced apart. */
+    private static String joinedLanguages() {
+        StringBuilder s = new StringBuilder();
+        for (AppLocale l : AppLocale.ALL) {
+            if (l.isJoined()) s.append(s.length() == 0 ? "" : ",").append(":lang(").append(l.language()).append(')');
+        }
+        return s.toString();
     }
 }

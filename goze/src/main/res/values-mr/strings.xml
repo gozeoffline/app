@@ -17,6 +17,10 @@
     <string name="chats_title">संभाषणे</string>
     <string name="language_title">भाषा</string>
     <string name="language_system_default">फोनची भाषा</string>
+    <string name="language_first_run">Goze ची भाषा निवडा. नंतर मुख्य स्क्रीनवरील ग्लोब बटणाने ती बदलता येईल.</string>
+    <string name="language_continue">मराठीत पुढे जा</string>
+    <string name="language_search">भाषा शोधा</string>
+    <string name="language_no_match">कोणतीही भाषा सापडली नाही.</string>
     <string name="action_cancel">रद्द करा</string>
     <string name="action_ok">ठीक आहे</string>
     <string name="home_ask_description">भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन, आणि इतर कोणत्याही प्रश्नांची उत्तरे.</string>

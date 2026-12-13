@@ -28,6 +28,7 @@
     <string name="ask_rewriting">பதில் மீண்டும் எழுதப்படுகிறது</string>
     <string name="ask_retrying">மீண்டும் முயல்கிறது</string>
     <string name="ask_answer_file_name">பதில்</string>
+    <string name="ask_question_title">கேள்வி</string>
     <string name="ask_answer_title">பதில்</string>
     <string name="ask_save_screen_missing">சேமிப்புத் திரையைத் திறக்க முடியவில்லை</string>
     <string name="ask_pdf_saved">PDF சேமிக்கப்பட்டது</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">அதிகபட்சம் 30 அட்டைகள் அனுமதிக்கப்படும்.</string>
     <string name="package_error_card_list">அட்டைப் பட்டியல் சேதமடைந்துள்ளது.</string>
     <string name="package_error_card_name">அட்டைக் கோப்பு “cards/name.md” வடிவில் இருக்க வேண்டும்: “%1$s”.</string>
-    <string name="package_error_card_unreadable">அட்டைக் கோப்பைப் படிக்க முடியவில்லை (இல்லை அல்லது 256 KB-ஐ விடப் பெரியது): %1$s</string>
+    <string name="package_error_card_unreadable">அட்டைக் கோப்பைப் படிக்க முடியவில்லை (இல்லை அல்லது 64 KB-ஐ விடப் பெரியது): %1$s</string>
     <string name="package_error_field_missing">தொகுப்பில் “%1$s” புலம் இல்லை.</string>
     <string name="package_error_field_too_long">“%1$s” அதிகபட்சம் %2$d எழுத்துகள் இருக்கலாம்.</string>
     <string name="package_error_json">manifest.json-ஐப் படிக்க முடியவில்லை: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">கோப்புத் தேர்வியைத் திறக்க முடியவில்லை</string>
     <string name="answer_length_title">பதிலின் நீளம்</string>
     <string name="answer_length_description">இந்தத் தொலைபேசியில் மாதிரி வினாடிக்குச் சுமார் 6–7 சொல் துண்டுகளை எழுதுகிறது; சுருக்கமான பதில் விரைவில் முடியும். விவரம் வேண்டுமென்றால் கேள்வியில் சொல்லவும்.</string>
-    <string name="state_selected">தேர்ந்தெடுக்கப்பட்டது</string>
     <string name="settings_saved">சேமிக்கப்பட்டது: %1$s</string>
     <string name="action_remove">அகற்று</string>
     <string name="package_selected">தொகுப்பு தேர்ந்தெடுக்கப்பட்டது: %1$s</string>

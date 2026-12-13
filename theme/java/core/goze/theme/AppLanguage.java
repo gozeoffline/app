@@ -6,82 +6,136 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.content.res.Resources;
+import android.icu.util.ULocale;
 import android.os.Build;
 import android.os.LocaleList;
 
 import core.goze.StoredNames;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
+import java.util.Map;
+import java.util.WeakHashMap;
 
 /**
- * The language of the app. The default texts are English (values), translations are in values-xx. Without a choice the
- * system language applies. Android 13+: the system's per-app language setting (LocaleManager; the same as Settings →
- * Apps → Goze → Language, res/xml/locales_config.xml). Android 7–12: the choice is kept in a preference and applied to
- * the resources when a screen is opened ({@link Ui#activity}); services in separate processes call {@link #apply} when
- * they build a notification.
+ * The language of the interface. In this order: the language the user chose for Goze, the first language of the phone's
+ * list that Goze has ({@link AppLocale}), English.
+ *
+ * The choice is kept in one place. Android 13+: the per-app language of the system (LocaleManager; the same as Settings
+ * → Apps → Goze → Language). Android 7–12: a preference that is applied to the resources when a screen is opened
+ * ({@link Ui#activity}); services in separate processes call {@link #apply} when they build a notification. A choice
+ * made before an update to Android 13 is moved to the system.
  */
 public final class AppLanguage {
+    private static final boolean SYSTEM_KEEPS_CHOICE = Build.VERSION.SDK_INT >= 33;
+
+    /** CLDR data of the phone: the script of a locale that does not name one ("zh-TW" → "Hant"). */
+    private static final AppLocale.Scripts SCRIPTS = l -> ULocale.addLikelySubtags(ULocale.forLocale(l)).getScript();
+
     private AppLanguage() {
     }
 
-    /**
-     * The languages of Goze: every function (interface, translation, Emergency talk phrases, Ask package, store text)
-     * aims at these. Widely spoken languages + languages of regions with disasters or migration; Hy-MT3 (102 languages)
-     * and Gemma 4 know all of them. The code and the English name used in the translation prompt (the model page asks
-     * for the full English name). Coverage: scripts/verify-i18n.py.
-     */
-    public static final String[] CODES = {"en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja",
-            "tr", "vi", "ko", "fa", "it", "th", "tl", "sw", "uk", "pl", "mr", "te", "ta", "ku", "ps", "ne", "am"};
-    public static final String[] ENGLISH = {"English", "Chinese", "Hindi", "Spanish", "Arabic", "French", "Bengali",
-            "Portuguese", "Russian", "Indonesian", "Urdu", "German", "Japanese", "Turkish", "Vietnamese", "Korean",
-            "Persian", "Italian", "Thai", "Filipino", "Swahili", "Ukrainian", "Polish", "Marathi", "Telugu", "Tamil",
-            "Kurdish", "Pashto", "Nepali", "Amharic"};
-
-    /**
-     * Languages with an interface translation (values-xx; Indonesian values-in): a subset of CODES, shown in the
-     * picker. A new translation is added here and to res/xml/locales_config.xml (checked by scripts/verify-i18n.py).
-     */
-    public static final String[] UI = {"en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja",
-            "tr", "vi", "ko", "fa", "it", "th", "tl", "sw", "uk", "pl", "mr", "te", "ta", "ku", "ps", "ne", "am"};
-
-    /** Scripts with joined or combining letters: letter spacing breaks words apart (interface and WebTheme). */
-    static final String[] JOINED = {"ar", "fa", "ur", "ps", "hi", "bn", "mr", "ne", "te", "ta", "th"};
-
-    private static final String PREFS = StoredNames.LANGUAGE_PREFS;
-    private static final String KEY = StoredNames.LANGUAGE;
-
+    // another process may have changed it; the flag is deprecated but makes Android read the file again
+    @SuppressWarnings("deprecation")
     private static SharedPreferences prefs(Context c) {
-        return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        return c.getSharedPreferences(StoredNames.LANGUAGE_PREFS, Context.MODE_MULTI_PROCESS);
     }
 
-    /** The selected language tag; "" = system language. */
-    public static String selected(Context c) {
-        if (Build.VERSION.SDK_INT >= 33) {
-            LocaleList l = c.getSystemService(LocaleManager.class).getApplicationLocales();
-            return l.isEmpty() ? "" : code(l.get(0));
-        }
-        return prefs(c).getString(KEY, "");
+    private static List<Locale> list(LocaleList l) {
+        List<Locale> locales = new ArrayList<>();
+        for (int i = 0; i < l.size(); i++) locales.add(l.get(i));
+        return locales;
     }
 
-    /** Changes the language; open screens are rebuilt in the new language. */
-    public static void select(Activity a, String label) {
-        if (Build.VERSION.SDK_INT >= 33) {
+    /** The languages of the phone in the user's order, without the choice made for Goze. */
+    public static List<Locale> systemLocales(Context c) {
+        return list(SYSTEM_KEEPS_CHOICE ? c.getSystemService(LocaleManager.class).getSystemLocales()
+                : Resources.getSystem().getConfiguration().getLocales());
+    }
+
+    /** The last answer of {@link #match}: every label asks for the same locale. */
+    private static volatile Object[] lastMatch = {null, null};
+
+    /** The language of Goze for this locale; null if Goze does not have it. */
+    public static AppLocale match(Locale l) {
+        Object[] last = lastMatch;
+        if (l.equals(last[0])) return (AppLocale) last[1];
+        AppLocale found = AppLocale.match(l, SCRIPTS);
+        lastMatch = new Object[]{l, found};
+        return found;
+    }
+
+    private static Locale firstKnown(List<Locale> locales) {
+        for (Locale l : locales) if (match(l) != null) return l;
+        return null;
+    }
+
+    /** The language the user chose for Goze; null = follow the phone. */
+    public static AppLocale chosen(Context c) {
+        if (!SYSTEM_KEEPS_CHOICE) return AppLocale.byTag(prefs(c).getString(StoredNames.LANGUAGE, ""));
+        Locale l = firstKnown(list(c.getSystemService(LocaleManager.class).getApplicationLocales()));
+        return l == null ? null : match(l);
+    }
+
+    /** What following the phone gives; null if Goze has none of the phone's languages (texts are English then). */
+    public static AppLocale systemMatch(Context c) {
+        Locale l = firstKnown(systemLocales(c));
+        return l == null ? null : match(l);
+    }
+
+    /** The language of the texts on the screen. */
+    public static AppLocale active(Context c) {
+        AppLocale l = match(c.getResources().getConfiguration().getLocales().get(0));
+        return l == null ? AppLocale.ENGLISH : l;
+    }
+
+    /**
+     * Changes the language (null = follow the phone). Open screens are rebuilt in the new language: by the system on
+     * Android 13+, otherwise when they come to the front ({@link #isOutdated}). The languages for translation that the
+     * user picked elsewhere stay.
+     */
+    public static void choose(Context a, AppLocale l) {
+        prefs(a).edit().putBoolean(StoredNames.LANGUAGE_ASKED, true)
+                .putString(StoredNames.LANGUAGE, SYSTEM_KEEPS_CHOICE || l == null ? "" : l.tag).commit();
+        if (SYSTEM_KEEPS_CHOICE) {
             a.getSystemService(LocaleManager.class).setApplicationLocales(
-                    label.isEmpty() ? LocaleList.getEmptyLocaleList() : LocaleList.forLanguageTags(label(label)));
-            return; // the system rebuilds the activities itself
+                    l == null ? LocaleList.getEmptyLocaleList() : new LocaleList(l.locale()));
+        } else {
+            apply(a.getApplicationContext());
         }
-        prefs(a).edit().putString(KEY, label).commit();
-        apply(a.getApplicationContext());
-        a.recreate();
     }
 
-    /** Android 7–12: applies the selected language to the resources of this context (done by the system on 13+). */
+    /**
+     * Should the language screen be shown by itself: once, if Goze has none of the phone's languages (or the phone
+     * names none) and the user has not chosen one.
+     */
+    public static boolean mustAsk(Context c) {
+        return !prefs(c).getBoolean(StoredNames.LANGUAGE_ASKED, false) && chosen(c) == null && systemMatch(c) == null;
+    }
+
+    /** A choice saved on Android 7–12 moves to the system after the phone was updated to Android 13 or later. */
+    static void moveOldChoice(Context c) {
+        if (!SYSTEM_KEEPS_CHOICE) return;
+        AppLocale old = AppLocale.byTag(prefs(c).getString(StoredNames.LANGUAGE, ""));
+        if (old == null) return;
+        prefs(c).edit().putString(StoredNames.LANGUAGE, "").commit();
+        LocaleManager m = c.getSystemService(LocaleManager.class);
+        if (m.getApplicationLocales().isEmpty()) m.setApplicationLocales(new LocaleList(old.locale()));
+    }
+
+    /** Applies the language to the resources of this context, where the system does not do it by itself. */
     @SuppressWarnings("deprecation")
     public static void apply(Context c) {
-        if (Build.VERSION.SDK_INT >= 33) return;
-        Locale l = requested(c);
-        Locale.setDefault(l); // number and date formats (set by the system itself on 13+)
         Resources r = c.getResources();
+        Locale l = needed(c);
+        if (l == null) { // the system does it, but after a change sometimes later than the first screen
+            Locale now = r.getConfiguration().getLocales().get(0);
+            if (!now.equals(Locale.getDefault())) Locale.setDefault(now);
+            return;
+        }
+        if (c instanceof Activity) BUILT_IN.put((Activity) c, l);
+        Locale.setDefault(l); // number and date formats
         if (l.equals(r.getConfiguration().getLocales().get(0))) return;
         Configuration k = new Configuration(r.getConfiguration());
         k.setLocale(l);
@@ -89,65 +143,62 @@ public final class AppLanguage {
     }
 
     /**
-     * Android 7–12: was the screen built in the old language (if it changed while the screen was in the background).
+     * Android 7–12: the locale every open screen was built in. Its resources do not tell: they are shared with the
+     * rest of the app and already have the new language.
      */
+    private static final Map<Activity, Locale> BUILT_IN = new WeakHashMap<>();
+
+    /** Android 7–12: was the screen built in another language (if it changed while the screen was not in front). */
     static boolean isOutdated(Activity a) {
-        return Build.VERSION.SDK_INT < 33
-                && !requested(a).equals(a.getResources().getConfiguration().getLocales().get(0));
+        return !SYSTEM_KEEPS_CHOICE && BUILT_IN.containsKey(a) && !needed(a).equals(BUILT_IN.get(a));
     }
 
-    private static Locale requested(Context c) {
-        String e = prefs(c).getString(KEY, "");
-        return e.isEmpty() ? Resources.getSystem().getConfiguration().getLocales().get(0)
-                : Locale.forLanguageTag(label(e));
-    }
-
-    /**
-     * The ISO 639-1 code of a language, in the form used in CODES. Android returns old codes (Indonesian "in", Hebrew
-     * "iw"), and Filipino may be "fil"; comparisons must always go through this.
-     */
-    public static String code(Locale l) {
-        String k = l.toLanguageTag();
-        int dash = k.indexOf('-');
-        if (dash > 0) k = k.substring(0, dash);
-        switch (k) {
-            case "in": return "id";
-            case "iw": return "he";
-            case "ji": return "yi";
-            case "fil": return "tl";
-            case "kmr": return "ku";
-            default: return k;
+    /** The locale the app has to set itself; null if the system already does it. */
+    private static Locale needed(Context c) {
+        List<Locale> system = systemLocales(c);
+        AppLocale chosen = chosen(c);
+        if (SYSTEM_KEEPS_CHOICE) {
+            if (chosen != null || firstKnown(system) != null) return null;
+        } else if (chosen != null) {
+            // with the region of the phone if it has the same language ("de-AT"): number and date formats
+            for (Locale l : system) if (match(l) == chosen) return l;
+            return chosen.locale();
+        } else if (firstKnown(system) != null) {
+            return firstKnown(system);
         }
-    }
-
-    /**
-     * The language tag to give to Android. Filipino is "fil" on Android: with "tl" the system does not match values-tl
-     * and falls back to the phone's language (seen on Android 16). res/xml/locales_config.xml uses this tag too.
-     */
-    public static String label(String code) {
-        return code.equals("tl") ? "fil" : code;
-    }
-
-    /** Its position in CODES; -1 if missing. */
-    public static int indexOf(String code) {
-        for (int i = 0; i < CODES.length; i++) if (CODES[i].equals(code)) return i;
-        return -1;
-    }
-
-    /** Name of the language in that language (for the picker: "Türkçe", "العربية"); its English name if unknown. */
-    public static String name(String code) {
-        Locale l = Locale.forLanguageTag(label(code));
-        String a = l.getDisplayLanguage(l);
-        if (a.isEmpty() || a.equalsIgnoreCase(code)) {
-            int i = indexOf(code);
-            return i >= 0 ? ENGLISH[i] : code;
+        // English texts need English direction and plurals too; the formats are still those of the user's region
+        for (Locale l : system) {
+            if (!l.getCountry().isEmpty()) return new Locale("en", l.getCountry());
         }
-        return a.substring(0, 1).toUpperCase(l) + a.substring(1);
+        return Locale.ENGLISH;
     }
 
-    /** The language in which texts are shown (for example "tr"); the home language for translation and date formats. */
-    public static Locale active(Context c) {
-        return c.getResources().getConfiguration().getLocales().get(0);
+    /** Name of an interface language in another language: "Portuguese (Brazil)", "Çince (Basitleştirilmiş)". */
+    public static String name(AppLocale l, Locale in) {
+        return capitalized(l.locale().getDisplayName(in), l, l.english, in);
+    }
+
+    /** Name of a language as content (translation, voices), without region or script: "Portuguese". */
+    public static String contentName(AppLocale l, Locale in) {
+        return capitalized(l.locale().getDisplayLanguage(in), l, l.prompt, in);
+    }
+
+    /** The same inside a sentence, where many languages write it in lower case: "em alemão", "en allemand". */
+    public static String nameInSentence(AppLocale l, Locale in) {
+        String a = l.locale().getDisplayLanguage(in);
+        return isOnlyTheCode(a, l) ? l.prompt : a;
+    }
+
+    /** A phone that has no name for the language returns its code. */
+    private static boolean isOnlyTheCode(String a, AppLocale l) {
+        String k = a.toLowerCase(Locale.ROOT);
+        return k.isEmpty() || k.equals(l.language()) || k.startsWith(l.language() + " (");
+    }
+
+    private static String capitalized(String a, AppLocale l, String english, Locale in) {
+        if (isOnlyTheCode(a, l)) return english;
+        int first = a.offsetByCodePoints(0, 1);
+        return a.substring(0, first).toUpperCase(in) + a.substring(first);
     }
 
     /** Percentage as written in the language: "%42" (tr), "42%" (en), "42 %" (de, fr). */

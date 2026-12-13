@@ -60,6 +60,12 @@
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="false"
             android:label="@string/models_title" />
+        <!-- Language of the interface; opens by itself on the first run if Goze has none of the phone's languages. -->
+        <activity
+            android:name=".LanguageActivity"
+            android:exported="false"
+            android:label="@string/language_title"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
         <activity android:name=".LicensesActivity" android:exported="false" android:label="@string/licenses_title" />
         <!-- "Load the models into Goze" on the sharing page: goze://receive?a=http://IP:PORT/CODE/ (only private
              network addresses) -->

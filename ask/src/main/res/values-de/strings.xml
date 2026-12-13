@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Antwort wird neu geschrieben</string>
     <string name="ask_retrying">Neuer Versuch</string>
     <string name="ask_answer_file_name">Antwort</string>
+    <string name="ask_question_title">Frage</string>
     <string name="ask_answer_title">Antwort</string>
     <string name="ask_save_screen_missing">Der Speichern-Bildschirm konnte nicht geöffnet werden</string>
     <string name="ask_pdf_saved">PDF gespeichert</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Höchstens 30 Karten sind erlaubt.</string>
     <string name="package_error_card_list">Die Kartenliste ist beschädigt.</string>
     <string name="package_error_card_name">Eine Kartendatei muss die Form „cards/name.md“ haben: „%1$s“.</string>
-    <string name="package_error_card_unreadable">Kartendatei konnte nicht gelesen werden (fehlt oder größer als 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Kartendatei konnte nicht gelesen werden (fehlt oder größer als 64 KB): %1$s</string>
     <string name="package_error_field_missing">Das Paket hat kein Feld „%1$s“.</string>
     <string name="package_error_field_too_long">„%1$s“ darf höchstens %2$d Zeichen lang sein.</string>
     <string name="package_error_json">manifest.json konnte nicht gelesen werden: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Die Dateiauswahl konnte nicht geöffnet werden</string>
     <string name="answer_length_title">Antwortlänge</string>
     <string name="answer_length_description">Auf diesem Telefon schreibt das Modell etwa 6–7 Wortteile pro Sekunde; eine kurze Antwort ist schneller fertig. Wenn Sie Details möchten, sagen Sie es in Ihrer Frage.</string>
-    <string name="state_selected">ausgewählt</string>
     <string name="settings_saved">Gespeichert: %1$s</string>
     <string name="action_remove">Entfernen</string>
     <string name="package_selected">Paket ausgewählt: %1$s</string>

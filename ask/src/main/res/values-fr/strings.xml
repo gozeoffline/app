@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Réécriture de la réponse</string>
     <string name="ask_retrying">Nouvelle tentative</string>
     <string name="ask_answer_file_name">réponse</string>
+    <string name="ask_question_title">Question</string>
     <string name="ask_answer_title">Réponse</string>
     <string name="ask_save_screen_missing">Impossible d\'ouvrir l\'écran d\'enregistrement</string>
     <string name="ask_pdf_saved">PDF enregistré</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">30 fiches au maximum sont autorisées.</string>
     <string name="package_error_card_list">La liste des fiches est endommagée.</string>
     <string name="package_error_card_name">Un fichier de fiche doit être de la forme « cards/name.md » : « %1$s ».</string>
-    <string name="package_error_card_unreadable">Impossible de lire le fichier de fiche (absent ou de plus de 256 Ko) : %1$s</string>
+    <string name="package_error_card_unreadable">Impossible de lire le fichier de fiche (absent ou de plus de 64 Ko) : %1$s</string>
     <string name="package_error_field_missing">Le paquet n\'a pas de champ « %1$s ».</string>
     <string name="package_error_field_too_long">« %1$s » peut comporter au maximum %2$d caractères.</string>
     <string name="package_error_json">Impossible de lire manifest.json : %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Impossible d\'ouvrir le sélecteur de fichiers</string>
     <string name="answer_length_title">Longueur de la réponse</string>
     <string name="answer_length_description">Sur ce téléphone, le modèle écrit environ 6 à 7 fragments de mots par seconde ; une réponse courte se termine plus vite. Si vous voulez des détails, dites-le dans votre question.</string>
-    <string name="state_selected">sélectionné</string>
     <string name="settings_saved">Enregistré : %1$s</string>
     <string name="action_remove">Supprimer</string>
     <string name="package_selected">Paquet sélectionné : %1$s</string>

@@ -17,6 +17,10 @@
     <string name="chats_title">대화</string>
     <string name="language_title">언어</string>
     <string name="language_system_default">휴대폰 언어</string>
+    <string name="language_first_run">Goze의 언어를 선택하세요. 나중에 홈 화면의 지구본 버튼으로 바꿀 수 있습니다.</string>
+    <string name="language_continue">한국어로 계속</string>
+    <string name="language_search">언어 검색</string>
+    <string name="language_no_match">언어를 찾을 수 없습니다.</string>
     <string name="action_cancel">취소</string>
     <string name="action_ok">확인</string>
     <string name="home_ask_description">지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내하고, 다른 질문에도 답합니다.</string>

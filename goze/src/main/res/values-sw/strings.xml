@@ -17,6 +17,10 @@
     <string name="chats_title">Mazungumzo</string>
     <string name="language_title">Lugha</string>
     <string name="language_system_default">Lugha ya simu</string>
+    <string name="language_first_run">Chagua lugha ya Goze. Unaweza kuibadilisha baadaye kwa kitufe cha tufe kwenye skrini ya mwanzo.</string>
+    <string name="language_continue">Endelea kwa Kiswahili</string>
+    <string name="language_search">Tafuta lugha</string>
+    <string name="language_no_match">Hakuna lugha iliyopatikana.</string>
     <string name="action_cancel">Ghairi</string>
     <string name="action_ok">Sawa</string>
     <string name="home_ask_description">Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea, na majibu ya maswali mengine yoyote.</string>

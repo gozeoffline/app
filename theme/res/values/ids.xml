@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Views with an id keep their text when a screen is rebuilt (rotation, change of language). -->
+<resources>
+    <item name="language_search" type="id" />
+    <item name="ask_input" type="id" />
+    <item name="translate_input" type="id" />
+    <item name="translate_output" type="id" />
+    <item name="emergency_talk_input" type="id" />
+</resources>

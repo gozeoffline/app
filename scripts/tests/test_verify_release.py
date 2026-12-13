@@ -192,6 +192,7 @@ class History(unittest.TestCase):
         self.git("add", "-f", ".env")
         pins, vr.pin_findings = vr.pin_findings, lambda: []
         tests, vr.check_tests = vr.check_tests, lambda report: None
+        languages, vr.check_languages = vr.check_languages, lambda report: None
         out, vr.OUT = vr.OUT, vr.ROOT / "build/release"
         try:
             r, p = vr.Report(), vr.Report()
@@ -201,7 +202,7 @@ class History(unittest.TestCase):
             self.assertEqual(1, r.exit_code())
             self.assertEqual([vr.PASS, vr.FAIL], [s for _, s, _ in p.rows])  # clean commits, but no gate report
         finally:
-            vr.pin_findings, vr.check_tests, vr.OUT = pins, tests, out
+            vr.pin_findings, vr.check_tests, vr.check_languages, vr.OUT = pins, tests, languages, out
 
 
 if __name__ == "__main__":

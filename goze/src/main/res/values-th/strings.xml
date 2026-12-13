@@ -17,6 +17,10 @@
     <string name="chats_title">บทสนทนา</string>
     <string name="language_title">ภาษา</string>
     <string name="language_system_default">ภาษาของโทรศัพท์</string>
+    <string name="language_first_run">เลือกภาษาของ Goze คุณเปลี่ยนได้ภายหลังด้วยปุ่มลูกโลกบนหน้าจอหลัก</string>
+    <string name="language_continue">ดำเนินการต่อเป็นภาษาไทย</string>
+    <string name="language_search">ค้นหาภาษา</string>
+    <string name="language_no_match">ไม่พบภาษา</string>
     <string name="action_cancel">ยกเลิก</string>
     <string name="action_ok">ตกลง</string>
     <string name="home_ask_description">คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง และตอบคำถามอื่น ๆ ได้ด้วย</string>

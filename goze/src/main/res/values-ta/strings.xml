@@ -17,6 +17,10 @@
     <string name="chats_title">உரையாடல்கள்</string>
     <string name="language_title">மொழி</string>
     <string name="language_system_default">தொலைபேசியின் மொழி</string>
+    <string name="language_first_run">Goze இன் மொழியைத் தேர்ந்தெடுக்கவும். பின்னர் முகப்புத் திரையில் உள்ள உலக உருண்டை பொத்தானால் அதை மாற்றலாம்.</string>
+    <string name="language_continue">தமிழில் தொடரவும்</string>
+    <string name="language_search">மொழியைத் தேடு</string>
+    <string name="language_no_match">எந்த மொழியும் கிடைக்கவில்லை.</string>
     <string name="action_cancel">ரத்துசெய்</string>
     <string name="action_ok">சரி</string>
     <string name="home_ask_description">நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல், மற்ற எந்தக் கேள்விக்கும் பதில்கள்.</string>

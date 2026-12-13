@@ -17,6 +17,10 @@
     <string name="chats_title">Mga usapan</string>
     <string name="language_title">Wika</string>
     <string name="language_system_default">Wika ng telepono</string>
+    <string name="language_first_run">Piliin ang wika ng Goze. Mababago mo ito mamaya gamit ang button na globo sa home screen.</string>
+    <string name="language_continue">Magpatuloy sa Filipino</string>
+    <string name="language_search">Maghanap ng wika</string>
+    <string name="language_no_match">Walang nakitang wika.</string>
     <string name="action_cancel">Kanselahin</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka, at para sa iba pang tanong.</string>

@@ -2,81 +2,67 @@ package core.goze.translate;
 
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.os.LocaleList;
 
 import java.util.Locale;
 
 import core.goze.StoredNames;
 import core.goze.theme.AppLanguage;
+import core.goze.theme.AppLocale;
 
 /**
- * Languages and direction of translation. The languages come from the common list (AppLanguage.CODES): every function
- * aims at the same languages. Home language = the language of the app (English if not in the list); other language =
- * the last selected target that differs from the home language. Shared or selected text in the home language is
- * translated to the other language, anything else to the home language.
+ * Languages and direction of translation. The languages are those of the registry ({@link AppLocale}). Home language =
+ * the language of the app; other language = the last selected target that differs from the home language. Shared or
+ * selected text in the home language is translated to the other language, anything else to the home language.
  */
 public final class TranslationLanguages {
     private TranslationLanguages() {
     }
 
-    /** ISO 639-1 code (name on the screen, reading aloud) and English name for the model prompt; in the same order. */
-    public static final String[] LOCAL = AppLanguage.CODES;
-    public static final String[] CODES = AppLanguage.ENGLISH;
-
     private static final String PREFS = StoredNames.TRANSLATION_PREFS;
     private static final String OTHER = StoredNames.OTHER_LANGUAGE;
 
-    /**
-     * Name of the language in the app's language ("Turkish" / "Türkçe"); the English name if the system does not know
-     * it.
-     */
-    public static String name(int i) {
-        Locale l = Locale.getDefault();
-        String a = Locale.forLanguageTag(AppLanguage.label(LOCAL[i])).getDisplayLanguage(l);
-        if (a.isEmpty() || a.equalsIgnoreCase(LOCAL[i])) return CODES[i];
-        return a.substring(0, 1).toUpperCase(l) + a.substring(1);
+    /** Name of the language in the language of the app ("Turkish" / "Türkçe"). */
+    public static String name(AppLocale l) {
+        return AppLanguage.contentName(l, Locale.getDefault());
     }
 
-    public static String[] names() {
-        String[] a = new String[LOCAL.length];
-        for (int i = 0; i < a.length; i++) a[i] = name(i);
-        return a;
+    /** The same inside a sentence. */
+    public static String nameInSentence(AppLocale l) {
+        return AppLanguage.nameInSentence(l, Locale.getDefault());
     }
 
-    /** The language of the app (English if not in the list). */
-    public static int main(Context c) {
-        int i = AppLanguage.indexOf(AppLanguage.code(c.getResources().getConfiguration().getLocales().get(0)));
-        return i < 0 ? 0 : i;
+    /** The language of the app. */
+    public static AppLocale main(Context c) {
+        return AppLanguage.active(c);
     }
 
     /**
      * The other language: the last selected one; otherwise the next one after the home language in the phone's language
-     * list; otherwise en/tr.
+     * list; otherwise English, or Spanish if the home language is English.
      */
-    public static int other(Context c) {
-        int main = main(c);
-        int i = AppLanguage.indexOf(prefs(c).getString(OTHER, ""));
-        if (i >= 0 && i != main) return i;
-        LocaleList system = LocaleList.getDefault();
-        for (int k = 0; k < system.size(); k++) {
-            int s = AppLanguage.indexOf(AppLanguage.code(system.get(k)));
-            if (s >= 0 && s != main) return s;
+    public static AppLocale other(Context c) {
+        AppLocale main = main(c);
+        AppLocale saved = AppLocale.byTag(prefs(c).getString(OTHER, ""));
+        if (saved != null && saved != main) return saved;
+        for (Locale l : AppLanguage.systemLocales(c)) {
+            AppLocale s = AppLanguage.match(l);
+            if (s != null && s != main) return s;
         }
-        return main == 0 ? AppLanguage.indexOf("tr") : 0;
+        return main == AppLocale.ENGLISH ? AppLocale.byTag("es") : AppLocale.ENGLISH;
     }
 
     /** When the user picks a target: it becomes the other language if it differs from the home language. */
-    public static void selected(Context c, int i) {
-        if (i >= 0 && i != main(c)) prefs(c).edit().putString(OTHER, LOCAL[i]).apply();
+    public static void selected(Context c, AppLocale l) {
+        if (l != main(c)) prefs(c).edit().putString(OTHER, l.tag).apply();
     }
 
     /**
      * Target for text from outside: the other language if the text is in the home language, otherwise the home
      * language.
      */
-    public static int target(Context c, String text) {
-        int main = main(c);
-        return isInHomeLanguage(text, LOCAL[main]) ? other(c) : main;
+    public static AppLocale target(Context c, String text) {
+        AppLocale main = main(c);
+        return isInHomeLanguage(text, main.language()) ? other(c) : main;
     }
 
     /**
@@ -113,7 +99,7 @@ public final class TranslationLanguages {
                     COMMON_ENGLISH);
             case "sw": return countWords(text, "na ya wa kwa ni katika la za hii sana") > countWords(text,
                     COMMON_ENGLISH);
-            case "tl": return countWords(text, "ang ng sa mga ay hindi ako ito na po") > countWords(text, COMMON_ENGLISH);
+            case "fil": return countWords(text, "ang ng sa mga ay hindi ako ito na po") > countWords(text, COMMON_ENGLISH);
             case "en": return asciiLatin(text);
             default: return false;
         }

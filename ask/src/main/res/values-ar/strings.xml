@@ -28,6 +28,7 @@
     <string name="ask_rewriting">جارٍ إعادة كتابة الإجابة</string>
     <string name="ask_retrying">جارٍ إعادة المحاولة</string>
     <string name="ask_answer_file_name">إجابة</string>
+    <string name="ask_question_title">السؤال</string>
     <string name="ask_answer_title">الإجابة</string>
     <string name="ask_save_screen_missing">تعذّر فتح شاشة الحفظ</string>
     <string name="ask_pdf_saved">تم حفظ ملف PDF</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">يُسمح بثلاثين بطاقة على الأكثر.</string>
     <string name="package_error_card_list">قائمة البطاقات تالفة.</string>
     <string name="package_error_card_name">يجب أن يكون ملف البطاقة على شكل \"cards/name.md\": \"%1$s\".</string>
-    <string name="package_error_card_unreadable">تعذّرت قراءة ملف البطاقة (مفقود أو أكبر من 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">تعذّرت قراءة ملف البطاقة (مفقود أو أكبر من 64 KB): %1$s</string>
     <string name="package_error_field_missing">لا يحتوي ملف الحزمة على الحقل \"%1$s\".</string>
     <string name="package_error_field_too_long">يمكن أن يكون \"%1$s\" بطول %2$d حرفًا على الأكثر.</string>
     <string name="package_error_json">تعذّرت قراءة manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">تعذّر فتح منتقي الملفات</string>
     <string name="answer_length_title">طول الإجابة</string>
     <string name="answer_length_description">على هذا الهاتف يكتب النموذج نحو 6–7 أجزاء كلمات في الثانية؛ الإجابة القصيرة تنتهي أسرع. إذا أردت التفاصيل، فاذكر ذلك في سؤالك.</string>
-    <string name="state_selected">محدد</string>
     <string name="settings_saved">تم الحفظ: %1$s</string>
     <string name="action_remove">إزالة</string>
     <string name="package_selected">تم اختيار الحزمة: %1$s</string>

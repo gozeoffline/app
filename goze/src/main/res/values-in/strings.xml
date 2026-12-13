@@ -17,6 +17,10 @@
     <string name="chats_title">Percakapan</string>
     <string name="language_title">Bahasa</string>
     <string name="language_system_default">Bahasa ponsel</string>
+    <string name="language_first_run">Pilih bahasa Goze. Anda dapat mengubahnya nanti dengan tombol bola dunia di layar utama.</string>
+    <string name="language_continue">Lanjutkan dalam bahasa Indonesia</string>
+    <string name="language_search">Cari bahasa</string>
+    <string name="language_no_match">Bahasa tidak ditemukan.</string>
     <string name="action_cancel">Batal</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat, juga untuk pertanyaan lainnya.</string>

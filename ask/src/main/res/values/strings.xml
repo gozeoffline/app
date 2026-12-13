@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Rewriting the answer</string>
     <string name="ask_retrying">Trying again</string>
     <string name="ask_answer_file_name">answer</string>
+    <string name="ask_question_title">Question</string>
     <string name="ask_answer_title">Answer</string>
     <string name="ask_save_screen_missing">Could not open the save screen</string>
     <string name="ask_pdf_saved">PDF saved</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">At most 30 cards are allowed.</string>
     <string name="package_error_card_list">The card list is broken.</string>
     <string name="package_error_card_name">A card file must look like \"cards/name.md\": \"%1$s\".</string>
-    <string name="package_error_card_unreadable">Could not read the card file (missing or larger than 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Could not read the card file (missing or larger than 64 KB): %1$s</string>
     <string name="package_error_field_missing">The package has no \"%1$s\" field.</string>
     <string name="package_error_field_too_long">\"%1$s\" can be at most %2$d characters.</string>
     <string name="package_error_json">Could not read manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Could not open the file picker</string>
     <string name="answer_length_title">Answer length</string>
     <string name="answer_length_description">On this phone the model writes about 6–7 word pieces per second; a short answer finishes sooner. If you want details, just say so in your question.</string>
-    <string name="state_selected">selected</string>
     <string name="settings_saved">Saved: %1$s</string>
     <string name="action_remove">Remove</string>
     <string name="package_selected">Package selected: %1$s</string>

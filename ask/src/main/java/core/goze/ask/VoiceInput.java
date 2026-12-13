@@ -18,6 +18,7 @@ import java.util.List;
 import java.util.Locale;
 
 import core.goze.R;
+import core.goze.theme.AppLanguage;
 
 /**
  * Voice typing, only with on-device recognition (Android 12+). Speech never leaves the phone: only
@@ -93,10 +94,10 @@ final class VoiceInput implements RecognitionListener {
                 } else if (matchesLanguage(downloadable)) {
                     recognizer.triggerModelDownload(intent);
                     listener.note(activity.getString(R.string.speech_downloading,
-                            Locale.getDefault().getDisplayLanguage()));
+                            AppLanguage.nameInSentence(AppLanguage.active(activity), Locale.getDefault())));
                 } else {
                     listener.note(activity.getString(R.string.speech_language_unsupported,
-                            Locale.getDefault().getDisplayLanguage()));
+                            AppLanguage.nameInSentence(AppLanguage.active(activity), Locale.getDefault())));
                 }
             }
 

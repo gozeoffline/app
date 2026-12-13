@@ -14,7 +14,7 @@ import java.io.File;
  * phones with little RAM. Phones with less than 7 GiB in total (6 GB and below) follow a one-model rule: before a
  * service loads its model it tells the other one, which releases its model at once if idle, or after its current work.
  * A released model is loaded again when needed (about 4–5 s). With 8 GB or more both models stay loaded (no waiting
- * when switching). To force the rule for measurements: create the file files/bellek_tek_model.
+ * when switching). To force the rule for measurements: create the file {@link StoredNames#SINGLE_MODEL_FILE} in files/.
  */
 public final class MemoryPolicy {
     private static final String RELEASE = "core.goze.action.RELEASE_MODEL";

@@ -17,6 +17,10 @@
     <string name="chats_title">خبرې اترې</string>
     <string name="language_title">ژبه</string>
     <string name="language_system_default">د تلیفون ژبه</string>
+    <string name="language_first_run">د Goze ژبه وټاکئ. وروسته یې په اصلي سکرین کې د نړۍ د کُرې په تڼۍ بدلولی شئ.</string>
+    <string name="language_continue">په پښتو دوام ورکړئ</string>
+    <string name="language_search">ژبه ولټوئ</string>
+    <string name="language_no_match">هېڅ ژبه ونه موندل شوه.</string>
     <string name="action_cancel">لغوه</string>
     <string name="action_ok">سمه ده</string>
     <string name="home_ask_description">د زلزلې، اور، سیلاب، پېښې یا ورکېدو پر مهال له انټرنېټ پرته لارښوونه، او نورو پوښتنو ته ځوابونه.</string>

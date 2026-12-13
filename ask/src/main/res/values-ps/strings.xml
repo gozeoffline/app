@@ -28,6 +28,7 @@
     <string name="ask_rewriting">ځواب بیا لیکل کېږي</string>
     <string name="ask_retrying">بیا هڅه کېږي</string>
     <string name="ask_answer_file_name">ځواب</string>
+    <string name="ask_question_title">پوښتنه</string>
     <string name="ask_answer_title">ځواب</string>
     <string name="ask_save_screen_missing">د خوندي کولو پرده پرانیستل نشوه</string>
     <string name="ask_pdf_saved">PDF خوندي شو</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">تر 30 کارتونو پورې اجازه ده.</string>
     <string name="package_error_card_list">د کارتونو لېست خراب دی.</string>
     <string name="package_error_card_name">د کارت فایل باید د «cards/name.md» په بڼه وي: «%1$s».</string>
-    <string name="package_error_card_unreadable">د کارت فایل ونه لوستل شو (نشته یا تر 256 KB لوی دی): %1$s</string>
+    <string name="package_error_card_unreadable">د کارت فایل ونه لوستل شو (نشته یا تر 64 KB لوی دی): %1$s</string>
     <string name="package_error_field_missing">بسته د «%1$s» برخه نه لري.</string>
     <string name="package_error_field_too_long">«%1$s» تر %2$d تورو پورې کېدای شي.</string>
     <string name="package_error_json">manifest.json ونه لوستل شو: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">د فایل ټاکونکی پرانیستل نشو</string>
     <string name="answer_length_title">د ځواب اوږدوالی</string>
     <string name="answer_length_description">په دې تلیفون کې ماډل په ثانیه کې شاوخوا 6–7 د کلمو ټوټې لیکي؛ لنډ ځواب ژر پای ته رسېږي. که جزییات غواړئ، په پوښتنه کې یې ووایاست.</string>
-    <string name="state_selected">ټاکل شوی</string>
     <string name="settings_saved">خوندي شو: %1$s</string>
     <string name="action_remove">لرې کړئ</string>
     <string name="package_selected">بسته وټاکل شوه: %1$s</string>

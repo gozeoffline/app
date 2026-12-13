@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Riscrittura della risposta</string>
     <string name="ask_retrying">Nuovo tentativo</string>
     <string name="ask_answer_file_name">risposta</string>
+    <string name="ask_question_title">Domanda</string>
     <string name="ask_answer_title">Risposta</string>
     <string name="ask_save_screen_missing">Impossibile aprire la schermata di salvataggio</string>
     <string name="ask_pdf_saved">PDF salvato</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Sono consentite al massimo 30 schede.</string>
     <string name="package_error_card_list">L\'elenco delle schede è danneggiato.</string>
     <string name="package_error_card_name">Un file di scheda deve avere la forma “cards/name.md”: “%1$s”.</string>
-    <string name="package_error_card_unreadable">Impossibile leggere il file della scheda (assente o più grande di 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">Impossibile leggere il file della scheda (assente o più grande di 64 KB): %1$s</string>
     <string name="package_error_field_missing">Il pacchetto non ha il campo “%1$s”.</string>
     <string name="package_error_field_too_long">“%1$s” può avere al massimo %2$d caratteri.</string>
     <string name="package_error_json">Impossibile leggere manifest.json: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Impossibile aprire il selettore di file</string>
     <string name="answer_length_title">Lunghezza della risposta</string>
     <string name="answer_length_description">Su questo telefono il modello scrive circa 6–7 frammenti di parola al secondo; una risposta breve finisce prima. Se vuoi dettagli, dillo nella domanda.</string>
-    <string name="state_selected">selezionato</string>
     <string name="settings_saved">Salvato: %1$s</string>
     <string name="action_remove">Rimuovi</string>
     <string name="package_selected">Pacchetto selezionato: %1$s</string>

@@ -28,6 +28,7 @@
     <string name="ask_rewriting">जवाफ फेरि लेखिँदैछ</string>
     <string name="ask_retrying">फेरि प्रयास गर्दैछ</string>
     <string name="ask_answer_file_name">जवाफ</string>
+    <string name="ask_question_title">प्रश्न</string>
     <string name="ask_answer_title">जवाफ</string>
     <string name="ask_save_screen_missing">सुरक्षित गर्ने स्क्रिन खोल्न सकिएन</string>
     <string name="ask_pdf_saved">PDF सुरक्षित भयो</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">बढीमा 30 वटा कार्ड अनुमति छ।</string>
     <string name="package_error_card_list">कार्डको सूची बिग्रिएको छ।</string>
     <string name="package_error_card_name">कार्ड फाइल “cards/name.md” को रूपमा हुनुपर्छ: “%1$s”।</string>
-    <string name="package_error_card_unreadable">कार्ड फाइल पढ्न सकिएन (छैन वा 256 KB भन्दा ठूलो छ): %1$s</string>
+    <string name="package_error_card_unreadable">कार्ड फाइल पढ्न सकिएन (छैन वा 64 KB भन्दा ठूलो छ): %1$s</string>
     <string name="package_error_field_missing">प्याकेजमा “%1$s” फिल्ड छैन।</string>
     <string name="package_error_field_too_long">“%1$s” बढीमा %2$d अक्षरको हुन सक्छ।</string>
     <string name="package_error_json">manifest.json पढ्न सकिएन: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">फाइल छनोटकर्ता खोल्न सकिएन</string>
     <string name="answer_length_title">जवाफको लम्बाइ</string>
     <string name="answer_length_description">यो फोनमा मोडलले प्रति सेकेन्ड लगभग 6–7 शब्दांश लेख्छ; छोटो जवाफ छिटो सकिन्छ। विस्तार चाहिए प्रश्नमै भन्नुहोस्।</string>
-    <string name="state_selected">छानिएको</string>
     <string name="settings_saved">सुरक्षित भयो: %1$s</string>
     <string name="action_remove">हटाउनुहोस्</string>
     <string name="package_selected">प्याकेज छानियो: %1$s</string>

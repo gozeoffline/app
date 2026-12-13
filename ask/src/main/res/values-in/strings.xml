@@ -28,6 +28,7 @@
     <string name="ask_rewriting">Menulis ulang jawaban</string>
     <string name="ask_retrying">Mencoba lagi</string>
     <string name="ask_answer_file_name">jawaban</string>
+    <string name="ask_question_title">Pertanyaan</string>
     <string name="ask_answer_title">Jawaban</string>
     <string name="ask_save_screen_missing">Layar simpan tidak dapat dibuka</string>
     <string name="ask_pdf_saved">PDF disimpan</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">Paling banyak 30 kartu yang diizinkan.</string>
     <string name="package_error_card_list">Daftar kartu rusak.</string>
     <string name="package_error_card_name">File kartu harus berbentuk “cards/name.md”: “%1$s”.</string>
-    <string name="package_error_card_unreadable">File kartu tidak dapat dibaca (tidak ada atau lebih dari 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">File kartu tidak dapat dibaca (tidak ada atau lebih dari 64 KB): %1$s</string>
     <string name="package_error_field_missing">Paket tidak punya kolom “%1$s”.</string>
     <string name="package_error_field_too_long">“%1$s” paling banyak %2$d karakter.</string>
     <string name="package_error_json">manifest.json tidak dapat dibaca: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">Pemilih file tidak dapat dibuka</string>
     <string name="answer_length_title">Panjang jawaban</string>
     <string name="answer_length_description">Di ponsel ini, model menulis sekitar 6–7 potongan kata per detik; jawaban singkat lebih cepat selesai. Jika ingin detail, sebutkan dalam pertanyaan Anda.</string>
-    <string name="state_selected">dipilih</string>
     <string name="settings_saved">Disimpan: %1$s</string>
     <string name="action_remove">Hapus</string>
     <string name="package_selected">Paket dipilih: %1$s</string>

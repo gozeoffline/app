@@ -19,13 +19,11 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.AdapterView;
-import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
-import android.widget.Spinner;
 import android.widget.TextView;
 
 import java.util.Locale;
@@ -34,11 +32,16 @@ import java.util.UUID;
 import core.goze.R;
 import core.goze.api.ITranslationService;
 import core.goze.api.ITranslationCallback;
+import core.goze.theme.AppLocale;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
 /** The Goze Translate screen: TranslationService of the same app (process ":translation") does the translation. */
 public class TranslateActivity extends Activity {
+    /** Saved state: the selected target language, and the language of the translation on the screen. */
+    private static final String TARGET = "target";
+    private static final String OUTPUT = "output";
+
     private ITranslationService service;
     private boolean connected;
     private String activeRequest;
@@ -51,7 +54,7 @@ public class TranslateActivity extends Activity {
     private TextView statusText;
     private TextView output;
     private EditText input;
-    private Spinner language;
+    private LanguageSpinner language;
     private final StringBuilder translation = new StringBuilder();
     private Button alternativeButton;
     /** Visible only while translating. */
@@ -59,7 +62,7 @@ public class TranslateActivity extends Activity {
     /** Text from the share menu, translated when the service is connected. */
     private boolean pendingTranslation;
     /** Language of the output (for reading aloud); the one selected when the translation starts. */
-    private int outputLanguage;
+    private AppLocale outputLanguage = AppLocale.ENGLISH;
     private TextToSpeech tts;
     private boolean ttsReady;
     /** Read aloud ↔ stop reading; the icon follows the state. */
@@ -144,6 +147,21 @@ public class TranslateActivity extends Activity {
     }
 
     @Override
+    protected void onSaveInstanceState(Bundle saved) {
+        super.onSaveInstanceState(saved);
+        saved.putString(TARGET, language.selected().tag);
+        saved.putString(OUTPUT, outputLanguage.tag);
+    }
+
+    @Override
+    protected void onRestoreInstanceState(Bundle saved) {
+        super.onRestoreInstanceState(saved);
+        translation.append(output.getText());
+        AppLocale l = AppLocale.byTag(saved.getString(OUTPUT));
+        if (l != null) outputLanguage = l;
+    }
+
+    @Override
     protected void onCreate(Bundle saved) {
         Ui.activity(this);
         super.onCreate(saved);
@@ -157,34 +175,24 @@ public class TranslateActivity extends Activity {
         add(statusText, Theme.S);
 
         input = Ui.input(this, getString(R.string.translate_input_hint));
+        input.setId(R.id.translate_input); // input and output stay when the screen is rebuilt
         input.setMinLines(3);
         input.setGravity(Gravity.TOP | Gravity.START);
         add(input, Theme.M);
 
-        TextView target = Ui.label(this, Theme.Style.OVERLINE, getString(R.string.translate_target_language));
-        target.setTextColor(Ui.t().textMuted);
-        add(target, Theme.L);
-        language = new Spinner(this, Spinner.MODE_DROPDOWN);
-        language.setAdapter(new ArrayAdapter<String>(this, android.R.layout.simple_spinner_dropdown_item,
-                TranslationLanguages.names()) {
-            @Override
-            public View getView(int i, View old, ViewGroup top) {
-                return Ui.pickerRow(super.getView(i, old, top));
-            }
-
-            @Override
-            public View getDropDownView(int i, View old, ViewGroup top) {
-                return Ui.pickerRow(super.getDropDownView(i, old, top));
-            }
-        });
+        TextView targetLabel = Ui.label(this, Theme.Style.OVERLINE, getString(R.string.translate_target_language));
+        targetLabel.setTextColor(Ui.t().textMuted);
+        add(targetLabel, Theme.L);
+        language = new LanguageSpinner(this);
         language.setBackground(Ui.shape(this, Ui.t().backgroundSoft, Ui.t().line, Ui.t().buttonCorner));
         language.setPopupBackgroundDrawable(Ui.shape(this, Ui.t().backgroundSoft, Ui.t().line,
                 Ui.t().cardCorner));
-        language.setSelection(TranslationLanguages.other(this));
+        AppLocale target = saved == null ? null : AppLocale.byTag(saved.getString(TARGET));
+        language.select(target != null ? target : TranslationLanguages.other(this));
         language.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> top, View v, int i, long id) {
-                TranslationLanguages.selected(TranslateActivity.this, i);
+                TranslationLanguages.selected(TranslateActivity.this, language.selected());
             }
 
             @Override
@@ -233,6 +241,8 @@ public class TranslateActivity extends Activity {
         Ui.useContentDirection(output);
         output.setTextColor(Ui.t().textStrong);
         output.setTextIsSelectable(true);
+        output.setId(R.id.translate_output);
+        output.setFreezesText(true);
         output.setMinLines(3);
         Ui.card(output);
         add(output, Theme.XXL);
@@ -329,7 +339,7 @@ public class TranslateActivity extends Activity {
         if (m == null || m.toString().trim().isEmpty()) return;
         String text = m.toString().trim();
         input.setText(text);
-        language.setSelection(TranslationLanguages.target(this, text));
+        language.select(TranslationLanguages.target(this, text));
         pendingTranslation = true;
         if (service != null) {
             try {
@@ -399,9 +409,10 @@ public class TranslateActivity extends Activity {
             if (readButton != null) Ui.hint(readButton, getString(R.string.voice_not_ready_short));
             return false;
         }
-        Voice chosen = Voices.offline(tts, TranslationLanguages.LOCAL[outputLanguage]);
+        Voice chosen = Voices.offline(tts, outputLanguage);
         if (chosen == null) {
-            statusText.setText(getString(R.string.voice_missing, TranslationLanguages.name(outputLanguage)));
+            statusText.setText(getString(R.string.voice_missing,
+                    TranslationLanguages.nameInSentence(outputLanguage)));
             if (readButton != null) Ui.hint(readButton, getString(R.string.voice_missing_short));
             return false;
         }
@@ -418,7 +429,7 @@ public class TranslateActivity extends Activity {
         }
         stop();
         if (tts != null) tts.stop();
-        outputLanguage = language.getSelectedItemPosition();
+        outputLanguage = language.selected();
         running(UUID.randomUUID().toString());
         translation.setLength(0);
         output.setText("");
@@ -429,10 +440,10 @@ public class TranslateActivity extends Activity {
         requestForeground();
         try {
             if (alternative) {
-                service.translateWithOption(activeRequest, text, TranslationLanguages.CODES[outputLanguage],
+                service.translateWithOption(activeRequest, text, outputLanguage.prompt,
                         ITranslationService.OPTION_ALTERNATIVE, result);
             } else {
-                service.translate(activeRequest, text, TranslationLanguages.CODES[outputLanguage], result);
+                service.translate(activeRequest, text, outputLanguage.prompt, result);
             }
         } catch (RemoteException e) {
             running(null);

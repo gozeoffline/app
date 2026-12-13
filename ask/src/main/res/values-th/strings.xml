@@ -28,6 +28,7 @@
     <string name="ask_rewriting">กำลังเขียนคำตอบใหม่</string>
     <string name="ask_retrying">กำลังลองอีกครั้ง</string>
     <string name="ask_answer_file_name">คำตอบ</string>
+    <string name="ask_question_title">คำถาม</string>
     <string name="ask_answer_title">คำตอบ</string>
     <string name="ask_save_screen_missing">เปิดหน้าจอบันทึกไม่ได้</string>
     <string name="ask_pdf_saved">บันทึก PDF แล้ว</string>
@@ -43,7 +44,7 @@
     <string name="package_error_card_count">มีการ์ดได้ไม่เกิน 30 ใบ</string>
     <string name="package_error_card_list">รายการการ์ดเสียหาย</string>
     <string name="package_error_card_name">ไฟล์การ์ดต้องอยู่ในรูปแบบ “cards/name.md”: “%1$s”</string>
-    <string name="package_error_card_unreadable">อ่านไฟล์การ์ดไม่ได้ (ไม่มีอยู่หรือใหญ่กว่า 256 KB): %1$s</string>
+    <string name="package_error_card_unreadable">อ่านไฟล์การ์ดไม่ได้ (ไม่มีอยู่หรือใหญ่กว่า 64 KB): %1$s</string>
     <string name="package_error_field_missing">แพ็กเกจไม่มีช่อง “%1$s”</string>
     <string name="package_error_field_too_long">“%1$s” ยาวได้ไม่เกิน %2$d ตัวอักษร</string>
     <string name="package_error_json">อ่าน manifest.json ไม่ได้: %1$s</string>
@@ -72,7 +73,6 @@
     <string name="file_picker_missing">เปิดตัวเลือกไฟล์ไม่ได้</string>
     <string name="answer_length_title">ความยาวคำตอบ</string>
     <string name="answer_length_description">บนโทรศัพท์เครื่องนี้ โมเดลเขียนได้ประมาณ 6–7 ส่วนคำต่อวินาที คำตอบสั้นจะเสร็จเร็วกว่า หากต้องการรายละเอียด ให้บอกในคำถาม</string>
-    <string name="state_selected">เลือกแล้ว</string>
     <string name="settings_saved">บันทึกแล้ว: %1$s</string>
     <string name="action_remove">ลบออก</string>
     <string name="package_selected">เลือกแพ็กเกจแล้ว: %1$s</string>

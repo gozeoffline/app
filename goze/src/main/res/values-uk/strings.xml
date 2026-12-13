@@ -17,6 +17,10 @@
     <string name="chats_title">Розмови</string>
     <string name="language_title">Мова</string>
     <string name="language_system_default">Мова телефона</string>
+    <string name="language_first_run">Виберіть мову Goze. Пізніше її можна змінити кнопкою з глобусом на головному екрані.</string>
+    <string name="language_continue">Продовжити українською</string>
+    <string name="language_search">Пошук мови</string>
+    <string name="language_no_match">Мову не знайдено.</string>
     <string name="action_cancel">Скасувати</string>
     <string name="action_ok">OK</string>
     <string name="home_ask_description">Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали, а також відповіді на будь-які інші запитання.</string>
