@@ -11,6 +11,6 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = 'goze-proje'
-// Tek uygulama (core.goze): Sor (ask/) ve Çevir (translate/) kaynak klasörü olarak :goze'ye eklenir.
+rootProject.name = 'goze'
+// One app (core.goze): Ask (ask/) and Translate (translate/) are added to :goze as source folders.
 include ':goze'

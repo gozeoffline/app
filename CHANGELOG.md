@@ -18,6 +18,13 @@ First public version.
 - Phone-to-phone sharing of the app and the models over Wi-Fi, without internet, with SHA-256 checks.
 - `core.goze.TRANSLATE` and `core.goze.CHAT` services for other apps.
 
+### Changed
+
+- Source code, comments, resource names and files are in English. Saved data keeps its names, so an update from an
+  earlier build keeps chats, settings, packages, phrases and models (`StoredNames.java`).
+- The address list of a Wi-Fi share is `/CODE/files` and the progress `/CODE/status`. The old list `/CODE/liste` still
+  answers, so earlier builds can receive from this one, and this one from them.
+
 ### Security
 
 - Wi-Fi sharing accepts connections from the local network only and limits open connections and request size.

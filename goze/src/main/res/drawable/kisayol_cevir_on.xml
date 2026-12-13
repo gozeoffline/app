@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Kısayol simgesi ön katmanı: 108 dp içinde 60 dp amblem (uygulama simgesiyle aynı ölçü). -->
-<inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@drawable/amblem_translate" android:inset="24dp" />

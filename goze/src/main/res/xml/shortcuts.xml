@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long press on the icon: straight to Ask or Translate. The home screen stays below and the back key returns to
+     it. targetPackage is the application id (applicationId); if that changes, this must change too. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/shortcut_ask"
+        android:shortcutId="sor"
+        android:shortcutLongLabel="@string/shortcut_ask_long"
+        android:shortcutShortLabel="@string/shortcut_ask_short">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="core.goze.HomeActivity"
+            android:targetPackage="core.goze" />
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="core.goze.ask.ChatActivity"
+            android:targetPackage="core.goze" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/shortcut_translate"
+        android:shortcutId="cevir"
+        android:shortcutLongLabel="@string/shortcut_translate_long"
+        android:shortcutShortLabel="@string/shortcut_translate_short">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetClass="core.goze.HomeActivity"
+            android:targetPackage="core.goze" />
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="core.goze.translate.TranslateActivity"
+            android:targetPackage="core.goze" />
+    </shortcut>
+</shortcuts>

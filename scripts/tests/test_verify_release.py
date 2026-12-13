@@ -38,8 +38,8 @@ class Names(unittest.TestCase):
             self.assertIsNotNone(vr.forbidden(p), p)
 
     def test_product_files_are_kept(self):
-        for p in (".env.example", "README.md", "ask/src/main/java/core/goze/ask/SohbetActivity.java", "build.gradle",
-                  "goze/src/main/java/core/goze/ModelDeposu.java", "packages/example/cards/how.md", "scripts/verify-release.py",
+        for p in (".env.example", "README.md", "ask/src/main/java/core/goze/ask/ChatActivity.java", "build.gradle",
+                  "goze/src/main/java/core/goze/ModelStore.java", "packages/example/cards/how.md", "scripts/verify-release.py",
                   "ask/src/main/assets/packages/emergency/manifest.json", "goze/build.gradle", ".github/workflows/verify.yml"):
             self.assertIsNone(vr.forbidden(p), p)
 

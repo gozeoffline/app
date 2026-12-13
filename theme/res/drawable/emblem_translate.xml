@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emblem of Goze Translate: two opposite arrows with the Goze dot (30,30) in the middle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:pathData="M8,16 H50 M42,8 L50,16 L42,24" />
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:pathData="M52,44 H10 M18,36 L10,44 L18,52" />
+    <path android:fillColor="@color/app_icon_dot"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

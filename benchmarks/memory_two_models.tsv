@@ -1,0 +1,16 @@
+# 10 December 2026, Helio G99, 12 GB RAM. MemoryCheckActivity (debug): load the chat model (cancelled at the first part),
+# translate after 15 s, wait 20 s, exit. PSS in KB (dumpsys meminfo, TOTAL PSS). A: rule off (default with 12 GB).
+# B: one-model rule forced on (a file under files/; on by itself below 7 GiB of RAM).
+run	step	chat_pss_kb	translation_pss_kb
+A	started	16288	-
+A	chat_loaded	1700970	-
+A	translation_starts	1698595	260007
+A	translation_done	1696866	1649586
+A	end	1696865	1649597
+A	exit	113305	58765
+B	started	71261	42961
+B	chat_loaded	1702801	42961
+B	translation_starts	140189	1401965
+B	translation_done	119021	1651513
+B	end	63597	1651342
+B	exit	63524	58721

@@ -1,0 +1,5 @@
+#	label=B2	context=4096	threads=0	load_ms=3998	pss_kb_loaded=1740234
+turn	first_part_ms	total_ms	parts	parts_per_s	truncated	question	answer
+1	1177	4313	24	7.7	false	Merhaba, nasılsın?	Merhaba! Ben bir yapay zeka asistanıyım ve gayet iyiyim. Size nasıl yardımcı olabilirim?
+2	548	1844	10	7.7	false	Türkiye'nin başkenti neresi?	Türkiye'nin başkenti Ankara'dır.
+#	pss_kb_max=1807449

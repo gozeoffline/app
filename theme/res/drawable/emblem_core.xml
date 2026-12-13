@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Goze emblem (logo): a dot in the middle and rings that fade outwards. 3 rings, because the 4 rings of the
+     logo cannot be told apart at small sizes. In the app the lines take the color of the theme and the dot is a
+     separate turquoise layer (Ui.emblem); in the app icon the colors are @color/app_icon_rings and app_icon_dot.
+     Dot (30,30) r=5: same as emblem_dot.xml. Same paths as WebTheme.EMBLEM_SVG. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3" android:strokeAlpha="0.4"
+        android:pathData="M30,3 A27,27 0 1,1 30,57 A27,27 0 1,1 30,3 Z" />
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3" android:strokeAlpha="0.7"
+        android:pathData="M30,11.5 A18.5,18.5 0 1,1 30,48.5 A18.5,18.5 0 1,1 30,11.5 Z" />
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3"
+        android:pathData="M30,19.5 A10.5,10.5 0 1,1 30,40.5 A10.5,10.5 0 1,1 30,19.5 Z" />
+    <path android:fillColor="@color/app_icon_dot"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

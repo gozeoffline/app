@@ -1,0 +1,21 @@
+# Quality test in Turkish: each question in a new chat; the last one refers to the answer before it.
+Afet çantasına neler koymalıyım? Kısaca madde madde yaz.
+@new
+Deprem anında evdeysem ne yapmalıyım?
+@new
+Türkiye'nin en uzun nehri hangisidir?
+@new
+Ev sahibime kombinin bozulduğunu kibarca bildiren kısa bir mesaj yaz.
+@new
+Fotosentezi bir çocuğa anlatır gibi açıkla.
+@new
+Kişi başı 80 gram pirinç hesabıyla 15 kişiye kaç kilo pirinç gerekir?
+@new
+"Damlaya damlaya göl olur" atasözünün anlamı nedir?
+@new
+Ateşi 39 derece olan bir çocuk için evde ne yapılabilir, ne zaman doktora gidilmeli?
+@new
+İstanbul hangi yıl fethedildi ve fetheden padişah kimdi?
+@new
+Kırık kemik şüphesinde ilk yardım nasıl yapılır?
+Bunu üç cümleyle özetle.

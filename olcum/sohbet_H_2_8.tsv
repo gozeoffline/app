@@ -1,6 +1,0 @@
-#	etiket=H_2_8	baglam=4096	is=2	isb=8	azami=96	yukleme_ms=4662	pss_kb_yuklu=4182448
-tur	ilk_parca_ms	toplam_ms	parca	parca_sn	yarim	soru	cevap
-1	4274	19081	96	6.5	true	Deprem oldu, şimdi ne yapmalıyım?	Deprem sırasında yapmanız gerekenler: /  / 1. **Hemen güvenli bir yere gidin.** Mümkünse sağlam bir masa veya direğin altına girin. / 2. **Sakin kalın.** Panik yapmak durumu kötüleştirir. / 3. **Eğer hareket edebiliyorsanız, dışarı çıkın.** Bina hasarı olup olmadığını kontrol edin. / 4. **Gaz, elektrik ve su kaplarını kapatın.** Hasar veya sızıntı
-2	586	15144	96	6.6	true	Birinin kanaması var, nasıl durdururum?	Birinin kanaması varsa, yapmanız gerekenler: /  / 1. **Sakin kalın.** / 2. **Kanayan bölgeyi temizleyin.** / 3. **Temiz bir bez veya kumaş parçası ile doğrudan yara üzerine baskı uygulayın.** / 4. **Baskıyı birkaç dakika boyunca sürdürün.** / 5. **Yara bandı veya temiz bir bezle sarın (çok sıkı olmayacak şekilde).** / 6.
-3	590	15257	96	6.5	true	Yangın çıkınca evden nasıl çıkarım?	Yangın durumunda yapmanız gerekenler: /  / 1. **Hemen panik yapmayın.** / 2. **Tüm aile üyelerini uyarmak için yüksek sesle bağırın.** / 3. **Duman az olduğu sürece yavaşça pencereye gidip dışarı çıkmaya çalışın.** / 4. **Kapıları ve pencereleri kapatın.** Bu, alevlerin içeri girmesini yavaşlatır. / 5. **
-#	pss_kb_en_cok=1905056

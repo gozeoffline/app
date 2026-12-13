@@ -86,7 +86,7 @@ translated. Format and limits: [packages/README.md](packages/README.md), example
 ## For app developers
 
 Goze exposes its models as bound services, so your app can translate or chat on-device without shipping a model.
-The contract is in [sozlesme/core/goze/api](sozlesme/core/goze/api) (AIDL). New methods are only ever added at the
+The contract is in [contract/core/goze/api](contract/core/goze/api) (AIDL). New methods are only ever added at the
 end.
 
 | Action | Interface | Callbacks |
@@ -98,7 +98,7 @@ Copy the `.aidl` files into your project under the same package, declare
 `<queries><package android:name="core.goze" /></queries>` in your manifest and bind with
 `new Intent("core.goze.TRANSLATE").setPackage("core.goze")`. `targetLanguage` is an English language name
 (`"Turkish"`). Text arrives in pieces through `onPartial`. Request ids must be unique per app while a request is running. One request runs at a time; others wait in line. Goze's own
-Translate screen is a working client: [translate/src/main/java/core/goze/translate/AnaActivity.java](translate/src/main/java/core/goze/translate/AnaActivity.java).
+Translate screen is a working client: [translate/src/main/java/core/goze/translate/TranslateActivity.java](translate/src/main/java/core/goze/translate/TranslateActivity.java).
 
 ## Building
 
@@ -125,21 +125,18 @@ without dot-product instructions and uses them where they exist. Don't add a fix
 |---|---|
 | `goze/` | The Gradle module: home screen, model services, engine (JNI), sharing |
 | `ask/`, `translate/` | Ask and Translate screens (source folders of `:goze`, not separate modules) |
-| `tema/` | All visual styling: colors, type, spacing, emblems, the web page theme |
-| `sozlesme/` | AIDL contract for other apps |
+| `theme/` | All visual styling: colors, type, spacing, emblems, the web page theme |
+| `contract/` | AIDL contract for other apps |
 | `packages/` | Ask package format and example |
 | `docs/` | [Architecture](docs/architecture.md) and the reasons behind it |
-| `olcum/` | Raw speed, memory and quality measurements |
-| `scripts/`, `.githooks/` | Release gate and Git hooks |
-
-Code names inside the app are Turkish (*Sor* = Ask, *Çevir* = Translate, *tema* = theme, *sözleşme* = contract);
-external contracts (AIDL, package schema) are English.
+| `benchmarks/` | Raw speed, memory and quality measurements |
+| `scripts/`, `.githooks/` | Release gate, translation tools and Git hooks |
 
 ## Languages
 
 Goze targets 30 languages in every part: interface, Translate, Emergency talk phrases, the built-in Ask package and
-the store listing. The list lives in one place, `Dil.KODLAR` in `tema/`; `python araclar/dil_kapsami.py` shows what
-each part covers. Everything except the store listing (English and Turkish) is complete. Languages other than English
+the store listing. The list lives in one place, `AppLanguage.CODES` in `theme/`; `python scripts/verify-i18n.py`
+shows what each part covers. Everything except the store listing (English and Turkish) is complete. Languages other than English
 and Turkish were translated by machine and still need review by native speakers, above all Amharic, Pashto, Kurdish,
 Nepali, Marathi, Telugu, Tamil and Swahili. Arabic-script languages are laid out right to left.
 

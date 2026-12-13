@@ -74,9 +74,9 @@ ATTRIBUTION_EXEMPT = {"scripts/verify-release.py", "scripts/tests/test_verify_re
 # Binary files are opaque to reviewers: each one is listed here with its SHA-256 after its origin has been checked.
 BINARIES = {
     "gradle/wrapper/gradle-wrapper.jar": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
-    "tema/assets/yazi/inter_400.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
-    "tema/assets/yazi/inter_600.ttf": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
-    "tema/assets/yazi/inter_700.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+    "theme/assets/fonts/inter_400.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+    "theme/assets/fonts/inter_600.ttf": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
+    "theme/assets/fonts/inter_700.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
     "fastlane/metadata/android/en-US/images/icon.png": "189acd785d5d00acdacad0cd1168c4d7a37608d1beb1e9e8a9b2f7a60cb92d23",
 }
 PNG_ALLOWED = {"IHDR", "PLTE", "tRNS", "IDAT", "IEND", "sRGB", "gAMA", "cHRM", "sBIT", "bKGD", "pHYs"}
@@ -87,7 +87,7 @@ COMPONENTS = [
     ("llama.cpp", "MIT", "pkg:github/ggml-org/llama.cpp@{commit}", "licenses/llama.cpp-MIT.txt"),
     ("llamafile", "MIT", None, "licenses/llamafile-MIT.txt"),
     ("YaRN", "MIT", None, "licenses/yarn-MIT.txt"),
-    ("Inter", "OFL-1.1", "pkg:github/rsms/inter", "tema/assets/yazi/INTER_LISANS.txt"),
+    ("Inter", "OFL-1.1", "pkg:github/rsms/inter", "theme/assets/fonts/INTER_LICENSE.txt"),
     ("Material Icons", "Apache-2.0", "pkg:github/google/material-design-icons", "LICENSE"),
 ]
 
@@ -460,7 +460,7 @@ def check_tests(report):
     r = run([sys.executable, "-m", "unittest", "discover", "-s", "scripts/tests"])
     report.add("11 Tests: release gate", FAIL if r.returncode else PASS,
                r.stderr.strip().splitlines()[-SHOWN:] if r.returncode else ())
-    r = run([sys.executable, "-I", "araclar/dil_kapsami.py"], env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    r = run([sys.executable, "-I", "scripts/verify-i18n.py"], env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     report.add("11 Tests: languages and placeholders", FAIL if r.returncode else PASS,
                (r.stdout + r.stderr).strip().splitlines()[-SHOWN:] if r.returncode else ())
     results = ROOT / "goze/build/test-results/testDebugUnitTest"
@@ -494,13 +494,13 @@ def elf_sections(data):
 
 
 APK_ENTRIES = ["AndroidManifest.xml", "resources.arsc", "classes*.dex", "res/*", "lib/arm64-v8a/lib*.so",
-               "assets/lisanslar/*", "assets/packages/*", "assets/phrases/*.json", "assets/yazi/*",
+               "assets/licenses/*", "assets/packages/*", "assets/phrases/*.json", "assets/fonts/*",
                "META-INF/com/android/build/gradle/app-metadata.properties", "META-INF/version-control-info.textproto"]
 LOCAL_PATH = re.compile(rb"(?i)[a-z]:[\\/]+(?:users|projects|work|src)[\\/][ -~]|/home/[a-z0-9._-]+/|/users/[a-z0-9._-]+/")
 # Folder or file in the APK → where its content comes from
 SOURCES = {"assets/phrases/": "translate/src/main/assets/phrases/", "assets/packages/": "ask/src/main/assets/packages/",
-           "assets/yazi/": "tema/assets/yazi/", "assets/lisanslar/Apache-2.0.txt": "LICENSE",
-           "assets/lisanslar/NOTICE": "NOTICE", "assets/lisanslar/": "licenses/"}
+           "assets/fonts/": "theme/assets/fonts/", "assets/licenses/Apache-2.0.txt": "LICENSE",
+           "assets/licenses/NOTICE": "NOTICE", "assets/licenses/": "licenses/"}
 
 
 def source_of(entry):
@@ -526,13 +526,13 @@ def apk_findings(apk, patterns):
             found += [f"{n}: {h}" for h in private_hits(data.decode("latin-1"), patterns)]
             if n.endswith(".so") and any(s.startswith(".debug") or s == ".symtab" for s in elf_sections(data)):
                 found.append(f"{n}: debug symbols")
-            if n.endswith(".dex") and re.search(rb"(Sinama|Olcum)Activity", data):
+            if n.endswith(".dex") and re.search(rb"(Check|Benchmark)Activity", data):
                 found.append(f"{n}: debug-only screen")
             source = source_of(n)
             if source and (not (ROOT / source).is_file() or
                            (ROOT / source).read_bytes().replace(b"\r\n", b"\n") != data.replace(b"\r\n", b"\n")):
                 found.append(f"{n}: differs from {source}")
-    texts = {"assets/lisanslar/NOTICE"} | {"assets/lisanslar/" + c[3][9:] for c in COMPONENTS if c[3].startswith("licenses/")}
+    texts = {"assets/licenses/NOTICE"} | {"assets/licenses/" + c[3][9:] for c in COMPONENTS if c[3].startswith("licenses/")}
     return found + [f"{t}: license text missing from the package" for t in sorted(texts - set(names))]
 
 

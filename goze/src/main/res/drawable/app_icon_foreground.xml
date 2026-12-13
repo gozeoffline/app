@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emblem is 60 dp in the 108 dp icon layer: inside the safe area (66 dp). -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/emblem_core" android:inset="24dp" />
