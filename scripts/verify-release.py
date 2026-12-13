@@ -451,7 +451,9 @@ def check_sast(report):
 def gradle(*tasks):
     start = [ROOT / "gradlew.bat"] if os.name == "nt" else ["sh", ROOT / "gradlew"]
     r = run([*start, "--console=plain", "-q", *tasks])
-    return r.returncode, [s.strip() for s in r.stderr.splitlines() if s.strip() and not s.startswith("warning")]
+    lines = [s.strip() for s in r.stderr.splitlines() if s.strip() and not s.startswith("warning")]
+    # When one library cannot be resolved, Gradle first lists every locked one as unresolved: the cause goes on top.
+    return r.returncode, sorted(lines, key=lambda s: "part of the dependency lock state" in s)
 
 
 def check_tests(report):

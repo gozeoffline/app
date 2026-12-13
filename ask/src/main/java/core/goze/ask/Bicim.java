@@ -11,6 +11,10 @@ import android.text.style.RelativeSizeSpan;
 import android.text.style.StyleSpan;
 import android.text.style.TypefaceSpan;
 
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Locale;
+import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -19,13 +23,13 @@ import core.goze.tema.Tema;
 
 /** Modelin Markdown çıktısının en sık kısımları: başlık, madde, **kalın**, `kod`, ``` blok. Renkler temadan. */
 final class Bicim {
-    private static final Pattern BASLIK = Pattern.compile("^#{1,6}\\s+(.*)$");
-    private static final Pattern MADDE = Pattern.compile("^(\\s*)[-*+]\\s+(.*)$");
-    private static final Pattern HTML_DUGME =
-            Pattern.compile("(?i)<button\\b[^>]*>.*?</button>|<(?:input|button|img)\\b[^>]*/?>");
-    private static final Pattern HTML_ETIKET = Pattern.compile(
-            "(?i)</?(?:a|b|i|u|em|strong|span|div|p|br|font|center|form|button)\\b[^>]*>");
-    private static final int E =Spanned.SPAN_EXCLUSIVE_EXCLUSIVE;
+    // Ardından gelen boşlukları desen değil bastanKirp atlar: "\s+(.*)" uzun boşluk dizilerinde karesel yavaşlar.
+    private static final Pattern BASLIK = Pattern.compile("^#{1,6}\\s(.*)$");
+    private static final Pattern MADDE = Pattern.compile("^(\\s*)[-*+]\\s(.*)$");
+    private static final String DUGME_SONU = "</button>";
+    private static final Set<String> HTML = new HashSet<>(Arrays.asList("a", "b", "i", "u", "em", "strong", "span",
+            "div", "p", "br", "font", "center", "form", "button"));
+    private static final int E = Spanned.SPAN_EXCLUSIVE_EXCLUSIVE;
 
     private Bicim() {
     }
@@ -52,20 +56,20 @@ final class Bicim {
             } else {
                 // Model ara sıra HTML yazıyor (ör. "<button>PDF Oluştur</button>"): düğme/girdi öğesi tümüyle,
                 // diğer sık etiketler yalnız etiket olarak silinir. Yalnız HTML'den oluşan satır hiç gösterilmez.
-                String temiz = HTML_ETIKET.matcher(HTML_DUGME.matcher(satir).replaceAll("")).replaceAll("");
+                String temiz = htmlsiz(satir);
                 if (!satir.trim().isEmpty() && temiz.trim().isEmpty()) continue;
                 satir = temiz;
                 Matcher b = BASLIK.matcher(satir);
                 Matcher m = MADDE.matcher(satir);
                 if (b.matches()) {
-                    satirIci(c, tm, s, b.group(1));
+                    satirIci(c, tm, s, bastanKirp(b.group(1)));
                     kalin(c, s, bas);
                     s.setSpan(new RelativeSizeSpan(1.15f), bas, s.length(), E);
                     s.setSpan(new ForegroundColorSpan(tm.yaziGuclu), bas, s.length(), E);
                 } else if (m.matches()) {
                     s.append(m.group(1)).append("•  ");
                     s.setSpan(new ForegroundColorSpan(tm.yaziSoluk), s.length() - 3, s.length() - 2, E);
-                    satirIci(c, tm, s, m.group(2));
+                    satirIci(c, tm, s, bastanKirp(m.group(2)));
                 } else {
                     satirIci(c, tm, s, satir);
                 }
@@ -73,6 +77,54 @@ final class Bicim {
             if (i < satirlar.length - 1) s.append('\n');
         }
         return s;
+    }
+
+    /**
+     * Düğme ve girdi öğelerini, sık HTML etiketlerini siler. Metin dışarıdan eklenen bir paketten de gelebildiği için
+     * tek geçişte, düzenli ifadesiz çalışır: kapanmayan binlerce etiket ekranı dondurmaz.
+     */
+    static String htmlsiz(String s) {
+        int i = s.indexOf('<');
+        if (i < 0) return s;
+        StringBuilder b = new StringBuilder(s.length());
+        int yazilan = 0;
+        int kapanis = -1;
+        int dugmeSonu = -1;
+        while (i >= 0) {
+            if (kapanis < i) kapanis = s.indexOf('>', i);
+            if (kapanis < 0) break;
+            boolean son = s.startsWith("/", i + 1);
+            int a = son ? i + 2 : i + 1;
+            int z = a;
+            while (z < kapanis && z - a <= 6 && (Character.isLetterOrDigit(s.charAt(z)) || s.charAt(z) == '_')) z++;
+            String ad = s.substring(a, z).toLowerCase(Locale.ROOT);
+            int bitis = -1;
+            if (HTML.contains(ad) || !son && (ad.equals("input") || ad.equals("img"))) bitis = kapanis + 1;
+            if (!son && ad.equals("button")) {
+                if (dugmeSonu <= kapanis && dugmeSonu != s.length()) dugmeSonu = dugmeSonu(s, kapanis + 1);
+                if (dugmeSonu < s.length()) bitis = dugmeSonu + DUGME_SONU.length();
+            }
+            if (bitis > 0) {
+                b.append(s, yazilan, i);
+                yazilan = bitis;
+            }
+            i = s.indexOf('<', bitis > 0 ? bitis : i + 1);
+        }
+        return b.append(s, yazilan, s.length()).toString();
+    }
+
+    /** Sonraki {@code </button>}; yoksa metnin uzunluğu. */
+    private static int dugmeSonu(String s, int bas) {
+        for (int i = s.indexOf('<', bas); i >= 0; i = s.indexOf('<', i + 1)) {
+            if (s.regionMatches(true, i, DUGME_SONU, 0, DUGME_SONU.length())) return i;
+        }
+        return s.length();
+    }
+
+    private static String bastanKirp(String s) {
+        int i = 0;
+        while (i < s.length() && Character.isWhitespace(s.charAt(i))) i++;
+        return s.substring(i);
     }
 
     private static void kalin(Context c, SpannableStringBuilder s, int bas) {
