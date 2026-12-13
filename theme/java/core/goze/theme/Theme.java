@@ -90,6 +90,9 @@ public final class Theme {
     /** Spacing scale based on 4 px (dp). */
     public static final int XXS = 2, XS = 4, S = 8, M = 12, L = 16, XL = 20, XXL = 24, X3 = 32, X4 = 40, X5 = 48;
 
+    /** Smallest height and width of something that has to be hit in a hurry or by somebody who is hurt (dp). */
+    public static final int TOUCH = 48;
+
     /** Text styles: size (sp), weight, line height (sp), letter spacing (px). */
     public enum Style {
         DISPLAY_L(36, 400, 40, -0.9f),

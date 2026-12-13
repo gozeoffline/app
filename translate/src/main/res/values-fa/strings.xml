@@ -16,7 +16,7 @@
     <string name="translate_working">در حال ترجمه…</string>
     <string name="emergency_talk_title">ارتباط اضطراری</string>
     <string name="home_emergency_talk_description">جمله‌هایی برای نشان دادن به امدادگران و کادر درمان به زبان خودشان.</string>
-    <string name="emergency_talk_description">روی یک جمله بزنید تا به زبان آن‌ها با حروف درشت نمایش داده شود. بدون اینترنت کار می‌کند.</string>
+    <string name="emergency_talk_description">روی یک جمله بزنید و گوشی را بین خودتان بگذارید: هرکس به زبان خودش می‌خواند و جواب می‌دهد. بدون اینترنت کار می‌کند.</string>
     <string name="emergency_talk_their_language">زبان آن‌ها</string>
     <string name="emergency_talk_own_sentence">یا جملهٔ خودتان را بنویسید</string>
     <string name="emergency_talk_translate_and_show">ترجمه کن و نشان بده</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">آماده‌سازی %1$d جملهٔ دیگر</string>
     <string name="emergency_talk_needs_model">به مدل ترجمه نیاز دارد</string>
     <string name="machine_translation">ترجمهٔ ماشینی</string>
-    <string name="phrase_turn_around">چرخاندن به سمت طرف مقابل</string>
+    <string name="face_to_face_title">رو در رو</string>
+    <string name="face_to_face_own">پیام شما</string>
+    <string name="face_to_face_incoming">پیام دریافتی</string>
+    <string name="face_to_face_speak">صحبت کنید</string>
+    <string name="face_to_face_phrases">جمله‌ها</string>
+    <string name="face_to_face_show">نمایش</string>
+    <string name="face_to_face_unknown">زبانش را نمی‌دانم</string>
+    <string name="face_to_face_other_speaking">طرف مقابل صحبت می‌کند…</string>
+    <string name="face_to_face_finish">تمام شد</string>
+    <string name="face_to_face_no_speech">روی این گوشی نمی‌توان به این زبان صحبت کرد. از جمله‌ها استفاده کنید.</string>
+    <string name="face_to_face_speech_failed">نشد. دوباره صحبت کنید یا از جمله‌ها استفاده کنید.</string>
+    <string name="face_to_face_not_available">این پیام به این زبان موجود نیست.</string>
+    <string name="face_to_face_yes">بله</string>
+    <string name="face_to_face_no">نه</string>
+    <string name="face_to_face_not_understood">متوجه نمی‌شوم</string>
+    <string name="face_to_face_listening">گوش می‌دهم…</string>
+    <string name="face_to_face_not_translated">ترجمه نشد.</string>
     <string name="action_close">بستن</string>
 </resources>

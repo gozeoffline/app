@@ -12,8 +12,12 @@ First public version.
 - **Ask**: offline chat assistant, built first for emergencies. Packages set its focus; answers can be saved as PDF or
   read aloud; voice input uses only on-device recognition.
 - **Translate**: 30 languages, from the share menu and the text selection menu of other apps too.
-- **Emergency talk**: 37 phrases in 5 groups to show or play to rescuers and medical staff. Ready in 30 languages;
-  machine translations are marked.
+- **Emergency talk**: 37 phrases in 5 groups. A tapped phrase opens **Face to face**: two people use one phone that lies
+  between them, the upper half of the screen turned towards the other person. Each reads and answers in their own
+  language, with ready phrases and Yes / No / I don't understand (no model or microphone needed) or by speaking
+  (on-device recognition, Android 12+, and the translation model). The other person can choose their language, also if
+  you do not know it. "Show" fills the screen with the message. Phrases are ready in 30 languages; machine translations
+  are marked. What is said is never saved.
 - Interface and built-in emergency package in 30 languages, including right-to-left layouts.
 - Language screen with search: English first, then every language under its own name and in its own script, whatever
   the language of the app. It opens by itself on the first start if Goze has none of the phone's languages, with English

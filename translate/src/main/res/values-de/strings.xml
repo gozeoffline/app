@@ -16,7 +16,7 @@
     <string name="translate_working">Wird übersetzt…</string>
     <string name="emergency_talk_title">Notfall-Verständigung</string>
     <string name="home_emergency_talk_description">Sätze, die Sie Rettungs- und Sanitätskräften in deren Sprache zeigen können.</string>
-    <string name="emergency_talk_description">Tippen Sie auf einen Satz, um ihn groß in deren Sprache anzuzeigen. Funktioniert ohne Internet.</string>
+    <string name="emergency_talk_description">Tippen Sie auf einen Satz und legen Sie das Telefon zwischen sich: Beide lesen und antworten in der eigenen Sprache. Funktioniert ohne Internet.</string>
     <string name="emergency_talk_their_language">Deren Sprache</string>
     <string name="emergency_talk_own_sentence">Oder eigenen Satz schreiben</string>
     <string name="emergency_talk_translate_and_show">Übersetzen und anzeigen</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Die übrigen %1$d vorbereiten</string>
     <string name="emergency_talk_needs_model">Braucht das Übersetzungsmodell</string>
     <string name="machine_translation">Maschinelle Übersetzung</string>
-    <string name="phrase_turn_around">Zum Gegenüber drehen</string>
+    <string name="face_to_face_title">Von Angesicht zu Angesicht</string>
+    <string name="face_to_face_own">Ihre Nachricht</string>
+    <string name="face_to_face_incoming">Eingehende Nachricht</string>
+    <string name="face_to_face_speak">Sprechen</string>
+    <string name="face_to_face_phrases">Sätze</string>
+    <string name="face_to_face_show">Zeigen</string>
+    <string name="face_to_face_unknown">Ich kenne die Sprache nicht</string>
+    <string name="face_to_face_other_speaking">Ihr Gegenüber spricht…</string>
+    <string name="face_to_face_finish">Fertig</string>
+    <string name="face_to_face_no_speech">Sprechen ist in dieser Sprache auf diesem Telefon nicht möglich. Nutzen Sie die Sätze.</string>
+    <string name="face_to_face_speech_failed">Das hat nicht geklappt. Sprechen Sie noch einmal oder nutzen Sie die Sätze.</string>
+    <string name="face_to_face_not_available">Diese Nachricht gibt es in dieser Sprache nicht.</string>
+    <string name="face_to_face_yes">Ja</string>
+    <string name="face_to_face_no">Nein</string>
+    <string name="face_to_face_not_understood">Ich verstehe nicht</string>
+    <string name="face_to_face_listening">Ich höre zu…</string>
+    <string name="face_to_face_not_translated">Übersetzung nicht möglich.</string>
     <string name="action_close">Schließen</string>
 </resources>

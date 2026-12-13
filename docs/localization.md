@@ -26,8 +26,13 @@ The choice is stored in one place: `LocaleManager` on Android 13 and later, a pr
 an older Android moves to the system after the phone is updated. Nothing is sent anywhere to find the language.
 
 The languages for translation and for voices are separate from this. Translate and Emergency talk offer the same
-languages, because the translation model knows all of them, but remember their own target. The text language of a chat
-is whatever the user writes in.
+languages, because the translation model knows all of them. Translate remembers its target; Emergency talk starts with
+"I don't know their language" and keeps the chosen one only while its screens are open. The text language of a chat is
+whatever the user writes in.
+
+In Face to face each half of the screen is in the language of the person it faces, independent of the language of the
+app (`Ui.inLanguage`). Phrases, translation, speech recognition and reading aloud are looked up separately for each
+language: what the phone cannot do for a language is not offered there, the phrases always are.
 
 ## The language screen
 
@@ -85,6 +90,7 @@ languages, check on a phone that the letters are drawn.
 | Ask | the chat assistant | a short imperative: "ask" (`product_ask`) |
 | Translate | the translator | a short imperative (`product_translate`) |
 | Emergency talk | phrases to show to rescuers | communication in an emergency, not a phone call |
+| Face to face | two people talk over one phone | in person, not a video call |
 | package | file that sets what Ask is for | the word for a parcel or bundle, not "app" |
 | card | a page of information in a package | like an index card, not a bank card |
 | model | the AI file that answers or translates | the usual technical word |

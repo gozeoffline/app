@@ -5,9 +5,12 @@ import android.app.AlertDialog;
 import android.app.Application;
 import android.content.Context;
 import android.content.res.ColorStateList;
+import android.content.res.Configuration;
 import android.graphics.Bitmap;
+import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.Insets;
+import android.graphics.Paint;
 import android.graphics.Typeface;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.ColorDrawable;
@@ -20,11 +23,14 @@ import android.os.Build;
 import android.os.Bundle;
 import android.text.Layout;
 import android.text.SpannableString;
+import android.text.SpannableStringBuilder;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
+import android.text.style.ReplacementSpan;
 import android.text.TextPaint;
 import android.text.TextUtils;
 import android.util.TypedValue;
+import android.view.ContextThemeWrapper;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -158,6 +164,21 @@ public final class Ui {
                 return all;
             }
         });
+    }
+
+    /**
+     * A context for a part of the screen that somebody reads in another language: texts, direction and letter shapes
+     * follow that language. Controls in little space would leave no room for the content with a very large system font,
+     * so it counts here only up to maxFontScale.
+     */
+    public static Context inLanguage(Activity a, AppLocale l, float maxFontScale) {
+        Configuration k = new Configuration();
+        k.setLocale(l.locale());
+        k.fontScale = Math.min(maxFontScale, a.getResources().getConfiguration().fontScale);
+        ContextThemeWrapper c = new ContextThemeWrapper(a, t().dark ? android.R.style.Theme_Material_NoActionBar
+                : android.R.style.Theme_Material_Light_NoActionBar);
+        c.applyOverrideConfiguration(k);
+        return c;
     }
 
     // ---------------------------------------------------------------- text
@@ -356,6 +377,47 @@ public final class Ui {
         return d;
     }
 
+    /** Text with an icon in front (20 dp, in the given color): the icon stays next to the words in every direction. */
+    public static CharSequence withIcon(Context c, String icon, int color, CharSequence text) {
+        Drawable d = smallIcon(c, icon);
+        d.setTint(color);
+        d.setBounds(0, 0, dp(c, 20), dp(c, 20));
+        SpannableStringBuilder s = new SpannableStringBuilder("\uFFFC");
+        s.setSpan(new InlineIcon(d), 0, 1, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        return text.length() == 0 ? s : s.append("\u00A0 ").append(text);
+    }
+
+    /** An icon in the middle of the line; Android's own way of doing this exists only since Android 10. */
+    private static final class InlineIcon extends ReplacementSpan {
+        private final Drawable icon;
+
+        InlineIcon(Drawable icon) {
+            this.icon = icon;
+        }
+
+        @Override
+        public int getSize(Paint p, CharSequence text, int start, int end, Paint.FontMetricsInt m) {
+            if (m != null) p.getFontMetricsInt(m); // the height of the line if there is no other text in it
+            return icon.getBounds().width();
+        }
+
+        @Override
+        public void draw(Canvas canvas, CharSequence text, int start, int end, float x, int top, int y, int bottom,
+                         Paint p) {
+            Paint.FontMetricsInt m = p.getFontMetricsInt();
+            canvas.save();
+            canvas.translate(x, y + (m.ascent + m.descent - icon.getBounds().height()) / 2f);
+            icon.draw(canvas);
+            canvas.restore();
+        }
+    }
+
+    /** Sets the text of a button or label with an icon; screen readers hear only the words. */
+    public static void iconText(TextView v, String icon, CharSequence text) {
+        v.setText(withIcon(v.getContext(), icon, v.getCurrentTextColor(), text));
+        v.setContentDescription(text);
+    }
+
     /** Changes the icon of an icon button (for example send ↔ stop); the description is for screen readers. */
     public static void icon(ImageButton b, String name, CharSequence description) {
         Context c = b.getContext();
@@ -366,8 +428,8 @@ public final class Ui {
     }
 
     /**
-     * PRIMARY: filled with the accent color (for example while listening); CHIP: small, pill-shaped; the others are
-     * outlined.
+     * PRIMARY: filled with the accent color (for example while listening); CHIP: small, pill-shaped; GHOST: without a
+     * border; OUTLINED.
      */
     public static void setIconButtonKind(ImageButton b, Kind kind) {
         Context c = b.getContext();
@@ -389,6 +451,10 @@ public final class Ui {
             b.setBackground(ripple(c, shape(c, t.accent, Color.TRANSPARENT, t.buttonCorner), t.buttonCorner,
                     withAlpha(t.onAccent, 0x33)));
             b.setColorFilter(t.onAccent);
+        } else if (kind == Kind.GHOST) {
+            b.setBackground(ripple(c, shape(c, Color.TRANSPARENT, Color.TRANSPARENT, t.buttonCorner), t.buttonCorner,
+                    withAlpha(t.accentSoft, 0x33)));
+            b.setColorFilter(t.accentSoft);
         } else {
             b.setBackground(ripple(c, shape(c, t.background, t.line, t.buttonCorner), t.buttonCorner,
                     withAlpha(t.text, 0x22)));
@@ -735,9 +801,7 @@ public final class Ui {
         public ImageButton iconAction(String icon, CharSequence name, View.OnClickListener d) {
             Context c = view.getContext();
             ImageButton b = iconButton(c, icon, name);
-            b.setBackground(ripple(c, shape(c, Color.TRANSPARENT, Color.TRANSPARENT, t().buttonCorner),
-                    t().buttonCorner, withAlpha(t().accentSoft, 0x33)));
-            b.setColorFilter(t().accentSoft);
+            setIconButtonKind(b, Kind.GHOST);
             b.setOnClickListener(d);
             actions.addView(b);
             return b;

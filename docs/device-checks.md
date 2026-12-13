@@ -43,14 +43,15 @@ used for this table.
 | `system-default` | With `fi-FI`: English, no new question; after changing the phone to `ur-PK`: Urdu | PASS | A16, A7 | 2026-12-14 |
 | `region-and-script` | `LanguageCheckActivity`: 26 locales, none wrong | PASS | A16, A7 | 2026-12-14 |
 | `android-12-or-older` | The rows marked A7; an old saved `tl` opens in Filipino | PASS | A7 | 2026-12-14 |
-| `offline` | Every check on A16 was made in airplane mode | PASS | A16 | 2026-12-14 |
+| `offline` | Every check on A16 was made in airplane mode; Face to face: phrases and answers in both directions without a model | PASS | A16 | 2026-12-14 |
 | `upgrade` | Over the build before the English names: chat, answer length, target language (`tl`), model files, language (`pt`, `tr`) kept; a choice saved by Android 12 moves to the system | PASS | A16 | 2026-12-14 |
-| `rtl` | Arabic and Urdu: home, Ask, chats, Emergency talk, language screen; Persian and Arabic PDF; Urdu to Chinese six times | PASS | A16 | 2026-12-14 |
-| `font-scale` | 200 % in German: home, Translate, Emergency talk, Models and sharing, language screen; in Urdu: language screen, Ask | PASS | A16 | 2026-12-14 |
+| `rtl` | Arabic and Urdu: home, Ask, chats, Emergency talk, language screen; Persian and Arabic PDF; Urdu to Chinese six times; Face to face between Arabic and Urdu | PASS | A16 | 2026-12-14 |
+| `font-scale` | 200 % in German: home, Translate, Emergency talk, Models and sharing, language screen; in Urdu: language screen, Ask; Face to face in German on 360 × 640 dp, and at 130 % in all 30 languages | PASS | A16 | 2026-12-14 |
 | `native-names` | Accessibility tree compared with the registry in English, Turkish, Japanese, Arabic, Kurdish and Chinese | PASS | A16 | 2026-12-14 |
-| `screen-reader` | TalkBack gestures on the first-run and the normal language screen | PASS | A16 | 2026-12-14 |
+| `screen-reader` | TalkBack gestures on the first-run and the normal language screen, and on the turned half of Face to face | PASS | A16 | 2026-12-14 |
 | `formats` | PDF in German, Arabic, Persian, Tamil and French; sharing page for 11 `Accept-Language` headers | PASS | A16 | 2026-12-14 |
 
 Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
-in every language. Whether a translation is right is not judged here; see
+in every language. Face to face was tried with a stand-in for speech recognition and translation; with real ones only
+the case that the language package is missing. Whether a translation is right is not judged here; see
 [localization.md](localization.md#reviews).

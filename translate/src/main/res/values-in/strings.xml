@@ -16,7 +16,7 @@
     <string name="translate_working">Menerjemahkan…</string>
     <string name="emergency_talk_title">Komunikasi darurat</string>
     <string name="home_emergency_talk_description">Kalimat untuk ditunjukkan kepada tim penyelamat dan medis dalam bahasa mereka.</string>
-    <string name="emergency_talk_description">Ketuk kalimat untuk menampilkannya dengan huruf besar dalam bahasa mereka. Berfungsi tanpa internet.</string>
+    <string name="emergency_talk_description">Ketuk sebuah kalimat dan letakkan ponsel di antara Anda berdua: masing-masing membaca dan menjawab dalam bahasanya sendiri. Berfungsi tanpa internet.</string>
     <string name="emergency_talk_their_language">Bahasa mereka</string>
     <string name="emergency_talk_own_sentence">Atau tulis kalimat Anda sendiri</string>
     <string name="emergency_talk_translate_and_show">Terjemahkan dan tampilkan</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Siapkan %1$d sisanya</string>
     <string name="emergency_talk_needs_model">Memerlukan model terjemahan</string>
     <string name="machine_translation">Terjemahan mesin</string>
-    <string name="phrase_turn_around">Putar ke arah lawan bicara</string>
+    <string name="face_to_face_title">Tatap muka</string>
+    <string name="face_to_face_own">Pesan Anda</string>
+    <string name="face_to_face_incoming">Pesan masuk</string>
+    <string name="face_to_face_speak">Bicara</string>
+    <string name="face_to_face_phrases">Kalimat</string>
+    <string name="face_to_face_show">Tampilkan</string>
+    <string name="face_to_face_unknown">Saya tidak tahu bahasanya</string>
+    <string name="face_to_face_other_speaking">Orang di depan Anda sedang berbicara…</string>
+    <string name="face_to_face_finish">Selesai</string>
+    <string name="face_to_face_no_speech">Berbicara tidak bisa digunakan dalam bahasa ini di ponsel ini. Gunakan kalimat yang tersedia.</string>
+    <string name="face_to_face_speech_failed">Tidak berhasil. Bicara lagi atau gunakan kalimat yang tersedia.</string>
+    <string name="face_to_face_not_available">Pesan ini tidak tersedia dalam bahasa ini.</string>
+    <string name="face_to_face_yes">Ya</string>
+    <string name="face_to_face_no">Tidak</string>
+    <string name="face_to_face_not_understood">Saya tidak mengerti</string>
+    <string name="face_to_face_listening">Mendengarkan…</string>
+    <string name="face_to_face_not_translated">Tidak dapat menerjemahkan.</string>
     <string name="action_close">Tutup</string>
 </resources>

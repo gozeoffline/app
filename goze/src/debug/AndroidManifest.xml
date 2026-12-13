@@ -23,5 +23,10 @@
         <!-- Ask: check of package import (files/check/*.zip) -->
         <activity android:name="core.goze.ask.PackageCheckActivity" android:exported="true"
             android:theme="@android:style/Theme.NoDisplay" />
+        <!-- Face to face with a pretended microphone and translator. -->
+        <activity
+            android:name="core.goze.translate.FaceToFaceCheckActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
     </application>
 </manifest>

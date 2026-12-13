@@ -7,14 +7,15 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <!-- Voice typing in Ask: only on-device speech recognition (VoiceInput); speech never leaves the phone. -->
+    <!-- Voice typing in Ask and speaking in Face to face: only on-device speech recognition (VoiceInput, SpeechInput);
+         speech never leaves the phone. Asked for when somebody wants to speak for the first time. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <!-- The "release your model" broadcast between the services stays inside this app (MemoryPolicy). -->
     <permission android:name="core.goze.permission.INTERNAL" android:protectionLevel="signature" />
     <uses-permission android:name="core.goze.permission.INTERNAL" />
 
     <queries>
-        <!-- Ask: on-device speech recognition -->
+        <!-- Ask and Face to face: on-device speech recognition -->
         <intent>
             <action android:name="android.speech.RecognitionService" />
         </intent>
@@ -136,11 +137,17 @@
                 <data android:mimeType="text/plain" />
             </intent-filter>
         </activity>
-        <!-- Emergency talk: ready phrases and showing them full screen. -->
+        <!-- Emergency talk: ready phrases, Face to face and the large view of a message. -->
         <activity
             android:name="core.goze.translate.EmergencyTalkActivity"
             android:exported="false"
             android:label="@string/emergency_talk_title" />
+        <!-- The phone lies between two people: if the screen turned, the halves would change places. -->
+        <activity
+            android:name="core.goze.translate.FaceToFaceActivity"
+            android:exported="false"
+            android:label="@string/face_to_face_title"
+            android:screenOrientation="portrait" />
         <activity
             android:name="core.goze.translate.ShowPhraseActivity"
             android:exported="false"

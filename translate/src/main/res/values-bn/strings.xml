@@ -16,7 +16,7 @@
     <string name="translate_working">অনুবাদ হচ্ছে…</string>
     <string name="emergency_talk_title">জরুরি যোগাযোগ</string>
     <string name="home_emergency_talk_description">উদ্ধারকারী ও চিকিৎসা দলকে তাদের ভাষায় দেখানোর মতো বাক্য।</string>
-    <string name="emergency_talk_description">একটি বাক্যে ট্যাপ করলে তা তাদের ভাষায় বড় করে দেখানো হবে। ইন্টারনেট ছাড়াই চলে।</string>
+    <string name="emergency_talk_description">একটি বাক্যে ট্যাপ করে ফোনটি দুজনের মাঝে রাখুন: প্রত্যেকে নিজের ভাষায় পড়বেন ও উত্তর দেবেন। ইন্টারনেট ছাড়াই চলে।</string>
     <string name="emergency_talk_their_language">তাদের ভাষা</string>
     <string name="emergency_talk_own_sentence">অথবা নিজের বাক্য লিখুন</string>
     <string name="emergency_talk_translate_and_show">অনুবাদ করে দেখান</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">বাকি %1$dটি প্রস্তুত করুন</string>
     <string name="emergency_talk_needs_model">অনুবাদ মডেল লাগবে</string>
     <string name="machine_translation">যন্ত্রানুবাদ</string>
-    <string name="phrase_turn_around">সামনের জনের দিকে ঘোরান</string>
+    <string name="face_to_face_title">মুখোমুখি</string>
+    <string name="face_to_face_own">আপনার বার্তা</string>
+    <string name="face_to_face_incoming">আসা বার্তা</string>
+    <string name="face_to_face_speak">বলুন</string>
+    <string name="face_to_face_phrases">বাক্য</string>
+    <string name="face_to_face_show">দেখান</string>
+    <string name="face_to_face_unknown">আমি তাঁর ভাষা জানি না</string>
+    <string name="face_to_face_other_speaking">সামনের মানুষটি কথা বলছেন…</string>
+    <string name="face_to_face_finish">শেষ</string>
+    <string name="face_to_face_no_speech">এই ফোনে এই ভাষায় কথা বলা যায় না। বাক্যগুলো ব্যবহার করুন।</string>
+    <string name="face_to_face_speech_failed">হলো না। আবার বলুন বা বাক্যগুলো ব্যবহার করুন।</string>
+    <string name="face_to_face_not_available">এই বার্তাটি এই ভাষায় নেই।</string>
+    <string name="face_to_face_yes">হ্যাঁ</string>
+    <string name="face_to_face_no">না</string>
+    <string name="face_to_face_not_understood">আমি বুঝতে পারছি না</string>
+    <string name="face_to_face_listening">শুনছি…</string>
+    <string name="face_to_face_not_translated">অনুবাদ করা যায়নি।</string>
     <string name="action_close">বন্ধ করুন</string>
 </resources>

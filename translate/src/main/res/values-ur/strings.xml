@@ -16,7 +16,7 @@
     <string name="translate_working">ترجمہ ہو رہا ہے…</string>
     <string name="emergency_talk_title">ہنگامی رابطہ</string>
     <string name="home_emergency_talk_description">امدادی اور طبی عملے کو ان کی زبان میں دکھانے کے لیے جملے۔</string>
-    <string name="emergency_talk_description">کسی جملے پر ٹیپ کریں تاکہ وہ ان کی زبان میں بڑے حروف میں دکھے۔ انٹرنیٹ کے بغیر کام کرتا ہے۔</string>
+    <string name="emergency_talk_description">کسی جملے پر ٹیپ کریں اور فون اپنے درمیان رکھ دیں: ہر ایک اپنی زبان میں پڑھے اور جواب دے۔ انٹرنیٹ کے بغیر کام کرتا ہے۔</string>
     <string name="emergency_talk_their_language">ان کی زبان</string>
     <string name="emergency_talk_own_sentence">یا اپنا جملہ لکھیں</string>
     <string name="emergency_talk_translate_and_show">ترجمہ کریں اور دکھائیں</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">باقی %1$d تیار کریں</string>
     <string name="emergency_talk_needs_model">ترجمے کا ماڈل چاہیے</string>
     <string name="machine_translation">مشینی ترجمہ</string>
-    <string name="phrase_turn_around">سامنے والے کی طرف گھمائیں</string>
+    <string name="face_to_face_title">آمنے سامنے</string>
+    <string name="face_to_face_own">آپ کا پیغام</string>
+    <string name="face_to_face_incoming">موصولہ پیغام</string>
+    <string name="face_to_face_speak">بولیں</string>
+    <string name="face_to_face_phrases">جملے</string>
+    <string name="face_to_face_show">دکھائیں</string>
+    <string name="face_to_face_unknown">مجھے ان کی زبان معلوم نہیں</string>
+    <string name="face_to_face_other_speaking">سامنے والا شخص بول رہا ہے…</string>
+    <string name="face_to_face_finish">ہو گیا</string>
+    <string name="face_to_face_no_speech">اس فون پر اس زبان میں بولنا ممکن نہیں۔ جملے استعمال کریں۔</string>
+    <string name="face_to_face_speech_failed">کام نہیں بنا۔ دوبارہ بولیں یا جملے استعمال کریں۔</string>
+    <string name="face_to_face_not_available">یہ پیغام اس زبان میں دستیاب نہیں۔</string>
+    <string name="face_to_face_yes">جی ہاں</string>
+    <string name="face_to_face_no">جی نہیں</string>
+    <string name="face_to_face_not_understood">مجھے سمجھ نہیں آ رہی</string>
+    <string name="face_to_face_listening">سن رہا ہوں…</string>
+    <string name="face_to_face_not_translated">ترجمہ نہیں ہو سکا۔</string>
     <string name="action_close">بند کریں</string>
 </resources>

@@ -16,7 +16,7 @@
     <string name="translate_working">Inatafsiri…</string>
     <string name="emergency_talk_title">Mawasiliano ya dharura</string>
     <string name="home_emergency_talk_description">Sentensi za kuonyesha waokoaji na wahudumu wa afya kwa lugha yao.</string>
-    <string name="emergency_talk_description">Gusa sentensi ili kuionyesha kwa herufi kubwa kwa lugha yao. Inafanya kazi bila intaneti.</string>
+    <string name="emergency_talk_description">Gusa sentensi kisha weka simu kati yenu: kila mmoja anasoma na kujibu kwa lugha yake. Inafanya kazi bila intaneti.</string>
     <string name="emergency_talk_their_language">Lugha yao</string>
     <string name="emergency_talk_own_sentence">Au andika sentensi yako mwenyewe</string>
     <string name="emergency_talk_translate_and_show">Tafsiri na uonyeshe</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Andaa %1$d zilizobaki</string>
     <string name="emergency_talk_needs_model">Inahitaji modeli ya tafsiri</string>
     <string name="machine_translation">Tafsiri ya mashine</string>
-    <string name="phrase_turn_around">Geuza kwa mtu wa upande wa pili</string>
+    <string name="face_to_face_title">Ana kwa ana</string>
+    <string name="face_to_face_own">Ujumbe wako</string>
+    <string name="face_to_face_incoming">Ujumbe ulioingia</string>
+    <string name="face_to_face_speak">Ongea</string>
+    <string name="face_to_face_phrases">Sentensi</string>
+    <string name="face_to_face_show">Onyesha</string>
+    <string name="face_to_face_unknown">Sijui lugha yake</string>
+    <string name="face_to_face_other_speaking">Mwenzako anaongea…</string>
+    <string name="face_to_face_finish">Nimemaliza</string>
+    <string name="face_to_face_no_speech">Kuongea hakuwezekani kwa lugha hii kwenye simu hii. Tumia sentensi.</string>
+    <string name="face_to_face_speech_failed">Haikufanikiwa. Ongea tena au tumia sentensi.</string>
+    <string name="face_to_face_not_available">Ujumbe huu haupatikani kwa lugha hii.</string>
+    <string name="face_to_face_yes">Ndiyo</string>
+    <string name="face_to_face_no">Hapana</string>
+    <string name="face_to_face_not_understood">Sielewi</string>
+    <string name="face_to_face_listening">Ninasikiliza…</string>
+    <string name="face_to_face_not_translated">Imeshindwa kutafsiri.</string>
     <string name="action_close">Funga</string>
 </resources>

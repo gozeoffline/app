@@ -16,7 +16,7 @@
     <string name="translate_working">Переклад…</string>
     <string name="emergency_talk_title">Екстрений зв\'язок</string>
     <string name="home_emergency_talk_description">Фрази, які можна показати рятувальникам і медикам їхньою мовою.</string>
-    <string name="emergency_talk_description">Торкніться фрази, щоб показати її великими літерами їхньою мовою. Працює без інтернету.</string>
+    <string name="emergency_talk_description">Торкніться фрази й покладіть телефон між вами: кожен читає і відповідає своєю мовою. Працює без інтернету.</string>
     <string name="emergency_talk_their_language">Їхня мова</string>
     <string name="emergency_talk_own_sentence">Або напишіть власну фразу</string>
     <string name="emergency_talk_translate_and_show">Перекласти й показати</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Підготувати решту %1$d</string>
     <string name="emergency_talk_needs_model">Потрібна модель перекладу</string>
     <string name="machine_translation">Машинний переклад</string>
-    <string name="phrase_turn_around">Повернути до співрозмовника</string>
+    <string name="face_to_face_title">Віч-на-віч</string>
+    <string name="face_to_face_own">Ваше повідомлення</string>
+    <string name="face_to_face_incoming">Вхідне повідомлення</string>
+    <string name="face_to_face_speak">Говорити</string>
+    <string name="face_to_face_phrases">Фрази</string>
+    <string name="face_to_face_show">Показати</string>
+    <string name="face_to_face_unknown">Я не знаю, яка це мова</string>
+    <string name="face_to_face_other_speaking">Співрозмовник говорить…</string>
+    <string name="face_to_face_finish">Готово</string>
+    <string name="face_to_face_no_speech">На цьому телефоні не можна говорити цією мовою. Скористайтеся фразами.</string>
+    <string name="face_to_face_speech_failed">Не вдалося. Скажіть ще раз або скористайтеся фразами.</string>
+    <string name="face_to_face_not_available">Цього повідомлення немає цією мовою.</string>
+    <string name="face_to_face_yes">Так</string>
+    <string name="face_to_face_no">Ні</string>
+    <string name="face_to_face_not_understood">Я не розумію</string>
+    <string name="face_to_face_listening">Слухаю…</string>
+    <string name="face_to_face_not_translated">Не вдалося перекласти.</string>
     <string name="action_close">Закрити</string>
 </resources>

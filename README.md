@@ -22,10 +22,12 @@ One app; its parts share the same on-device models:
   Indonesian, Italian, Japanese, Korean, Kurdish, Marathi, Nepali, Pashto, Persian, Polish, Portuguese, Russian,
   Spanish, Swahili, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Vietnamese). Works from the share menu and from the text selection menu of other apps.
   "Alternative translation" gives a different wording on request. Read aloud uses only installed offline voices.
-- **Emergency talk**: ready-made phrases (medical, search and rescue, needs, people and places) to show rescue and
-  medical teams in their language, full screen, turned towards them, or read aloud. They are built in for all 30
-  languages and need no model. No translation has been reviewed by a qualified person yet, so all are marked as machine
-  translation.
+- **Emergency talk**: ready-made phrases (medical, search and rescue, needs, people and places) to talk to rescue and
+  medical teams in their language. A phrase opens *Face to face*: the phone lies between two people and each half of the
+  screen faces one of them, in their own language. Both can answer with a phrase, with Yes / No, or by speaking. The
+  phrases are built in for all 30 languages and need neither a model nor the microphone; speaking needs the translation
+  model and on-device recognition for the language (Android 12+). No translation has been reviewed by a qualified person
+  yet, so all are marked as machine translation.
 - **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
   without internet (see [Phone to phone](#phone-to-phone)).
 

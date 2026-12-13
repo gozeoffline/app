@@ -16,7 +16,7 @@
     <string name="translate_working">جارٍ الترجمة…</string>
     <string name="emergency_talk_title">تواصل الطوارئ</string>
     <string name="home_emergency_talk_description">عبارات تُعرض على فرق الإنقاذ والفرق الطبية بلغتهم.</string>
-    <string name="emergency_talk_description">اضغط على عبارة لعرضها بخط كبير بلغتهم. يعمل دون إنترنت.</string>
+    <string name="emergency_talk_description">اضغط على عبارة وضع الهاتف بينكما: يقرأ كل منكما ويجيب بلغته. يعمل دون إنترنت.</string>
     <string name="emergency_talk_their_language">لغتهم</string>
     <string name="emergency_talk_own_sentence">أو اكتب جملتك الخاصة</string>
     <string name="emergency_talk_translate_and_show">ترجم واعرض</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">جهّز الـ %1$d الباقية</string>
     <string name="emergency_talk_needs_model">يحتاج إلى نموذج الترجمة</string>
     <string name="machine_translation">ترجمة آلية</string>
-    <string name="phrase_turn_around">اقلب نحو الطرف الآخر</string>
+    <string name="face_to_face_title">وجهًا لوجه</string>
+    <string name="face_to_face_own">رسالتك</string>
+    <string name="face_to_face_incoming">رسالة واردة</string>
+    <string name="face_to_face_speak">تحدّث</string>
+    <string name="face_to_face_phrases">العبارات</string>
+    <string name="face_to_face_show">عرض</string>
+    <string name="face_to_face_unknown">لا أعرف لغته</string>
+    <string name="face_to_face_other_speaking">الشخص الآخر يتحدث…</string>
+    <string name="face_to_face_finish">انتهيت</string>
+    <string name="face_to_face_no_speech">التحدث بهذه اللغة غير متاح على هذا الهاتف. استخدم العبارات.</string>
+    <string name="face_to_face_speech_failed">لم ينجح ذلك. تحدّث مرة أخرى أو استخدم العبارات.</string>
+    <string name="face_to_face_not_available">هذه الرسالة غير متاحة بهذه اللغة.</string>
+    <string name="face_to_face_yes">نعم</string>
+    <string name="face_to_face_no">لا</string>
+    <string name="face_to_face_not_understood">لا أفهم</string>
+    <string name="face_to_face_listening">أستمع…</string>
+    <string name="face_to_face_not_translated">تعذّرت الترجمة.</string>
     <string name="action_close">إغلاق</string>
 </resources>

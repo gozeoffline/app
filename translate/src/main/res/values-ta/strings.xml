@@ -16,7 +16,7 @@
     <string name="translate_working">மொழிபெயர்க்கிறது…</string>
     <string name="emergency_talk_title">அவசரத் தொடர்பு</string>
     <string name="home_emergency_talk_description">மீட்புப் படையினருக்கும் மருத்துவக் குழுவுக்கும் அவர்கள் மொழியில் காட்ட வாக்கியங்கள்.</string>
-    <string name="emergency_talk_description">ஒரு வாக்கியத்தைத் தட்டினால் அது அவர்கள் மொழியில் பெரிய எழுத்தில் காட்டப்படும். இணையம் இல்லாமல் இயங்கும்.</string>
+    <string name="emergency_talk_description">ஒரு வாக்கியத்தைத் தட்டி, தொலைபேசியை உங்கள் இருவருக்கும் இடையில் வையுங்கள்: ஒவ்வொருவரும் தம் மொழியில் படித்துப் பதிலளிக்கலாம். இணையம் இல்லாமல் இயங்கும்.</string>
     <string name="emergency_talk_their_language">அவர்களின் மொழி</string>
     <string name="emergency_talk_own_sentence">அல்லது உங்கள் சொந்த வாக்கியத்தை எழுதவும்</string>
     <string name="emergency_talk_translate_and_show">மொழிபெயர்த்துக் காட்டு</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">மீதமுள்ள %1$d-ஐத் தயார் செய்</string>
     <string name="emergency_talk_needs_model">மொழிபெயர்ப்பு மாதிரி தேவை</string>
     <string name="machine_translation">இயந்திர மொழிபெயர்ப்பு</string>
-    <string name="phrase_turn_around">எதிரில் இருப்பவரை நோக்கித் திருப்பு</string>
+    <string name="face_to_face_title">நேருக்கு நேர்</string>
+    <string name="face_to_face_own">உங்கள் செய்தி</string>
+    <string name="face_to_face_incoming">வந்த செய்தி</string>
+    <string name="face_to_face_speak">பேசுங்கள்</string>
+    <string name="face_to_face_phrases">வாக்கியங்கள்</string>
+    <string name="face_to_face_show">காட்டு</string>
+    <string name="face_to_face_unknown">அவர்களின் மொழி தெரியவில்லை</string>
+    <string name="face_to_face_other_speaking">எதிரில் இருப்பவர் பேசுகிறார்…</string>
+    <string name="face_to_face_finish">முடிந்தது</string>
+    <string name="face_to_face_no_speech">இந்தத் தொலைபேசியில் இந்த மொழியில் பேச முடியாது. வாக்கியங்களைப் பயன்படுத்துங்கள்.</string>
+    <string name="face_to_face_speech_failed">முடியவில்லை. மீண்டும் பேசுங்கள் அல்லது வாக்கியங்களைப் பயன்படுத்துங்கள்.</string>
+    <string name="face_to_face_not_available">இந்தச் செய்தி இந்த மொழியில் இல்லை.</string>
+    <string name="face_to_face_yes">ஆம்</string>
+    <string name="face_to_face_no">இல்லை</string>
+    <string name="face_to_face_not_understood">எனக்குப் புரியவில்லை</string>
+    <string name="face_to_face_listening">கேட்கிறேன்…</string>
+    <string name="face_to_face_not_translated">மொழிபெயர்க்க முடியவில்லை.</string>
     <string name="action_close">மூடு</string>
 </resources>

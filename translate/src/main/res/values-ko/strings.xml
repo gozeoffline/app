@@ -16,7 +16,7 @@
     <string name="translate_working">번역 중…</string>
     <string name="emergency_talk_title">긴급 소통</string>
     <string name="home_emergency_talk_description">구조대와 의료진에게 그들의 언어로 보여 줄 문장.</string>
-    <string name="emergency_talk_description">문장을 누르면 상대의 언어로 크게 보여 줍니다. 인터넷 없이 작동합니다.</string>
+    <string name="emergency_talk_description">문장을 누르고 휴대폰을 두 사람 사이에 놓으세요. 각자 자기 언어로 읽고 답합니다. 인터넷 없이 작동합니다.</string>
     <string name="emergency_talk_their_language">상대의 언어</string>
     <string name="emergency_talk_own_sentence">또는 직접 문장 쓰기</string>
     <string name="emergency_talk_translate_and_show">번역해서 보여 주기</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">나머지 %1$d개 준비</string>
     <string name="emergency_talk_needs_model">번역 모델 필요</string>
     <string name="machine_translation">기계 번역</string>
-    <string name="phrase_turn_around">상대 쪽으로 돌리기</string>
+    <string name="face_to_face_title">마주 보고 대화</string>
+    <string name="face_to_face_own">내 메시지</string>
+    <string name="face_to_face_incoming">받은 메시지</string>
+    <string name="face_to_face_speak">말하기</string>
+    <string name="face_to_face_phrases">문장</string>
+    <string name="face_to_face_show">보여 주기</string>
+    <string name="face_to_face_unknown">상대의 언어를 모르겠어요</string>
+    <string name="face_to_face_other_speaking">상대가 말하고 있습니다…</string>
+    <string name="face_to_face_finish">완료</string>
+    <string name="face_to_face_no_speech">이 휴대폰에서는 이 언어로 말하기를 사용할 수 없습니다. 문장을 사용하세요.</string>
+    <string name="face_to_face_speech_failed">실패했습니다. 다시 말하거나 문장을 사용하세요.</string>
+    <string name="face_to_face_not_available">이 메시지는 이 언어로 제공되지 않습니다.</string>
+    <string name="face_to_face_yes">네</string>
+    <string name="face_to_face_no">아니요</string>
+    <string name="face_to_face_not_understood">이해하지 못하겠습니다</string>
+    <string name="face_to_face_listening">듣고 있습니다…</string>
+    <string name="face_to_face_not_translated">번역할 수 없습니다.</string>
     <string name="action_close">닫기</string>
 </resources>

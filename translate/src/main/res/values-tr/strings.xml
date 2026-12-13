@@ -16,7 +16,7 @@
     <string name="translate_working">Çevriliyor…</string>
     <string name="emergency_talk_title">Acil iletişim</string>
     <string name="home_emergency_talk_description">Kurtarma ve sağlık ekiplerine onların dilinde gösterilecek ifadeler.</string>
-    <string name="emergency_talk_description">Bir ifadeye dokunun, karşınızdakinin dilinde büyük gösterilsin. İnternetsiz çalışır.</string>
+    <string name="emergency_talk_description">Bir ifadeye dokunun ve telefonu aranıza koyun: ikiniz de kendi dilinizde okuyup yanıt verin. İnternetsiz çalışır.</string>
     <string name="emergency_talk_their_language">Karşınızdakinin dili</string>
     <string name="emergency_talk_own_sentence">Ya da kendi cümlenizi yazın</string>
     <string name="emergency_talk_translate_and_show">Çevir ve göster</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">Kalan %1$d ifadeyi hazırla</string>
     <string name="emergency_talk_needs_model">Çeviri modeli gerekir</string>
     <string name="machine_translation">Makine çevirisi</string>
-    <string name="phrase_turn_around">Karşıya çevir</string>
+    <string name="face_to_face_title">Yüz yüze</string>
+    <string name="face_to_face_own">Sizin mesajınız</string>
+    <string name="face_to_face_incoming">Gelen mesaj</string>
+    <string name="face_to_face_speak">Konuş</string>
+    <string name="face_to_face_phrases">İfadeler</string>
+    <string name="face_to_face_show">Göster</string>
+    <string name="face_to_face_unknown">Dili bilmiyorum</string>
+    <string name="face_to_face_other_speaking">Karşınızdaki konuşuyor…</string>
+    <string name="face_to_face_finish">Bitir</string>
+    <string name="face_to_face_no_speech">Bu telefonda bu dilde konuşma kullanılamıyor. İfadeleri kullanın.</string>
+    <string name="face_to_face_speech_failed">Olmadı. Yeniden konuşun ya da ifadeleri kullanın.</string>
+    <string name="face_to_face_not_available">Bu mesaj bu dilde yok.</string>
+    <string name="face_to_face_yes">Evet</string>
+    <string name="face_to_face_no">Hayır</string>
+    <string name="face_to_face_not_understood">Anlamadım</string>
+    <string name="face_to_face_listening">Dinliyorum…</string>
+    <string name="face_to_face_not_translated">Çevrilemedi.</string>
     <string name="action_close">Kapat</string>
 </resources>

@@ -16,7 +16,7 @@
     <string name="translate_working">正在翻译…</string>
     <string name="emergency_talk_title">紧急沟通</string>
     <string name="home_emergency_talk_description">可以用对方的语言向救援和医护人员展示的句子。</string>
-    <string name="emergency_talk_description">点击一个句子，即可用对方的语言大字显示。无需网络。</string>
+    <string name="emergency_talk_description">点击一个句子，把手机放在两人中间：双方都用自己的语言阅读和回答。无需网络。</string>
     <string name="emergency_talk_their_language">对方的语言</string>
     <string name="emergency_talk_own_sentence">或者写下您自己的句子</string>
     <string name="emergency_talk_translate_and_show">翻译并显示</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">准备其余 %1$d 句</string>
     <string name="emergency_talk_needs_model">需要翻译模型</string>
     <string name="machine_translation">机器翻译</string>
-    <string name="phrase_turn_around">转向对方</string>
+    <string name="face_to_face_title">面对面</string>
+    <string name="face_to_face_own">您的消息</string>
+    <string name="face_to_face_incoming">对方的消息</string>
+    <string name="face_to_face_speak">说话</string>
+    <string name="face_to_face_phrases">常用句</string>
+    <string name="face_to_face_show">展示</string>
+    <string name="face_to_face_unknown">不知道对方的语言</string>
+    <string name="face_to_face_other_speaking">对方正在说话…</string>
+    <string name="face_to_face_finish">完成</string>
+    <string name="face_to_face_no_speech">这部手机无法用这种语言说话。请使用常用句。</string>
+    <string name="face_to_face_speech_failed">没有成功。请再说一次或使用常用句。</string>
+    <string name="face_to_face_not_available">这条消息没有这种语言的版本。</string>
+    <string name="face_to_face_yes">是</string>
+    <string name="face_to_face_no">不</string>
+    <string name="face_to_face_not_understood">我听不懂</string>
+    <string name="face_to_face_listening">正在聆听…</string>
+    <string name="face_to_face_not_translated">无法翻译。</string>
     <string name="action_close">关闭</string>
 </resources>

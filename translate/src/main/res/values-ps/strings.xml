@@ -16,7 +16,7 @@
     <string name="translate_working">ژباړل کېږي…</string>
     <string name="emergency_talk_title">بیړنۍ اړیکه</string>
     <string name="home_emergency_talk_description">هغه جملې چې ژغورونکو او روغتیايي کارکوونکو ته د هغوی په ژبه وښودل شي.</string>
-    <string name="emergency_talk_description">په یوه جمله ټک کړئ ترڅو د هغوی په ژبه په لویو تورو وښودل شي. له انټرنېټ پرته کار کوي.</string>
+    <string name="emergency_talk_description">په یوه جمله ټک کړئ او تلیفون د خپل منځ کې کېږدئ: هر یو په خپله ژبه لولي او ځواب ورکوي. له انټرنېټ پرته کار کوي.</string>
     <string name="emergency_talk_their_language">د هغوی ژبه</string>
     <string name="emergency_talk_own_sentence">یا خپله جمله ولیکئ</string>
     <string name="emergency_talk_translate_and_show">وژباړئ او وښایاست</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">پاتې %1$d چمتو کړئ</string>
     <string name="emergency_talk_needs_model">د ژباړې ماډل پکار دی</string>
     <string name="machine_translation">ماشیني ژباړه</string>
-    <string name="phrase_turn_around">مخامخ کس ته یې وګرځوئ</string>
+    <string name="face_to_face_title">مخامخ</string>
+    <string name="face_to_face_own">ستاسو پیغام</string>
+    <string name="face_to_face_incoming">راغلی پیغام</string>
+    <string name="face_to_face_speak">خبرې وکړئ</string>
+    <string name="face_to_face_phrases">جملې</string>
+    <string name="face_to_face_show">وښایئ</string>
+    <string name="face_to_face_unknown">د هغه ژبه نه پېژنم</string>
+    <string name="face_to_face_other_speaking">مخامخ کس خبرې کوي…</string>
+    <string name="face_to_face_finish">پای</string>
+    <string name="face_to_face_no_speech">په دې تلیفون کې په دې ژبه خبرې کول نه کېږي. جملې وکاروئ.</string>
+    <string name="face_to_face_speech_failed">ونه شو. بیا خبرې وکړئ یا جملې وکاروئ.</string>
+    <string name="face_to_face_not_available">دا پیغام په دې ژبه نشته.</string>
+    <string name="face_to_face_yes">هو</string>
+    <string name="face_to_face_no">نه</string>
+    <string name="face_to_face_not_understood">زه نه پوهېږم</string>
+    <string name="face_to_face_listening">اورم…</string>
+    <string name="face_to_face_not_translated">ونه ژباړل شو.</string>
     <string name="action_close">بند کړئ</string>
 </resources>

@@ -16,7 +16,7 @@
     <string name="translate_working">अनुवाद हुँदैछ…</string>
     <string name="emergency_talk_title">आपतकालीन सञ्चार</string>
     <string name="home_emergency_talk_description">उद्धारकर्ता र स्वास्थ्यकर्मीलाई उनीहरूकै भाषामा देखाउन मिल्ने वाक्यहरू।</string>
-    <string name="emergency_talk_description">कुनै वाक्य ट्याप गर्नुहोस्, त्यो उनीहरूको भाषामा ठूलो अक्षरमा देखिन्छ। इन्टरनेटबिना चल्छ।</string>
+    <string name="emergency_talk_description">कुनै वाक्य ट्याप गर्नुहोस् र फोन तपाईंहरूको बीचमा राख्नुहोस्: दुवैले आफ्नै भाषामा पढ्ने र जवाफ दिने। इन्टरनेटबिना चल्छ।</string>
     <string name="emergency_talk_their_language">उनीहरूको भाषा</string>
     <string name="emergency_talk_own_sentence">वा आफ्नै वाक्य लेख्नुहोस्</string>
     <string name="emergency_talk_translate_and_show">अनुवाद गरेर देखाउनुहोस्</string>
@@ -29,6 +29,22 @@
     <string name="emergency_talk_prepare">बाँकी %1$d तयार गर्नुहोस्</string>
     <string name="emergency_talk_needs_model">अनुवाद मोडल चाहिन्छ</string>
     <string name="machine_translation">यान्त्रिक अनुवाद</string>
-    <string name="phrase_turn_around">अगाडिको व्यक्तितिर फर्काउनुहोस्</string>
+    <string name="face_to_face_title">आमनेसामने</string>
+    <string name="face_to_face_own">तपाईंको सन्देश</string>
+    <string name="face_to_face_incoming">आएको सन्देश</string>
+    <string name="face_to_face_speak">बोल्नुहोस्</string>
+    <string name="face_to_face_phrases">वाक्यहरू</string>
+    <string name="face_to_face_show">देखाउनुहोस्</string>
+    <string name="face_to_face_unknown">मलाई उहाँको भाषा थाहा छैन</string>
+    <string name="face_to_face_other_speaking">अर्को व्यक्ति बोल्दै हुनुहुन्छ…</string>
+    <string name="face_to_face_finish">भयो</string>
+    <string name="face_to_face_no_speech">यो फोनमा यो भाषामा बोल्न मिल्दैन। वाक्यहरू प्रयोग गर्नुहोस्।</string>
+    <string name="face_to_face_speech_failed">भएन। फेरि बोल्नुहोस् वा वाक्यहरू प्रयोग गर्नुहोस्।</string>
+    <string name="face_to_face_not_available">यो सन्देश यो भाषामा उपलब्ध छैन।</string>
+    <string name="face_to_face_yes">हो</string>
+    <string name="face_to_face_no">होइन</string>
+    <string name="face_to_face_not_understood">मैले बुझिनँ</string>
+    <string name="face_to_face_listening">सुन्दैछु…</string>
+    <string name="face_to_face_not_translated">अनुवाद गर्न सकिएन।</string>
     <string name="action_close">बन्द गर्नुहोस्</string>
 </resources>
