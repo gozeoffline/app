@@ -127,7 +127,7 @@ public class GosterActivity extends Activity {
 
     private Button dugme(LinearLayout satir, String ad) {
         Button b = Gorunum.dugme(this, Gorunum.Tur.CERCEVELI, ad);
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
         if (satir.getChildCount() > 0) p.setMarginStart(Gorunum.dp(this, Tema.S));
         satir.addView(b, p);
         return b;
