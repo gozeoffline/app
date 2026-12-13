@@ -1,0 +1,9 @@
+#	label=S1	context=4096	threads=0	load_ms=5311	pss_kb_loaded=2732465
+turn	first_part_ms	total_ms	parts	parts_per_s	truncated	question	answer
+1	2507	4835	20	8.6	false	Merhaba! Kendini bir cümleyle tanıtır mısın?	Göze Ask, sizin için tamamen offline çalışır ve her zaman Türkçe yanıt verir.
+2	1227	8223	60	8.6	false	Afet çantasına koyulması gereken 5 şeyi kısaca sırala.	1. Su şişesi   / 2. Gıda paketleri   / 3. Çanta içi çöp kutusu   / 4. Kışlık giyim (kalkan ve şapka)   / 5. Tıbbi cihazlar (göz kapağı, bandaj vb.)
+3	1145	17072	134	8.4	false	Bunlardan ikincisini biraz daha açar mısın?	**Gıda paketleri:**   / Bu, hem suyu ve içecekleri korur hem de suyu ısıtmanıza veya soğutanıza yardımcı olur. Ayrıca, paketler içindeki hava yalıtımı sayesinde dışarıdan gelen ısıyı önler ve içeriklerin bozulmasını engeller. /  / **Çanta içi çöp kutusu:**   / Bu, afet sırasında oluşan atıkları (kazan, kutular, plastikler vb.) toplar ve toz haline getirir. Böylece afetin bir sonraki aşamasında (örneğin temizlik veya geri dönüşüm) daha kolay yönetilebilir hale gelir.
+4	127	11041	90	8.2	false	@again	Gıda paketleri için: Herhangi bir hazır yemek, su şişesi ve bolca su içmek için bir şişe, ayrıca şeker, tatlı ve meyve kesimi gibi küçük paketler. /  / Çöp kutusu için: Kışlık giyim için özel olarak hazırlanmış ve yıkanabilir çöp kutusu, ayrıca çanta içindeki kalıcı çöpü toplama için küçük bir kasa.
+5	1291	4455	26	8.2	false	Türkiye'nin başkenti neresi ve nüfusu yaklaşık kaç?	Türkiye'nin başkenti Ankara'dır. Türkiye'deki nüfusun yaklaşık 85 milyon kişidir.
+6	991	2328	11	8.2	false	What did I ask you first? Answer in English.	You first asked me to define myself in one sentence.
+#	pss_kb_max=2768743

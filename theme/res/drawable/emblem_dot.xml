@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The common dot of the emblems (30,30) r=5: drawn over the emblem as a turquoise layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:fillColor="@color/app_icon_dot"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

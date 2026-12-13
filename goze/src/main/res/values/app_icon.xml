@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colors of the app icon (Goze logo: black background, white rings, turquoise dot = Theme.TURQUOISE). -->
+<resources>
+    <color name="app_icon_background">#FF000000</color>
+    <color name="app_icon_rings">#FFFFFFFF</color>
+    <color name="app_icon_dot">#FF00C1C8</color>
+</resources>

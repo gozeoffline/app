@@ -1,9 +1,9 @@
-// Derleme araçlarının sürümleri kilitli (buildscript-gradle.lockfile); güncellemek için:
+// Versions of the build tools are locked (buildscript-gradle.lockfile); to update them:
 // ./gradlew :goze:dependencies buildEnvironment --write-locks
 buildscript {
     configurations.classpath { resolutionStrategy.activateDependencyLocking() }
-    // Android Gradle eklentisinin dolaylı bağımlılıklarında bilinen açıkların düzeltildiği sürümler. Yalnız derleme
-    // sırasında kullanılır, uygulamaya girmez. Eklenti yükseltilince gereksizleşenleri kaldır.
+    // Versions that fix known vulnerabilities in indirect dependencies of the Android Gradle plugin. Used only while
+    // building; they are not part of the app. Remove those that a plugin upgrade makes unnecessary.
     dependencies {
         classpath platform('io.netty:netty-bom:4.1.137.Final')
         constraints {

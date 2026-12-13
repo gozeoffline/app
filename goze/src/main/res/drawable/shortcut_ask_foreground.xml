@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foreground layer of the shortcut icon: a 60 dp emblem in 108 dp (same size as in the app icon). -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/emblem_ask" android:inset="24dp" />

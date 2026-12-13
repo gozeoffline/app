@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emblem of Emergency talk: six arms from the Goze dot (30,30) outwards, like the star of life. The lines take
+     the color of the theme, the dot is a separate turquoise layer (Ui.emblem). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp" android:height="60dp" android:viewportWidth="60" android:viewportHeight="60">
+    <path android:strokeColor="@color/app_icon_rings" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M30,20V5 M30,40V55 M38.66,25L51.65,17.5 M38.66,35L51.65,42.5 M21.34,25L8.35,17.5 M21.34,35L8.35,42.5" />
+    <path android:fillColor="@color/app_icon_dot"
+        android:pathData="M25,30 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+</vector>

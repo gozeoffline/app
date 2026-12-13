@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Yalnız açılış penceresi için: asıl renkler Tema.java'dan gelir (Gorunum.etkinlik). -->
-<resources>
-    <style name="Goze.Baslangic" parent="@android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@android:color/white</item>
-    </style>
-    <style name="Goze.Pencere" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar" />
-</resources>

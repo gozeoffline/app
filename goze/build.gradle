@@ -1,7 +1,9 @@
 plugins { id 'com.android.application' }
 
-// İnternetsiz derleme (F-Droid): llama.cpp kaynağı yerel klasörden, CMakeLists.txt'teki LLAMA_COMMIT ile aynı commit.
-// ./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp  Verilmezse CMake kaynağı GitHub'dan indirir.
+// Build without internet (F-Droid): llama.cpp from a local folder, at the same commit as LLAMA_COMMIT in
+// CMakeLists.txt.
+// ./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp
+// Without it CMake downloads the source from GitHub.
 def llamaSrc = project.findProperty('goze.llamaSrc')
 def cmakeArgs = ['-DCMAKE_BUILD_TYPE=Release', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON']
 if (llamaSrc) cmakeArgs += ["-DFETCHCONTENT_SOURCE_DIR_LLAMA=${file(llamaSrc).absolutePath.replace('\\', '/')}"]
@@ -18,7 +20,7 @@ android {
         ndk { abiFilters 'arm64-v8a' }
         externalNativeBuild {
             cmake {
-                // Debug derlemede de yerel kod optimize edilsin, yoksa çeviri çok yavaşlar.
+                // Optimize the native code in debug builds too, otherwise translation is very slow.
                 arguments(*cmakeArgs)
             }
         }
@@ -29,35 +31,36 @@ android {
     }
     externalNativeBuild { cmake { path 'src/main/cpp/CMakeLists.txt'; version '3.22.1' } }
     buildFeatures { aidl true }
-    // ggml-cpu sürümleri dlopen ile yüklenir; dosya olarak çıkarılmış olmaları gerekir.
+    // The ggml-cpu variants are loaded with dlopen, so they must be extracted as files.
     packaging { jniLibs { useLegacyPackaging true } }
-    // Tek APK: Core (model, motor, paylaşım) + Sor (core.goze.ask) + Çevir (core.goze.translate) + ortak tema.
+    // One APK: core (models, engine, sharing) + Ask (core.goze.ask) + Translate (core.goze.translate) + shared theme.
     sourceSets {
         main {
-            aidl.srcDirs += ['../sozlesme']
-            java.srcDirs += ['../tema/java', '../ask/src/main/java', '../translate/src/main/java']
-            // Inter, Sor'un gömülü paketi, Köprü ifadeleri, lisans metinleri (lisanslariKopyala)
-            assets.srcDirs += ['../tema/assets', '../ask/src/main/assets', '../translate/src/main/assets',
-                               "$buildDir/generated/lisanslar"]
-            res.srcDirs += ['../tema/res', '../ask/src/main/res', '../translate/src/main/res']
+            aidl.srcDirs += ['../contract']
+            java.srcDirs += ['../theme/java', '../ask/src/main/java', '../translate/src/main/java']
+            // Inter, the built-in package of Ask, the Emergency talk phrases, license texts (copyLicenses)
+            assets.srcDirs += ['../theme/assets', '../ask/src/main/assets', '../translate/src/main/assets',
+                               "$buildDir/generated/licenses"]
+            res.srcDirs += ['../theme/res', '../ask/src/main/res', '../translate/src/main/res']
         }
         debug { java.srcDirs += ['../ask/src/debug/java'] }
     }
     testOptions { unitTests.returnDefaultValues = true }
 }
 
-// Uygulamada dış kütüphane yok; JUnit yalnız bilgisayardaki sınamalar için.
+// The app has no external library; JUnit is only for tests on the computer.
 dependencies { testImplementation 'junit:junit:4.13.2' }
-// Sürümler kilitli (gradle.lockfile). Eklentinin öykünücü sınaması için açtığı iç yapılandırmalar kullanılmıyor.
+// Versions are locked (gradle.lockfile). The internal configurations the plugin creates for emulator tests are not
+// used.
 configurations.configureEach {
     if (name ==~ /(debug|release).*(Compile|Runtime)Classpath/) resolutionStrategy.activateDependencyLocking()
 }
 
-// Lisans metinleri uygulamada da durur (Modeller ve paylaşım > Lisanslar): kökteki LICENSE, NOTICE, licenses/.
-tasks.register('lisanslariKopyala', Copy) {
+// The license texts are in the app too (Models and sharing > Licenses): LICENSE, NOTICE and licenses/ of this folder.
+tasks.register('copyLicenses', Copy) {
     from(rootProject.file('LICENSE')) { rename { 'Apache-2.0.txt' } }
     from rootProject.file('NOTICE')
     from rootProject.file('licenses')
-    into "$buildDir/generated/lisanslar/lisanslar"
+    into "$buildDir/generated/licenses/licenses"
 }
-tasks.named('preBuild') { dependsOn 'lisanslariKopyala' }
+tasks.named('preBuild') { dependsOn 'copyLicenses' }

@@ -1,13 +1,13 @@
 cmake_minimum_required(VERSION 3.22.1)
 project(goze C CXX)
 
-# Bu sürüme karşı yazılıp sınandı; yükseltirken goze_jni.cpp'yi yeniden derleyip dene.
+# The app is written and tested against this version; when upgrading, rebuild and test goze_jni.cpp.
 set(LLAMA_COMMIT 0a59041a37667478c8dd35f5b37ed264455372ef)
-# O commit'in GitHub arşivinin özeti: indirilen kaynak değişirse derleme durur.
+# Checksum of the GitHub archive of that commit: the build stops if the downloaded source changes.
 set(LLAMA_SHA256 3bf15cc13e3aca95c80210bed96ca28aa3b52b5947d98343e639949b7b80591e)
 
-# İşlemciye göre en hızlı ggml-cpu sürümü çalışma anında seçilir (armv8.0 ... armv9.2).
-# Sabit -march verilseydi dotprod'suz eski telefonlarda uygulama çökerdi.
+# The fastest ggml-cpu variant for the processor is picked at run time (armv8.0 ... armv9.2). With a fixed -march the
+# app would crash on old phones without dotprod.
 set(BUILD_SHARED_LIBS ON)
 set(GGML_BACKEND_DL ON)
 set(GGML_CPU_ALL_VARIANTS ON)
@@ -24,15 +24,15 @@ set(GGML_OPENMP OFF)
 include(FetchContent)
 FetchContent_Declare(llama URL https://github.com/ggml-org/llama.cpp/archive/${LLAMA_COMMIT}.tar.gz
     URL_HASH SHA256=${LLAMA_SHA256}
-    INACTIVITY_TIMEOUT 60) # duran indirme sonsuza kadar beklemesin; CMake yeniden dener
+    INACTIVITY_TIMEOUT 60) # do not wait forever for a stalled download; CMake retries
 
-# __FILE__ ve hata ayıklama kayıtları derleyen bilgisayarın klasör adlarını taşımasın (APK paylaşılıyor).
-set(LLAMA_YOLLARI ${FETCHCONTENT_BASE_DIR}/llama-src ${CMAKE_BINARY_DIR}/_deps/llama-src)
+# Keep folder names of the build computer out of __FILE__ and debug records (the APK is shared).
+set(LLAMA_PATHS ${FETCHCONTENT_BASE_DIR}/llama-src ${CMAKE_BINARY_DIR}/_deps/llama-src)
 if(FETCHCONTENT_SOURCE_DIR_LLAMA)
-    list(APPEND LLAMA_YOLLARI ${FETCHCONTENT_SOURCE_DIR_LLAMA})
+    list(APPEND LLAMA_PATHS ${FETCHCONTENT_SOURCE_DIR_LLAMA})
 endif()
-foreach(yol ${LLAMA_YOLLARI})
-    add_compile_options(-ffile-prefix-map=${yol}=llama.cpp)
+foreach(path ${LLAMA_PATHS})
+    add_compile_options(-ffile-prefix-map=${path}=llama.cpp)
 endforeach()
 add_compile_options(-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=goze)
 
@@ -41,7 +41,7 @@ FetchContent_MakeAvailable(llama)
 add_library(goze SHARED goze_jni.cpp)
 target_link_libraries(goze PRIVATE llama)
 
-if(NOT ANDROID) # yalnızca bilgisayarda sınama için
+if(NOT ANDROID) # only for tests on a computer
     find_package(JNI REQUIRED)
     target_include_directories(goze PRIVATE ${JNI_INCLUDE_DIRS})
 endif()

@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Yalnız debug: ölçüm ekranı bilgisayardan (adb) başlatılır, sürüm APK'sına girmez. -->
+<!-- Debug builds only: the check screens are started from a computer (adb) and are not part of the release APK. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
         <activity
-            android:name=".OlcumActivity"
+            android:name=".BenchmarkActivity"
             android:exported="true"
-            android:label="Goze ölçüm" />
-        <!-- Bellek kuralı sınaması (BellekPlani) -->
-        <activity android:name=".BellekSinamaActivity" android:exported="true" android:label="Goze bellek" />
-        <!-- Sesler ve alternatif çeviri sınaması -->
-        <activity android:name=".IslevSinamaActivity" android:exported="true" android:label="Goze işlev" />
-        <activity android:name=".PaylasimSinamaActivity" android:exported="true"
+            android:label="Goze benchmark" />
+        <!-- Check of the memory rule (MemoryPolicy) -->
+        <activity android:name=".MemoryCheckActivity" android:exported="true" android:label="Goze memory" />
+        <!-- Check of voices and alternative translation -->
+        <activity android:name=".FeatureCheckActivity" android:exported="true" android:label="Goze features" />
+        <activity android:name=".SharingCheckActivity" android:exported="true"
             android:theme="@android:style/Theme.NoDisplay" />
-        <!-- Bozuk model başlığı ve bozuk uzun metin; süreç düşerse uygulamanın kendisi etkilenmez -->
-        <activity android:name=".BozukGirdiSinamaActivity" android:exported="true" android:process=":sinama"
+        <!-- Broken model headers and broken long texts; if the process crashes, the app itself is not affected -->
+        <activity android:name=".BrokenInputCheckActivity" android:exported="true" android:process=":check"
             android:theme="@android:style/Theme.NoDisplay" />
-        <!-- Sor: silme sınaması (core.goze.ask) -->
-        <activity android:name="core.goze.ask.SilmeSinamaActivity" android:exported="true" />
-        <!-- Sor: paket içe aktarma sınaması (files/sinama/*.zip) -->
-        <activity android:name="core.goze.ask.PaketSinamaActivity" android:exported="true"
+        <!-- Ask: check of deletion (core.goze.ask) -->
+        <activity android:name="core.goze.ask.DeletionCheckActivity" android:exported="true" />
+        <!-- Ask: check of package import (files/check/*.zip) -->
+        <activity android:name="core.goze.ask.PackageCheckActivity" android:exported="true"
             android:theme="@android:style/Theme.NoDisplay" />
     </application>
 </manifest>

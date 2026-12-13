@@ -12,8 +12,8 @@ license texts, under *Models and sharing → Licenses*.
 | [llamafile](https://github.com/Mozilla-Ocho/llamafile) matrix kernels | part of ggml | MIT | 2024 Mozilla Foundation | [licenses/llamafile-MIT.txt](licenses/llamafile-MIT.txt) |
 | [YaRN](https://github.com/jquesnelle/yarn) | part of ggml | MIT | 2023 Jeffrey Quesnelle and Bowen Peng | [licenses/yarn-MIT.txt](licenses/yarn-MIT.txt) |
 | LLVM libc++ (Android NDK) | linked into the native libraries | Apache-2.0 WITH LLVM-exception | LLVM Project contributors | the exception needs no notice in binaries |
-| [Inter](https://github.com/rsms/inter) typeface | `tema/assets/yazi/` | OFL-1.1 | 2016 The Inter Project Authors | [INTER_LISANS.txt](tema/assets/yazi/INTER_LISANS.txt) |
-| [Material Icons](https://github.com/google/material-design-icons) | most `tema/res/drawable/simge_*.xml` | Apache-2.0 | Google LLC | [LICENSE](LICENSE) |
+| [Inter](https://github.com/rsms/inter) typeface | `theme/assets/fonts/` | OFL-1.1 | 2016 The Inter Project Authors | [INTER_LICENSE.txt](theme/assets/fonts/INTER_LICENSE.txt) |
+| [Material Icons](https://github.com/google/material-design-icons) | most `theme/res/drawable/icon_*.xml` | Apache-2.0 | Google LLC | [LICENSE](LICENSE) |
 
 The app has no Java or Kotlin library dependency.
 

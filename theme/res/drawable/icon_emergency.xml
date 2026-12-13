@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emergency talk: emblem_emergency_talk at 24 dp. The color is set in code (Ui.setIconButtonKind). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M12,8V2 M12,16V22 M15.46,10L20.66,7 M15.46,14L20.66,17 M8.54,10L3.34,7 M8.54,14L3.34,17" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M9.5,12a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z" />
+</vector>

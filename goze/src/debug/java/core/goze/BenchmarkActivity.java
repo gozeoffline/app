@@ -1,0 +1,268 @@
+package core.goze;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.os.Debug;
+import android.os.SystemClock;
+import android.widget.TextView;
+
+import java.io.BufferedReader;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStreamWriter;
+import java.io.PrintWriter;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Locale;
+
+/**
+ * Debug builds only: measures speed, memory and quality. Started from a computer:
+ * <pre>adb shell am start -n core.goze/.BenchmarkActivity --es label NAME --ez greedy true --ei context 2048</pre>
+ *
+ * Input: files/benchmark_input.txt, each line "TargetLanguage<TAB>text". Output: files/benchmark_LABEL.tsv;
+ * files/benchmark_LABEL.done is created at the end.
+ */
+public class BenchmarkActivity extends Activity {
+    @Override
+    protected void onCreate(Bundle saved) {
+        super.onCreate(saved);
+        final TextView text = new TextView(this);
+        text.setPadding(48, 48, 48, 48);
+        text.setText("Measuring…");
+        setContentView(text);
+
+        final String label = getIntent().getStringExtra("label") == null
+                ? "benchmark" : getIntent().getStringExtra("label");
+        final boolean greedy = getIntent().getBooleanExtra("greedy", false);
+        final int context = getIntent().getIntExtra("context", LlamaEngine.DEFAULT_CONTEXT);
+        final int is = getIntent().getIntExtra("threads", 0);
+        final File directory = getFilesDir();
+
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+                final String result = getIntent().getBooleanExtra("chat", false)
+                        ? measureChat(directory, label, context, is, getIntent().getIntExtra("batch", 0),
+                                getIntent().getIntExtra("max", 1024), getIntent().getStringExtra("system"),
+                                getIntent().getStringExtra("model"), getIntent().getStringExtra("input"))
+                        : measure(directory, label, greedy, context, is);
+                runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        text.setText(result);
+                    }
+                });
+            }
+        }, "goze-benchmark").start();
+    }
+
+    private static String measure(File directory, String label, boolean greedy, int context, int is) {
+        File outputFile = new File(directory, "benchmark_" + label + ".tsv");
+        LlamaEngine engine = new LlamaEngine(new File(directory, ShareProvider.MODEL), context, is);
+        try (PrintWriter output = new PrintWriter(new OutputStreamWriter(
+                new FileOutputStream(outputFile), "UTF-8"))) {
+            List<String[]> lines = readInput(new File(directory, "benchmark_input.txt"));
+
+            long t0 = SystemClock.elapsedRealtime();
+            engine.loadIfNeeded();
+            long loading = SystemClock.elapsedRealtime() - t0;
+            output.printf(Locale.ROOT,
+                    "#\tlabel=%s\tgreedy=%b\tcontext=%d\tthreads=%d\tload_ms=%d\tpss_kb_loaded=%d\tcpu=%s%n",
+                    label, greedy, context, is, loading, Debug.getPss(), LlamaEngine.cpuInfo());
+            output.println("no\tlanguage\tfirst_part_ms\ttotal_ms\tparts\tparts_per_s\tinput\ttranslation");
+
+            int no = 0;
+            long maxPss = 0;
+            for (String[] s : lines) {
+                no++;
+                final StringBuilder translation = new StringBuilder();
+                final long[] first = {0};
+                final int[] part = {0};
+                final long start = SystemClock.elapsedRealtime();
+                String error = "";
+                try {
+                    engine.translate(s[1], s[0], !greedy, new TranslationEngine.Output() {
+                        @Override
+                        public boolean part(String p) {
+                            if (!p.isEmpty() && first[0] == 0) first[0] = SystemClock.elapsedRealtime();
+                            if (first[0] != 0) part[0]++;
+                            translation.append(p);
+                            return true;
+                        }
+                    });
+                } catch (RuntimeException e) {
+                    error = "ERROR: " + e.getMessage();
+                }
+                long last = SystemClock.elapsedRealtime();
+                long firstMs = first[0] == 0 ? -1 : first[0] - start;
+                double speed = first[0] == 0 || last == first[0] ? 0 : part[0] * 1000.0 / (last - first[0]);
+                output.printf(Locale.ROOT, "%d\t%s\t%d\t%d\t%d\t%.1f\t%s\t%s%n", no, s[0], firstMs, last - start,
+                        part[0], speed, single(s[1]), error.isEmpty() ? single(translation.toString()) : error);
+                output.flush();
+                maxPss = Math.max(maxPss, Debug.getPss());
+            }
+            output.printf(Locale.ROOT, "#\tpss_kb_max=%d%n", maxPss);
+        } catch (Exception e) {
+            return "Benchmark failed: " + e;
+        } finally {
+            engine.close();
+            try {
+                new File(directory, "benchmark_" + label + ".done").createNewFile();
+            } catch (Exception ignored) {
+                // the computer can also look at the .tsv
+            }
+        }
+        return "Benchmark done: " + outputFile.getName();
+    }
+
+    /**
+     * Benchmark of the chat (Goze Ask): each line of files/chat_input.txt is a question in the same conversation; an
+     * "@again" line regenerates the last answer. If the cache works, the first part stays fast in later turns.
+     */
+    /**
+     * model: a file under files/ (default: the chat model); input: the file with the questions (default:
+     * chat_input.txt).
+     */
+    /**
+     * batch: threads for prompt processing (0: same as generation); max: token limit of an answer; system: file with
+     * the instructions.
+     */
+    private static String measureChat(File directory, String label, int context, int is, int batchThreads, int max,
+                                    String systemFile, String modelName, String input) {
+        File outputFile = new File(directory, "benchmark_" + label + ".tsv");
+        LlamaEngine engine = new LlamaEngine(new File(directory, modelName != null ? modelName : ChatService.MODEL),
+                context, is, batchThreads);
+        try (PrintWriter output = new PrintWriter(new OutputStreamWriter(
+                new FileOutputStream(outputFile), "UTF-8"));
+             BufferedReader r = new BufferedReader(new InputStreamReader(
+                     new FileInputStream(new File(directory, input != null ? input : "chat_input.txt")), "UTF-8"))) {
+            long t0 = SystemClock.elapsedRealtime();
+            engine.loadIfNeeded();
+            output.printf(Locale.ROOT,
+                    "#\tlabel=%s\tcontext=%d\tthreads=%d\tbatch=%d\tmax=%d\tload_ms=%d\tpss_kb_loaded=%d%n",
+                    label, context, is, batchThreads, max, SystemClock.elapsedRealtime() - t0, Debug.getPss());
+            output.println("turn\tfirst_part_ms\ttotal_ms\tparts\tparts_per_s\ttruncated\tquestion\tanswer");
+            List<String> roles = new ArrayList<>();
+            List<String> content = new ArrayList<>();
+            roles.add("system");
+            content.add(systemFile != null ? readText(new File(directory, systemFile))
+                    : "You are Goze Ask, a helpful assistant that runs fully offline on the user's phone."
+                    + " Always answer in the language of the user's last message. Be clear and concise.");
+            String line;
+            int kind = 0;
+            long maxPss = 0;
+            while ((line = r.readLine()) != null) {
+                line = line.trim();
+                if (line.isEmpty() || line.startsWith("#")) continue;
+                // The warm-up of Ask: process the instructions with an empty question and stop at the first part
+                if (line.equals("@warmup")) {
+                    long b0 = SystemClock.elapsedRealtime();
+                    roles.add("user");
+                    content.add("");
+                    try {
+                        engine.chat(roles.toArray(new String[0]), content.toArray(new String[0]), 1,
+                                new TranslationEngine.Output() {
+                                    @Override
+                                    public boolean part(String p) {
+                                        return true;
+                                    }
+                                });
+                    } catch (RuntimeException ignored) {
+                        // only the time matters here
+                    }
+                    roles.remove(roles.size() - 1);
+                    content.remove(content.size() - 1);
+                    output.printf(Locale.ROOT, "#\twarmup_ms=%d%n", SystemClock.elapsedRealtime() - b0);
+                    continue;
+                }
+                if (line.equals("@new")) { // new chat: only the system message stays
+                    while (roles.size() > 1) {
+                        roles.remove(roles.size() - 1);
+                        content.remove(content.size() - 1);
+                    }
+                    continue;
+                }
+                kind++;
+                if (line.equals("@again")) {
+                    roles.remove(roles.size() - 1);
+                    line = content.remove(content.size() - 1).isEmpty() ? "" : "@again";
+                } else {
+                    roles.add("user");
+                    content.add(line);
+                }
+                final StringBuilder answer = new StringBuilder();
+                final long[] first = {0};
+                final int[] part = {0};
+                final long start = SystemClock.elapsedRealtime();
+                boolean truncated = false;
+                try {
+                    truncated = engine.chat(roles.toArray(new String[0]), content.toArray(new String[0]), max,
+                            new TranslationEngine.Output() {
+                                @Override
+                                public boolean part(String p) {
+                                    if (!p.isEmpty() && first[0] == 0) first[0] = SystemClock.elapsedRealtime();
+                                    if (first[0] != 0) part[0]++;
+                                    answer.append(p);
+                                    return true;
+                                }
+                            });
+                } catch (RuntimeException e) {
+                    answer.append("ERROR: ").append(e.getMessage());
+                }
+                long last = SystemClock.elapsedRealtime();
+                double speed = first[0] == 0 || last == first[0] ? 0 : part[0] * 1000.0 / (last - first[0]);
+                output.printf(Locale.ROOT, "%d\t%d\t%d\t%d\t%.1f\t%b\t%s\t%s%n", kind,
+                        first[0] == 0 ? -1 : first[0] - start, last - start, part[0], speed, truncated, single(line),
+                        single(answer.toString()));
+                output.flush();
+                roles.add("assistant");
+                content.add(answer.toString().trim());
+                maxPss = Math.max(maxPss, Debug.getPss());
+            }
+            output.printf(Locale.ROOT, "#\tpss_kb_max=%d%n", maxPss);
+        } catch (Exception e) {
+            return "Benchmark failed: " + e;
+        } finally {
+            engine.close();
+            try {
+                new File(directory, "benchmark_" + label + ".done").createNewFile();
+            } catch (Exception ignored) {
+                // the computer can also look at the .tsv
+            }
+        }
+        return "Benchmark done: " + outputFile.getName();
+    }
+
+    private static List<String[]> readInput(File file) throws Exception {
+        List<String[]> list = new ArrayList<>();
+        try (BufferedReader r = new BufferedReader(new InputStreamReader(new FileInputStream(file), "UTF-8"))) {
+            String line;
+            while ((line = r.readLine()) != null) {
+                int tab = line.indexOf('\t');
+                if (line.trim().isEmpty() || line.startsWith("#") || tab < 0) continue;
+                list.add(new String[] {line.substring(0, tab), line.substring(tab + 1)});
+            }
+        }
+        return list;
+    }
+
+    /** Puts the text on one line for TSV. */
+    private static String single(String s) {
+        return s.replace("\t", " ").replace("\r", " ").replace("\n", " / ").trim();
+    }
+
+    private static String readText(File f) throws java.io.IOException {
+        byte[] b = new byte[(int) f.length()];
+        try (FileInputStream g = new FileInputStream(f)) {
+            int n = 0;
+            while (n < b.length) {
+                int k = g.read(b, n, b.length - n);
+                if (k < 0) break;
+                n += k;
+            }
+        }
+        return new String(b, "UTF-8").trim();
+    }
+}
