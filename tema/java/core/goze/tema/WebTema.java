@@ -1,5 +1,7 @@
 package core.goze.tema;
 
+import android.text.TextUtils;
+
 import java.util.Locale;
 
 /**
@@ -91,16 +93,17 @@ public final class WebTema {
                 .append(px(a.cizgiKalinlik)).append(" solid var(--cizgi)}")
                 .append(".ad{display:flex;flex-direction:column}")
                 .append(".alt{opacity:.75;").append(yazi(Tema.Stil.ACIKLAMA)).append('}')
-                .append(".boy{white-space:nowrap;opacity:.8;").append(yazi(Tema.Stil.GOVDE_K)).append('}')
+                .append(".boy{direction:ltr;unicode-bidi:isolate;white-space:nowrap;opacity:.8;").append(yazi(Tema.Stil.GOVDE_K)).append('}')
                 .append(".aciklama{margin:").append(px(Tema.S)).append(" 0 0;color:var(--ikincil);")
                 .append(yazi(Tema.Stil.GOVDE_K)).append('}')
-                .append("ol{margin:").append(px(Tema.S)).append(" 0 0;padding-left:").append(px(Tema.XL))
+                .append("ol{margin:").append(px(Tema.S)).append(" 0 0;padding-inline-start:").append(px(Tema.XL))
                 .append(";color:var(--yazi)}li+li{margin-top:").append(px(Tema.XS)).append('}')
                 .append("b{color:var(--guclu);font-weight:600}")
                 .append(".kod{color:var(--kod);background:var(--yumusak);border-radius:").append(px(a.koseDugme))
                 .append(";padding:").append(px(Tema.XXS)).append(' ').append(px(Tema.XS)).append(';')
                 .append(yazi(Tema.Stil.KOD)).append('}')
                 .append("[hidden]{display:none!important}")
+                .append(":lang(").append(TextUtils.join("),:lang(", Dil.BITISIK)).append("){letter-spacing:0!important}")
                 .append(".oge{display:flex;justify-content:space-between;align-items:center;gap:")
                 .append(px(Tema.M)).append(";margin-top:").append(px(Tema.M)).append(";padding-top:")
                 .append(px(Tema.M)).append(";border-top:").append(px(a.cizgiKalinlik))

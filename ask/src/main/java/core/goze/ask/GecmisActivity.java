@@ -225,6 +225,7 @@ public class GecmisActivity extends Activity {
                 satir.setOrientation(LinearLayout.VERTICAL);
                 satir.setPadding(0, dp(Tema.M), 0, dp(Tema.M));
                 baslik = Gorunum.yazi(GecmisActivity.this, Tema.Stil.GOVDE_GUCLU);
+                Gorunum.icerikYonu(baslik);
                 baslik.setSingleLine(true);
                 alt = Gorunum.yazi(GecmisActivity.this, Tema.Stil.GOVDE_K);
                 alt.setSingleLine(true);

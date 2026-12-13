@@ -17,6 +17,7 @@ KOK = Path(__file__).resolve().parent.parent
 RES = ["goze/src/main/res", "ask/src/main/res", "translate/src/main/res"]
 # Android kaynak klasörü eski kodu ister.
 KLASOR_KODU = {"id": "in", "he": "iw", "yi": "ji"}
+ETIKET = {"tl": "fil"}  # Dil.etiket ile aynı: diller.xml'de Android'in kodu
 YER = re.compile(r"%(?:\d+\$)?(?:\.\d+)?[sdf]")
 
 
@@ -50,7 +51,7 @@ def main():
 
     diller_xml = (KOK / "goze/src/main/res/xml/diller.xml").read_text(encoding="utf-8")
     xml_dilleri = re.findall(r'android:name="([^"]+)"', diller_xml)
-    if sorted(xml_dilleri) != sorted(arayuz):
+    if sorted(xml_dilleri) != sorted(ETIKET.get(k, k) for k in arayuz):
         sorun.append(f"res/xml/diller.xml {xml_dilleri} ile Dil.ARAYUZ {arayuz} uyuşmuyor")
 
     print(f"{'dil':<4} {'ad':<11} {'arayüz':>12} {'çevir':>6} {'köprü':>8} {'sor paketi':>11} {'mağaza':>7}")

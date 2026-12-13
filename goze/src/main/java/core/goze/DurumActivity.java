@@ -253,6 +253,7 @@ public class DurumActivity extends Activity {
         q.topMargin = Gorunum.dp(this, Tema.M);
         adresler.addView(qr, q);
         TextView yazi = Gorunum.yazi(this, Tema.Stil.KOD, adres);
+        Gorunum.icerikYonu(yazi);
         yazi.setTextColor(Gorunum.t().kodYazi);
         yazi.setTextIsSelectable(true);
         yazi.setGravity(Gravity.CENTER);
@@ -408,8 +409,8 @@ public class DurumActivity extends Activity {
                     @Override
                     public void run() {
                         if (!calisir) Gorunum.durumEtiketi(m.etiket, getString(R.string.calismiyor), false);
-                        m.ozet.setText(urun + " · " + (b == null ? f.getName() : b.ozgunAd()) + " · "
-                                + boyut(f.length())
+                        m.ozet.setText(urun + " · " + Gorunum.yalit(b == null ? f.getName() : b.ozgunAd()) + " · "
+                                + Gorunum.yalit(boyut(f.length()))
                                 + (calisir ? "" : "\n" + getString(R.string.motor_calismiyor)));
                         m.teknik.setText(b == null ? getString(R.string.baslik_okunamadi)
                                 : b.teknik(DurumActivity.this, LlamaMotor.VARSAYILAN_BAGLAM, LlamaMotor.hizliCekirdekSayisi()));
@@ -460,8 +461,8 @@ public class DurumActivity extends Activity {
 
     private static String boyut(long b) {
         Locale l = Locale.getDefault();
-        return b >= 1000000000L ? String.format(l, "%.2f GB", b / 1e9)
-                : String.format(l, "%d MB", Math.max(1, Math.round(b / 1e6)));
+        return b >= 1000000000L ? String.format(l, "%.2f\u00A0GB", b / 1e9)
+                : String.format(l, "%d\u00A0MB", Math.max(1, Math.round(b / 1e6)));
     }
 
     @Override

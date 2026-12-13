@@ -72,6 +72,7 @@ public class MetinSecActivity extends Activity {
         Gorunum.pencereEtkinlik(this);
         super.onCreate(durum);
         cikti = Gorunum.yazi(this, Tema.Stil.GOVDE_B);
+        Gorunum.icerikYonu(cikti);
         int b = Gorunum.dp(this, Tema.XXL);
         cikti.setPadding(b, b, b, b);
         cikti.setTextIsSelectable(true);

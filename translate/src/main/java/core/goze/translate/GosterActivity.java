@@ -67,6 +67,7 @@ public class GosterActivity extends Activity {
         icerik.addView(dilYazi);
 
         TextView buyuk = Gorunum.yazi(this, Tema.Stil.GOSTERIM_B, metin);
+        Gorunum.icerikYonu(buyuk);
         buyuk.setTextColor(Gorunum.t().yaziGuclu);
         buyuk.setTextIsSelectable(true);
         buyuk.setPadding(0, Gorunum.dp(this, Tema.M), 0, 0);
@@ -74,6 +75,7 @@ public class GosterActivity extends Activity {
 
         if (kaynak != null && !kaynak.equals(metin)) {
             TextView kucuk = Gorunum.yazi(this, Tema.Stil.GOVDE_B, kaynak);
+            Gorunum.icerikYonu(kucuk);
             kucuk.setTextColor(Gorunum.t().yaziIkincil);
             kucuk.setPadding(0, Gorunum.dp(this, Tema.XL), 0, 0);
             icerik.addView(kucuk);

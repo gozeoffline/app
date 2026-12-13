@@ -3,6 +3,8 @@ package core.goze;
 import android.content.Context;
 import android.content.res.AssetManager;
 import android.content.res.Configuration;
+import android.text.TextUtils;
+import android.view.View;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -153,7 +155,7 @@ public class YerelSunucu {
         Context b = sayfaBaglamlari.get(secilen);
         if (b == null) {
             Configuration k = new Configuration(baglam.getResources().getConfiguration());
-            k.setLocale(Locale.forLanguageTag(secilen));
+            k.setLocale(Locale.forLanguageTag(Dil.etiket(secilen)));
             b = baglam.createConfigurationContext(k);
             sayfaBaglamlari.put(secilen, b);
         }
@@ -165,11 +167,14 @@ public class YerelSunucu {
     }
 
     private void sayfa(OutputStream o, boolean govdesiz, Context yb) throws IOException {
+        Locale dil = yb.getResources().getConfiguration().getLocales().get(0);
+        // sayılar sayfanın dilinde, rakamlar betiktekiyle aynı (0-9)
+        Locale sayi = new Locale.Builder().setLocale(dil).setUnicodeLocaleKeyword("nu", "latn").build();
         StringBuilder uygulama = new StringBuilder();
         StringBuilder modeller = new StringBuilder();
         for (Map.Entry<String, File> g : dosyalar.entrySet()) {
             String ad = g.getKey();
-            String boy = boyut(g.getValue().length());
+            String boy = boyut(g.getValue().length(), sayi);
             String tur = tur(ad, g.getValue());
             if (tur.equals("apk")) {
                 uygulama.append(dugme("birincil", ad, yb.getString(R.string.web_apk_indir), null, boy));
@@ -178,7 +183,8 @@ public class YerelSunucu {
                         boy));
             }
         }
-        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + Dil.kod(yb.getResources().getConfiguration().getLocales().get(0))
+        boolean rtl = TextUtils.getLayoutDirectionFromLocale(dil) == View.LAYOUT_DIRECTION_RTL;
+        StringBuilder h = new StringBuilder("<!doctype html><html lang=" + Dil.kod(dil) + (rtl ? " dir=rtl" : "")
                 + "><head><meta charset=utf-8>"
                 + "<meta name=viewport content='width=device-width,initial-scale=1'>"
                 + "<title>" + yb.getString(R.string.web_baslik) + "</title><style>")
@@ -229,7 +235,7 @@ public class YerelSunucu {
                         .replace("@DK@", js(yb.getString(R.string.dk)))
                         .replace("@DURDU@", js(yb.getString(R.string.durdu)))
                         .replace("@ONDALIK@", js(String.valueOf(
-                                java.text.DecimalFormatSymbols.getInstance(yb.getResources().getConfiguration().getLocales().get(0))
+                                java.text.DecimalFormatSymbols.getInstance(sayi)
                                 .getDecimalSeparator()))))
                 .append("</script></body></html>");
         byte[] govde = h.toString().getBytes("UTF-8");
@@ -264,6 +270,7 @@ public class YerelSunucu {
             + "var u=location.href.split('#')[0],a=document.getElementById('al');"
             + "if(a)a.href='intent://receive?a='+encodeURIComponent(u)+'#Intent;scheme=goze;package=core.goze;"
             + "S.browser_fallback_url='+encodeURIComponent(u+'#uygulama')+';end';"
+            + "var yz=new Intl.NumberFormat(document.documentElement.lang+'-u-nu-latn',{style:'percent'});"
             + "function b(x){return x>=1e9?(x/1e9).toFixed(2).replace('.','@ONDALIK@')+' GB'"
             + ":Math.max(1,Math.round(x/1e6))+' MB'}"
             + "function g(){fetch('durum',{cache:'no-store'}).then(function(r){return r.json()})"
@@ -271,7 +278,7 @@ public class YerelSunucu {
             + "j.forEach(function(d){var e=document.querySelector('[data-ad=\"'+d.ad+'\"]');if(!e)return;"
             + "e.hidden=false;var y=d.toplam?Math.floor(d.alinan*100/d.toplam):0,t;"
             + "if(d.alinan>=d.toplam)t='@TAMAM@ · '+b(d.toplam);"
-            + "else{t='%'+y+' · '+b(d.alinan)+' / '+b(d.toplam);"
+            + "else{t=yz.format(y/100)+' · '+b(d.alinan)+' / '+b(d.toplam);"
             + "if(d.suruyor&&d.hiz>0)t+=' · '+(d.hiz/1e6).toFixed(1).replace('.','@ONDALIK@')+' @MBSN@ · ~'"
             + "+Math.max(1,Math.ceil((d.toplam-d.alinan)/d.hiz/60))+' @DK@';"
             + "else if(!d.suruyor)t+=' · @DURDU@';}"
@@ -333,9 +340,8 @@ public class YerelSunucu {
             if (s.length() > 0) s.append('\n');
             s.append(a.ip).append(" · ").append(etiket(baglam, tur(a.ad, f))).append(" · ");
             if (alinan >= a.toplam) s.append(baglam.getString(R.string.tamamlandi));
-            else if (a.baglanti > 0) s.append(String.format(tr, "%%%d · %.1f ",
-                    alinan * 100 / Math.max(1, a.toplam), a.hiz() / 1e6)).append(baglam.getString(R.string.mb_sn));
-            else s.append(String.format(tr, "%%%d · ", alinan * 100 / Math.max(1, a.toplam)))
+            else if (a.baglanti > 0) s.append(Dil.yuzde(alinan, a.toplam)).append(String.format(tr, " · %.1f ", a.hiz() / 1e6)).append(baglam.getString(R.string.mb_sn));
+            else s.append(Dil.yuzde(alinan, a.toplam)).append(" · ")
                     .append(baglam.getString(R.string.durdu));
         }
         return s.toString();
@@ -426,10 +432,9 @@ public class YerelSunucu {
         return s.replace("&", "&amp;").replace("'", "&#39;").replace("<", "&lt;").replace(">", "&gt;");
     }
 
-    private static String boyut(long b) {
-        Locale tr = Locale.getDefault();
-        return b >= 1000000000L ? String.format(tr, "%.2f GB", b / 1e9)
-                : String.format(tr, "%d MB", Math.max(1, Math.round(b / 1e6)));
+    private static String boyut(long b, Locale l) {
+        return b >= 1000000000L ? String.format(l, "%.2f\u00A0GB", b / 1e9)
+                : String.format(l, "%d\u00A0MB", Math.max(1, Math.round(b / 1e6)));
     }
 
     /** Inter yazı dosyası (tema/assets/yazi); sayfa açılışında bir kez iner, tarayıcı saklar. */

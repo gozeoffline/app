@@ -39,6 +39,9 @@ public final class Dil {
      */
     public static final String[] ARAYUZ = {"en", "zh", "hi", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja", "tr", "vi", "ko", "fa", "it", "th", "tl", "sw", "uk", "pl", "mr", "te", "ta", "ku", "ps", "ne", "am"};
 
+    /** Harfleri bitişen ya da birleşen yazılar: harf aralığı sözcüğü dağıtır (arayüz ve WebTema). */
+    static final String[] BITISIK = {"ar", "fa", "ur", "ps", "hi", "bn", "mr", "ne", "te", "ta", "th"};
+
     private static final String TERCIH = "dil";
     private static final String ANAHTAR = "dil";
 
@@ -59,7 +62,7 @@ public final class Dil {
     public static void sec(Activity a, String etiket) {
         if (Build.VERSION.SDK_INT >= 33) {
             a.getSystemService(LocaleManager.class).setApplicationLocales(
-                    etiket.isEmpty() ? LocaleList.getEmptyLocaleList() : LocaleList.forLanguageTags(etiket));
+                    etiket.isEmpty() ? LocaleList.getEmptyLocaleList() : LocaleList.forLanguageTags(etiket(etiket)));
             return; // sistem etkinlikleri kendisi yeniden kurar
         }
         tercih(a).edit().putString(ANAHTAR, etiket).commit();
@@ -87,7 +90,7 @@ public final class Dil {
 
     private static Locale istenen(Context c) {
         String e = tercih(c).getString(ANAHTAR, "");
-        return e.isEmpty() ? Resources.getSystem().getConfiguration().getLocales().get(0) : Locale.forLanguageTag(e);
+        return e.isEmpty() ? Resources.getSystem().getConfiguration().getLocales().get(0) : Locale.forLanguageTag(etiket(e));
     }
 
     /**
@@ -108,6 +111,14 @@ public final class Dil {
         }
     }
 
+    /**
+     * Android'e verilecek dil etiketi. Filipince Android'de "fil": "tl" verilirse sistem values-tl'yi eşleştirmez,
+     * telefonun diline düşer (13 Aralık, Android 16'da görüldü). res/xml/diller.xml de bu etiketi kullanır.
+     */
+    public static String etiket(String kod) {
+        return kod.equals("tl") ? "fil" : kod;
+    }
+
     /** KODLAR'daki yeri; yoksa -1. */
     public static int sira(String kod) {
         for (int i = 0; i < KODLAR.length; i++) if (KODLAR[i].equals(kod)) return i;
@@ -116,7 +127,7 @@ public final class Dil {
 
     /** Dilin kendi dilindeki adı (seçici için: "Türkçe", "العربية"); bilinmiyorsa İngilizce adı. */
     public static String ad(String kod) {
-        Locale l = Locale.forLanguageTag(kod);
+        Locale l = Locale.forLanguageTag(etiket(kod));
         String a = l.getDisplayLanguage(l);
         if (a.isEmpty() || a.equalsIgnoreCase(kod)) {
             int i = sira(kod);
@@ -128,5 +139,11 @@ public final class Dil {
     /** Metinlerin gösterildiği dil (ör. "tr"); çeviride ana dil, tarih biçimi için. */
     public static Locale etkin(Context c) {
         return c.getResources().getConfiguration().getLocales().get(0);
+    }
+
+    /** Yüzde, dilin yazımıyla: "%42" (tr), "42%" (en), "42 %" (de, fr). */
+    public static String yuzde(long alinan, long toplam) {
+        return java.text.NumberFormat.getPercentInstance(Locale.getDefault())
+                .format(alinan * 100 / Math.max(1, toplam) / 100.0);
     }
 }

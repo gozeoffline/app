@@ -43,6 +43,7 @@ import java.util.concurrent.ExecutorCompletionService;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+import core.goze.tema.Dil;
 import core.goze.tema.Gorunum;
 import core.goze.tema.Tema;
 
@@ -278,7 +279,7 @@ public class AlActivity extends Activity {
             Gorunum.kart(kart);
             kart.addView(Gorunum.yazi(this, Tema.Stil.GOVDE_GUCLU,
                     getString(s.tur.equals("sohbet") ? R.string.al_sohbet_modeli : R.string.al_ceviri_modeli)));
-            TextView ad = Gorunum.yazi(this, Tema.Stil.ACIKLAMA, s.ad + " · " + boyut(s.boyut));
+            TextView ad = Gorunum.yazi(this, Tema.Stil.ACIKLAMA, Gorunum.yalit(s.ad) + " · " + Gorunum.yalit(boyut(s.boyut)));
             ad.setTextColor(Gorunum.t().yaziIkincil);
             kart.addView(ad);
             s.durum = Gorunum.yazi(this, Tema.Stil.GOVDE_K);
@@ -464,7 +465,7 @@ public class AlActivity extends Activity {
     }
 
     private String ilerleme(long alinan, long toplam, double hiz) {
-        String m = String.format(Locale.getDefault(), "%%%d · %s / %s", alinan * 100 / toplam, boyut(alinan), boyut(toplam));
+        String m = Dil.yuzde(alinan, toplam) + " · " + boyut(alinan) + " / " + boyut(toplam);
         if (hiz > 0) {
             m += " · " + getString(R.string.hiz_kalan, hiz / 1e6,
                     Math.max(1, (long) Math.ceil((toplam - alinan) / hiz / 60)));
@@ -527,8 +528,8 @@ public class AlActivity extends Activity {
     // ---------------------------------------------------------------- yardımcı
 
     private String boyut(long b) {
-        return b >= 1000000000L ? String.format(Locale.getDefault(), "%.2f GB", b / 1e9)
-                : String.format(Locale.getDefault(), "%d MB", Math.max(1, Math.round(b / 1e6)));
+        return b >= 1000000000L ? String.format(Locale.getDefault(), "%.2f\u00A0GB", b / 1e9)
+                : String.format(Locale.getDefault(), "%d\u00A0MB", Math.max(1, Math.round(b / 1e6)));
     }
 
     private void durum(final Satir s, final String metin) {

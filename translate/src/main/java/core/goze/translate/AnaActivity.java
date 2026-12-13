@@ -169,12 +169,12 @@ public class AnaActivity extends Activity {
                 Diller.adlar()) {
             @Override
             public View getView(int i, View eski, ViewGroup ust) {
-                return dilSatiri(super.getView(i, eski, ust));
+                return Gorunum.secimSatiri(super.getView(i, eski, ust));
             }
 
             @Override
             public View getDropDownView(int i, View eski, ViewGroup ust) {
-                return dilSatiri(super.getDropDownView(i, eski, ust));
+                return Gorunum.secimSatiri(super.getDropDownView(i, eski, ust));
             }
         });
         dil.setBackground(Gorunum.sekil(this, Gorunum.t().zeminYumusak, Gorunum.t().cizgi, Gorunum.t().koseDugme));
@@ -230,6 +230,7 @@ public class AnaActivity extends Activity {
         ekle(alternatifDugme, Tema.S);
 
         cikti = Gorunum.yazi(this, Tema.Stil.GOVDE_B);
+        Gorunum.icerikYonu(cikti);
         cikti.setTextColor(Gorunum.t().yaziGuclu);
         cikti.setTextIsSelectable(true);
         cikti.setMinLines(3);
@@ -379,16 +380,6 @@ public class AnaActivity extends Activity {
             Gorunum.simge(okuDugme, acik ? "durdur" : "sesli_oku",
                     getString(acik ? R.string.okumayi_durdur : R.string.sesli_oku));
         }
-    }
-
-    private View dilSatiri(View v) {
-        if (v instanceof TextView) {
-            TextView t = (TextView) v;
-            Gorunum.stil(t, Tema.Stil.GOVDE);
-            t.setPadding(Gorunum.dp(this, Tema.L), Gorunum.dp(this, Tema.M), Gorunum.dp(this, Tema.L),
-                    Gorunum.dp(this, Tema.M));
-        }
-        return v;
     }
 
     /**

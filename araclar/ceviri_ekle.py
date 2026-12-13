@@ -16,6 +16,7 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent
 RES = ["goze/src/main/res", "ask/src/main/res", "translate/src/main/res"]
 KLASOR_KODU = {"id": "in", "he": "iw", "yi": "ji"}
+ETIKET = {"tl": "fil"}  # Dil.etiket ile aynı: diller.xml'de Android'in kodu
 YER = re.compile(r"%(?:\d+\$)?(?:\.\d+)?[sdf]")
 ETIKET = re.compile(r"<[^>]+>")
 
@@ -116,7 +117,7 @@ def etkinlestir(kod):
     bas = x.index("<locale ")
     son = x.index("</locale-config>")
     girinti = "    "
-    x = x[:bas] + "".join(f'<locale android:name="{k}" />\n{girinti}' for k in arayuz).rstrip() + "\n" + x[son:]
+    x = x[:bas] + "".join(f'<locale android:name="{ETIKET.get(k, k)}" />\n{girinti}' for k in arayuz).rstrip() + "\n" + x[son:]
     xml.write_text(x, encoding="utf-8", newline="\n")
     print(f"{kod}: seçiciye eklendi ({len(arayuz)} dil)")
 

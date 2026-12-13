@@ -27,7 +27,7 @@ public final class Diller {
     /** Dilin adı, uygulamanın dilinde ("İngilizce" / "English"); sistem bilmiyorsa İngilizce ad. */
     public static String ad(int i) {
         Locale l = Locale.getDefault();
-        String a = Locale.forLanguageTag(YEREL[i]).getDisplayLanguage(l);
+        String a = Locale.forLanguageTag(Dil.etiket(YEREL[i])).getDisplayLanguage(l);
         if (a.isEmpty() || a.equalsIgnoreCase(YEREL[i])) return KODLAR[i];
         return a.substring(0, 1).toUpperCase(l) + a.substring(1);
     }

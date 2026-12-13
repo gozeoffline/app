@@ -9,7 +9,6 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.IBinder;
 import android.os.RemoteException;
-import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.AdapterView;
@@ -160,12 +159,12 @@ public class KopruActivity extends Activity {
                 Diller.adlar()) {
             @Override
             public View getView(int i, View eski, ViewGroup ust) {
-                return dilSatiri(super.getView(i, eski, ust));
+                return Gorunum.secimSatiri(super.getView(i, eski, ust));
             }
 
             @Override
             public View getDropDownView(int i, View eski, ViewGroup ust) {
-                return dilSatiri(super.getDropDownView(i, eski, ust));
+                return Gorunum.secimSatiri(super.getDropDownView(i, eski, ust));
             }
         });
         dil.setSelection(Diller.oteki(this));
@@ -245,8 +244,11 @@ public class KopruActivity extends Activity {
                 LinearLayout kart = new LinearLayout(this);
                 kart.setOrientation(LinearLayout.VERTICAL);
                 Gorunum.dokunulurKart(kart);
-                kart.addView(Gorunum.yazi(this, Tema.Stil.GOVDE_GUCLU, ifadeler.kendi(i, kendi)));
+                TextView kendiYazi = Gorunum.yazi(this, Tema.Stil.GOVDE_GUCLU, ifadeler.kendi(i, kendi));
+                Gorunum.icerikYonu(kendiYazi);
+                kart.addView(kendiYazi);
                 TextView karsi = Gorunum.yazi(this, Tema.Stil.GOVDE);
+                Gorunum.icerikYonu(karsi);
                 karsi.setPadding(0, Gorunum.dp(this, Tema.XS), 0, 0);
                 kart.addView(karsi);
                 TextView makine = Gorunum.yazi(this, Tema.Stil.ACIKLAMA, getString(R.string.makine_cevirisi));
@@ -419,17 +421,6 @@ public class KopruActivity extends Activity {
         aktifIstek = null;
         sira.clear();
         siraToplam = 0;
-    }
-
-    private View dilSatiri(View v) {
-        if (v instanceof TextView) {
-            TextView t = (TextView) v;
-            Gorunum.stil(t, Tema.Stil.GOVDE);
-            t.setGravity(Gravity.CENTER_VERTICAL);
-            t.setPadding(Gorunum.dp(this, Tema.L), Gorunum.dp(this, Tema.M), Gorunum.dp(this, Tema.L),
-                    Gorunum.dp(this, Tema.M));
-        }
-        return v;
     }
 
     private void ekle(LinearLayout ust, View v, int ustBosluk) {

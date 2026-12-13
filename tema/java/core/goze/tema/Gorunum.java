@@ -21,6 +21,7 @@ import android.os.Bundle;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.ForegroundColorSpan;
+import android.text.TextUtils;
 import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
@@ -36,7 +37,9 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 import java.lang.ref.WeakReference;
+import java.util.Arrays;
 import java.util.HashMap;
+import java.util.Locale;
 import java.util.Map;
 
 /** Tema jetonlarını Android görünümlerine uygular. Ekranlar renk/boyut yerine bu yardımcıları kullanır. */
@@ -182,7 +185,17 @@ public final class Gorunum {
         return v;
     }
 
-    /** Boyut, ağırlık, satır yüksekliği, harf aralığı ve varsayılan renk. */
+    /** Dili arayüzden farklı olabilen yazı (sohbet, çeviri, ifade, adres): yön ilk harften. */
+    public static void icerikYonu(TextView v) {
+        v.setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);
+    }
+
+    /** Sağdan sola cümlede yönü karışmasın diye yalıtılmış parça (dosya adı, boyut, adres). */
+    public static String yalit(String s) {
+        return "\u2068" + s + "\u2069";
+    }
+
+    /** Boyut, ağırlık, satır yüksekliği, harf aralığı, yön (arayüz dili) ve varsayılan renk. */
     public static void stil(TextView v, Tema.Stil s) {
         Context c = v.getContext();
         v.setTextSize(TypedValue.COMPLEX_UNIT_SP, s.boyut);
@@ -193,7 +206,10 @@ public final class Gorunum {
         } else {
             v.setLineSpacing(0f, Math.max(1f, s.satir / (s.boyut * 1.2f)));
         }
-        v.setLetterSpacing(s.harfAraligi / s.boyut);
+        boolean bitisik = Arrays.asList(Dil.BITISIK).contains(Dil.kod(Locale.getDefault()));
+        v.setLetterSpacing(bitisik ? 0f : s.harfAraligi / s.boyut);
+        // "Goze" ile başlayan Arapça cümle de sağdan sola dizilsin; içerik için bkz. icerikYonu
+        if (!(v instanceof EditText)) v.setTextDirection(View.TEXT_DIRECTION_LOCALE);
         v.setAllCaps(s.buyukHarf);
         v.setTextColor(t().yazi);
         v.setLinkTextColor(t().vurguDerin);
@@ -388,6 +404,26 @@ public final class Gorunum {
         v.setAlpha(etkin ? 1f : 0.45f);
     }
 
+    /**
+     * Açılır seçicinin (Spinner) satırı. Spinner seçili satırı ekrana eklemeden ölçer; yön üstten alınamadığı için
+     * sağdan sola dillerde yazı sola yapışırdı. Yön ve hizalama bu yüzden satırın kendisinde.
+     */
+    public static View secimSatiri(View v) {
+        if (v instanceof TextView) {
+            TextView t = (TextView) v;
+            stil(t, Tema.Stil.GOVDE);
+            t.setSingleLine(false);
+            t.setMaxLines(1);
+            t.setEllipsize(TextUtils.TruncateAt.END);
+            t.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+            t.setLayoutDirection(View.LAYOUT_DIRECTION_LOCALE);
+            t.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
+            t.setPadding(dp(v.getContext(), Tema.L), dp(v.getContext(), Tema.M), dp(v.getContext(), Tema.L),
+                    dp(v.getContext(), Tema.M));
+        }
+        return v;
+    }
+
     public static EditText giris(Context c, CharSequence ipucu) {
         Tema t = t();
         EditText e = new EditText(c);
@@ -547,7 +583,7 @@ public final class Gorunum {
             gorunum.setOrientation(LinearLayout.VERTICAL);
             LinearLayout satir = new LinearLayout(c);
             satir.setGravity(Gravity.CENTER_VERTICAL);
-            satir.setPadding(dp(c, Tema.L), dp(c, Tema.S), dp(c, Tema.S), dp(c, Tema.S));
+            satir.setPaddingRelative(dp(c, Tema.L), dp(c, Tema.S), dp(c, Tema.S), dp(c, Tema.S));
             if (baslikMetni == null) {
                 ImageView a = amblem(c, 28);
                 LinearLayout.LayoutParams ap = (LinearLayout.LayoutParams) a.getLayoutParams();

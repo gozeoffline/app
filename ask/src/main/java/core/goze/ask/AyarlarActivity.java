@@ -148,6 +148,8 @@ public class AyarlarActivity extends Activity {
             kart.addView(koken);
             if (!p.aciklama.isEmpty()) {
                 TextView ac = Gorunum.yazi(this, Tema.Stil.ACIKLAMA, p.aciklama);
+                Gorunum.icerikYonu(ac); // paket arayüz dilinde olmayabilir
+                ac.setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);
                 ac.setTextColor(t.yaziIkincil);
                 kart.addView(ac);
             }

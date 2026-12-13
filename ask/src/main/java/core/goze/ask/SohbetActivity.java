@@ -116,13 +116,14 @@ public class SohbetActivity extends Activity {
         LinearLayout kok = new LinearLayout(this);
         kok.setOrientation(LinearLayout.VERTICAL);
         ust = new Gorunum.UstCubuk(this);
-        ust.eylem(getString(R.string.yeni), new View.OnClickListener() {
+        // simge: yazılı düğmeler Almanca, Tamilce gibi dillerde başlığa yer bırakmıyordu
+        ust.simgeEylem("yeni", getString(R.string.yeni), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 yeni();
             }
         });
-        ust.eylem(getString(R.string.gecmis), new View.OnClickListener() {
+        ust.simgeEylem("gecmis", getString(R.string.gecmis), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 startActivityForResult(new Intent(SohbetActivity.this, GecmisActivity.class), GECMIS);
@@ -588,10 +589,12 @@ public class SohbetActivity extends Activity {
         liste.addView(ust);
         TextView baslik = Gorunum.yazi(this, Tema.Stil.GOSTERIM_O,
                 paket.karsilamaBaslik.isEmpty() ? getString(R.string.karsilama_baslik) : paket.karsilamaBaslik);
+        Gorunum.icerikYonu(baslik);
         baslik.setTextColor(Gorunum.t().yaziGuclu);
         liste.addView(baslik);
         TextView t = Gorunum.yazi(this, Tema.Stil.GOVDE_K, paket.karsilamaMetin.isEmpty()
                 ? getString(R.string.karsilama_metin) : paket.karsilamaMetin);
+        Gorunum.icerikYonu(t);
         t.setTextColor(Gorunum.t().yaziIkincil);
         t.setPadding(0, dp(Tema.S), 0, dp(Tema.XXL));
         liste.addView(t);
@@ -609,6 +612,7 @@ public class SohbetActivity extends Activity {
             for (final Paket.Kart kart : paket.kartlar) {
                 Button b = Gorunum.dugme(this, Gorunum.Tur.CERCEVELI, kart.baslik);
                 Gorunum.stil(b, Tema.Stil.GOVDE_K_GUCLU);
+                Gorunum.icerikYonu(b);
                 b.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
                 b.setOnClickListener(new View.OnClickListener() {
                     @Override
@@ -632,6 +636,7 @@ public class SohbetActivity extends Activity {
         for (final String o : paket.oneriler) {
             Button b = Gorunum.dugme(this, Gorunum.Tur.CERCEVELI, o);
             Gorunum.stil(b, Tema.Stil.GOVDE_K);
+            Gorunum.icerikYonu(b);
             b.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
             b.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -649,6 +654,7 @@ public class SohbetActivity extends Activity {
 
     private TextView balon(String rol, String metin) {
         TextView t = Gorunum.yazi(this, Tema.Stil.GOVDE);
+        Gorunum.icerikYonu(t);
         t.setTextIsSelectable(true);
         LinearLayout.LayoutParams p;
         if ("user".equals(rol)) {

@@ -42,6 +42,7 @@ public class LisanslarActivity extends Activity {
             kok.addView(baslik);
             String s = oku(m[1]);
             TextView metin = Gorunum.yazi(this, Tema.Stil.GOVDE_K, m[1].endsWith("NOTICE") ? s.trim() : akit(s));
+            Gorunum.icerikYonu(metin);
             metin.setTextIsSelectable(true);
             kok.addView(metin);
         }

@@ -34,6 +34,7 @@ public class KartActivity extends Activity {
         icerik.setPadding(dp(Tema.L), dp(Tema.L), dp(Tema.L), dp(Tema.XL));
 
         TextView govde = Gorunum.yazi(this, Tema.Stil.GOVDE);
+        Gorunum.icerikYonu(govde);
         govde.setTextIsSelectable(true);
         if (kart == null) {
             govde.setText(R.string.kart_bulunamadi);
