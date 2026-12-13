@@ -31,6 +31,17 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+          # Maven Central sometimes answers the shared runners with 429. Downloaded libraries only, no build results;
+          # only main writes the cache and releases never read it.
+          cache: ${{ !startsWith(github.ref, 'refs/tags/') && 'gradle' || '' }}
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+          cache-path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+          cache-dependency-path: |
+            **/*.gradle
+            **/*.lockfile
+            gradle/wrapper/gradle-wrapper.properties
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
