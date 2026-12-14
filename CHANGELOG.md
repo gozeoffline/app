@@ -24,7 +24,8 @@ First public version.
   the language of the app. It opens by itself on the first start if Goze has none of the phone's languages, with English
   selected. "System default" follows the phone's whole language list. It works without internet.
 - Phone-to-phone sharing of the app and the models over Wi-Fi, without internet, with SHA-256 checks.
-- `core.goze.TRANSLATE` and `core.goze.CHAT` services for other apps.
+- `core.goze.TRANSLATE` and `core.goze.CHAT` services for other apps. `translateFrom` (API 3) takes the language of the
+  text too; Face to face uses it, because the model then confuses fewer words in short sentences.
 
 ### Changed
 

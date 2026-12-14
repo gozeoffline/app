@@ -8,7 +8,8 @@ public class EchoEngine implements TranslationEngine {
     }
 
     @Override
-    public void translate(String text, String targetLanguage, boolean alternative, Output output) {
+    public void translate(String text, String sourceLanguage, String targetLanguage, boolean alternative,
+                          Output output) {
         if (!output.part("[test → " + targetLanguage + "] ")) return;
         for (String word : text.split("\\s+")) {
             try {

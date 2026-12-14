@@ -54,6 +54,8 @@ any Android code, so its rules have unit tests (`ConversationTest`):
 - Every piece of work has a ticket. A new one, a cancellation, a changed language or leaving the screen makes older
   tickets invalid, so a late result is dropped.
 - A sentence the model returns unchanged counts as an error, not as a translation.
+- The model is told the language of the sentence (`translateFrom`): it then confuses fewer words
+  ([measurement](../benchmarks/README.md)).
 - A ready phrase is kept by its id and looked up in the language of each side. Free text is always translated from what
   was said, never from a translation.
 

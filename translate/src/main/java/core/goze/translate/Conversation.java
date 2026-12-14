@@ -64,11 +64,14 @@ final class Conversation {
     static final class Request {
         final long ticket;
         final String text;
+        /** The language the text was said or written in. */
+        final AppLocale source;
         final AppLocale target;
 
-        Request(long ticket, String text, AppLocale target) {
+        Request(long ticket, String text, AppLocale source, AppLocale target) {
             this.ticket = ticket;
             this.text = text;
+            this.source = source;
             this.target = target;
         }
     }
@@ -217,7 +220,7 @@ final class Conversation {
         work = Work.TRANSLATING;
         worker = m.from;
         candidate = m;
-        return new Request(ticket, m.text, target);
+        return new Request(ticket, m.text, m.language, target);
     }
 
     /** Asks for the message on the screen in a language it does not have; null if nothing is missing. */
@@ -225,12 +228,13 @@ final class Conversation {
         if (work != Work.NONE || message == null) return null;
         for (Side s : Side.values()) {
             if (language(s) == null || shown(s) != null) continue;
-            String source = message.phrase == null ? message.text : phrases.text(message.phrase, AppLocale.ENGLISH);
-            if (source == null) continue;
+            AppLocale l = message.phrase == null ? message.language : AppLocale.ENGLISH;
+            String text = message.phrase == null ? message.text : phrases.text(message.phrase, l);
+            if (text == null) continue;
             cancel();
             work = Work.FILLING;
             worker = s;
-            return new Request(ticket, source, language(s));
+            return new Request(ticket, text, l, language(s));
         }
         return null;
     }

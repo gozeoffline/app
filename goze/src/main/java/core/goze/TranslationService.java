@@ -71,7 +71,7 @@ public class TranslationService extends Service {
     private final ITranslationService.Stub binder = new ITranslationService.Stub() {
         @Override
         public int apiVersion() {
-            return 2;
+            return 3;
         }
 
         @Override
@@ -85,13 +85,20 @@ public class TranslationService extends Service {
         }
 
         @Override
-        public void translateWithOption(final String requestId, final String text, final String targetLanguage,
-                                   int option, final ITranslationCallback result) {
+        public void translateWithOption(String requestId, String text, String targetLanguage, int option,
+                                        ITranslationCallback result) {
+            translateFrom(requestId, text, null, targetLanguage, option, result);
+        }
+
+        @Override
+        public void translateFrom(final String requestId, final String text, final String sourceLanguage,
+                                  final String targetLanguage, int option, final ITranslationCallback result) {
             if (result == null) return;
             final boolean alternative = option == ITranslationService.OPTION_ALTERNATIVE;
             if (requestId == null || text == null || targetLanguage == null
                     || (option != 0 && !alternative)
-                    || !targetLanguage.matches("[A-Za-z ()-]{2,40}")) {
+                    || !isLanguageName(targetLanguage)
+                    || (sourceLanguage != null && !isLanguageName(sourceLanguage))) {
                 reportError(result, requestId, ITranslationService.ERROR_INVALID);
                 return;
             }
@@ -108,7 +115,7 @@ public class TranslationService extends Service {
                 queue.execute(new Runnable() {
                     @Override
                     public void run() {
-                        process(key, requestId, text, targetLanguage, alternative, result);
+                        process(key, requestId, text, sourceLanguage, targetLanguage, alternative, result);
                     }
                 });
             } catch (RejectedExecutionException e) {
@@ -123,13 +130,18 @@ public class TranslationService extends Service {
         }
     };
 
-    private void process(final String key, final String requestId, String text,
-                      String targetLanguage, boolean alternative, final ITranslationCallback result) {
+    /** It becomes part of the instruction to the model. */
+    private static boolean isLanguageName(String s) {
+        return s.matches("[A-Za-z ()-]{2,40}");
+    }
+
+    private void process(final String key, final String requestId, String text, String sourceLanguage,
+                         String targetLanguage, boolean alternative, final ITranslationCallback result) {
         foreground.workStarted();
         try {
             if (!pending.contains(key)) return;
             if (llama.isReady() && !llama.isLoaded()) MemoryPolicy.beforeLoading(this, ModelStore.TRANSLATION);
-            engine().translate(text, targetLanguage, alternative, new TranslationEngine.Output() {
+            engine().translate(text, sourceLanguage, targetLanguage, alternative, new TranslationEngine.Output() {
                 @Override
                 public boolean part(String p) {
                     if (!pending.contains(key)) return false;

@@ -47,6 +47,7 @@ public class ConversationTest {
         Conversation c = between(TR, EN);
         assertTrue(c.listen(Side.FAR));
         Request r = c.heard(c.ticket(), "Where does it hurt?");
+        assertEquals(EN, r.source);
         assertEquals(TR, r.target);
         assertTrue(c.translated(r, "Nereniz ağrıyor?"));
         assertEquals("Where does it hurt?", c.shown(Side.FAR));
@@ -56,6 +57,7 @@ public class ConversationTest {
 
         assertTrue(c.listen(Side.NEAR));
         r = c.heard(c.ticket(), "Kolum ağrıyor.");
+        assertEquals(TR, r.source);
         assertEquals(EN, r.target);
         assertEquals("languages stay where they are", TR, c.language(Side.NEAR));
     }
@@ -105,6 +107,7 @@ public class ConversationTest {
         assertFalse("Turkish must not appear as German", c.translated(old, "Nereniz ağrıyor?"));
         assertEquals("injured/de", c.shown(Side.NEAR));
         assertEquals("nobody has to repeat it", "Where does it hurt?", again.text);
+        assertEquals(EN, again.source);
         assertEquals(DE, again.target);
         assertTrue(c.translated(again, "Wo tut es weh?"));
         assertEquals("Wo tut es weh?", c.shown(Side.NEAR));
@@ -137,6 +140,7 @@ public class ConversationTest {
         assertNull(free.shown(Side.FAR));
         Request r = free.fill();
         assertEquals("Kolum ağrıyor.", r.text);
+        assertEquals(TR, r.source);
         assertEquals(EN, r.target);
         assertTrue(free.translated(r, "My arm hurts."));
         assertEquals("My arm hurts.", free.shown(Side.FAR));
@@ -175,7 +179,9 @@ public class ConversationTest {
         c.setLanguage(Side.NEAR, DE);
         assertEquals("Mein Arm tut weh.", c.shown(Side.NEAR));
         c.setLanguage(Side.NEAR, AR);
-        assertEquals("Kolum ağrıyor.", c.fill().text);
+        r = c.fill();
+        assertEquals("Kolum ağrıyor.", r.text);
+        assertEquals("the words stay Turkish", TR, r.source);
     }
 
     @Test
@@ -186,6 +192,7 @@ public class ConversationTest {
         assertNull(c.shown(Side.FAR));
         Request r = c.fill();
         assertEquals("injured/en", r.text);
+        assertEquals(EN, r.source);
         assertEquals(AR, r.target);
         assertNull("one at a time", c.fill());
     }
