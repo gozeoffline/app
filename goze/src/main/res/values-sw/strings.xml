@@ -70,6 +70,7 @@
     <string name="model_verified">Imekaguliwa: ni sawa kabisa na %1$s / %2$s kwenye Hugging Face.</string>
     <string name="model_unknown_file">Faili hii si mojawapo ya faili rasmi zinazojulikana (huenda imebadilishwa au ni modeli nyingine).</string>
     <string name="model_not_gguf">Hii si faili ya modeli ya GGUF.</string>
+    <string name="model_wrong_kind">%1$s inapaswa kuletwa chini ya “%2$s”. Hakuna kilichobadilishwa.</string>
     <string name="model_save_failed">Modeli haikuweza kuhifadhiwa.</string>
     <string name="receive_invalid_link">Kiungo hiki si anwani ya kushiriki ya Goze. Changanua msimbo wa QR kwenye simu inayoshiriki kisha gusa “Pakia modeli kwenye Goze” kwenye ukurasa utakaofunguka.</string>
     <string name="receive_loading_list">Simu inayoshiriki: %1$s\nInapata orodha ya faili…</string>

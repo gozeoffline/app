@@ -5,6 +5,8 @@ import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
 
+import core.goze.theme.AppLocale;
+
 /**
  * Direction of translation: text in the home language goes to the other language, anything else to the home language.
  */
@@ -17,5 +19,14 @@ public class TranslationLanguagesTest {
         assertFalse(TranslationLanguages.isInHomeLanguage("Where is the nearest hospital?", "ar"));
         assertTrue(TranslationLanguages.isInHomeLanguage("最寄りの病院はどこですか", "ja"));
         assertTrue(TranslationLanguages.isInHomeLanguage("Где ближайшая больница?", "ru"));
+    }
+
+    @Test
+    public void aClearLanguageDecides() {
+        AppLocale en = AppLocale.ENGLISH;
+        AppLocale tr = AppLocale.byTag("tr");
+        assertTrue("no letter of its own, but common words", TranslationLanguages.isHome("Bu ilaç bana iyi gelir mi", tr));
+        assertFalse("only plain letters, but not English", TranslationLanguages.isHome("Wo ist der Arzt bitte", en));
+        assertTrue("not clear: the rough guess", TranslationLanguages.isHome("Good morning", en));
     }
 }

@@ -70,6 +70,7 @@
     <string name="model_verified">تم التحقق: مطابق لـ %1$s / %2$s على Hugging Face.</string>
     <string name="model_unknown_file">هذا الملف ليس من الملفات الرسمية المعروفة (قد يكون معدّلًا أو نموذجًا مختلفًا).</string>
     <string name="model_not_gguf">هذا ليس ملف نموذج GGUF.</string>
+    <string name="model_wrong_kind">يجب استيراد %1$s ضمن «%2$s». لم يتغيّر شيء.</string>
     <string name="model_save_failed">تعذّر حفظ النموذج.</string>
     <string name="receive_invalid_link">هذا الرابط ليس عنوان مشاركة Goze. امسح رمز QR على الهاتف المشارِك واضغط \"حمّل النماذج إلى Goze\" في الصفحة التي تفتح.</string>
     <string name="receive_loading_list">الهاتف المشارِك: %1$s\nجارٍ جلب قائمة الملفات…</string>

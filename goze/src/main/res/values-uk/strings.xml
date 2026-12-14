@@ -70,6 +70,7 @@
     <string name="model_verified">Перевірено: збігається з %1$s / %2$s на Hugging Face.</string>
     <string name="model_unknown_file">Цього файлу немає серед відомих офіційних файлів (його могли змінити, або це інша модель).</string>
     <string name="model_not_gguf">Це не файл моделі GGUF.</string>
+    <string name="model_wrong_kind">%1$s потрібно імпортувати в розділі «%2$s». Нічого не змінено.</string>
     <string name="model_save_failed">Не вдалося зберегти модель.</string>
     <string name="receive_invalid_link">Це посилання не є адресою передавання Goze. Відскануйте QR-код на телефоні, що передає, і торкніться «Завантажити моделі в Goze» на сторінці, що відкриється.</string>
     <string name="receive_loading_list">Телефон, що передає: %1$s\nОтримання списку файлів…</string>

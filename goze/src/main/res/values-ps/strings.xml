@@ -70,6 +70,7 @@
     <string name="model_verified">وکتل شو: په Hugging Face کې له %1$s / %2$s سره سم دی.</string>
     <string name="model_unknown_file">دا فایل د پېژندل شویو رسمي فایلونو له ډلې نه دی (کېدای شي بدل شوی وي یا بل ماډل وي).</string>
     <string name="model_not_gguf">دا د GGUF ماډل فایل نه دی.</string>
+    <string name="model_wrong_kind">%1$s باید د «%2$s» په برخه کې وارد شي. هېڅ شی بدل نه شو.</string>
     <string name="model_save_failed">ماډل خوندي نشو.</string>
     <string name="receive_invalid_link">دا لینک د Goze د شریکولو پته نه ده. د شریکوونکي تلیفون QR کوډ سکن کړئ او په پرانیستې پاڼه کې «ماډلونه Goze ته پورته کړئ» ټک کړئ.</string>
     <string name="receive_loading_list">شریکوونکی تلیفون: %1$s\nد فایلونو لېست اخیستل کېږي…</string>

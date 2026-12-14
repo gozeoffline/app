@@ -70,6 +70,7 @@
     <string name="model_verified">Sprawdzono: identyczny z %1$s / %2$s w Hugging Face.</string>
     <string name="model_unknown_file">Tego pliku nie ma wśród znanych oficjalnych plików (mógł zostać zmieniony lub to inny model).</string>
     <string name="model_not_gguf">To nie jest plik modelu GGUF.</string>
+    <string name="model_wrong_kind">%1$s należy zaimportować w sekcji „%2$s”. Nic nie zostało zmienione.</string>
     <string name="model_save_failed">Nie udało się zapisać modelu.</string>
     <string name="receive_invalid_link">Ten link nie jest adresem udostępniania Goze. Zeskanuj kod QR na telefonie udostępniającym i dotknij „Wczytaj modele do Goze” na otwartej stronie.</string>
     <string name="receive_loading_list">Telefon udostępniający: %1$s\nPobieranie listy plików…</string>

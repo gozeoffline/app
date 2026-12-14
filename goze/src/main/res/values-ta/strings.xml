@@ -70,6 +70,7 @@
     <string name="model_verified">சரிபார்க்கப்பட்டது: Hugging Face-இல் உள்ள %1$s / %2$s உடன் முற்றிலும் ஒத்துள்ளது.</string>
     <string name="model_unknown_file">இந்தக் கோப்பு அறியப்பட்ட அதிகாரப்பூர்வ கோப்புகளில் இல்லை (மாற்றப்பட்டிருக்கலாம் அல்லது வேறு மாதிரியாக இருக்கலாம்).</string>
     <string name="model_not_gguf">இது GGUF மாதிரி கோப்பு அல்ல.</string>
+    <string name="model_wrong_kind">%1$s கோப்பை “%2$s” பகுதியில் இறக்குமதி செய்யவும். எதுவும் மாற்றப்படவில்லை.</string>
     <string name="model_save_failed">மாதிரியைச் சேமிக்க முடியவில்லை.</string>
     <string name="receive_invalid_link">இந்த இணைப்பு Goze பகிர்வு முகவரி அல்ல. பகிரும் தொலைபேசியில் உள்ள QR குறியீட்டை ஸ்கேன் செய்து, திறக்கும் பக்கத்தில் “மாதிரிகளை Goze-இல் ஏற்று” என்பதைத் தட்டவும்.</string>
     <string name="receive_loading_list">பகிரும் தொலைபேசி: %1$s\nகோப்புப் பட்டியலைப் பெறுகிறது…</string>

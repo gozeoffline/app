@@ -17,6 +17,10 @@ checked them. Translations with a wrong meaning, of 150 (from Turkish / into Tur
 | Format Goze used until 2026-12-14 (user token after the text, no assistant token) | 33 (28 / 5) | 34 (27 / 7) |
 | Format of the model's template | 29 (25 / 4) | 17 (11 / 6) |
 
+Translate does not ask for the language of the text, it recognizes it (`LanguageGuess`). It named the right language for
+139 of the 150 and none for the other 11, so 18 (12 / 6) would be wrong in the app; computed from the table, not a separate
+run. The word lists were adjusted while looking at these sentences, so new texts may do a little worse.
+
 On the phone, 18 of the sentences with both prompts gave the same result as the computer in 33 of 36 cases with the
 format of the template, and in 29 of 36 with the earlier one. The other `translation_*.tsv` files were made with the
 earlier format.

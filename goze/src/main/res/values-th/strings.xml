@@ -70,6 +70,7 @@
     <string name="model_verified">ตรวจสอบแล้ว: ตรงกับ %1$s / %2$s บน Hugging Face</string>
     <string name="model_unknown_file">ไฟล์นี้ไม่อยู่ในรายการไฟล์ทางการที่รู้จัก (อาจถูกแก้ไขหรือเป็นโมเดลอื่น)</string>
     <string name="model_not_gguf">นี่ไม่ใช่ไฟล์โมเดล GGUF</string>
+    <string name="model_wrong_kind">ต้องนำเข้า %1$s ที่ส่วน “%2$s” ไม่มีการเปลี่ยนแปลงใดๆ</string>
     <string name="model_save_failed">บันทึกโมเดลไม่ได้</string>
     <string name="receive_invalid_link">ลิงก์นี้ไม่ใช่ที่อยู่การแชร์ของ Goze สแกนคิวอาร์โค้ดบนโทรศัพท์ที่แชร์ แล้วแตะ “โหลดโมเดลเข้า Goze” ในหน้าที่เปิดขึ้น</string>
     <string name="receive_loading_list">โทรศัพท์ที่แชร์: %1$s\nกำลังดึงรายการไฟล์…</string>

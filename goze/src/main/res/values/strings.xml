@@ -70,6 +70,7 @@
     <string name="model_verified">Verified: identical to %1$s / %2$s on Hugging Face.</string>
     <string name="model_unknown_file">This file is not one of the known official files (it may be modified or a different model).</string>
     <string name="model_not_gguf">This is not a GGUF model file.</string>
+    <string name="model_wrong_kind">%1$s belongs under “%2$s”. Nothing was changed.</string>
     <string name="model_save_failed">Could not save the model.</string>
     <string name="receive_invalid_link">This link is not a Goze sharing address. Scan the QR code on the sharing phone and tap \"Load the models into Goze\" on the page that opens.</string>
     <string name="receive_loading_list">Sharing phone: %1$s\nGetting the file list…</string>

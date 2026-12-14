@@ -70,6 +70,7 @@
     <string name="model_verified">যাচাই হয়েছে: Hugging Face-এর %1$s / %2$s-এর সঙ্গে হুবহু মেলে।</string>
     <string name="model_unknown_file">এই ফাইলটি পরিচিত অফিসিয়াল ফাইলগুলোর মধ্যে নেই (বদলানো হতে পারে বা অন্য মডেল হতে পারে)।</string>
     <string name="model_not_gguf">এটি GGUF মডেল ফাইল নয়।</string>
+    <string name="model_wrong_kind">%1$s “%2$s” অংশে আমদানি করতে হবে। কিছুই পরিবর্তন করা হয়নি।</string>
     <string name="model_save_failed">মডেল সংরক্ষণ করা যায়নি।</string>
     <string name="receive_invalid_link">এই লিংকটি Goze শেয়ারিং ঠিকানা নয়। শেয়ার করা ফোনের QR কোড স্ক্যান করুন এবং খোলা পেজে “মডেল Goze-এ লোড করুন” ট্যাপ করুন।</string>
     <string name="receive_loading_list">শেয়ার করা ফোন: %1$s\nফাইলের তালিকা আনা হচ্ছে…</string>
