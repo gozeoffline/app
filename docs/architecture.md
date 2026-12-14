@@ -36,6 +36,9 @@ rearranged into their own memory for the CPU, and keeping both made some phones 
   without dot-product instructions.
 - Text generation uses the fast cores, at most four; reading the prompt uses all cores. Generation is limited by memory
   speed, prompt reading by arithmetic (`benchmarks/chat_H_*.tsv`).
+- Hy-MT3's chat template is written out in `goze_jni.cpp`, because the pinned llama.cpp takes it for the one of another
+  model. After a change of llama.cpp or of the model, compare translations on the phone with `llama-server --jinja`
+  (`benchmarks/translation_prompt.tsv`): a wrong format gives plausible but worse translations, not an error.
 - Translation picks the most likely word each time, so the same text gives the same translation. "Alternative
   translation" samples instead.
 - The chat service keeps the state of the last prompt in memory, so the next question in a chat does not process the
@@ -54,6 +57,8 @@ any Android code, so its rules have unit tests (`ConversationTest`):
 - Every piece of work has a ticket. A new one, a cancellation, a changed language or leaving the screen makes older
   tickets invalid, so a late result is dropped.
 - A sentence the model returns unchanged counts as an error, not as a translation.
+- The model is told the language of the sentence (`translateFrom`): it then confuses fewer words
+  ([measurement](../benchmarks/README.md)).
 - A ready phrase is kept by its id and looked up in the language of each side. Free text is always translated from what
   was said, never from a translation.
 

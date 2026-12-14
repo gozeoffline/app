@@ -162,7 +162,8 @@ class TranslationClient {
         id = UUID.randomUUID().toString();
         keepAwake();
         try {
-            service.translate(id, r.text, r.target.prompt, callback);
+            service.translateFrom(id, r.text, r.source == null ? null : r.source.prompt, r.target.prompt, 0,
+                    callback);
         } catch (RemoteException e) {
             forget();
             listener.failed(r, R.string.service_unreachable);

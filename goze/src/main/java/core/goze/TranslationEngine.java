@@ -9,6 +9,9 @@ public interface TranslationEngine {
 
     boolean isReady();
 
-    /** alternative: random sampling (different every time); false: always the same, most likely translation. */
-    void translate(String text, String targetLanguage, boolean alternative, Output output);
+    /**
+     * sourceLanguage: null if it is not known. alternative: random sampling (different every time); false: always the
+     * same, most likely translation.
+     */
+    void translate(String text, String sourceLanguage, String targetLanguage, boolean alternative, Output output);
 }

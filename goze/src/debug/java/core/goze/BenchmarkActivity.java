@@ -21,7 +21,7 @@ import java.util.Locale;
  * Debug builds only: measures speed, memory and quality. Started from a computer:
  * <pre>adb shell am start -n core.goze/.BenchmarkActivity --es label NAME --ez greedy true --ei context 2048</pre>
  *
- * Input: files/benchmark_input.txt, each line "TargetLanguage<TAB>text". Output: files/benchmark_LABEL.tsv;
+ * Input: files/benchmark_input.txt, each line "TargetLanguage<TAB>text[<TAB>SourceLanguage]". Output: files/benchmark_LABEL.tsv;
  * files/benchmark_LABEL.done is created at the end.
  */
 public class BenchmarkActivity extends Activity {
@@ -83,7 +83,7 @@ public class BenchmarkActivity extends Activity {
                 final long start = SystemClock.elapsedRealtime();
                 String error = "";
                 try {
-                    engine.translate(s[1], s[0], !greedy, new TranslationEngine.Output() {
+                    engine.translate(s[1], s.length > 2 ? s[2] : null, s[0], !greedy, new TranslationEngine.Output() {
                         @Override
                         public boolean part(String p) {
                             if (!p.isEmpty() && first[0] == 0) first[0] = SystemClock.elapsedRealtime();
@@ -240,9 +240,9 @@ public class BenchmarkActivity extends Activity {
         try (BufferedReader r = new BufferedReader(new InputStreamReader(new FileInputStream(file), "UTF-8"))) {
             String line;
             while ((line = r.readLine()) != null) {
-                int tab = line.indexOf('\t');
-                if (line.trim().isEmpty() || line.startsWith("#") || tab < 0) continue;
-                list.add(new String[] {line.substring(0, tab), line.substring(tab + 1)});
+                String[] columns = line.split("\t");
+                if (line.startsWith("#") || columns.length < 2) continue;
+                list.add(columns);
             }
         }
         return list;

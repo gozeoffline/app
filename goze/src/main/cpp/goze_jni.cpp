@@ -218,6 +218,30 @@ Java_core_goze_LlamaEngine_load(JNIEnv * env, jclass, jbyteArray path, jint thre
     return reinterpret_cast<jlong>(m);
 }
 
+// What the model's template puts before and after a single message of the user.
+static bool around_message(const char * chat_template, std::string & before, std::string & after) {
+    if (std::strstr(chat_template, "<｜hy_User｜>{{") != nullptr) {
+        // Hy-MT3. This llama.cpp version takes its template for the one of HunyuanVL, which puts the user token after
+        // the message and has no assistant token. The model then often returned the text untranslated.
+        before = "<｜hy_begin▁of▁sentence｜><｜hy_User｜>";
+        after = "<｜hy_Assistant｜>";
+        return true;
+    }
+    // Render the template with a marker and split it in two.
+    const char * marker = "@@GOZE@@";
+    const llama_chat_message message = {"user", marker};
+    std::vector<char> buffer(8192);
+    const int n = llama_chat_apply_template(chat_template, &message, 1, true, buffer.data(),
+                                            static_cast<int>(buffer.size()));
+    if (n < 0 || n > static_cast<int>(buffer.size())) return false;
+    const std::string rendered(buffer.data(), n);
+    const size_t p = rendered.find(marker);
+    if (p == std::string::npos) return false;
+    before = rendered.substr(0, p);
+    after = rendered.substr(p + std::strlen(marker));
+    return true;
+}
+
 extern "C" JNIEXPORT jint JNICALL
 Java_core_goze_LlamaEngine_generate(JNIEnv * env, jclass, jlong handle, jbyteArray prompt, jobject output,
                                   jboolean alternative) {
@@ -226,24 +250,15 @@ Java_core_goze_LlamaEngine_generate(JNIEnv * env, jclass, jlong handle, jbyteArr
     const jmethodID accept = env->GetMethodID(env->GetObjectClass(output), "accept", "([B)Z");
     if (accept == nullptr) return ENGINE;
 
-    // Render the template with a marker and split it in two, so that the user's text is never decoded as special
-    // tokens.
     const char * chat_template = llama_model_chat_template(m->model, nullptr);
-    if (chat_template == nullptr) return TEMPLATE;
-    const char * marker = "@@GOZE@@";
-    const llama_chat_message message = {"user", marker};
-    std::vector<char> buffer(8192);
-    const int n = llama_chat_apply_template(chat_template, &message, 1, true, buffer.data(),
-                                            static_cast<int>(buffer.size()));
-    if (n < 0 || n > static_cast<int>(buffer.size())) return TEMPLATE;
-    const std::string rendered(buffer.data(), n);
-    const size_t p = rendered.find(marker);
-    if (p == std::string::npos) return TEMPLATE;
+    std::string before, after;
+    if (chat_template == nullptr || !around_message(chat_template, before, after)) return TEMPLATE;
 
+    // The template and the user's text are decoded separately: the text never becomes special tokens.
     std::vector<llama_token> tokens;
-    if (!tokenize(vocab, rendered.substr(0, p), true, true, tokens) ||
+    if (!tokenize(vocab, before, true, true, tokens) ||
         !tokenize(vocab, to_text(env, prompt), false, false, tokens) ||
-        !tokenize(vocab, rendered.substr(p + std::strlen(marker)), false, true, tokens)) {
+        !tokenize(vocab, after, false, true, tokens)) {
         return ENGINE;
     }
     const int input_size = static_cast<int>(tokens.size());

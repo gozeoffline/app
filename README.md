@@ -95,14 +95,15 @@ end.
 
 | Action | Interface | Callbacks |
 |---|---|---|
-| `core.goze.TRANSLATE` | `ITranslationService`: `translate`, `translateWithOption` (API 2), `cancel`, `isModelReady`, `apiVersion` | `ITranslationCallback`: `onPartial`, `onDone`, `onError` |
+| `core.goze.TRANSLATE` | `ITranslationService`: `translate`, `translateWithOption` (API 2), `translateFrom` (API 3), `cancel`, `isModelReady`, `apiVersion` | `ITranslationCallback`: `onPartial`, `onDone`, `onError` |
 | `core.goze.CHAT` | `IChatService`: `chat(requestId, roles[], contents[], cb)`, `cancel`, `isModelReady`, `apiVersion` | `IChatCallback` |
 
 Copy the `.aidl` files into your project under the same package, declare
 `<queries><package android:name="core.goze" /></queries>` in your manifest and bind with
 `new Intent("core.goze.TRANSLATE").setPackage("core.goze")`. `targetLanguage` is an English language name
-(`"Turkish"`). Text arrives in pieces through `onPartial`. Request ids must be unique per app while a request is running. One request runs at a time; others wait in line. Goze's own
-Translate screen is a working client: [translate/src/main/java/core/goze/translate/TranslateActivity.java](translate/src/main/java/core/goze/translate/TranslateActivity.java).
+(`"Turkish"`). If you know the language of the text, use `translateFrom`: the model then makes fewer mistakes in short
+sentences. Text arrives in pieces through `onPartial`. Request ids must be unique per app while a request is running. One
+request runs at a time; others wait in line. Goze's own Translate screen is a working client: [translate/src/main/java/core/goze/translate/TranslateActivity.java](translate/src/main/java/core/goze/translate/TranslateActivity.java).
 
 ## Building
 

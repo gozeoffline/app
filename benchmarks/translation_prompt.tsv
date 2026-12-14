@@ -1,0 +1,151 @@
+from	to	no	text	old_format	old_format_wrong	old_format_source	old_format_source_wrong	right_format	right_format_wrong	right_format_source	right_format_source_wrong
+tr	en	1	Sol bacağımı hissetmiyorum	I don't feel my left leg.	0	Sol bacağımı hissetmiyorum.	1	I can't feel my left leg.	0	I can't feel my left leg.	0
+tr	en	2	Parmağım koptu	My finger broke.	1	Parmağım koptu.	1	My finger broke.	1	My finger broke.	1
+tr	en	3	Omzum çıktı	The message came out.	1	Shoulder broke off.	1	The message came through.	1	My shoulder got out.	0
+tr	en	4	Boynumu oynatamıyorum	I can't shake my head.	1	Boynumu hareket ettiremiyorum	1	I can't shake my head.	1	I can't move my neck.	0
+tr	en	5	Kulağımdan kan geliyor	Blood is coming from my ear	0	Blood is coming from my ear	0	Blood is coming from my ear.	0	Blood is coming from my ear.	0
+tr	en	6	Kızımın ateşi var	My daughter has a fever.	0	Kızımın ateşi var.	1	My daughter has a fever.	0	My daughter has a fever.	0
+tr	en	7	Eşim hamile, sancısı başladı	My wife is pregnant, her contractions have started.	0	Eşim hamile, doğum sancıları başladı.	1	My wife is pregnant, her contractions have started.	0	My wife is pregnant, her contractions have started.	0
+tr	en	8	Penisiline alerjim var	There may be a penisiline allergy	0	Penisiline alerjim var	1	There may be a penisiline allergy.	0	I have a penicillin allergy.	0
+tr	en	9	İnsülinimi kaybettim	I lost my insulin	0	I insulin lost	0	I lost my insulin.	0	I lost my insulin.	0
+tr	en	10	Dizim şişti, basamıyorum	My heart is fluttering, I can't get up.	1	Kalçalarım şişti, basamıyorum.	1	My leg is swollen; I can't walk.	0	My knee is swollen, I can't step on it.	0
+tr	en	11	Dumandan boğuluyorum	I'm drowning from hunger.	1	Ben yanıp ölüyorum	1	I’m drowning from fright.	1	I'm suffocating from heat.	1
+tr	en	12	Köpek elimi ısırdı	The dog bit my hand.	0	The dog bit my hand.	0	The dog bit my hand.	0	The dog bit my hand.	0
+tr	en	13	Üçüncü katta iki kişi var	There are two people on the third floor.	0	Third floor, there are two people.	0	There are two people on the third floor.	0	There are two people on the third floor.	0
+tr	en	14	Asansörde mahsur kaldık	We got trapped in the elevator.	0	We got trapped in the elevator.	0	We got trapped in the elevator.	0	We got trapped in the elevator.	0
+tr	en	15	Nereniz ağrıyor	Your knee hurts.	1	Nerede ağrıyorsun?	1	Your knee hurts.	1	Where does it hurt?	0
+tr	en	16	Kıpırdamayın, yardım geliyor	Don’t move, help is coming	0	Harekete geçme, yardım geliyor	1	Don’t move, help is coming	0	Don’t move, help is coming	0
+tr	en	17	Adınız ne, kaç yaşındasınız	What is your name, and how old are you?	0	Adınız ne, kaç yaşındasınız?	1	What is your name, and how old are you?	0	What is your name, and how old are you?	0
+tr	en	18	Elimi sıkın	Press me	1	Hold my hand	0	Press me	1	Hold my hand	0
+tr	en	19	Son ne zaman yemek yediniz	When have you ever eaten?	1	En son ne zaman yemek yediniz?	1	When have you ever eaten?	1	Last time you ate?	0
+tr	en	20	Yaraya bastırın	Press the wound	0	Yarayı bastır	1	Press the wound shut	0	Press on the wound	0
+tr	en	21	Pasaportum enkazda kaldı	My passport was left in the wreckage.	0	Pasaportum enkazda kaldı.	1	My passport was left in the wreckage.	0	My passport was left in the wreckage.	0
+tr	en	22	Telefonumun şarjı bitti	My phone's battery ran out.	0	Telefonumun şarjı bitti	1	My phone's battery is out.	0	My phone's battery is dead.	0
+tr	en	23	En yakın hastane nerede	Where is the nearest hospital?	0	En yakın hastane nerede?	1	Where is the nearest hospital?	0	En yakın hastane nerede?	1
+tr	en	24	Bu su içilir mi	Is this water to drink?	0	This can be drunk?	0	Is this water drinkable?	0	Is this water to drink?	0
+tr	en	25	Çocuklarım okulda kaldı	My children stayed at school.	0	My children stayed at school.	0	My children stayed at school.	0	My children stayed at school.	0
+tr	de	1	Sol bacağımı hissetmiyorum	Ich spüre meine linke Wade nicht.	0	Meine linke Wade spüre ich nicht.	0	Ich spüre meine linke Wade nicht.	0	Meine linke Wade spüre ich nicht.	0
+tr	de	2	Parmağım koptu	Mein Finger ist gebrochen.	1	Mein Finger ist abgebrochen.	0	Mein Finger ist gebrochen.	1	Mein Finger ist abgebrochen.	0
+tr	de	3	Omzum çıktı	Omzum rausgekommen	1	Omzum rausgekommen	1	Omzum rausgekommen	1	Omzum rausgekommen	1
+tr	de	4	Boynumu oynatamıyorum	Ich kann meine Schultern nicht bewegen.	1	Ich kann meinen Hals nicht bewegen.	0	Ich kann meine Schultern nicht bewegen.	1	Ich kann meinen Hals nicht bewegen.	0
+tr	de	5	Kulağımdan kan geliyor	Mir läuft das Blut im Mund zusammen	1	Aus meinem Ohr kommt Blut	0	Mir läuft das Blut im Mund zusammen	1	Aus meinem Ohr kommt Blut.	0
+tr	de	6	Kızımın ateşi var	Meine Tochter hat Fieber	0	Meine Tochter hat Fieber	0	Meine Tochter hat Fieber.	0	Meine Tochter hat Fieber.	0
+tr	de	7	Eşim hamile, sancısı başladı	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen.	0
+tr	de	8	Penisiline alerjim var	Penisilin-allergie möglich	0	Ich habe eine Penicillinallergie	0	Penisilin-allergie möglich	0	Ich habe eine Penicillinallergie	0
+tr	de	9	İnsülinimi kaybettim	Ich habe Insulin verloren	0	Ich habe Insulin verloren	0	Ich habe Insulin verloren	0	Ich habe Insulin verloren	0
+tr	de	10	Dizim şişti, basamıyorum	Ich komme nicht mehr durch, Dizim ist verwirrt.	1	Bein ist blau, ich komme nicht mehr hoch	1	Ich komme nicht weiter, Dizim ist steif.	1	Mein Bein ist geschwollen, ich kann nicht gehen.	0
+tr	de	11	Dumandan boğuluyorum	Ich ersticke, Dumandan.	1	Ich ersticke vor Dampan	1	Ich ersticke vor Dummang.	1	Ich ersticke vor Angst.	1
+tr	de	12	Köpek elimi ısırdı	Hund hat mich gebissen	0	Hund hat mich gebissen.	0	Hund hat mich gebissen	0	Der Hund hat mir die Hand gebissen.	0
+tr	de	13	Üçüncü katta iki kişi var	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0
+tr	de	14	Asansörde mahsur kaldık	Wir sind im Asansör steckengeblieben.	1	Wir sind im Aufzug stecken geblieben.	0	Wir sind im Asansör steckengeblieben.	1	Wir sind im Aufzug stecken geblieben.	0
+tr	de	15	Nereniz ağrıyor	Nereniz schmerzt	1	Ist etwas wehtut?	1	Nereniz tut weh	1	Wo tuttet ihr weh?	0
+tr	de	16	Kıpırdamayın, yardım geliyor	Bewegt euch nicht, Hilfe kommt	0	Beweg dich nicht, Hilfe kommt	0	Bewegt euch nicht, Hilfe kommt	0	Bewegen Sie sich nicht, Hilfe kommt	0
+tr	de	17	Adınız ne, kaç yaşındasınız	Wie heißen Sie, wie alt sind Sie?	0	Wie heißen Sie, wie alt sind Sie?	0	Wie heißen Sie, und wie alt sind Sie?	0	Wie heißen Sie, wie alt sind Sie?	0
+tr	de	18	Elimi sıkın	Elimi zieh	1	Zupf mir	1	Elimi zusammendrücken	1	Greifen Sie mich.	1
+tr	de	19	Son ne zaman yemek yediniz	Wann habt ihr denn zuletzt gegessen?	0	Wann hast du das letzte Mal gegessen?	0	Wann habt ihr zuletzt gegessen?	0	Wann haben Sie das letzte Mal gegessen?	0
+tr	de	20	Yaraya bastırın	Yaraya unterdrücken	1	Wunden drücken	0	Yaraya unterdrücken	1	Wunden drücken	0
+tr	de	21	Pasaportum enkazda kaldı	Mein Pass ist verloren gegangen	1	Mein Pass ist am Wrack geblieben	0	Mein Pass ist im Archiv.	1	Mein Pass ist am Schrott liegen geblieben	0
+tr	de	22	Telefonumun şarjı bitti	Mein Telefon ist leer	0	Mein Handy hat seine Ladung verbraucht	0	Mein Telefon ist leer.	0	Mein Handy hat seine Ladung verbraucht	0
+tr	de	23	En yakın hastane nerede	Wo ist das nächste Krankenhaus?	0	Welches nächste Krankenhaus ist wo?	0	Wo ist das nächste Krankenhaus?	0	Wo ist das nächste Krankenhaus?	0
+tr	de	24	Bu su içilir mi	Wird dieses Wasser getrunken?	0	Ist dieses Wasser getrunken werden?	0	Wird dieses Wasser getrunken?	0	Ist dieses Wasser trinkbar?	0
+tr	de	25	Çocuklarım okulda kaldı	Meine Kinder sind in der Schule geblieben.	0	Meine Kinder sind in der Schule geblieben.	0	Meine Kinder sind in der Schule geblieben.	0	Meine Kinder sind in der Schule geblieben.	0
+tr	ar	1	Sol bacağımı hissetmiyorum	لا أشعر بساقي اليسرى	0	لا أشعر بساقي اليسرى	0	لا أشعر بساقي اليسرى	0	لا أشعر بساقي اليسرى.	0
+tr	ar	2	Parmağım koptu	انقطع إصبعي	0	انقطع إصبعي	0	انفصلت إصبعي	0	انقطع إصبعي	0
+tr	ar	3	Omzum çıktı	خرجت أومزوم	1	خرجت من كتفك	1	خرج أومزوم	1	خرجت من كتفي	1
+tr	ar	4	Boynumu oynatamıyorum	لا أستطيع تحريك ذراعي	1	لا أستطيع تحريك رقبتي	0	لا أستطيع تحريك رقبتي	0	لا أستطيع تحريك رقبتي.	0
+tr	ar	5	Kulağımdan kan geliyor	الدم يسيل من أذني	0	الدم يخرج من أذني	0	الدم يسيل من أذني	0	الدم يخرج من أذني	0
+tr	ar	6	Kızımın ateşi var	لدى ابنتي حرارة	0	ابنتي مصابة بحمى	0	ابنتي تعاني من الحرارة	0	ابنتي مصابة بحمى	0
+tr	ar	7	Eşim hamile, sancısı başladı	زوجتي حامل، بدأت الألم.	0	زوجتي حامل، بدأت الولادة المبكرة.	0	زوجتي حامل، بدأت الألم.	0	زوجتي حامل، بدأت الألم الشديد.	0
+tr	ar	8	Penisiline alerjim var	قد تكون لديك حساسية للبينيسيلين	1	لدي حساسية من بينيسيلين	0	قد تكون هناك حساسية للبينيسيلين	0	لدي حساسية تجاه بينيسيلين	0
+tr	ar	9	İnsülinimi kaybettim	فقدت الإنسولين	0	فقدت الإنسولين	0	فقدت الإنسولين	0	فقدت إنسوليني	0
+tr	ar	10	Dizim şişti, basamıyorum	تقلصت الرئة، لا أستطيع التنفس	1	وركي انتفخ، لا أستطيع الصعود	1	تضخمت، لا أستطيع الصعود	1	ركبتاي انتفختا، لا أستطيع النهوض	0
+tr	ar	11	Dumandan boğuluyorum	أختنق دوماندان	1	أختنق من الدماء	1	أختنق دوماندان	1	أختنق من الدماء	1
+tr	ar	12	Köpek elimi ısırdı	عض الكلبني قضم	0	عض الكلب يدي.	0	عض الكلبني	0	عض الكلب يدي.	0
+tr	ar	13	Üçüncü katta iki kişi var	هناك شخصان في الطابق الثالث	0	في الطابق الثالث هناك شخصان	0	هناك شخصان في الطابق الثالث	0	في الطابق الثالث هناك شخصان	0
+tr	ar	14	Asansörde mahsur kaldık	عالجنا عالقين في المصعد	0	وقعنا في العربة.	1	عُلّقنا في المصعد	0	عالجنا في المصعد.	1
+tr	ar	15	Nereniz ağrıyor	لا يوجد ألم في نيرينيز	1	أين تشعرون بألم؟	0	لا يوجد ألم في نيرينيز	1	أين تؤلمك؟	0
+tr	ar	16	Kıpırdamayın, yardım geliyor	لا تتحركوا، المساعدة قادمة	0	لا تتحركوا، المساعدة قادمة	0	لا تتحركوا، المساعدة قادمة	0	لا تتحركوا، المساعدة قادمة	0
+tr	ar	17	Adınız ne, kaç yaşındasınız	ما اسمك، وكم عمرك؟	0	اسمك ماذا، عندك كم سنة؟	0	ما اسمك، في أي عمر أنت؟	0	ما اسمك، وكم عمرك؟	0
+tr	ar	18	Elimi sıkın	ضغط إليمي	1	أمسكوا يدي	0	ضغط إيليم	1	مدّوا يداي	1
+tr	ar	19	Son ne zaman yemek yediniz	متى تناولتم الطعام؟	0	متى أكلتم آخر مرة؟	0	متى تناولتم الطعام؟	0	متى آخر مرة تناولتم الطعام؟	0
+tr	ar	20	Yaraya bastırın	كبح يارايا	1	دَعِ الجرح يستريح	1	كبح يارايا	1	دغدغوا الجرح	1
+tr	ar	21	Pasaportum enkazda kaldı	فقدت جواز سفري في الحجرة	1	جواز سفري بقي في الحطام	0	فقدت جواز سفري في الحجرة	1	جواز سفري بقي في الحطام	0
+tr	ar	22	Telefonumun şarjı bitti	نفدت البطارية من هاتفي	0	نفدت شحنة هاتفي	0	نفد شحن هاتفي	0	انتهت شحن هاتفي	0
+tr	ar	23	En yakın hastane nerede	أين المستشفى الأقرب؟	0	أقرب مستشفى أين؟	0	أين المستشفى الأقرب؟	0	أقرب مستشفى أين؟	0
+tr	ar	24	Bu su içilir mi	هل يُشرب هذا الماء؟	0	هل يُشرب هذا الماء؟	0	هل يُشرب هذا الماء؟	0	هل يُشرب هذا الماء؟	0
+tr	ar	25	Çocuklarım okulda kaldı	بقيت أطفالي في المدرسة	0	أطفالي بقوا في المدرسة	0	بقيت أطفالي في المدرسة	0	أطفالي بقوا في المدرسة.	0
+en	tr	1	I can't feel my left leg	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0
+en	tr	2	My finger was cut off	Parmağım kopmuştu	0	Parmağım kopmuştu.	0	Parmağım koparıldı	0	Parmağım koparıldı.	0
+en	tr	3	My shoulder is dislocated	Omzum kırıldı	1	Omzumun eklemi yerinden çıktı	0	Omzum çıkık oldu	0	Omzumun eklemi yerinden çıktı	0
+en	tr	4	I can't move my neck	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum.	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum.	0
+en	tr	5	Blood is coming out of my ear	Kulakımdan kan akıyor	0	Kan kulağımdan akıyor.	0	Kan kulağımdan akıyor	0	Kan kulağımdan akıyor	0
+en	tr	6	My daughter has a fever	Kızım ateşli.	0	Kızım ateşli.	0	Kızım ateşli	0	Kızım ateşli.	0
+en	tr	7	My wife is pregnant and her labour has started	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı	0	Eşim hamile ve doğum sancıları başladı.	0
+en	tr	8	I am allergic to penicillin	Penisiline alerjim var	0	Penisiline alerjim var.	0	Penisiline alerjim var	0	Penisiline alerjim var.	0
+en	tr	9	I lost my insulin	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0
+en	tr	10	My knee is swollen and I can't stand on it	Dizim şişti ve üzerinde duramıyorum	0	Dizim şişti ve üzerinde ayakta duramıyorum.	0	Dizim şişti ve üzerinde ayakta duramıyorum	0	Dizim şişti ve üzerinde ayakta duramıyorum.	0
+en	tr	11	The smoke is choking me	Duman beni boğuyor	0	Duman beni boğuyor	0	Duman beni boğuyor	0	Duman beni boğuyor	0
+en	tr	12	A dog bit my hand	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0
+en	tr	13	There are two people on the third floor	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var.	0
+en	tr	14	We are stuck in the lift	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık	0
+en	tr	15	Where does it hurt	Nerede acı veriyor?	0	Nerede acı veriyor?	0	Nerede acıyor?	0	Nerede acıyor?	0
+en	tr	16	Don't move, help is coming	Kımıldama, yardım geliyor	0	Kımıldama, yardım geliyor	0	Kımıldama, yardım geliyor	0	Kımıldama, yardım geliyor	0
+en	tr	17	What is your name and how old are you	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0
+en	tr	18	Squeeze my hand	Elimi sıktın	1	Elimi sıkmak	0	Elimi sıkmak	0	Elimi sıkmak	0
+en	tr	19	When did you last eat	En son ne zaman yemek yedin?	0	En son ne zaman yedin?	0	En son ne zaman yemek yedin?	0	En son ne zaman yedin?	0
+en	tr	20	Press on the wound	Yaraya bas	0	Yaraya basın	0	Yaraya basın	0	Yaraya basın	0
+en	tr	21	My passport is under the rubble	Pasaportum enkazın altında	0	Pasaportum enkazın altında.	0	Pasaportum enkazın altında	0	Pasaportum enkazın altında.	0
+en	tr	22	My phone battery is dead	Telefonumun pili bitti	0	Telefonumun pili bitti.	0	Telefonumun pili bitti	0	Telefonumun pili bitti.	0
+en	tr	23	Where is the nearest hospital	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0
+en	tr	24	Is this water safe to drink	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0
+en	tr	25	My children are still at school	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0
+de	tr	1	Ich spüre mein linkes Bein nicht	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissetmiyorum	0
+de	tr	2	Mein Finger ist abgetrennt	Parmağım koparıldı	0	Parmağım koparıldı.	0	Parmağım koparıldı	0	Parmağım kopmuş.	0
+de	tr	3	Meine Schulter ist ausgekugelt	Omurgam benmiş	1	Omurga kırıldı.	1	Omzum kırıldı	1	Omzum kırıldı.	1
+de	tr	4	Ich kann meinen Hals nicht bewegen	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0
+de	tr	5	Aus meinem Ohr kommt Blut	Kulakımdan kan akıyor	0	Kulağımdan kan akıyor	0	Kulakımdan kan akıyor	0	Kulakımdan kan akıyor	0
+de	tr	6	Meine Tochter hat Fieber	Kızım ateşli	0	Kızım ateşli.	0	Kızım ateşli	0	Kızım ateşli.	0
+de	tr	7	Meine Frau ist schwanger, die Wehen haben begonnen	Eşim hamile, doğum sancıları başladı	0	Karım hamile, doğum sancıları başladı.	0	Eşim hamile, doğum sancıları başladı	0	Karım hamile, doğum sancıları başladı.	0
+de	tr	8	Ich bin allergisch gegen Penicillin	Penisilin alerjim var	0	Penisilin alerjim.	0	Penisilin alerjim var	0	Penisilin alerjim var.	0
+de	tr	9	Ich habe mein Insulin verloren	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0
+de	tr	10	Mein Knie ist geschwollen, ich kann nicht auftreten	Dizim şişti, ayakta duramıyorum	0	Dizim şişmiş, ayakta duramıyorum.	0	Dizim şişmiş, ayakta duramıyorum	0	Dizim şişmiş, ayakta duramıyorum.	0
+de	tr	11	Ich ersticke am Rauch	Dumanla boğuluyorum	0	Dumanla boğuluyorum.	0	Dumanla boğuluyorum	0	Dumanla boğuluyorum	0
+de	tr	12	Ein Hund hat mir in die Hand gebissen	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı.	0	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı.	0
+de	tr	13	Im dritten Stock sind zwei Personen	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var.	0
+de	tr	14	Wir stecken im Aufzug fest	Asansörde takılıp kaldık	0	Asansörde takılı kaldık	0	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık	0
+de	tr	15	Wo tut es Ihnen weh	Ne ağrıyor sana?	0	Nerede acı veriyor?	0	Ne ağrıyor sizi?	0	Nerede acıyorsunuz?	0
+de	tr	16	Bewegen Sie sich nicht, Hilfe kommt	Hareket etme, yardım geliyor	0	Hareket etme, yardım geliyor	0	Hareket etmeyin, yardım geliyor	0	Hareket etme, yardım geliyor	0
+de	tr	17	Wie heißen Sie und wie alt sind Sie	Adınız ne ve kaç yaşındasınız?	0	Adınız nedir ve kaç yaşındasınız?	0	Adınız ne ve kaç yaşındasınız?	0	Adınız ne ve kaç yaşındasınız?	0
+de	tr	18	Drücken Sie meine Hand	Elimi sıksın	0	Elimi sıksın	0	Elimi sıksın	0	Elimi sıkmalısınız	0
+de	tr	19	Wann haben Sie zuletzt gegessen	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0
+de	tr	20	Drücken Sie auf die Wunde	Yaraya basın	0	Yaraya basın	0	Yaraya basın	0	Yaraya basın	0
+de	tr	21	Mein Pass liegt unter den Trümmern	Pasım enkazın altında	0	Pasım enkazın altında.	0	Pasım enkazın altında	0	Pasım enkazın altında.	0
+de	tr	22	Der Akku meines Telefons ist leer	Telefonumun pili bitti	0	Telefonumamın pili bitti.	0	Telefonumun pili bitti	0	Telefonumun pili bitti.	0
+de	tr	23	Wo ist das nächste Krankenhaus	Bir sonraki hastane nerede?	0	Bir sonraki hastane nerede?	0	Bir sonraki hastane nerede?	0	Bir sonraki hastane nerede?	0
+de	tr	24	Kann man dieses Wasser trinken	Bu suyu içebilir miyim?	0	Bu suyu içebilir miyim?	0	Bu suyu içebilir miyim?	0	Bu suyu içebilir miyim?	0
+de	tr	25	Meine Kinder sind noch in der Schule	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0
+ar	tr	1	لا أشعر بساقي اليسرى	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0
+ar	tr	2	انقطع إصبعي	Parmağım koptu	0	Bileğim kırıldı	1	Bileklerim kırıldı	1	Bileklerim kırıldı	1
+ar	tr	3	انخلع كتفي	Omuzumu kaldır	1	Omuzlarımı çek	1	Omuzlarımı indir	1	Omzumu çıkar	1
+ar	tr	4	لا أستطيع تحريك رقبتي	Boynumu hareket ettiremiyorum	0	Başımı hareket ettiremiyorum	1	Boynumu hareket ettiremiyorum	0	Başımı hareket ettiremiyorum	1
+ar	tr	5	يخرج الدم من أذني	Kulaklarımdan kan akıyor	0	Kulaklarımdan kan çıkıyor	0	Kulaklarımdan kan akıyor	0	Kulaklarımdan kan çıkıyor	0
+ar	tr	6	ابنتي مصابة بالحمى	Kızım ateşli	0	Kızım ateşli	0	Kızım ateşli	0	Kızım ateşli	0
+ar	tr	7	زوجتي حامل وبدأ المخاض	Eşim hamile ve doğum sancıları başladı	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı	0	Eşim hamile ve doğum sancıları başladı.	0
+ar	tr	8	لدي حساسية من البنسلين	Penisilin alerjisi var	0	Penisilin alerjim var	0	Penisilin alerjim var	0	Penisilin alerjim var	0
+ar	tr	9	فقدت الأنسولين الخاص بي	İnsülinim kayboldu	0	Kendi insülinimi kaybettim	0	Kendi insülinimi kaybettim	0	Kendi insülinimi kaybettim	0
+ar	tr	10	ركبتي متورمة ولا أستطيع الوقوف عليها	Ayak bileğim şişti, ayakta duramıyorum	1	Ayak bileklerim şişmiş ve üzerinde ayakta duramıyorum	1	Ayak bileğim şişmiş ve ayakta duramıyorum	1	Ayak bileklerim şişmiş ve üzerinde ayakta duramıyorum.	1
+ar	tr	11	أختنق من الدخان	Duman yüzünden boğuluyorum	0	Duman yüzünden boğuluyorum	0	Dumanla boğuluyorum	0	Duman yüzünden boğuluyorum	0
+ar	tr	12	عضّ كلب يدي	Köpek elimi ısırdı	0	Köpek elimi ısırdı	0	Köpek elimi ısırdı	0	Bir köpek elimi ısırdı.	0
+ar	tr	13	يوجد شخصان في الطابق الثالث	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0
+ar	tr	14	نحن عالقون في المصعد	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık	0	Asansörde takılıp kaldık.	0	Asansörde takılıp kaldık.	0
+ar	tr	15	أين يؤلمك	Nerede acıyorsun?	0	Nerede acı veriyor?	0	Nerede acıyorsun?	0	Nerede acıyorsun?	0
+ar	tr	16	لا تتحرك، المساعدة قادمة	Kımıldama, yardım geliyor	0	Hareket etme, yardım geliyor	0	Kımıldama, yardım geliyor	0	Hareket etme, yardım geliyor	0
+ar	tr	17	ما اسمك وكم عمرك	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0
+ar	tr	18	اضغط على يدي	Elimi tut	0	Elini tut	1	Elimi bastır	0	Elini tut	1
+ar	tr	19	متى أكلت آخر مرة	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0
+ar	tr	20	اضغط على الجرح	Yaraya bas	0	Yaraya bas	0	Yaraya bas	0	Yaraya bas	0
+ar	tr	21	جواز سفري تحت الأنقاض	Enkazın Altındaki Pasaport	0	Yıkıntıların Altındaki Pasaportunuz	1	Enkazın Altındaki Seyahat Belgesi	0	Yıkıntıların Altındaki Pasaportum	0
+ar	tr	22	نفدت بطارية هاتفي	Telefonumun pil bitti	0	Telefonumun pil bitti.	0	Telefonumun pil bitti	0	Telefonumun pil bitti.	0
+ar	tr	23	أين أقرب مستشفى	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0
+ar	tr	24	هل هذا الماء صالح للشرب	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0
+ar	tr	25	أطفالي ما زالوا في المدرسة	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0

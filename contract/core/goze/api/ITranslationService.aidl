@@ -25,4 +25,10 @@ interface ITranslationService {
 
     void translateWithOption(String requestId, String text, String targetLanguage, int option,
             ITranslationCallback callback);
+
+    // --- API 3 (apiVersion() >= 3) ---
+    // As translateWithOption, for a text whose language is known. sourceLanguage: English language name, like
+    // targetLanguage; null if it is not known after all. The model then makes fewer mistakes in short sentences.
+    void translateFrom(String requestId, String text, String sourceLanguage, String targetLanguage, int option,
+            ITranslationCallback callback);
 }

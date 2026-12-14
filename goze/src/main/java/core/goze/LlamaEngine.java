@@ -66,14 +66,23 @@ public class LlamaEngine implements TranslationEngine {
     }
 
     @Override
-    public synchronized void translate(String text, String targetLanguage, boolean alternative, Output output) {
+    public synchronized void translate(String text, String sourceLanguage, String targetLanguage,
+                                       boolean alternative, Output output) {
         loadIfNeeded();
-        String prompt = "Translate the following text into " + targetLanguage
-                + ". Note that you should only output the translated result without any additional"
-                + " explanation:\n\n" + text;
-        int code = generate(handle, utf8(prompt), new Utf8Output(output), alternative);
+        int code = generate(handle, utf8(prompt(text, sourceLanguage, targetLanguage)), new Utf8Output(output),
+                alternative);
         if (code == 1) throw new IllegalArgumentException("text too long");
         if (code != 0) throw new IllegalStateException("engine error " + code);
+    }
+
+    /**
+     * The wording of the model page; "from …" is added to it. With the source language the model confuses fewer words
+     * in short sentences (benchmarks/README.md).
+     */
+    static String prompt(String text, String sourceLanguage, String targetLanguage) {
+        return "Translate the following text " + (sourceLanguage == null ? "" : "from " + sourceLanguage + " ")
+                + "into " + targetLanguage + ". Note that you should only output the translated result without any"
+                + " additional explanation:\n\n" + text;
     }
 
     /**
