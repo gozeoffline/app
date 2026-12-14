@@ -26,7 +26,7 @@
     <string name="home_ask_description">راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن، و پاسخ به هر پرسش دیگر.</string>
     <string name="home_translate_description">متن را بدون اینترنت به زبان دیگر ترجمه می‌کند و بلند می‌خواند.</string>
     <string name="home_models_description">مدل‌ها را وارد و بررسی کنید؛ برنامه و مدل‌ها را بدون اینترنت به گوشی دیگر بفرستید.</string>
-    <string name="home_note">همه‌چیز روی همین گوشی کار می‌کند؛ آنچه می‌نویسید از آن خارج نمی‌شود. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری (112) تماس بگیرید.</string>
+    <string name="home_note">همه‌چیز روی همین گوشی کار می‌کند؛ آنچه می‌نویسید از آن خارج نمی‌شود. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری محل خود تماس بگیرید.</string>
     <string name="share_no_transfers">هنوز دریافتی نیست.</string>
     <string name="share_quick_button">ارسال با Quick Share / بلوتوث</string>
     <string name="models_on_this_phone">مدل‌های این گوشی</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">میکروفون قابل استفاده نیست (شاید برنامهٔ دیگری از آن استفاده می‌کند).</string>
     <string name="speech_package_missing">بستهٔ گفتار روی دستگاه برای این زبان نیست. زبان‌های آفلاین را از تنظیمات ← Google ← تشخیص گفتار دانلود کنید.</string>
     <string name="speech_error">خطای تشخیص گفتار (%1$d).</string>
-    <string name="pdf_footer">بدون اینترنت با Goze بپرس تهیه شده؛ پاسخ‌ها ممکن است نادرست باشند. در خطر جانی با 112 تماس بگیرید.</string>
+    <string name="pdf_footer">بدون اینترنت با Goze بپرس تهیه شده؛ پاسخ‌ها ممکن است نادرست باشند. در خطر جانی با شمارهٔ اضطراری محل خود تماس بگیرید.</string>
 </resources>

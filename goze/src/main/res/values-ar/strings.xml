@@ -26,7 +26,7 @@
     <string name="home_ask_description">إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع، ولأي سؤال آخر.</string>
     <string name="home_translate_description">يترجم النص إلى لغة أخرى دون إنترنت ويقرؤه بصوت عالٍ.</string>
     <string name="home_models_description">استورد النماذج وتحقق منها؛ أرسل التطبيق والنماذج إلى هاتف آخر دون إنترنت.</string>
-    <string name="home_note">كل شيء يعمل على هذا الهاتف؛ ما تكتبه لا يغادره أبدًا. إذا كانت حياة في خطر، اتصل برقم الطوارئ (112) أولًا.</string>
+    <string name="home_note">كل شيء يعمل على هذا الهاتف؛ ما تكتبه لا يغادره أبدًا. إذا كانت حياة في خطر، اتصل برقم الطوارئ المحلي أولًا.</string>
     <string name="share_no_transfers">لا توجد تنزيلات بعد.</string>
     <string name="share_quick_button">أرسل عبر Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">النماذج على هذا الهاتف</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">تعذّر استخدام الميكروفون (قد يكون تطبيق آخر يستخدمه).</string>
     <string name="speech_package_missing">لا توجد حزمة كلام داخل الجهاز لهذه اللغة. نزّل اللغات دون اتصال من الإعدادات ← Google ← التعرّف على الكلام.</string>
     <string name="speech_error">خطأ في التعرّف على الكلام (%1$d).</string>
-    <string name="pdf_footer">أُنشئ دون إنترنت باستخدام Goze اسأل؛ قد تكون الإجابات خاطئة. في حالات الطوارئ المهددة للحياة اتصل بـ 112.</string>
+    <string name="pdf_footer">أُنشئ دون إنترنت باستخدام Goze اسأل؛ قد تكون الإجابات خاطئة. في حالات الطوارئ المهددة للحياة اتصل برقم الطوارئ المحلي.</string>
 </resources>

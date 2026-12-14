@@ -51,6 +51,11 @@ used for this table.
 | `screen-reader` | TalkBack gestures on the first-run and the normal language screen, and on the turned half of Face to face | PASS | A16 | 2026-12-14 |
 | `formats` | PDF in German, Arabic, Persian, Tamil and French; sharing page for 11 `Accept-Language` headers | PASS | A16 | 2026-12-14 |
 
+The release build (`assembleRelease`, signed with a test key, 1080 × 2160) was also tried on A16 in airplane mode on
+2026-12-14: every main screen in English and Turkish, the translation model imported through the system's file picker and
+verified, progress and result shown in the card of the model, four real translations. No crash. One translation from
+Turkish left a word untranslated ("Yol kapalı" → "Yol está cerrado"). The chat model was not tried in this build.
+
 Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
 in every language. In Face to face the speech recognition of A16 was real for English (package missing, refused, installed;
 a spoken sentence in airplane mode); other languages were tried with a stand-in. The translation in it was real on an

@@ -26,7 +26,7 @@
     <string name="home_ask_description">Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat, juga untuk pertanyaan lainnya.</string>
     <string name="home_translate_description">Menerjemahkan teks ke bahasa lain tanpa internet dan membacakannya.</string>
     <string name="home_models_description">Impor dan periksa model; kirim aplikasi dan model ke ponsel lain tanpa internet.</string>
-    <string name="home_note">Semuanya berjalan di ponsel ini; apa yang Anda tulis tidak pernah keluar dari ponsel. Jika ada nyawa dalam bahaya, hubungi nomor darurat (112) terlebih dahulu.</string>
+    <string name="home_note">Semuanya berjalan di ponsel ini; apa yang Anda tulis tidak pernah keluar dari ponsel. Jika ada nyawa dalam bahaya, hubungi nomor darurat setempat terlebih dahulu.</string>
     <string name="share_no_transfers">Belum ada unduhan.</string>
     <string name="share_quick_button">Kirim dengan Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Model di ponsel ini</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Mikrofon tidak dapat dipakai (mungkin sedang dipakai aplikasi lain).</string>
     <string name="speech_package_missing">Tidak ada paket suara di perangkat untuk bahasa ini. Unduh bahasa offline di Setelan → Google → Pengenalan ucapan.</string>
     <string name="speech_error">Kesalahan pengenalan suara (%1$d).</string>
-    <string name="pdf_footer">Dibuat tanpa internet dengan Goze Tanya; jawaban bisa salah. Jika nyawa terancam, hubungi 112.</string>
+    <string name="pdf_footer">Dibuat tanpa internet dengan Goze Tanya; jawaban bisa salah. Jika nyawa terancam, hubungi nomor darurat setempat.</string>
 </resources>

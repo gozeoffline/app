@@ -26,7 +26,7 @@
     <string name="home_ask_description">Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz, a także odpowiedzi na inne pytania.</string>
     <string name="home_translate_description">Tłumaczy tekst na inny język bez internetu i czyta go na głos.</string>
     <string name="home_models_description">Importuj i sprawdzaj modele; wysyłaj aplikację i modele na inny telefon bez internetu.</string>
-    <string name="home_note">Wszystko działa na tym telefonie; to, co piszesz, nigdy go nie opuszcza. Jeśli czyjeś życie jest zagrożone, najpierw zadzwoń na numer alarmowy (112).</string>
+    <string name="home_note">Wszystko działa na tym telefonie; to, co piszesz, nigdy go nie opuszcza. Jeśli czyjeś życie jest zagrożone, najpierw zadzwoń na lokalny numer alarmowy.</string>
     <string name="share_no_transfers">Brak pobrań.</string>
     <string name="share_quick_button">Wyślij przez Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Modele na tym telefonie</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Nie można użyć mikrofonu (może używa go inna aplikacja).</string>
     <string name="speech_package_missing">Brak pakietu mowy na urządzeniu dla tego języka. Pobierz języki offline w Ustawienia → Google → Rozpoznawanie mowy.</string>
     <string name="speech_error">Błąd rozpoznawania mowy (%1$d).</string>
-    <string name="pdf_footer">Utworzono bez internetu w Goze Zapytaj; odpowiedzi mogą być błędne. W razie zagrożenia życia dzwoń pod 112.</string>
+    <string name="pdf_footer">Utworzono bez internetu w Goze Zapytaj; odpowiedzi mogą być błędne. W razie zagrożenia życia dzwoń na lokalny numer alarmowy.</string>
 </resources>

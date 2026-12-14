@@ -26,7 +26,7 @@
     <string name="home_ask_description">地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。ほかの質問にも答えます。</string>
     <string name="home_translate_description">インターネットなしで文章を別の言語に翻訳し、読み上げます。</string>
     <string name="home_models_description">モデルの取り込みと確認。アプリとモデルをインターネットなしで別のスマホに送れます。</string>
-    <string name="home_note">すべてこのスマホの中で動きます。入力した内容が外に出ることはありません。命に危険があるときは、まず緊急番号（112）に電話してください。</string>
+    <string name="home_note">すべてこのスマホの中で動きます。入力した内容が外に出ることはありません。命に危険があるときは、まず現地の緊急番号に電話してください。</string>
     <string name="share_no_transfers">まだダウンロードはありません。</string>
     <string name="share_quick_button">Quick Share / Bluetooth で送る</string>
     <string name="models_on_this_phone">このスマホのモデル</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">マイクを使えません（別のアプリが使用中かもしれません）。</string>
     <string name="speech_package_missing">この言語の音声パックが端末にありません。設定 → Google → 音声認識 からオフライン言語をダウンロードしてください。</string>
     <string name="speech_error">音声認識エラー（%1$d）。</string>
-    <string name="pdf_footer">Goze 質問 でインターネットなしで作成しました。回答は誤っている可能性があります。命に危険があるときは 112 に電話してください。</string>
+    <string name="pdf_footer">Goze 質問 でインターネットなしで作成しました。回答は誤っている可能性があります。命に危険があるときは現地の緊急番号に電話してください。</string>
 </resources>

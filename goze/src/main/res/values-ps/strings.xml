@@ -26,7 +26,7 @@
     <string name="home_ask_description">د زلزلې، اور، سیلاب، پېښې یا ورکېدو پر مهال له انټرنېټ پرته لارښوونه، او نورو پوښتنو ته ځوابونه.</string>
     <string name="home_translate_description">له انټرنېټ پرته متن بلې ژبې ته ژباړي او په لوړ غږ یې لولي.</string>
     <string name="home_models_description">ماډلونه راوړئ او وګورئ؛ اپلیکېشن او ماډلونه له انټرنېټ پرته بل تلیفون ته ولېږئ.</string>
-    <string name="home_note">هر څه په همدې تلیفون کار کوي؛ څه چې لیکئ هېڅکله له تلیفون نه وځي. که د چا ژوند په خطر کې وي، لومړی بیړني شمېرې (112) ته زنګ ووهئ.</string>
+    <string name="home_note">هر څه په همدې تلیفون کار کوي؛ څه چې لیکئ هېڅکله له تلیفون نه وځي. که د چا ژوند په خطر کې وي، لومړی د خپلې سیمې بیړنۍ شمېرې ته زنګ ووهئ.</string>
     <string name="share_no_transfers">تر اوسه هېڅ ښکته کول نشته.</string>
     <string name="share_quick_button">د Quick Share / بلوتوث له لارې یې ولېږئ</string>
     <string name="models_on_this_phone">په دې تلیفون کې ماډلونه</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">مایکروفون نشي کارېدای (کېدای شي بل اپلیکېشن یې کاروي).</string>
     <string name="speech_package_missing">د دې ژبې لپاره په وسیله کې د غږ بسته نشته. له امستنې ← Google ← د غږ پېژندنه څخه آفلاین ژبې ښکته کړئ.</string>
     <string name="speech_error">د غږ پېژندنې تېروتنه (%1$d).</string>
-    <string name="pdf_footer">له انټرنېټ پرته د Goze پوښتنې په مرسته جوړ شو؛ ځوابونه کېدای شي غلط وي. که ژوند په خطر کې وي، 112 ته زنګ ووهئ.</string>
+    <string name="pdf_footer">له انټرنېټ پرته د Goze پوښتنې په مرسته جوړ شو؛ ځوابونه کېدای شي غلط وي. که ژوند په خطر کې وي، د خپلې سیمې بیړنۍ شمېرې ته زنګ ووهئ.</string>
 </resources>

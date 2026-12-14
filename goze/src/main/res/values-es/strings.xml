@@ -26,7 +26,7 @@
     <string name="home_ask_description">Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes, y para cualquier otra pregunta.</string>
     <string name="home_translate_description">Traduce texto a otro idioma sin internet y lo lee en voz alta.</string>
     <string name="home_models_description">Importa y verifica modelos; envía la app y los modelos a otro teléfono sin internet.</string>
-    <string name="home_note">Todo funciona en este teléfono; lo que escribes nunca sale de él. Si hay una vida en peligro, llama primero al número de emergencias (112).</string>
+    <string name="home_note">Todo funciona en este teléfono; lo que escribes nunca sale de él. Si hay una vida en peligro, llama primero al número de emergencias local.</string>
     <string name="share_no_transfers">Aún no hay descargas.</string>
     <string name="share_quick_button">Enviar con Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Modelos en este teléfono</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">No se pudo usar el micrófono (puede que otra app lo esté usando).</string>
     <string name="speech_package_missing">No hay paquete de voz en el dispositivo para este idioma. Descarga idiomas sin conexión en Ajustes → Google → Reconocimiento de voz.</string>
     <string name="speech_error">Error de reconocimiento de voz (%1$d).</string>
-    <string name="pdf_footer">Generado sin internet con Goze Preguntar; las respuestas pueden ser incorrectas. En una emergencia con riesgo para la vida, llama al 112.</string>
+    <string name="pdf_footer">Generado sin internet con Goze Preguntar; las respuestas pueden ser incorrectas. En una emergencia con riesgo para la vida, llama al número de emergencias local.</string>
 </resources>

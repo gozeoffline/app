@@ -26,7 +26,7 @@
     <string name="home_ask_description">በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ፤ ለሌሎች ጥያቄዎችም መልስ።</string>
     <string name="home_translate_description">ያለ ኢንተርኔት ጽሑፍን ወደ ሌላ ቋንቋ ይተረጉማል፣ ጮክ ብሎም ያነባል።</string>
     <string name="home_models_description">ሞዴሎችን ያስመጡ እና ያረጋግጡ፤ መተግበሪያውን እና ሞዴሎቹን ያለ ኢንተርኔት ወደ ሌላ ስልክ ይላኩ።</string>
-    <string name="home_note">ሁሉም ነገር በዚህ ስልክ ላይ ይሠራል፤ የሚጽፉት ከስልኩ አይወጣም። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ የአደጋ ጊዜ ቁጥርን (112) ይደውሉ።</string>
+    <string name="home_note">ሁሉም ነገር በዚህ ስልክ ላይ ይሠራል፤ የሚጽፉት ከስልኩ አይወጣም። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ ወደ አካባቢዎ የአደጋ ጊዜ ቁጥር ይደውሉ።</string>
     <string name="share_no_transfers">እስካሁን ምንም ማውረድ የለም።</string>
     <string name="share_quick_button">በQuick Share / ብሉቱዝ ይላኩ</string>
     <string name="models_on_this_phone">በዚህ ስልክ ላይ ያሉ ሞዴሎች</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">ማይክሮፎኑን መጠቀም አልተቻለም (ሌላ መተግበሪያ እየተጠቀመበት ሊሆን ይችላል)።</string>
     <string name="speech_package_missing">ለዚህ ቋንቋ በመሣሪያው ላይ የቋንቋ ጥቅል የለም። ከቅንብሮች → Google → የንግግር ማወቂያ ከመስመር ውጭ ቋንቋውን ያውርዱ።</string>
     <string name="speech_error">የንግግር ማወቂያ ስህተት (%1$d)።</string>
-    <string name="pdf_footer">በGoze ይጠይቁ ያለ ኢንተርኔት የተዘጋጀ፤ መልሶች ስህተት ሊሆኑ ይችላሉ። ሕይወት አደጋ ላይ ከሆነ 112 ይደውሉ።</string>
+    <string name="pdf_footer">በGoze ይጠይቁ ያለ ኢንተርኔት የተዘጋጀ፤ መልሶች ስህተት ሊሆኑ ይችላሉ። ሕይወት አደጋ ላይ ከሆነ ወደ አካባቢዎ የአደጋ ጊዜ ቁጥር ይደውሉ።</string>
 </resources>

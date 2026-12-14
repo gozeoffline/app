@@ -100,7 +100,8 @@ languages, check on a phone that the letters are drawn.
 | offline | without internet | "without internet" if the language has no common word |
 | machine translation | nobody has checked this translation | must stay recognizable as a warning |
 
-Address the reader politely but simply. Technical names (Wi-Fi, SHA-256, GGUF, Quick Share, file names, `112`) stay.
+Address the reader politely but simply. Technical names (Wi-Fi, SHA-256, GGUF, Quick Share, file names) stay. Texts say
+"local emergency number" and name none: it differs between countries.
 
 ## Reviews
 
@@ -143,4 +144,3 @@ New names are English. Do not add to this list.
   pairs were not measured. The ready phrases do not go through the model.
 - Reading aloud in Ask uses a voice for the interface language, also if the answer is in another language.
 - Reading aloud and voice typing work only in languages for which the phone has offline voices and recognition.
-- Texts about emergencies name 112, which does not reach help in every country.

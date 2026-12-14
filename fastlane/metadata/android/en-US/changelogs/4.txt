@@ -2,4 +2,5 @@ First public version.
 • Ask: offline chat assistant, emergency-first, with packages, PDF, read aloud and on-device voice input.
 • Translate: 30 languages, share menu and text selection.
 • Phone-to-phone sharing of the app and models over Wi-Fi without internet.
-• Emergency phrases to show rescuers, and an interface in 30 languages.
+• Emergency talk: 65 phrases in 30 languages; Face to face for two people with one phone.
+• Interface in 30 languages.

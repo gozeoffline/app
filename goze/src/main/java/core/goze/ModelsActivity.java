@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.content.ClipData;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.graphics.Rect;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
@@ -68,7 +69,6 @@ public class ModelsActivity extends Activity {
     // models
     private ModelCard translation;
     private ModelCard chat;
-    private TextView modelInfo;
 
     /** Card of a model: name + state chip, summary line, actions, details that can be opened. */
     private static final class ModelCard {
@@ -77,6 +77,8 @@ public class ModelsActivity extends Activity {
         Button importFrom;
         Button verify;
         Button detailsButton;
+        /** Progress and result of an import or a verification. */
+        TextView message;
         LinearLayout details;
         TextView technical;
         TextView about;
@@ -113,10 +115,6 @@ public class ModelsActivity extends Activity {
         add(root, section, Theme.X4);
         translation = modelCard(getString(R.string.model_translation), PICK_MODEL);
         chat = modelCard(getString(R.string.model_chat), PICK_CHAT_MODEL);
-        modelInfo = Ui.label(this, Theme.Style.BODY_S);
-        modelInfo.setTextIsSelectable(true);
-        modelInfo.setVisibility(View.GONE);
-        add(root, modelInfo, Theme.M);
         Button licenses = Ui.button(this, Ui.Kind.CHIP, getString(R.string.licenses_title));
         licenses.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -357,6 +355,12 @@ public class ModelsActivity extends Activity {
         });
         add(card, actions, Theme.M);
 
+        m.message = Ui.label(this, Theme.Style.BODY_S);
+        m.message.setTextIsSelectable(true);
+        m.message.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        m.message.setVisibility(View.GONE);
+        add(card, m.message, Theme.M);
+
         m.details = column();
         m.details.setVisibility(View.GONE);
         m.technical = Ui.label(this, Theme.Style.CODE);
@@ -432,15 +436,18 @@ public class ModelsActivity extends Activity {
         return getString(R.string.about_hy_mt3, general);
     }
 
-    private void showModelMessage(String text) {
-        modelInfo.setText(text);
-        modelInfo.setVisibility(text.isEmpty() ? View.GONE : View.VISIBLE);
+    /** In the card the button belongs to, and scrolled to: an import takes minutes and must not look like nothing. */
+    private void showModelMessage(final ModelCard m, String text) {
+        m.message.setText(text);
+        m.message.setVisibility(View.VISIBLE);
+        m.message.post(() -> m.message.requestRectangleOnScreen(
+                new Rect(0, 0, m.message.getWidth(), m.message.getHeight())));
     }
 
     private void verify(final ModelCard m, String fileName) {
         final File model = new File(getFilesDir(), fileName);
         m.verify.setEnabled(false);
-        showModelMessage(getString(R.string.model_verifying));
+        showModelMessage(m, getString(R.string.model_verifying));
         new Thread(new Runnable() {
             @Override
             public void run() {
@@ -454,7 +461,7 @@ public class ModelsActivity extends Activity {
                 runOnUiThread(new Runnable() {
                     @Override
                     public void run() {
-                        showModelMessage(last);
+                        showModelMessage(m, last);
                         m.verify.setEnabled(true);
                     }
                 });
@@ -477,7 +484,8 @@ public class ModelsActivity extends Activity {
         stopServer();
         translation.importFrom.setEnabled(false);
         chat.importFrom.setEnabled(false);
-        showModelMessage(getString(R.string.model_copying));
+        final ModelCard m = request == PICK_CHAT_MODEL ? chat : translation;
+        showModelMessage(m, getString(R.string.model_copying));
         new Thread(new Runnable() {
             @Override
             public void run() {
@@ -493,7 +501,7 @@ public class ModelsActivity extends Activity {
                 runOnUiThread(new Runnable() {
                     @Override
                     public void run() {
-                        showModelMessage(last);
+                        showModelMessage(m, last);
                         translation.importFrom.setEnabled(true);
                         chat.importFrom.setEnabled(true);
                         updateStatus();
