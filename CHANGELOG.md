@@ -43,6 +43,8 @@ First public version.
 
 ### Fixed
 
+- Translation: the model got its instructions in the format of another model. With the right one it makes fewer mistakes
+  ([measurement](benchmarks/README.md)); some translations differ from those of earlier builds.
 - PDF: the headings above the question and the answer were always Turkish; date, page number and direction follow the
   language of the app; a long footer is no longer cut.
 - With a large system font, language lists and screen titles are no longer cut.
