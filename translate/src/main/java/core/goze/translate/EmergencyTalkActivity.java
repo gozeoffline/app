@@ -366,7 +366,8 @@ public class EmergencyTalkActivity extends Activity {
         refreshStatus();
         requestForeground();
         try {
-            service.translate(activeRequest, phrase.english(), requestLanguage.prompt, result);
+            service.translateFrom(activeRequest, phrase.english(), AppLocale.ENGLISH.prompt,
+                    requestLanguage.prompt, 0, result);
         } catch (RemoteException e) {
             abandonWork();
             refreshStatus();

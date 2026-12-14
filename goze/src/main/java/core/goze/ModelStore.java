@@ -44,6 +44,12 @@ final class ModelStore {
         return b != null ? b[3] : null;
     }
 
+    /** Whether this is a known model made for something else. An unknown file may be of any kind. */
+    static boolean isOtherKind(String sha256, String kind) {
+        String known = knownKind(sha256);
+        return known != null && !known.equals(kind);
+    }
+
     private static String[] known(String sha256) {
         for (String[] b : KNOWN) if (b[0].equalsIgnoreCase(sha256)) return b;
         return null;
@@ -75,10 +81,11 @@ final class ModelStore {
                 + "\nSHA-256: " + sha256;
     }
     /**
-     * Copies the file as .part first and puts it in place if that succeeds. Returns the SHA-256. Only the GGUF header
-     * is checked here; the caller compares the digest with the known files.
+     * Copies the file as .part first and puts it in place if that succeeds. Returns the SHA-256; the caller compares it
+     * with the known files. A file without a GGUF header, or a known model of another kind, is refused and the model
+     * that is in place stays.
      */
-    static String importFrom(Context c, InputStream input, File target) throws IOException {
+    static String importFrom(Context c, InputStream input, File target, String kind) throws IOException {
         File temporary = new File(target.getPath() + ".part");
         boolean ok = false;
         try {
@@ -98,11 +105,15 @@ final class ModelStore {
                     digest.update(buffer, 0, n);
                 }
             }
+            String sha256 = hex(digest.digest());
+            if (isOtherKind(sha256, kind)) {
+                throw new IOException(c.getString(R.string.model_wrong_kind, knownName(sha256),
+                        c.getString(TRANSLATION.equals(knownKind(sha256)) ? R.string.model_translation
+                                : R.string.model_chat)));
+            }
             if (!temporary.renameTo(target)) throw new IOException(c.getString(R.string.model_save_failed));
             ok = true;
-            StringBuilder hex = new StringBuilder();
-            for (byte b : digest.digest()) hex.append(String.format(Locale.ROOT, "%02x", b & 0xff));
-            return hex.toString();
+            return sha256;
         } catch (NoSuchAlgorithmException e) {
             throw new IOException(e);
         } finally {

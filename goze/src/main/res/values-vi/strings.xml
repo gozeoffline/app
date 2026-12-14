@@ -70,6 +70,7 @@
     <string name="model_verified">Đã kiểm tra: giống hệt %1$s / %2$s trên Hugging Face.</string>
     <string name="model_unknown_file">Tệp này không nằm trong các tệp chính thức đã biết (có thể đã bị sửa hoặc là mô hình khác).</string>
     <string name="model_not_gguf">Đây không phải tệp mô hình GGUF.</string>
+    <string name="model_wrong_kind">%1$s phải được nhập ở mục “%2$s”. Không có gì thay đổi.</string>
     <string name="model_save_failed">Không lưu được mô hình.</string>
     <string name="receive_invalid_link">Liên kết này không phải địa chỉ chia sẻ của Goze. Quét mã QR trên điện thoại đang chia sẻ và chạm “Tải mô hình vào Goze” trên trang mở ra.</string>
     <string name="receive_loading_list">Điện thoại chia sẻ: %1$s\nĐang lấy danh sách tệp…</string>

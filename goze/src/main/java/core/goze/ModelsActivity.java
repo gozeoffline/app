@@ -491,7 +491,8 @@ public class ModelsActivity extends Activity {
             public void run() {
                 String message;
                 try (InputStream input = getContentResolver().openInputStream(source)) {
-                    String digest = ModelStore.importFrom(ModelsActivity.this, input, target);
+                    String digest = ModelStore.importFrom(ModelsActivity.this, input, target,
+                            m == chat ? ModelStore.CHAT : ModelStore.TRANSLATION);
                     message = getString(R.string.model_imported,
                             ModelStore.verificationText(ModelsActivity.this, digest));
                 } catch (IOException | SecurityException e) {

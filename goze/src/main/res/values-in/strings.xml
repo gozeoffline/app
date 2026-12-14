@@ -70,6 +70,7 @@
     <string name="model_verified">Terperiksa: sama dengan %1$s / %2$s di Hugging Face.</string>
     <string name="model_unknown_file">File ini tidak termasuk file resmi yang dikenal (mungkin sudah diubah atau model lain).</string>
     <string name="model_not_gguf">Ini bukan file model GGUF.</string>
+    <string name="model_wrong_kind">%1$s harus diimpor di bagian “%2$s”. Tidak ada yang diubah.</string>
     <string name="model_save_failed">Model tidak dapat disimpan.</string>
     <string name="receive_invalid_link">Tautan ini bukan alamat berbagi Goze. Pindai kode QR di ponsel yang berbagi dan ketuk “Muat model ke Goze” di halaman yang terbuka.</string>
     <string name="receive_loading_list">Ponsel yang berbagi: %1$s\nMengambil daftar file…</string>

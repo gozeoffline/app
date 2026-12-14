@@ -70,6 +70,7 @@
     <string name="model_verified">已校验：与 Hugging Face 上的 %1$s / %2$s 一致。</string>
     <string name="model_unknown_file">此文件不在已知的官方文件中（可能被修改过，或是其他模型）。</string>
     <string name="model_not_gguf">这不是 GGUF 模型文件。</string>
+    <string name="model_wrong_kind">%1$s 应在“%2$s”中导入。未作任何更改。</string>
     <string name="model_save_failed">无法保存模型。</string>
     <string name="receive_invalid_link">此链接不是 Goze 分享地址。请在分享方手机上扫描二维码，然后在打开的页面上点击“将模型加载到 Goze”。</string>
     <string name="receive_loading_list">分享方手机：%1$s\n正在获取文件列表…</string>

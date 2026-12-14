@@ -70,6 +70,7 @@
     <string name="model_verified">తనిఖీ అయింది: Hugging Face లోని %1$s / %2$s తో సరిగ్గా సరిపోతుంది.</string>
     <string name="model_unknown_file">ఈ ఫైల్ తెలిసిన అధికారిక ఫైల్‌లలో లేదు (మార్చబడి ఉండవచ్చు లేదా వేరే మోడల్ కావచ్చు).</string>
     <string name="model_not_gguf">ఇది GGUF మోడల్ ఫైల్ కాదు.</string>
+    <string name="model_wrong_kind">%1$s ను “%2$s” కింద దిగుమతి చేయాలి. ఏదీ మార్చబడలేదు.</string>
     <string name="model_save_failed">మోడల్‌ను సేవ్ చేయలేకపోయింది.</string>
     <string name="receive_invalid_link">ఈ లింక్ Goze షేరింగ్ చిరునామా కాదు. షేర్ చేస్తున్న ఫోన్‌లోని QR కోడ్‌ను స్కాన్ చేసి, తెరుచుకునే పేజీలో “మోడల్‌లను Goze లోకి లోడ్ చేయండి” నొక్కండి.</string>
     <string name="receive_loading_list">షేర్ చేస్తున్న ఫోన్: %1$s\nఫైల్‌ల జాబితా తెస్తోంది…</string>

@@ -12,6 +12,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 import core.goze.theme.Ui;
+import core.goze.theme.AppLocale;
 import core.goze.translate.TranslationLanguages;
 import core.goze.theme.Theme;
 
@@ -46,8 +47,10 @@ public class ProcessTextActivity extends Activity {
             if (sent) return;
             sent = true;
             try {
-                ITranslationService.Stub.asInterface(binder).translate("selection", text,
-                        TranslationLanguages.target(ProcessTextActivity.this, text).prompt, result);
+                AppLocale target = TranslationLanguages.target(ProcessTextActivity.this, text);
+                AppLocale source = TranslationLanguages.source(ProcessTextActivity.this, text, target);
+                ITranslationService.Stub.asInterface(binder).translateFrom("selection", text,
+                        source == null ? null : source.prompt, target.prompt, 0, result);
             } catch (RemoteException e) {
                 add(getString(R.string.service_unreachable));
             }

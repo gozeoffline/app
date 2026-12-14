@@ -56,6 +56,11 @@ The release build (`assembleRelease`, signed with a test key, 1080 × 2160) was 
 verified, progress and result shown in the card of the model, four real translations. No crash. One translation from
 Turkish left a word untranslated ("Yol kapalı" → "Yol está cerrado"). The chat model was not tried in this build.
 
+A later debug build (language of the text recognized, kind of a model checked) was tried on A16 in airplane mode on
+2026-12-14: the translation model refused as chat model and imported in its own place; "Yol kapalı" now gives
+"El camino está cerrado"; a German text goes to Turkish. The model still makes mistakes in short sentences about the body:
+"Kolum ağrıyor" (my arm hurts) gave "Me duele el muslo" (my thigh hurts).
+
 Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
 in every language. In Face to face the speech recognition of A16 was real for English (package missing, refused, installed;
 a spoken sentence in airplane mode); other languages were tried with a stand-in. The translation in it was real on an

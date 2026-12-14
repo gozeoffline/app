@@ -70,6 +70,7 @@
     <string name="model_verified">Nasuri: kapareho ng %1$s / %2$s sa Hugging Face.</string>
     <string name="model_unknown_file">Wala ang file na ito sa mga kilalang opisyal na file (maaaring binago o ibang model).</string>
     <string name="model_not_gguf">Hindi ito GGUF model file.</string>
+    <string name="model_wrong_kind">Sa “%2$s” dapat i-import ang %1$s. Walang binago.</string>
     <string name="model_save_failed">Hindi ma-save ang model.</string>
     <string name="receive_invalid_link">Hindi ito address ng pagbabahagi ng Goze. I-scan ang QR code sa teleponong nagbabahagi at i-tap ang “I-load ang mga model sa Goze” sa bubukas na page.</string>
     <string name="receive_loading_list">Teleponong nagbabahagi: %1$s\nKinukuha ang listahan ng mga file…</string>

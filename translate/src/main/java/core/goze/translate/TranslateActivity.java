@@ -439,12 +439,9 @@ public class TranslateActivity extends Activity {
         firstPart = 0;
         requestForeground();
         try {
-            if (alternative) {
-                service.translateWithOption(activeRequest, text, outputLanguage.prompt,
-                        ITranslationService.OPTION_ALTERNATIVE, result);
-            } else {
-                service.translate(activeRequest, text, outputLanguage.prompt, result);
-            }
+            AppLocale source = TranslationLanguages.source(this, text, outputLanguage);
+            service.translateFrom(activeRequest, text, source == null ? null : source.prompt, outputLanguage.prompt,
+                    alternative ? ITranslationService.OPTION_ALTERNATIVE : 0, result);
         } catch (RemoteException e) {
             running(null);
             statusText.setText(R.string.service_unreachable);

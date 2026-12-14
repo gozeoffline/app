@@ -46,6 +46,10 @@ First public version.
 
 - Texts told everybody to call 112. They now say "your local emergency number", and Ask names 112 only for Turkey and the
   European Union.
+- Translate and the text selection menu tell the model the language of the text when it is clear. Short sentences are
+  translated with fewer mistakes ([measurement](benchmarks/README.md)), and text in another language with plain letters is
+  no longer taken for English.
+- A translation model can no longer be imported as the chat model, or the other way round.
 - Models and sharing: the progress of an import and the result of a check appeared below the visible part of the screen.
   They are now in the card of the model.
 - Translation: the model got its instructions in the format of another model. With the right one it makes fewer mistakes

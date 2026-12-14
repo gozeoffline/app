@@ -62,11 +62,30 @@ public final class TranslationLanguages {
      */
     public static AppLocale target(Context c, String text) {
         AppLocale main = main(c);
-        return isInHomeLanguage(text, main.language()) ? other(c) : main;
+        return isHome(text, main) ? other(c) : main;
+    }
+
+    static boolean isHome(String text, AppLocale main) {
+        String found = LanguageGuess.of(text, main.tag);
+        return found != null ? found.equals(main.tag) : isInHomeLanguage(text, main.language());
     }
 
     /**
-     * A rough guess (there is no language detection model). For languages with a script of their own, the text counts
+     * The language of a text that is to be translated into this target, for ITranslationService.translateFrom: the
+     * model makes fewer mistakes in short sentences if it is told. Null if it is not clear.
+     */
+    public static AppLocale source(Context c, String text, AppLocale target) {
+        AppLocale main = main(c);
+        return source(text, target, target == main ? other(c) : main);
+    }
+
+    static AppLocale source(String text, AppLocale target, AppLocale expected) {
+        AppLocale found = AppLocale.byTag(LanguageGuess.of(text, expected.tag));
+        return found == target ? null : found;
+    }
+
+    /**
+     * A rough guess for texts in which {@link LanguageGuess} finds no clear language. For languages with a script of their own, the text counts
      * as the home language if half of the letters are in that script (languages that share a script are not told apart:
      * ar/fa/ur/ps, hi/mr/ne). For Latin scripts, letters typical of the language decide and, if there are none, common
      * words are compared with those of English. If the guess is wrong, the user changes the target.

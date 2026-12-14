@@ -70,6 +70,7 @@
     <string name="model_verified">جانچ ہو گئی: Hugging Face پر %1$s / %2$s جیسا ہے۔</string>
     <string name="model_unknown_file">یہ فائل معلوم سرکاری فائلوں میں نہیں ہے (اس میں تبدیلی ہو سکتی ہے یا یہ کوئی اور ماڈل ہو سکتا ہے)۔</string>
     <string name="model_not_gguf">یہ GGUF ماڈل فائل نہیں ہے۔</string>
+    <string name="model_wrong_kind">%1$s کو “%2$s” کے تحت درآمد کریں۔ کچھ تبدیل نہیں کیا گیا۔</string>
     <string name="model_save_failed">ماڈل محفوظ نہیں ہو سکا۔</string>
     <string name="receive_invalid_link">یہ لنک Goze شیئرنگ کا پتا نہیں ہے۔ شیئر کرنے والے فون پر QR کوڈ اسکین کریں اور کھلنے والے صفحے پر “ماڈل Goze میں لوڈ کریں” پر ٹیپ کریں۔</string>
     <string name="receive_loading_list">شیئر کرنے والا فون: %1$s\nفائلوں کی فہرست لی جا رہی ہے…</string>

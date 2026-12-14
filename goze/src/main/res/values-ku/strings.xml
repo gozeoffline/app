@@ -70,6 +70,7 @@
     <string name="model_verified">Hat kontrolkirin: tam wek %1$s / %2$s li ser Hugging Face e.</string>
     <string name="model_unknown_file">Ev pel ne di nav pelên fermî yên naskirî de ye (dibe ku hatibe guhertin an modeleke din be).</string>
     <string name="model_not_gguf">Ev ne pela modela GGUF e.</string>
+    <string name="model_wrong_kind">Cihê %1$s di bin “%2$s” de ye. Tiştek nehat guhertin.</string>
     <string name="model_save_failed">Model nehat tomarkirin.</string>
     <string name="receive_invalid_link">Ev girêdan ne navnîşana parvekirinê ya Goze ye. Koda QR li ser telefona ku parve dike bixwîne û li ser rûpela ku vedibe “Modelan li Goze bar bike” bitikîne.</string>
     <string name="receive_loading_list">Telefona ku parve dike: %1$s\nLîsteya pelan tê wergirtin…</string>
