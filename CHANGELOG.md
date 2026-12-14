@@ -13,7 +13,7 @@ First public version.
   read aloud; voice input uses only on-device recognition.
 - **Translate**: 30 languages, from the share menu and the text selection menu of other apps too.
 - **Emergency talk**: 65 phrases in 6 groups, for people who need help and for those who give it ("Where does it hurt?
-  Please point."). A tapped phrase opens **Face to face**: two people use one phone that lies
+  Please point."); the group names above the list jump to their group. A tapped phrase opens **Face to face**: two people use one phone that lies
   between them, the upper half of the screen turned towards the other person. Each reads and answers in their own
   language, with ready phrases and Yes / No / I don't understand (no model or microphone needed) or by speaking
   (on-device recognition, Android 12+, and the translation model). The other person can choose their language, also if

@@ -433,24 +433,25 @@ final class PersonPanel {
         return sheet == Sheet.LANGUAGES;
     }
 
-    private void open(Sheet s, String icon, CharSequence title, View content) {
+    /** groups: takes the place of the title; null if there is none. */
+    private void open(Sheet s, String icon, CharSequence title, ScrollView scroll, View groups) {
         closeSheet();
         sheet = s;
         LinearLayout p = new LinearLayout(c);
         p.setOrientation(LinearLayout.VERTICAL);
         p.setPadding(Ui.dp(c, Theme.L), 0, Ui.dp(c, Theme.L), 0);
         LinearLayout head = row();
-        TextView t = Ui.label(c, Theme.Style.BODY_STRONG);
-        t.setTextColor(Ui.t().textStrong);
-        Ui.iconText(t, icon, title);
-        head.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+        if (groups == null) {
+            TextView t = Ui.label(c, Theme.Style.BODY_STRONG);
+            t.setTextColor(Ui.t().textStrong);
+            Ui.iconText(t, icon, title);
+            groups = t;
+        }
+        head.addView(groups, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
         ImageButton close = square("close", R.string.action_close);
         close.setOnClickListener(v -> closeSheet());
         head.addView(close);
         p.addView(head);
-        ScrollView scroll = new ScrollView(c);
-        scroll.setScrollbarFadingEnabled(false); // shows that there is more
-        scroll.addView(content);
         LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1);
         sp.topMargin = Ui.dp(c, Theme.XS);
         p.addView(scroll, sp);
@@ -460,6 +461,13 @@ final class PersonPanel {
         sheetView = p;
         main.setVisibility(View.INVISIBLE);
         view.addView(p);
+    }
+
+    private ScrollView scrolling(View content) {
+        ScrollView scroll = new ScrollView(c);
+        scroll.setScrollbarFadingEnabled(false); // shows that there is more
+        scroll.addView(content);
+        return scroll;
     }
 
     /** Native names only: whoever sits here finds the own language without understanding the one shown before. */
@@ -488,7 +496,7 @@ final class PersonPanel {
             b.setOnClickListener(v -> host.chooseLanguage(side, l));
             addShare(row, b, 1);
         }
-        open(Sheet.LANGUAGES, "language", own() == null ? "" : own().autonym, rows);
+        open(Sheet.LANGUAGES, "language", own() == null ? "" : own().autonym, scrolling(rows), null);
     }
 
     private void openPhrases() {
@@ -496,10 +504,13 @@ final class PersonPanel {
         list.setOrientation(LinearLayout.VERTICAL);
         list.setPadding(0, 0, 0, Ui.dp(c, Theme.M));
         String tag = own().tag;
+        ScrollView scroll = scrolling(list);
+        GroupBar groups = new GroupBar(c, scroll, host.phrases(), tag);
         for (Phrases.Section s : host.phrases().sections) {
             TextView title = Ui.label(c, Theme.Style.BODY_S_STRONG, s.title(tag));
             title.setTextColor(Ui.t().textMuted);
             list.addView(title, below(list.getChildCount() == 0 ? Theme.XS : Theme.L));
+            groups.add(title);
             for (final Phrases.Phrase i : s.phrases) {
                 String text = host.phrases().text(i, tag);
                 if (text == null) continue; // this person could not read it
@@ -511,6 +522,6 @@ final class PersonPanel {
                 list.addView(b, below(Theme.S));
             }
         }
-        open(Sheet.PHRASES, "phrases", c.getString(R.string.face_to_face_phrases), list);
+        open(Sheet.PHRASES, "phrases", c.getString(R.string.face_to_face_phrases), scroll, groups.view);
     }
 }
