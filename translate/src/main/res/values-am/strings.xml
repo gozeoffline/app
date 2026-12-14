@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">አልገባኝም</string>
     <string name="face_to_face_listening">እያዳመጥኩ ነው…</string>
     <string name="face_to_face_not_translated">መተርጎም አልተቻለም።</string>
+    <string name="face_to_face_package_missing">የዚህ ቋንቋ የንግግር ጥቅል የለም። ለማውረድ በይነመረብ ያስፈልጋል።</string>
+    <string name="action_download">አውርድ</string>
     <string name="action_close">ዝጋ</string>
 </resources>

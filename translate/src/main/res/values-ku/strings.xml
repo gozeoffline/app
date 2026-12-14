@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Ez fêm nakim</string>
     <string name="face_to_face_listening">Guhdarî dikim…</string>
     <string name="face_to_face_not_translated">Nehat wergerandin.</string>
+    <string name="face_to_face_package_missing">Pakêta dengî ya vî zimanî tune. Ji bo daxistinê înternet pêwîst e.</string>
+    <string name="action_download">Dakêşe</string>
     <string name="action_close">Bigire</string>
 </resources>

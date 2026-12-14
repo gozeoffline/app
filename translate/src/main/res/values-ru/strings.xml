@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Я не понимаю</string>
     <string name="face_to_face_listening">Слушаю…</string>
     <string name="face_to_face_not_translated">Не удалось перевести.</string>
+    <string name="face_to_face_package_missing">Нет речевого пакета для этого языка. Для скачивания нужен интернет.</string>
+    <string name="action_download">Скачать</string>
     <string name="action_close">Закрыть</string>
 </resources>

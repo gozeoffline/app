@@ -17,7 +17,8 @@ First public version.
   language, with ready phrases and Yes / No / I don't understand (no model or microphone needed) or by speaking
   (on-device recognition, Android 12+, and the translation model). The other person can choose their language, also if
   you do not know it. "Show" fills the screen with the message. Phrases are ready in 30 languages; machine translations
-  are marked. What is said is never saved.
+  are marked. If the speech package of a language is missing, the screen says so and the system can download it. What
+  is said is never saved.
 - Interface and built-in emergency package in 30 languages, including right-to-left layouts.
 - Language screen with search: English first, then every language under its own name and in its own script, whatever
   the language of the app. It opens by itself on the first start if Goze has none of the phone's languages, with English

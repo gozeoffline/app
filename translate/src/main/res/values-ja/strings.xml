@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">わかりません</string>
     <string name="face_to_face_listening">聞いています…</string>
     <string name="face_to_face_not_translated">翻訳できません。</string>
+    <string name="face_to_face_package_missing">この言語の音声パックがありません。ダウンロードにはインターネットが必要です。</string>
+    <string name="action_download">ダウンロード</string>
     <string name="action_close">閉じる</string>
 </resources>

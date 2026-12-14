@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">मैले बुझिनँ</string>
     <string name="face_to_face_listening">सुन्दैछु…</string>
     <string name="face_to_face_not_translated">अनुवाद गर्न सकिएन।</string>
+    <string name="face_to_face_package_missing">यो भाषाको आवाज प्याक छैन। डाउनलोड गर्न इन्टरनेट चाहिन्छ।</string>
+    <string name="action_download">डाउनलोड गर्नुहोस्</string>
     <string name="action_close">बन्द गर्नुहोस्</string>
 </resources>

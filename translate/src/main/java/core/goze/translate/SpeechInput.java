@@ -9,6 +9,7 @@ import android.content.pm.PackageManager;
 import android.icu.util.ULocale;
 import android.os.Build;
 import android.os.Bundle;
+import android.speech.ModelDownloadListener;
 import android.speech.RecognitionListener;
 import android.speech.RecognitionSupport;
 import android.speech.RecognitionSupportCallback;
@@ -29,8 +30,8 @@ import core.goze.theme.AppLocale;
 
 /**
  * Speech to text for Face to face, in the language of the person who speaks. Only on-device recognition (Android 12+):
- * there is no fallback to a server, and a missing language package is not downloaded from here. Sound and text are
- * neither stored nor logged. A session has its own recognizer; what an ended session still delivers is dropped.
+ * there is no fallback to a server. A missing language package is downloaded by the system, and only when somebody asks
+ * for it ({@link #download}). Sound and text are neither stored nor logged. A session has its own recognizer; what an ended session still delivers is dropped.
  */
 class SpeechInput {
 
@@ -51,6 +52,8 @@ class SpeechInput {
     enum Support {
         YES,
         NO,
+        /** The system could download the language package. */
+        MISSING,
         /** The phone does not tell: try it. */
         UNKNOWN
     }
@@ -63,7 +66,7 @@ class SpeechInput {
     /** What is known; a language that is missing here is UNKNOWN. */
     private final Map<AppLocale, Support> support = new HashMap<>();
     private final Set<AppLocale> asked = new HashSet<>();
-    /** The name of the installed language package ("de-DE"), which the recognizer wants to hear. */
+    /** The name of the language package ("de-DE"), which the recognizer wants to hear. */
     private final Map<AppLocale, String> packages = new HashMap<>();
     private SpeechRecognizer recognizer;
     private SpeechRecognizer checker;
@@ -107,7 +110,13 @@ class SpeechInput {
                         || !s.getPendingOnDeviceLanguages().isEmpty();
                 String name = matching(installed, l);
                 if (name != null) packages.put(l, name);
-                if (name != null || told) support.put(l, name != null ? Support.YES : Support.NO);
+                List<String> offered = new ArrayList<>(s.getSupportedOnDeviceLanguages());
+                offered.addAll(s.getPendingOnDeviceLanguages());
+                String offer = matching(offered, l);
+                if (name == null && offer != null) packages.put(l, offer);
+                if (name != null || told) {
+                    support.put(l, name != null ? Support.YES : offer != null ? Support.MISSING : Support.NO);
+                }
                 done.run();
             }
 
@@ -116,6 +125,45 @@ class SpeechInput {
                 // could not be looked up: speaking is tried
             }
         });
+    }
+
+    /**
+     * Has the system download the missing package; it asks for consent itself. Android 14+ tells the end: done runs
+     * when the package is installed, failed if it was refused or did not work.
+     */
+    void download(final AppLocale l, final Runnable done, final Runnable failed) {
+        if (!available || Build.VERSION.SDK_INT < 33) return;
+        if (checker == null) checker = SpeechRecognizer.createOnDeviceSpeechRecognizer(activity);
+        if (Build.VERSION.SDK_INT < 34) {
+            checker.triggerModelDownload(intent(l));
+            return;
+        }
+        checker.triggerModelDownload(intent(l), activity.getMainExecutor(), new ModelDownloadListener() {
+            @Override
+            public void onProgress(int percent) {
+            }
+
+            @Override
+            public void onSuccess() {
+                if (checker != null) askSystem(l, done);
+            }
+
+            @Override
+            public void onScheduled() {
+                // later, for example when there is internet
+            }
+
+            @Override
+            public void onError(int error) {
+                if (checker != null) failed.run();
+            }
+        });
+    }
+
+    /** Asks again: somebody may have installed the package since. */
+    void checkAgain(AppLocale l, Runnable done) {
+        asked.remove(l);
+        check(l, done);
     }
 
     /** The package for this language, preferably of a region the phone is set to. */

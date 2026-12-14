@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Nie rozumiem</string>
     <string name="face_to_face_listening">Słucham…</string>
     <string name="face_to_face_not_translated">Nie udało się przetłumaczyć.</string>
+    <string name="face_to_face_package_missing">Brakuje pakietu mowy dla tego języka. Do pobrania potrzebny jest internet.</string>
+    <string name="action_download">Pobierz</string>
     <string name="action_close">Zamknij</string>
 </resources>

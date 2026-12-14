@@ -3,6 +3,9 @@ package core.goze.translate;
 import android.os.Handler;
 import android.os.Looper;
 
+import java.util.HashSet;
+import java.util.Set;
+
 import core.goze.R;
 import core.goze.theme.AppLocale;
 
@@ -12,10 +15,11 @@ import core.goze.theme.AppLocale;
  * <pre>adb shell am start -n core.goze/core.goze.translate.FaceToFaceCheckActivity --es phrase injured --es language en</pre>
  *
  * phrase or text, language: as in {@link FaceToFaceActivity#intent}. speech: ok (default), fail, silent (no result until
- * Done), none (not supported). translator: ok (default), fail, none (no model). ms: time until a result.
+ * Done), none (not supported), missing (the package has to be downloaded). translator: ok (default), fail, none (no model). ms: time until a result.
  */
 public class FaceToFaceCheckActivity extends FaceToFaceActivity {
 
+    private final Set<AppLocale> downloaded = new HashSet<>();
     private final Handler handler = new Handler(Looper.getMainLooper());
 
     private boolean is(String name, String value) {
@@ -33,7 +37,16 @@ public class FaceToFaceCheckActivity extends FaceToFaceActivity {
 
             @Override
             Support support(AppLocale l) {
-                return is("speech", "none") ? Support.NO : Support.YES;
+                return is("speech", "none") ? Support.NO
+                        : is("speech", "missing") && !downloaded.contains(l) ? Support.MISSING : Support.YES;
+            }
+
+            @Override
+            void download(AppLocale l, Runnable done, Runnable failed) {
+                handler.postDelayed(() -> {
+                    downloaded.add(l);
+                    done.run();
+                }, ms());
             }
 
             @Override

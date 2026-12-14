@@ -28,5 +28,10 @@
             android:name="core.goze.translate.FaceToFaceCheckActivity"
             android:exported="true"
             android:screenOrientation="portrait" />
+        <!-- Which languages can be spoken and read aloud on this phone without internet -->
+        <activity
+            android:name="core.goze.translate.VoiceCheckActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
     </application>
 </manifest>

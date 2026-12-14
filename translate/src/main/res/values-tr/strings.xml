@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Anlamadım</string>
     <string name="face_to_face_listening">Dinliyorum…</string>
     <string name="face_to_face_not_translated">Çevrilemedi.</string>
+    <string name="face_to_face_package_missing">Bu dilin konuşma paketi eksik. İndirmek için internet gerekir.</string>
+    <string name="action_download">İndir</string>
     <string name="action_close">Kapat</string>
 </resources>

@@ -407,7 +407,7 @@ public class FaceToFaceActivity extends Activity implements PersonPanel.Host {
     // ---------------------------------------------------------------- speaking
 
     private void checkSpeech() {
-        for (Side s : Side.values()) speech.check(conversation.language(s), this::refresh);
+        for (Side s : Side.values()) speech.check(conversation.language(s), this::speechChecked);
     }
 
     @Override
@@ -477,7 +477,9 @@ public class FaceToFaceActivity extends Activity implements PersonPanel.Host {
     @Override
     public int speechProblem(Side s) {
         AppLocale own = conversation.language(s);
-        if (speech.support(own) == SpeechInput.Support.NO) return R.string.face_to_face_no_speech;
+        SpeechInput.Support support = speech.support(own);
+        if (support == SpeechInput.Support.NO) return R.string.face_to_face_no_speech;
+        if (support == SpeechInput.Support.MISSING) return R.string.face_to_face_package_missing;
         boolean possible = conversation.language(s.other()) == own || translation.isReady()
                 || translation.isConnecting();
         return possible ? 0 : R.string.emergency_talk_needs_model;
@@ -485,7 +487,37 @@ public class FaceToFaceActivity extends Activity implements PersonPanel.Host {
 
     @Override
     public void explainSpeechProblem(Side s) {
-        note(s, speechProblem(s), null);
+        int problem = speechProblem(s);
+        note(s, notices[s.ordinal()] == problem ? 0 : problem, null); // a second touch takes the note away
+        refresh();
+        speech.checkAgain(conversation.language(s), this::speechChecked);
+    }
+
+    @Override
+    public boolean canDownload(Side s) {
+        return notices[s.ordinal()] == R.string.face_to_face_package_missing;
+    }
+
+    /** The only step of this screen that uses the internet: the system does it, after somebody asked for it. */
+    @Override
+    public void download(final Side s) {
+        final AppLocale l = conversation.language(s);
+        note(s, R.string.speech_downloading, null);
+        refresh();
+        speech.download(l, this::speechChecked, () -> {
+            if (conversation.language(s) != l || notices[s.ordinal()] != R.string.speech_downloading) return;
+            note(s, R.string.face_to_face_package_missing, null); // with the button, to try again
+            refresh();
+        });
+    }
+
+    /** A package may have arrived: then the note about it is out of date. */
+    private void speechChecked() {
+        for (Side s : Side.values()) {
+            int note = notices[s.ordinal()];
+            if ((note == R.string.face_to_face_package_missing || note == R.string.speech_downloading)
+                    && speechProblem(s) != R.string.face_to_face_package_missing) note(s, 0, null);
+        }
         refresh();
     }
 
