@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Sielewi</string>
     <string name="face_to_face_listening">Ninasikiliza…</string>
     <string name="face_to_face_not_translated">Imeshindwa kutafsiri.</string>
+    <string name="face_to_face_package_missing">Kifurushi cha sauti cha lugha hii hakipo. Intaneti inahitajika ili kukipakua.</string>
+    <string name="action_download">Pakua</string>
     <string name="action_close">Funga</string>
 </resources>

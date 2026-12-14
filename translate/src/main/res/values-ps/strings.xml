@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">زه نه پوهېږم</string>
     <string name="face_to_face_listening">اورم…</string>
     <string name="face_to_face_not_translated">ونه ژباړل شو.</string>
+    <string name="face_to_face_package_missing">د دې ژبې د غږ بسته نشته. د ښکته کولو لپاره یې انټرنېټ ته اړتیا ده.</string>
+    <string name="action_download">ښکته کړئ</string>
     <string name="action_close">بند کړئ</string>
 </resources>

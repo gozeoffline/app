@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">నాకు అర్థం కావడం లేదు</string>
     <string name="face_to_face_listening">వింటోంది…</string>
     <string name="face_to_face_not_translated">అనువదించలేకపోయింది.</string>
+    <string name="face_to_face_package_missing">ఈ భాష వాయిస్ ప్యాక్ లేదు. డౌన్‌లోడ్ చేయడానికి ఇంటర్నెట్ కావాలి.</string>
+    <string name="action_download">డౌన్‌లోడ్ చేయండి</string>
     <string name="action_close">మూసివేయండి</string>
 </resources>

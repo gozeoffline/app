@@ -1,5 +1,6 @@
 package core.goze.translate;
 
+import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -232,6 +233,24 @@ final class Conversation {
             return new Request(ticket, source, language(s));
         }
         return null;
+    }
+
+    /**
+     * Has the model returned the sentence as it was? Such a text would reach the other side as if it were translated.
+     * One word ("Hospital") and names ("Ahmet Yılmaz") may well be the same in both languages, so there has to be a
+     * word after the first one that begins with a small letter; scripts without small letters are not judged.
+     */
+    static boolean isUntranslated(String source, String result) {
+        String[] a = words(source), b = words(result);
+        if (a.length < 2 || !Arrays.equals(a, b)) return false;
+        for (int i = 1; i < a.length; i++) {
+            if (Character.isLowerCase(a[i].codePointAt(0))) return true;
+        }
+        return false;
+    }
+
+    private static String[] words(String s) {
+        return s.replaceAll("[\\p{Punct}\\p{Po}]+", " ").trim().split("\\s+");
     }
 
     /** The finished translation of a request. False if it came too late or is empty: nothing changes then. */

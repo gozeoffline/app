@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">我听不懂</string>
     <string name="face_to_face_listening">正在聆听…</string>
     <string name="face_to_face_not_translated">无法翻译。</string>
+    <string name="face_to_face_package_missing">缺少此语言的语音包。下载需要联网。</string>
+    <string name="action_download">下载</string>
     <string name="action_close">关闭</string>
 </resources>

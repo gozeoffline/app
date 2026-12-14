@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">لا أفهم</string>
     <string name="face_to_face_listening">أستمع…</string>
     <string name="face_to_face_not_translated">تعذّرت الترجمة.</string>
+    <string name="face_to_face_package_missing">حزمة الكلام لهذه اللغة غير موجودة. يتطلب تنزيلها الإنترنت.</string>
+    <string name="action_download">تنزيل</string>
     <string name="action_close">إغلاق</string>
 </resources>

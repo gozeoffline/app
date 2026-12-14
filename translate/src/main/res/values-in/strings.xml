@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Saya tidak mengerti</string>
     <string name="face_to_face_listening">Mendengarkan…</string>
     <string name="face_to_face_not_translated">Tidak dapat menerjemahkan.</string>
+    <string name="face_to_face_package_missing">Paket suara untuk bahasa ini belum ada. Perlu internet untuk mengunduhnya.</string>
+    <string name="action_download">Unduh</string>
     <string name="action_close">Tutup</string>
 </resources>

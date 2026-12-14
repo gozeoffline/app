@@ -52,6 +52,8 @@ used for this table.
 | `formats` | PDF in German, Arabic, Persian, Tamil and French; sharing page for 11 `Accept-Language` headers | PASS | A16 | 2026-12-14 |
 
 Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
-in every language. Face to face was tried with a stand-in for speech recognition and translation; with real ones only
-the case that the language package is missing. Whether a translation is right is not judged here; see
+in every language. In Face to face the speech recognition of A16 was real for English (package missing, refused, installed;
+a spoken sentence in airplane mode); other languages were tried with a stand-in. The translation in it was real on an
+Android 16 phone, one message in each direction between Turkish and German.
+Whether a translation is right is not judged here; see
 [localization.md](localization.md#reviews).

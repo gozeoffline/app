@@ -19,6 +19,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 import core.goze.R;
+import core.goze.theme.AppLanguage;
 import core.goze.theme.AppLocale;
 import core.goze.theme.FittingButton;
 import core.goze.theme.LargeText;
@@ -55,6 +56,9 @@ final class PersonPanel {
         /** Can the failed step be repeated. */
         boolean canRetry(Side s);
 
+        /** Is the note about a language package that can be downloaded. */
+        boolean canDownload(Side s);
+
         /** R.string of the reason why this side cannot speak; 0 if it can. */
         int speechProblem(Side s);
 
@@ -71,6 +75,8 @@ final class PersonPanel {
         void cancelWork();
 
         void retry(Side s);
+
+        void download(Side s);
 
         void sendPhrase(Side s, String phrase);
 
@@ -106,7 +112,8 @@ final class PersonPanel {
     private TextView caption;
     private LinearLayout noticeBox;
     private TextView notice;
-    private Button retry;
+    private View retry;
+    private View download;
     private LargeText message;
     private LinearLayout answers;
     private Button speak;
@@ -189,8 +196,7 @@ final class PersonPanel {
         read.setOnClickListener(v -> host.read(side));
         bar.addView(read);
         if (side == Side.NEAR) {
-            show = low ? square("show", R.string.face_to_face_show)
-                    : plain(c.getString(R.string.face_to_face_show), "show");
+            show = small("show", R.string.face_to_face_show);
             show.setOnClickListener(v -> host.showLarge());
             bar.addView(show);
         }
@@ -208,9 +214,12 @@ final class PersonPanel {
         notice.setPadding(Ui.dp(c, Theme.M), gap, Ui.dp(c, Theme.M), gap);
         notice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         noticeBox.addView(notice, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-        retry = plain(c.getString(R.string.ask_try_again), "refresh");
+        retry = small("refresh", R.string.ask_try_again);
         retry.setOnClickListener(v -> host.retry(side));
         noticeBox.addView(retry);
+        download = small("download", R.string.action_download);
+        download.setOnClickListener(v -> host.download(side));
+        noticeBox.addView(download);
         p.addView(noticeBox, below(Theme.XS));
 
         message = new LargeText(c, activity.getResources().getConfiguration().fontScale, 46);
@@ -278,6 +287,11 @@ final class PersonPanel {
         return b;
     }
 
+    /** With its name, or on a low screen only the icon. */
+    private View small(String icon, int name) {
+        return low ? square(icon, name) : plain(c.getString(name), icon);
+    }
+
     private ImageButton square(String icon, int name) {
         ImageButton b = Ui.iconButton(c, icon, c.getString(name));
         Ui.setIconButtonKind(b, Ui.Kind.GHOST);
@@ -337,13 +351,20 @@ final class PersonPanel {
 
         int note = busy ? 0 : host.notice(side);
         visible(noticeBox, note != 0);
-        if (note != 0 && !c.getString(note).contentEquals(notice.getText())) notice.setText(c.getString(note));
+        if (note != 0) {
+            String s = note == R.string.speech_downloading
+                    ? c.getString(note, AppLanguage.nameInSentence(own(), own().locale())) : c.getString(note);
+            if (!s.contentEquals(notice.getText())) notice.setText(s);
+        }
         visible(retry, host.canRetry(side));
+        visible(download, host.canDownload(side));
 
         boolean canSpeak = host.speechProblem(side) == 0;
         // While the other side speaks, the buttons stay where they are but do not work: a "Cancel" that appears there
         // would be hit by whoever touched "Speak" at the same moment.
-        visible(answers, !working && !tiny);
+        // on a low screen a note with a button takes the place of the short answers, not that of the message
+        boolean room = !tiny && !(low && text != null && (host.canRetry(side) || host.canDownload(side)));
+        visible(answers, !working && room);
         visible(speak, !working && canSpeak);
         visible(noSpeech, !working && !canSpeak);
         visible(phrases, !working);

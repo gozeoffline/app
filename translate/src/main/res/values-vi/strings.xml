@@ -46,5 +46,7 @@
     <string name="face_to_face_not_understood">Tôi không hiểu</string>
     <string name="face_to_face_listening">Đang nghe…</string>
     <string name="face_to_face_not_translated">Không dịch được.</string>
+    <string name="face_to_face_package_missing">Thiếu gói giọng nói cho ngôn ngữ này. Cần có internet để tải xuống.</string>
+    <string name="action_download">Tải xuống</string>
     <string name="action_close">Đóng</string>
 </resources>

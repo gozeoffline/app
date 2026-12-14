@@ -1,7 +1,12 @@
 package core.goze.translate;
 
+import android.os.Build;
+import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+
+import java.util.HashSet;
+import java.util.Set;
 
 import core.goze.R;
 import core.goze.theme.AppLocale;
@@ -12,11 +17,23 @@ import core.goze.theme.AppLocale;
  * <pre>adb shell am start -n core.goze/core.goze.translate.FaceToFaceCheckActivity --es phrase injured --es language en</pre>
  *
  * phrase or text, language: as in {@link FaceToFaceActivity#intent}. speech: ok (default), fail, silent (no result until
- * Done), none (not supported). translator: ok (default), fail, none (no model). ms: time until a result.
+ * Done), none (not supported), missing (the package has to be downloaded). said: what "Speak" hears. translator: ok
+ * (default), fail, none (no model), real (the service with its model). ms: time until a result. locked: true shows the
+ * screen over the lock screen, for a phone that nobody has to unlock.
  */
 public class FaceToFaceCheckActivity extends FaceToFaceActivity {
 
+    private final Set<AppLocale> downloaded = new HashSet<>();
     private final Handler handler = new Handler(Looper.getMainLooper());
+
+    @Override
+    protected void onCreate(Bundle saved) {
+        if (Build.VERSION.SDK_INT >= 27 && getIntent().getBooleanExtra("locked", false)) {
+            setShowWhenLocked(true);
+            setTurnScreenOn(true);
+        }
+        super.onCreate(saved);
+    }
 
     private boolean is(String name, String value) {
         return value.equals(getIntent().getStringExtra(name));
@@ -33,7 +50,16 @@ public class FaceToFaceCheckActivity extends FaceToFaceActivity {
 
             @Override
             Support support(AppLocale l) {
-                return is("speech", "none") ? Support.NO : Support.YES;
+                return is("speech", "none") ? Support.NO
+                        : is("speech", "missing") && !downloaded.contains(l) ? Support.MISSING : Support.YES;
+            }
+
+            @Override
+            void download(AppLocale l, Runnable done, Runnable failed) {
+                handler.postDelayed(() -> {
+                    downloaded.add(l);
+                    done.run();
+                }, ms());
             }
 
             @Override
@@ -43,7 +69,8 @@ public class FaceToFaceCheckActivity extends FaceToFaceActivity {
             @Override
             void start(AppLocale l, final Listener now) {
                 listener = now;
-                final String said = "Spoken in " + l.english + ".";
+                String text = getIntent().getStringExtra("said");
+                final String said = text != null ? text : "Spoken in " + l.english + ".";
                 handler.postDelayed(() -> now.partial("Spoken"), ms() / 2);
                 if (is("speech", "silent")) return;
                 // not cancelled by cancel(): a late result has to be dropped by the screen
@@ -67,6 +94,7 @@ public class FaceToFaceCheckActivity extends FaceToFaceActivity {
 
     @Override
     TranslationClient createTranslation(final TranslationClient.Listener l) {
+        if (is("translator", "real")) return super.createTranslation(l);
         return new TranslationClient(this, l) {
             private boolean connected;
 

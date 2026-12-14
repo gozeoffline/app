@@ -199,4 +199,14 @@ public class ConversationTest {
         assertEquals(Side.FAR, c.message().from);
         assertEquals(Work.NONE, c.work());
     }
+
+    @Test
+    public void aSentenceThatCameBackAsItWasIsNotATranslation() {
+        assertTrue(Conversation.isUntranslated("Elim kanıyor.", "Elim kanıyor."));
+        assertTrue(Conversation.isUntranslated("Elim kanıyor", " Elim kanıyor. "));
+        assertFalse(Conversation.isUntranslated("Elim kanıyor.", "Meine Hand blutet."));
+        assertFalse(Conversation.isUntranslated("Hospital", "Hospital"));
+        assertFalse(Conversation.isUntranslated("Ahmet Yılmaz", "Ahmet Yılmaz"));
+        assertFalse(Conversation.isUntranslated("...", "..."));
+    }
 }
