@@ -54,6 +54,7 @@ public class EmergencyTalkActivity extends Activity {
     private Button prepareButton;
     private EditText input;
     private LinearLayout list;
+    private GroupBar groups;
     /** Phrase id → the target language line and machine label of its card (updated in place while preparing). */
     private final Map<String, TextView[]> lines = new HashMap<>();
 
@@ -203,9 +204,12 @@ public class EmergencyTalkActivity extends Activity {
 
         ScrollView scroll = new ScrollView(this);
         scroll.addView(root);
+        groups = new GroupBar(this, scroll, phrases, ownLanguage());
+        groups.view.getChildAt(0).setPadding(space, 0, space, 0); // the buttons move right up to the edge
         LinearLayout screen = new LinearLayout(this);
         screen.setOrientation(LinearLayout.VERTICAL);
         screen.addView(new Ui.TopBar(this, getString(R.string.emergency_talk_title)).view);
+        screen.addView(groups.view);
         screen.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
         Ui.applyInsets(screen);
         setContentView(screen);
@@ -226,12 +230,14 @@ public class EmergencyTalkActivity extends Activity {
     private void drawList() {
         list.removeAllViews();
         lines.clear();
+        groups.clear();
         String own = ownLanguage();
         String target = targetLanguage();
         for (Phrases.Section b : phrases.sections) {
             TextView title = Ui.label(this, Theme.Style.OVERLINE, b.title(own));
             title.setTextColor(Ui.t().textMuted);
             add(list, title, Theme.XL);
+            groups.add(title);
             for (final Phrases.Phrase i : b.phrases) {
                 LinearLayout card = new LinearLayout(this);
                 card.setOrientation(LinearLayout.VERTICAL);
