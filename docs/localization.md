@@ -89,7 +89,7 @@ languages, check on a phone that the letters are drawn.
 | Goze | name of the app | never translated, always in Latin letters |
 | Ask | the chat assistant | a short imperative: "ask" (`product_ask`) |
 | Translate | the translator | a short imperative (`product_translate`) |
-| Emergency talk | phrases to show to rescuers | communication in an emergency, not a phone call |
+| Emergency talk | phrases to show to rescuers or to somebody you help | communication in an emergency, not a phone call |
 | Face to face | two people talk over one phone | in person, not a video call |
 | package | file that sets what Ask is for | the word for a parcel or bundle, not "app" |
 | card | a page of information in a package | like an index card, not a bank card |
@@ -111,6 +111,10 @@ Emergency phrases can affect somebody's safety. The app marks them as machine tr
 language natively, and can judge medical wording, has compared every phrase with the English text. That person is added
 to this table in the same pull request that adds the language to `reviewed` in `emergency.json`; the checks refuse one
 without the other.
+
+Questions for an injured person can be answered with Yes or No, by pointing or with the fingers, so that no answer depends
+on the translation model. Neither the speaker nor the other person is given a gender where the language allows it. First
+aid instructions ("do not move", "press here") are not among the phrases: they need a medical source first.
 
 | Language | Content | Reviewer | Date |
 |---|---|---|---|
