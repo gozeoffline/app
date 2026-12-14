@@ -341,7 +341,8 @@ public class FaceToFaceActivity extends Activity implements PersonPanel.Host {
 
         @Override
         public void translated(Conversation.Request r, String text) {
-            if (conversation.translated(r, text)) arrived();
+            if (Conversation.isUntranslated(r.text, text)) failed(r, R.string.face_to_face_not_translated);
+            else if (conversation.translated(r, text)) arrived();
         }
 
         @Override

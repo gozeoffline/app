@@ -53,6 +53,7 @@ used for this table.
 
 Not covered: Android 8–12 other than by the A7 rows, languages read aloud by an offline voice, and answers of the models
 in every language. In Face to face the speech recognition of A16 was real for English (package missing, refused, installed;
-a spoken sentence in airplane mode); other languages and the translation of what was said were tried with a stand-in.
+a spoken sentence in airplane mode); other languages were tried with a stand-in. The translation in it was real on an
+Android 16 phone, one message in each direction between Turkish and German.
 Whether a translation is right is not judged here; see
 [localization.md](localization.md#reviews).

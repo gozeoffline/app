@@ -53,6 +53,7 @@ any Android code, so its rules have unit tests (`ConversationTest`):
 - One microphone. The side that opened it is the sender, whatever language is recognized.
 - Every piece of work has a ticket. A new one, a cancellation, a changed language or leaving the screen makes older
   tickets invalid, so a late result is dropped.
+- A sentence the model returns unchanged counts as an error, not as a translation.
 - A ready phrase is kept by its id and looked up in the language of each side. Free text is always translated from what
   was said, never from a translation.
 
