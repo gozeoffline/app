@@ -1,8 +1,9 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml once the source repository is public.
-# TODO before submitting: tag v0.4, check the categories against fdroiddata, keep WebSite only if gozeoffline.org is live.
+# TODO before submitting: tag v0.4, add fdroid/srclibs/llama.cpp.yml to fdroiddata as srclibs/llama.cpp.yml, keep WebSite
+# only if gozeoffline.org is live. Categories checked against fdroiddata on 2026-12-14.
 Categories:
-  - Science & Education
-  - Writing
+  - AI Chat
+  - Translation & Dictionary
 License: Apache-2.0
 AuthorName: The Goze authors
 SourceCode: https://github.com/gozeoffline/app
@@ -24,7 +25,7 @@ Builds:
     gradle:
       - yes
     # llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT).
-    # Needs srclibs/llama.cpp.yml in fdroiddata (RepoType git, Repo https://github.com/ggml-org/llama.cpp.git).
+    # Needs srclibs/llama.cpp.yml in fdroiddata: a copy is in fdroid/srclibs/.
     srclibs:
       - llama.cpp@0a59041a37667478c8dd35f5b37ed264455372ef
     gradleprops:

@@ -26,7 +26,7 @@
     <string name="home_ask_description">Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc, và trả lời mọi câu hỏi khác.</string>
     <string name="home_translate_description">Dịch văn bản sang ngôn ngữ khác không cần internet và đọc to.</string>
     <string name="home_models_description">Nhập và kiểm tra mô hình; gửi ứng dụng và mô hình sang điện thoại khác không cần internet.</string>
-    <string name="home_note">Mọi thứ chạy trên điện thoại này; những gì bạn viết không bao giờ rời khỏi máy. Nếu có người gặp nguy hiểm đến tính mạng, hãy gọi số khẩn cấp (112) trước.</string>
+    <string name="home_note">Mọi thứ chạy trên điện thoại này; những gì bạn viết không bao giờ rời khỏi máy. Nếu có người gặp nguy hiểm đến tính mạng, hãy gọi số khẩn cấp địa phương trước.</string>
     <string name="share_no_transfers">Chưa có lượt tải nào.</string>
     <string name="share_quick_button">Gửi bằng Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Mô hình trên điện thoại này</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Không dùng được micrô (có thể ứng dụng khác đang dùng).</string>
     <string name="speech_package_missing">Không có gói giọng nói trên thiết bị cho ngôn ngữ này. Tải ngôn ngữ ngoại tuyến trong Cài đặt → Google → Nhận dạng giọng nói.</string>
     <string name="speech_error">Lỗi nhận dạng giọng nói (%1$d).</string>
-    <string name="pdf_footer">Tạo không cần internet bằng Goze Hỏi; câu trả lời có thể sai. Nếu nguy hiểm đến tính mạng, hãy gọi 112.</string>
+    <string name="pdf_footer">Tạo không cần internet bằng Goze Hỏi; câu trả lời có thể sai. Nếu nguy hiểm đến tính mạng, hãy gọi số khẩn cấp địa phương.</string>
 </resources>

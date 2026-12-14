@@ -1,5 +1,7 @@
 Goze, tamamen telefonunuzda çalışan ücretsiz bir çeviri ve acil durum yardımcısıdır. Reklam yok, hesap yok, internet gerekmez: yazdıklarınız telefondan çıkmaz.
 
+<b>Acil iletişim</b>: kurtarma ve sağlık ekipleriyle ya da yardım etmek istediğiniz biriyle konuşmak için 30 dilde 65 hazır ifade: "Sıkıştım, çıkamıyorum.", "Nereniz ağrıyor? Gösterin." Yüz yüze'de telefon iki kişinin arasında durur; ekranın her yarısı bir kişiye, onun dilinde bakar. İfadeler için model de mikrofon da gerekmez. Serbest konuşmak için çeviri modeli ve Android 12 ya da üstünde telefonun çevrimdışı konuşma tanıması gerekir.
+
 <b>Sor</b>: önce acil durum ve afet için yapılmış bir sohbet yardımcısı: deprem, yangın, sel, kaza, kaybolma. Önce güvenliği söyler, kısa ve numaralı adımlarla cevap verir. Sohbetler telefonda kalır; cevaplar PDF olarak kaydedilebilir ya da sesli okunabilir. Sesle yazma yalnız cihaz içi ses tanımayı kullanır. Paketler (kod içermeyen JSON ve Markdown) Sor'un neye odaklanacağını değiştirebilir.
 
 <b>Çevir</b>: 30 dil (İngilizce, Çince, Hintçe, İspanyolca, Arapça, Fransızca, Bengalce, Portekizce, Rusça, Endonezce, Urduca, Almanca, Japonca, Türkçe, Vietnamca, Korece, Farsça, İtalyanca, Tayca, Filipince, Svahili, Ukraynaca, Lehçe, Marathi, Telugu, Tamilce, Kürtçe, Peştuca, Nepalce, Amharca); Paylaş menüsünden ya da herhangi bir uygulamada metin seçerek.
@@ -12,4 +14,4 @@ Goze, tamamen telefonunuzda çalışan ücretsiz bir çeviri ve acil durum yard�
 
 64 bit ARM telefon gerekir. İki model birlikte yaklaşık 3,4 GB bellek kullanır; belleği az telefonlarda Goze bir seferde tek model yükler.
 
-Sor yanılabilir. Hayati tehlikede bulunduğunuz ülkenin acil numarasını arayın.
+Goze'deki çevirilerin hiçbiri henüz profesyonel bir çevirmence denetlenmedi; makineyle çevrilen ifadeler işaretlidir. Çevir ve Sor yanılabilir. Hayati tehlikede bulunduğunuz ülkenin acil numarasını arayın.

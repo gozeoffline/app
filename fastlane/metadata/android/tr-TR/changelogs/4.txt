@@ -2,4 +2,5 @@
 • Sor: önce acil durum için internetsiz sohbet yardımcısı; paketler, PDF, sesli okuma, cihaz içi sesle yazma.
 • Çevir: 30 dil, Paylaş menüsü ve metin seçimi.
 • Uygulamanın ve modellerin internetsiz, Wi-Fi ile telefondan telefona paylaşımı.
-• Kurtarma ekiplerine gösterilecek acil durum ifadeleri; 30 dilde arayüz.
+• Acil iletişim: 30 dilde 65 ifade; tek telefonla iki kişi için Yüz yüze.
+• 30 dilde arayüz.

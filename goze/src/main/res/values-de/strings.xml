@@ -26,7 +26,7 @@
     <string name="home_ask_description">Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben – und bei allen anderen Fragen.</string>
     <string name="home_translate_description">Übersetzt Text ohne Internet in eine andere Sprache und liest ihn vor.</string>
     <string name="home_models_description">Modelle importieren und prüfen; die App und die Modelle ohne Internet an ein anderes Telefon senden.</string>
-    <string name="home_note">Alles läuft auf diesem Telefon; was Sie schreiben, verlässt es nie. Wenn ein Leben in Gefahr ist, rufen Sie zuerst den Notruf (112) an.</string>
+    <string name="home_note">Alles läuft auf diesem Telefon; was Sie schreiben, verlässt es nie. Wenn ein Leben in Gefahr ist, rufen Sie zuerst die örtliche Notrufnummer an.</string>
     <string name="share_no_transfers">Noch keine Downloads.</string>
     <string name="share_quick_button">Mit Quick Share / Bluetooth senden</string>
     <string name="models_on_this_phone">Modelle auf diesem Telefon</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Das Mikrofon kann nicht verwendet werden (vielleicht nutzt es eine andere App).</string>
     <string name="speech_package_missing">Kein Sprachpaket auf dem Gerät für diese Sprache. Laden Sie Offline-Sprachen unter Einstellungen → Google → Spracherkennung herunter.</string>
     <string name="speech_error">Fehler bei der Spracherkennung (%1$d).</string>
-    <string name="pdf_footer">Ohne Internet mit Goze Fragen erstellt; Antworten können falsch sein. Bei Lebensgefahr rufen Sie 112 an.</string>
+    <string name="pdf_footer">Ohne Internet mit Goze Fragen erstellt; Antworten können falsch sein. Bei Lebensgefahr rufen Sie die örtliche Notrufnummer an.</string>
 </resources>

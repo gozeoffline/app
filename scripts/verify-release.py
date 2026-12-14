@@ -84,6 +84,31 @@ BINARIES = {
     "theme/assets/fonts/inter_600.ttf": "78a843fade9d4612a5567302fb595b56976eb5fcebf4fea5a5912d638bafcde3",
     "theme/assets/fonts/inter_700.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
     "fastlane/metadata/android/en-US/images/icon.png": "189acd785d5d00acdacad0cd1168c4d7a37608d1beb1e9e8a9b2f7a60cb92d23",
+    # Store screenshots: the release build on an Android 16 emulator, no personal data.
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/1_home.png":
+        "b9bba6e58339762d68d89e33ce3accc0f0c3cbe9d4250c4406340319b19387d8",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/2_face_to_face.png":
+        "38ab21abc40214c3e2a28022ae55787fc018d4a5d2532537e71434d084fc9e99",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/3_phrases.png":
+        "155c34f52a109a2076e73ccfa6283203aefe80e40180dd6d8b930e747e34252d",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/4_translate.png":
+        "51e625206ba27ae634c09e2a0d3269f88f065e55b0e383877db40f1734fbd405",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/5_ask.png":
+        "95f3c8d0b4ed8128b80540d702e20e8c82dd8fee86ab9f5d59994e9f7ff38bb5",
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/6_models.png":
+        "58bb40b0abb7238ab4c021b39643cc40d6421cbdfe808a43800f9de537873701",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/1_home.png":
+        "12b043f48d22f0b1f00847e5c9bb606a1f90ac6c482152a5a7258ab792354866",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/2_face_to_face.png":
+        "4da3f5332644ce732327119b77d71058ee712eaafb23843d833c251e7e2a99ef",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/3_phrases.png":
+        "7575a3ddbd8e1cb2ca6929da8ed0229dcbcd7f0c40f32bd54117dec7f8c63e9c",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/4_translate.png":
+        "a1febe0754e0a19fce4d8564379c3c5d64b6dcc0de0ceae72148145ee54d1134",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/5_ask.png":
+        "a0a45a77d021d5c962be1f351cb7d0ae398b63de30d51164cd41402ad3fb0573",
+    "fastlane/metadata/android/tr-TR/images/phoneScreenshots/6_models.png":
+        "514f19519f5e471d3f7375defb4753951a8924a1a2bd0fe199a018d3841b00e7",
 }
 PNG_ALLOWED = {"IHDR", "PLTE", "tRNS", "IDAT", "IEND", "sRGB", "gAMA", "cHRM", "sBIT", "bKGD", "pHYs"}
 

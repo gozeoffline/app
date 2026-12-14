@@ -26,7 +26,7 @@
     <string name="home_ask_description">Deprem, yangın, sel, kaza ya da kaybolmada ve her soruda internetsiz yol gösterir.</string>
     <string name="home_translate_description">Metni internet olmadan başka dile çevirir ve sesli okur.</string>
     <string name="home_models_description">Modelleri içe aktarın, doğrulayın; uygulamayı ve modeli internetsiz başka telefona gönderin.</string>
-    <string name="home_note">Her şey bu telefonda çalışır; yazdıklarınız telefondan çıkmaz. Hayati tehlike varsa önce 112\'yi arayın.</string>
+    <string name="home_note">Her şey bu telefonda çalışır; yazdıklarınız telefondan çıkmaz. Hayati tehlike varsa önce bulunduğunuz yerin acil numarasını arayın.</string>
     <string name="share_no_transfers">Henüz indiren yok.</string>
     <string name="share_quick_button">Quick Share / Bluetooth ile gönder</string>
     <string name="models_on_this_phone">Bu telefondaki modeller</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Mikrofon kullanılamadı (başka bir uygulama kullanıyor olabilir).</string>
     <string name="speech_package_missing">Bu dil için cihaz içi ses paketi yok. Ayarlar → Google → Ses tanıma → çevrimdışı dilleri indirin.</string>
     <string name="speech_error">Ses tanıma hatası (%1$d).</string>
-    <string name="pdf_footer">Goze Sor ile internetsiz üretildi; cevaplar yanlış olabilir. Hayati tehlikede 112.</string>
+    <string name="pdf_footer">Goze Sor ile internetsiz üretildi; cevaplar yanlış olabilir. Hayati tehlikede bulunduğunuz yerin acil numarasını arayın.</string>
 </resources>

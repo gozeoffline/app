@@ -26,7 +26,7 @@
     <string name="home_ask_description">भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन, आणि इतर कोणत्याही प्रश्नांची उत्तरे.</string>
     <string name="home_translate_description">इंटरनेटशिवाय मजकूर दुसऱ्या भाषेत भाषांतरित करते आणि मोठ्याने वाचून दाखवते.</string>
     <string name="home_models_description">मॉडेल आयात करा आणि तपासा; अ‍ॅप आणि मॉडेल इंटरनेटशिवाय दुसऱ्या फोनवर पाठवा.</string>
-    <string name="home_note">सर्व काही याच फोनवर चालते; तुम्ही जे लिहिता ते फोनबाहेर जात नाही. एखाद्याचा जीव धोक्यात असल्यास आधी आपत्कालीन क्रमांकावर (112) कॉल करा.</string>
+    <string name="home_note">सर्व काही याच फोनवर चालते; तुम्ही जे लिहिता ते फोनबाहेर जात नाही. एखाद्याचा जीव धोक्यात असल्यास आधी स्थानिक आपत्कालीन क्रमांकावर कॉल करा.</string>
     <string name="share_no_transfers">अद्याप कोणतेही डाउनलोड नाही.</string>
     <string name="share_quick_button">Quick Share / ब्लूटूथने पाठवा</string>
     <string name="models_on_this_phone">या फोनवरील मॉडेल</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">मायक्रोफोन वापरता येत नाही (कदाचित दुसरे अ‍ॅप वापरत आहे).</string>
     <string name="speech_package_missing">या भाषेसाठी डिव्हाइसवर भाषा पॅक नाही. सेटिंग्ज → Google → आवाज ओळख मधून ऑफलाइन भाषा डाउनलोड करा.</string>
     <string name="speech_error">आवाज ओळखीत त्रुटी (%1$d).</string>
-    <string name="pdf_footer">Goze विचारा ने इंटरनेटशिवाय तयार केले; उत्तरे चुकीची असू शकतात. जीवाला धोका असल्यास 112 वर कॉल करा.</string>
+    <string name="pdf_footer">Goze विचारा ने इंटरनेटशिवाय तयार केले; उत्तरे चुकीची असू शकतात. जीवाला धोका असल्यास स्थानिक आपत्कालीन क्रमांकावर कॉल करा.</string>
 </resources>

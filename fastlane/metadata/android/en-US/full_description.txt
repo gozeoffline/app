@@ -1,5 +1,7 @@
 Goze is a free translation and emergency assistant that runs entirely on your phone. No ads, no account, no internet needed: what you type never leaves the device.
 
+<b>Emergency talk</b>: 65 ready phrases in 30 languages for talking to rescue and medical teams, or to somebody you want to help: "I am trapped and can't get out", "Where does it hurt? Please point." With Face to face the phone lies between two people; each half of the screen faces one of them, in their own language. Phrases need neither a model nor the microphone. Speaking freely needs the translation model and, on Android 12 or newer, the phone's offline speech recognition.
+
 <b>Ask</b>: a chat assistant built first for emergencies and disasters: earthquake, fire, flood, accident, getting lost. It puts safety first and answers in short, numbered steps. Chats stay on the phone; answers can be saved as PDF or read aloud. Voice input uses only on-device speech recognition. Packages (plain JSON and Markdown, no code) can change what Ask focuses on.
 
 <b>Translate</b>: 30 languages (English, Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, Indonesian, Urdu, German, Japanese, Turkish, Vietnamese, Korean, Persian, Italian, Thai, Filipino, Swahili, Ukrainian, Polish, Marathi, Telugu, Tamil, Kurdish, Pashto, Nepali, Amharic), from the share menu or by selecting text in any app.
@@ -12,4 +14,4 @@ Goze is a free translation and emergency assistant that runs entirely on your ph
 
 Requires a 64-bit ARM phone. Both models together use about 3.4 GB of RAM; on phones with less memory Goze loads one at a time.
 
-Ask can be wrong. In a life-threatening situation, call your local emergency number.
+No translation in Goze has been checked by a professional translator yet; phrases translated by machine are marked. Translate and Ask can be wrong. In a life-threatening situation, call your local emergency number.

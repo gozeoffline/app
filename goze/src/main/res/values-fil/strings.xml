@@ -26,7 +26,7 @@
     <string name="home_ask_description">Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka, at para sa iba pang tanong.</string>
     <string name="home_translate_description">Isinasalin ang teksto sa ibang wika kahit walang internet at binabasa ito nang malakas.</string>
     <string name="home_models_description">Mag-import at suriin ang mga model; ipadala ang app at mga model sa ibang telepono kahit walang internet.</string>
-    <string name="home_note">Lahat ay tumatakbo sa teleponong ito; ang isinusulat mo ay hindi lumalabas dito. Kung may buhay na nasa panganib, tumawag muna sa emergency number (112).</string>
+    <string name="home_note">Lahat ay tumatakbo sa teleponong ito; ang isinusulat mo ay hindi lumalabas dito. Kung may buhay na nasa panganib, tumawag muna sa lokal na emergency number.</string>
     <string name="share_no_transfers">Wala pang download.</string>
     <string name="share_quick_button">Ipadala gamit ang Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Mga model sa teleponong ito</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Hindi magamit ang mikropono (baka ginagamit ng ibang app).</string>
     <string name="speech_package_missing">Walang on-device na speech pack para sa wikang ito. Mag-download ng offline na wika sa Mga Setting → Google → Speech recognition.</string>
     <string name="speech_error">Error sa speech recognition (%1$d).</string>
-    <string name="pdf_footer">Ginawa nang walang internet gamit ang Goze Magtanong; maaaring mali ang mga sagot. Kung may panganib sa buhay, tumawag sa 112.</string>
+    <string name="pdf_footer">Ginawa nang walang internet gamit ang Goze Magtanong; maaaring mali ang mga sagot. Kung may panganib sa buhay, tumawag sa lokal na emergency number.</string>
 </resources>

@@ -4,15 +4,15 @@
   "name": "Emergency",
   "description": "Offline guidance for earthquakes, fires, floods, accidents or getting lost; also answers other questions.",
   "publisher": "Goze",
-  "version": "3",
+  "version": "4",
   "capabilities": [
     "chat"
   ],
   "welcome": {
     "title": "How can I help?",
-    "text": "Offline guidance for earthquakes, fires, floods, accidents or getting lost. If a life is at risk, call the emergency number (112) first; answers may be wrong."
+    "text": "Offline guidance for earthquakes, fires, floods, accidents or getting lost. If a life is at risk, call your local emergency number first; answers may be wrong."
   },
-  "instructions": "Its main purpose is helping people in emergencies and disasters (earthquake, fire, flood, accident, injury, being lost) when there may be no internet, but it can answer other questions. In an emergency: put the person's safety first; start with the most important immediate actions as a short numbered list of simple steps; keep it brief so it can be read under stress; if life may be at risk, tell them to call 112 (Turkey's emergency number, works without credit) when they can; never invent phone numbers, addresses or facts. Otherwise use short paragraphs or lists.",
+  "instructions": "Its main purpose is helping people in emergencies and disasters (earthquake, fire, flood, accident, injury, being lost) when there may be no internet, but it can answer other questions. In an emergency: put the person's safety first; start with the most important immediate actions as a short numbered list of simple steps; keep it brief so it can be read under stress; if life may be at risk, tell them to call their local emergency number when they can (112 in Turkey and the European Union); never invent phone numbers, addresses or facts. Otherwise use short paragraphs or lists.",
   "suggestions": [
     "There was an earthquake. What should I do now?",
     "Someone is bleeding. How do I stop it?",
@@ -27,7 +27,7 @@
       "description": "无需网络，在地震、火灾、洪水、事故或迷路时提供指导，也可回答其他问题。",
       "welcome": {
         "title": "有什么可以帮您？",
-        "text": "在地震、火灾、洪水、事故或迷路时，无需网络即可提供指导。如有生命危险，请先拨打急救电话（112）；回答可能有误。"
+        "text": "在地震、火灾、洪水、事故或迷路时，无需网络即可提供指导。如有生命危险，请先拨打当地的紧急电话；回答可能有误。"
       },
       "suggestions": [
         "发生地震了，我现在该怎么办？",
@@ -42,7 +42,7 @@
       "description": "भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन, और किसी भी अन्य सवाल के जवाब।",
       "welcome": {
         "title": "मैं कैसे मदद करूँ?",
-        "text": "भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन। अगर किसी की जान खतरे में है, तो पहले आपातकालीन नंबर (112) पर कॉल करें; जवाब गलत हो सकते हैं।"
+        "text": "भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन। अगर किसी की जान खतरे में है, तो पहले स्थानीय आपातकालीन नंबर पर कॉल करें; जवाब गलत हो सकते हैं।"
       },
       "suggestions": [
         "भूकंप आया है। अब मुझे क्या करना चाहिए?",
@@ -57,7 +57,7 @@
       "description": "Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes, y para cualquier otra pregunta.",
       "welcome": {
         "title": "¿Cómo puedo ayudarte?",
-        "text": "Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes. Si hay una vida en peligro, llama primero al número de emergencias (112); las respuestas pueden ser incorrectas."
+        "text": "Orientación sin internet ante terremotos, incendios, inundaciones, accidentes o si te pierdes. Si hay una vida en peligro, llama primero al número de emergencias local; las respuestas pueden ser incorrectas."
       },
       "suggestions": [
         "Ha habido un terremoto. ¿Qué hago ahora?",
@@ -72,7 +72,7 @@
       "description": "إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع، ولأي سؤال آخر.",
       "welcome": {
         "title": "كيف يمكنني المساعدة؟",
-        "text": "إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع. إذا كانت حياة في خطر، فاتصل أولًا برقم الطوارئ (112)؛ وقد تكون الإجابات خاطئة."
+        "text": "إرشادات دون إنترنت في الزلازل والحرائق والفيضانات والحوادث أو عند الضياع. إذا كانت حياة في خطر، فاتصل أولًا برقم الطوارئ المحلي؛ وقد تكون الإجابات خاطئة."
       },
       "suggestions": [
         "وقع زلزال. ماذا أفعل الآن؟",
@@ -87,7 +87,7 @@
       "description": "Des conseils sans internet en cas de séisme, d'incendie, d'inondation, d'accident ou si vous êtes perdu, et pour toute autre question.",
       "welcome": {
         "title": "Comment puis-je aider ?",
-        "text": "Des conseils sans internet en cas de séisme, d'incendie, d'inondation, d'accident ou si vous êtes perdu. Si une vie est en danger, appelez d'abord le numéro d'urgence (112) ; les réponses peuvent être fausses."
+        "text": "Des conseils sans internet en cas de séisme, d'incendie, d'inondation, d'accident ou si vous êtes perdu. Si une vie est en danger, appelez d'abord le numéro d'urgence local ; les réponses peuvent être fausses."
       },
       "suggestions": [
         "Il y a eu un séisme. Que dois-je faire maintenant ?",
@@ -102,7 +102,7 @@
       "description": "ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা, এবং অন্য যেকোনো প্রশ্নের উত্তর।",
       "welcome": {
         "title": "কীভাবে সাহায্য করতে পারি?",
-        "text": "ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা। কারও জীবন বিপদে থাকলে আগে জরুরি নম্বরে (112) কল করুন; উত্তর ভুল হতে পারে।"
+        "text": "ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা। কারও জীবন বিপদে থাকলে আগে স্থানীয় জরুরি নম্বরে কল করুন; উত্তর ভুল হতে পারে।"
       },
       "suggestions": [
         "ভূমিকম্প হয়েছে। এখন আমি কী করব?",
@@ -117,7 +117,7 @@
       "description": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder, e para qualquer outra pergunta.",
       "welcome": {
         "title": "Como posso ajudar?",
-        "text": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder. Se houver risco de vida, ligue primeiro para o número de emergência (112); as respostas podem estar erradas."
+        "text": "Orientação sem internet em caso de terremoto, incêndio, enchente, acidente ou se você se perder. Se houver risco de vida, ligue primeiro para o número de emergência local; as respostas podem estar erradas."
       },
       "suggestions": [
         "Houve um terremoto. O que devo fazer agora?",
@@ -132,7 +132,7 @@
       "description": "Помощь без интернета при землетрясении, пожаре, наводнении, аварии или если вы заблудились, а также ответы на любые другие вопросы.",
       "welcome": {
         "title": "Чем могу помочь?",
-        "text": "Помощь без интернета при землетрясении, пожаре, наводнении, аварии или если вы заблудились. Если жизнь в опасности, сначала позвоните в экстренную службу (112); ответы могут быть неверными."
+        "text": "Помощь без интернета при землетрясении, пожаре, наводнении, аварии или если вы заблудились. Если жизнь в опасности, сначала позвоните в местную экстренную службу; ответы могут быть неверными."
       },
       "suggestions": [
         "Произошло землетрясение. Что мне сейчас делать?",
@@ -147,7 +147,7 @@
       "description": "Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat, juga untuk pertanyaan lainnya.",
       "welcome": {
         "title": "Ada yang bisa saya bantu?",
-        "text": "Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat. Jika ada nyawa dalam bahaya, hubungi nomor darurat (112) terlebih dahulu; jawaban bisa salah."
+        "text": "Panduan tanpa internet saat gempa, kebakaran, banjir, kecelakaan, atau tersesat. Jika ada nyawa dalam bahaya, hubungi nomor darurat setempat terlebih dahulu; jawaban bisa salah."
       },
       "suggestions": [
         "Ada gempa bumi. Apa yang harus saya lakukan sekarang?",
@@ -162,7 +162,7 @@
       "description": "زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی، اور کسی بھی دوسرے سوال کا جواب۔",
       "welcome": {
         "title": "میں کیسے مدد کروں؟",
-        "text": "زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی۔ اگر کسی کی جان خطرے میں ہو تو پہلے ایمرجنسی نمبر (112) پر کال کریں؛ جوابات غلط ہو سکتے ہیں۔"
+        "text": "زلزلے، آگ، سیلاب، حادثے یا راستہ بھٹکنے پر انٹرنیٹ کے بغیر رہنمائی۔ اگر کسی کی جان خطرے میں ہو تو پہلے مقامی ایمرجنسی نمبر پر کال کریں؛ جوابات غلط ہو سکتے ہیں۔"
       },
       "suggestions": [
         "زلزلہ آیا ہے۔ اب مجھے کیا کرنا چاہیے؟",
@@ -177,7 +177,7 @@
       "description": "Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben – und bei allen anderen Fragen.",
       "welcome": {
         "title": "Wie kann ich helfen?",
-        "text": "Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben. Wenn ein Leben in Gefahr ist, rufen Sie zuerst den Notruf (112) an; Antworten können falsch sein."
+        "text": "Hilfe ohne Internet bei Erdbeben, Brand, Hochwasser, Unfall oder wenn Sie sich verirrt haben. Wenn ein Leben in Gefahr ist, rufen Sie zuerst die örtliche Notrufnummer an; Antworten können falsch sein."
       },
       "suggestions": [
         "Es gab ein Erdbeben. Was soll ich jetzt tun?",
@@ -192,7 +192,7 @@
       "description": "地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。ほかの質問にも答えます。",
       "welcome": {
         "title": "何かお手伝いできますか？",
-        "text": "地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。命に危険があるときは、まず緊急番号（112）に電話してください。回答は間違っていることがあります。"
+        "text": "地震、火事、洪水、事故、道に迷ったときに、インターネットなしで案内します。命に危険があるときは、まず現地の緊急番号に電話してください。回答は間違っていることがあります。"
       },
       "suggestions": [
         "地震がありました。今どうすればいいですか？",
@@ -207,7 +207,7 @@
       "description": "Deprem, yangın, sel, kaza ya da kaybolmada internetsiz yol gösterir; başka sorulara da cevap verir.",
       "welcome": {
         "title": "Nasıl yardımcı olabilirim?",
-        "text": "Deprem, yangın, sel, kaza ya da kaybolma gibi durumlarda internet olmadan yol gösterir. Hayati tehlike varsa önce 112'yi arayın; cevaplar yanlış olabilir."
+        "text": "Deprem, yangın, sel, kaza ya da kaybolma gibi durumlarda internet olmadan yol gösterir. Hayati tehlike varsa önce bulunduğunuz yerin acil numarasını arayın; cevaplar yanlış olabilir."
       },
       "suggestions": [
         "Deprem oldu, şimdi ne yapmalıyım?",
@@ -222,7 +222,7 @@
       "description": "Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc, và trả lời mọi câu hỏi khác.",
       "welcome": {
         "title": "Tôi có thể giúp gì?",
-        "text": "Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc. Nếu có người gặp nguy hiểm đến tính mạng, hãy gọi số khẩn cấp (112) trước; câu trả lời có thể sai."
+        "text": "Hướng dẫn không cần internet khi động đất, hỏa hoạn, lũ lụt, tai nạn hoặc bị lạc. Nếu có người gặp nguy hiểm đến tính mạng, hãy gọi số khẩn cấp địa phương trước; câu trả lời có thể sai."
       },
       "suggestions": [
         "Vừa có động đất. Bây giờ tôi nên làm gì?",
@@ -237,7 +237,7 @@
       "description": "지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내하고, 다른 질문에도 답합니다.",
       "welcome": {
         "title": "무엇을 도와드릴까요?",
-        "text": "지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내합니다. 생명이 위험하면 먼저 긴급 번호(112)로 전화하세요. 답변이 틀릴 수 있습니다."
+        "text": "지진, 화재, 홍수, 사고, 길을 잃었을 때 인터넷 없이 안내합니다. 생명이 위험하면 먼저 현지 긴급 번호로 전화하세요. 답변이 틀릴 수 있습니다."
       },
       "suggestions": [
         "지진이 났습니다. 지금 어떻게 해야 하나요?",
@@ -252,7 +252,7 @@
       "description": "راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن، و پاسخ به هر پرسش دیگر.",
       "welcome": {
         "title": "چه کمکی از دستم برمی‌آید؟",
-        "text": "راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری (112) تماس بگیرید؛ پاسخ‌ها ممکن است اشتباه باشند."
+        "text": "راهنمایی بدون اینترنت هنگام زلزله، آتش‌سوزی، سیل، تصادف یا گم شدن. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری محل خود تماس بگیرید؛ پاسخ‌ها ممکن است اشتباه باشند."
       },
       "suggestions": [
         "زلزله آمده است. الان چه کار کنم؟",
@@ -267,7 +267,7 @@
       "description": "Indicazioni senza internet in caso di terremoto, incendio, alluvione, incidente o se ti sei perso, e per qualsiasi altra domanda.",
       "welcome": {
         "title": "Come posso aiutarti?",
-        "text": "Indicazioni senza internet in caso di terremoto, incendio, alluvione, incidente o se ti perdi. Se una vita è in pericolo, chiama prima il numero di emergenza (112); le risposte possono essere sbagliate."
+        "text": "Indicazioni senza internet in caso di terremoto, incendio, alluvione, incidente o se ti perdi. Se una vita è in pericolo, chiama prima il numero di emergenza locale; le risposte possono essere sbagliate."
       },
       "suggestions": [
         "C'è stato un terremoto. Cosa devo fare adesso?",
@@ -282,7 +282,7 @@
       "description": "คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง และตอบคำถามอื่น ๆ ได้ด้วย",
       "welcome": {
         "title": "ให้ช่วยอะไรดี",
-        "text": "คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง หากมีชีวิตตกอยู่ในอันตราย ให้โทรหมายเลขฉุกเฉิน (112) ก่อน คำตอบอาจผิดได้"
+        "text": "คำแนะนำโดยไม่ต้องใช้อินเทอร์เน็ตเมื่อเกิดแผ่นดินไหว ไฟไหม้ น้ำท่วม อุบัติเหตุ หรือหลงทาง หากมีชีวิตตกอยู่ในอันตราย ให้โทรหมายเลขฉุกเฉินในพื้นที่ ก่อน คำตอบอาจผิดได้"
       },
       "suggestions": [
         "เกิดแผ่นดินไหว ตอนนี้ฉันควรทำอย่างไร",
@@ -297,7 +297,7 @@
       "description": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka, at para sa iba pang tanong.",
       "welcome": {
         "title": "Paano ako makakatulong?",
-        "text": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka. Kung may buhay na nasa panganib, tumawag muna sa emergency number (112); maaaring mali ang mga sagot."
+        "text": "Gabay kahit walang internet kapag may lindol, sunog, baha, aksidente, o kung naligaw ka. Kung may buhay na nasa panganib, tumawag muna sa lokal na emergency number; maaaring mali ang mga sagot."
       },
       "suggestions": [
         "Lumindol. Ano ang dapat kong gawin ngayon?",
@@ -312,7 +312,7 @@
       "description": "Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea, na majibu ya maswali mengine yoyote.",
       "welcome": {
         "title": "Nikusaidie nini?",
-        "text": "Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea. Maisha yakiwa hatarini, piga kwanza namba ya dharura (112); majibu yanaweza kuwa na makosa."
+        "text": "Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea. Maisha yakiwa hatarini, piga kwanza namba ya dharura ya eneo lako; majibu yanaweza kuwa na makosa."
       },
       "suggestions": [
         "Kumetokea tetemeko la ardhi. Nifanye nini sasa?",
@@ -327,7 +327,7 @@
       "description": "Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали, а також відповіді на будь-які інші запитання.",
       "welcome": {
         "title": "Чим можу допомогти?",
-        "text": "Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали. Якщо життя в небезпеці, спершу зателефонуйте на екстрений номер (112); відповіді можуть бути хибними."
+        "text": "Допомога без інтернету під час землетрусу, пожежі, повені, аварії або якщо ви заблукали. Якщо життя в небезпеці, спершу зателефонуйте на місцевий екстрений номер; відповіді можуть бути хибними."
       },
       "suggestions": [
         "Стався землетрус. Що мені зараз робити?",
@@ -342,7 +342,7 @@
       "description": "Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz, a także odpowiedzi na inne pytania.",
       "welcome": {
         "title": "Jak mogę pomóc?",
-        "text": "Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz. Jeśli czyjeś życie jest zagrożone, najpierw zadzwoń na numer alarmowy (112); odpowiedzi mogą być błędne."
+        "text": "Wskazówki bez internetu podczas trzęsienia ziemi, pożaru, powodzi, wypadku lub gdy się zgubisz. Jeśli czyjeś życie jest zagrożone, najpierw zadzwoń na lokalny numer alarmowy; odpowiedzi mogą być błędne."
       },
       "suggestions": [
         "Było trzęsienie ziemi. Co mam teraz zrobić?",
@@ -357,7 +357,7 @@
       "description": "भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन, आणि इतर कोणत्याही प्रश्नांची उत्तरे.",
       "welcome": {
         "title": "मी कशी मदत करू?",
-        "text": "भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन. एखाद्याचा जीव धोक्यात असल्यास आधी आपत्कालीन क्रमांकावर (112) कॉल करा; उत्तरे चुकीची असू शकतात."
+        "text": "भूकंप, आग, पूर, अपघात किंवा वाट चुकल्यास इंटरनेटशिवाय मार्गदर्शन. एखाद्याचा जीव धोक्यात असल्यास आधी स्थानिक आपत्कालीन क्रमांकावर कॉल करा; उत्तरे चुकीची असू शकतात."
       },
       "suggestions": [
         "भूकंप झाला आहे. आता मी काय करावे?",
@@ -372,7 +372,7 @@
       "description": "భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం, ఇతర ఏ ప్రశ్నలకైనా సమాధానాలు.",
       "welcome": {
         "title": "నేను ఎలా సహాయపడగలను?",
-        "text": "భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం. ఎవరి ప్రాణమైనా ప్రమాదంలో ఉంటే ముందుగా అత్యవసర నంబర్‌కు (112) కాల్ చేయండి; సమాధానాలు తప్పు కావచ్చు."
+        "text": "భూకంపం, అగ్నిప్రమాదం, వరద, ప్రమాదం లేదా దారి తప్పినప్పుడు ఇంటర్నెట్ లేకుండా మార్గదర్శనం. ఎవరి ప్రాణమైనా ప్రమాదంలో ఉంటే ముందుగా స్థానిక అత్యవసర నంబర్‌కు కాల్ చేయండి; సమాధానాలు తప్పు కావచ్చు."
       },
       "suggestions": [
         "భూకంపం వచ్చింది. ఇప్పుడు నేను ఏం చేయాలి?",
@@ -387,7 +387,7 @@
       "description": "நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல், மற்ற எந்தக் கேள்விக்கும் பதில்கள்.",
       "welcome": {
         "title": "எப்படி உதவலாம்?",
-        "text": "நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல். ஒருவரின் உயிர் ஆபத்தில் இருந்தால் முதலில் அவசர எண்ணை (112) அழைக்கவும்; பதில்கள் தவறாக இருக்கலாம்."
+        "text": "நிலநடுக்கம், தீ, வெள்ளம், விபத்து அல்லது வழி தவறும்போது இணையம் இல்லாமல் வழிகாட்டுதல். ஒருவரின் உயிர் ஆபத்தில் இருந்தால் முதலில் உள்ளூர் அவசர எண்ணை அழைக்கவும்; பதில்கள் தவறாக இருக்கலாம்."
       },
       "suggestions": [
         "நிலநடுக்கம் ஏற்பட்டது. இப்போது நான் என்ன செய்ய வேண்டும்?",
@@ -402,7 +402,7 @@
       "description": "Di erdhej, agir, lehî, qeza an winda bûnê de bê înternet rêberî dike, û bersiva pirsên din jî dide.",
       "welcome": {
         "title": "Ez çawa dikarim alîkariyê bikim?",
-        "text": "Di erdhej, agir, lehî, qeza an windabûnê de bê înternet rêberî dike. Heke jiyana kesekî di xeterê de be, pêşî li hejmara acîl (112) bigere; bersiv dikarin şaş bin."
+        "text": "Di erdhej, agir, lehî, qeza an windabûnê de bê înternet rêberî dike. Heke jiyana kesekî di xeterê de be, pêşî li hejmara acîl a cihê xwe bigere; bersiv dikarin şaş bin."
       },
       "suggestions": [
         "Erdhej çêbû. Niha divê ez çi bikim?",
@@ -417,7 +417,7 @@
       "description": "د زلزلې، اور، سیلاب، پېښې یا ورکېدو پر مهال له انټرنېټ پرته لارښوونه، او نورو پوښتنو ته ځوابونه.",
       "welcome": {
         "title": "څنګه مرسته کولای شم؟",
-        "text": "په زلزله، اور، سېلاب، پېښه یا د لارې ورکېدو پر مهال له انټرنېټ پرته لارښوونه. که د چا ژوند په خطر کې وي، لومړی بیړنۍ شمېرې (112) ته زنګ ووهئ؛ ځوابونه ښايي ناسم وي."
+        "text": "په زلزله، اور، سېلاب، پېښه یا د لارې ورکېدو پر مهال له انټرنېټ پرته لارښوونه. که د چا ژوند په خطر کې وي، لومړی د خپلې سیمې بیړنۍ شمېرې ته زنګ ووهئ؛ ځوابونه ښايي ناسم وي."
       },
       "suggestions": [
         "زلزله وشوه. اوس باید څه وکړم؟",
@@ -432,7 +432,7 @@
       "description": "भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन, र अन्य जुनसुकै प्रश्नको जवाफ।",
       "welcome": {
         "title": "म कसरी मद्दत गरूँ?",
-        "text": "भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन। कसैको ज्यान खतरामा छ भने पहिले आपतकालीन नम्बर (112) मा फोन गर्नुहोस्; जवाफ गलत हुन सक्छन्।"
+        "text": "भूकम्प, आगलागी, बाढी, दुर्घटना वा बाटो बिराउँदा इन्टरनेटबिना मार्गदर्शन। कसैको ज्यान खतरामा छ भने पहिले स्थानीय आपतकालीन नम्बरमा फोन गर्नुहोस्; जवाफ गलत हुन सक्छन्।"
       },
       "suggestions": [
         "भूकम्प आयो। अब मैले के गर्नुपर्छ?",
@@ -447,7 +447,7 @@
       "description": "በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ፤ ለሌሎች ጥያቄዎችም መልስ።",
       "welcome": {
         "title": "እንዴት ልርዳዎ?",
-        "text": "በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ የአደጋ ጊዜ ቁጥርን (112) ይደውሉ፤ መልሶች ስህተት ሊሆኑ ይችላሉ።"
+        "text": "በመሬት መንቀጥቀጥ፣ በእሳት፣ በጎርፍ፣ በአደጋ ወይም ሲጠፉ ያለ ኢንተርኔት መመሪያ። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ ወደ አካባቢዎ የአደጋ ጊዜ ቁጥር ይደውሉ፤ መልሶች ስህተት ሊሆኑ ይችላሉ።"
       },
       "suggestions": [
         "የመሬት መንቀጥቀጥ ተከስቷል። አሁን ምን ላድርግ?",

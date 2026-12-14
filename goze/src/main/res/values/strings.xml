@@ -26,7 +26,7 @@
     <string name="home_ask_description">Offline guidance for earthquakes, fires, floods, accidents or getting lost, and for any other question.</string>
     <string name="home_translate_description">Translates text into another language without internet and reads it aloud.</string>
     <string name="home_models_description">Import and verify models; send the app and models to another phone without internet.</string>
-    <string name="home_note">Everything runs on this phone; what you write never leaves it. If a life is at risk, call the emergency number (112) first.</string>
+    <string name="home_note">Everything runs on this phone; what you write never leaves it. If a life is at risk, call your local emergency number first.</string>
     <string name="share_no_transfers">No downloads yet.</string>
     <string name="share_quick_button">Send with Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Models on this phone</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Could not use the microphone (another app may be using it).</string>
     <string name="speech_package_missing">No on-device speech package for this language. Download offline languages in Settings → Google → Speech recognition.</string>
     <string name="speech_error">Speech recognition error (%1$d).</string>
-    <string name="pdf_footer">Generated offline with Goze Ask; answers may be wrong. In a life-threatening emergency call 112.</string>
+    <string name="pdf_footer">Generated offline with Goze Ask; answers may be wrong. In a life-threatening emergency call your local emergency number.</string>
 </resources>

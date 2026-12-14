@@ -26,7 +26,7 @@
     <string name="home_ask_description">भूकंप, आग, बाढ़, दुर्घटना या रास्ता भटकने पर बिना इंटरनेट मार्गदर्शन, और किसी भी अन्य सवाल के जवाब।</string>
     <string name="home_translate_description">बिना इंटरनेट टेक्स्ट को दूसरी भाषा में अनुवाद करता है और पढ़कर सुनाता है।</string>
     <string name="home_models_description">मॉडल आयात करें और जाँचें; ऐप और मॉडल बिना इंटरनेट दूसरे फ़ोन पर भेजें।</string>
-    <string name="home_note">सब कुछ इसी फ़ोन पर चलता है; आप जो लिखते हैं वह फ़ोन से बाहर नहीं जाता। अगर किसी की जान खतरे में है, तो पहले आपातकालीन नंबर (112) पर कॉल करें।</string>
+    <string name="home_note">सब कुछ इसी फ़ोन पर चलता है; आप जो लिखते हैं वह फ़ोन से बाहर नहीं जाता। अगर किसी की जान खतरे में है, तो पहले स्थानीय आपातकालीन नंबर पर कॉल करें।</string>
     <string name="share_no_transfers">अभी कोई डाउनलोड नहीं।</string>
     <string name="share_quick_button">Quick Share / ब्लूटूथ से भेजें</string>
     <string name="models_on_this_phone">इस फ़ोन पर मॉडल</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">माइक्रोफ़ोन इस्तेमाल नहीं हो सका (शायद कोई दूसरा ऐप उसे इस्तेमाल कर रहा है)।</string>
     <string name="speech_package_missing">इस भाषा के लिए डिवाइस पर कोई भाषा पैक नहीं है। सेटिंग्स → Google → आवाज़ पहचान में ऑफ़लाइन भाषाएँ डाउनलोड करें।</string>
     <string name="speech_error">आवाज़ पहचान में त्रुटि (%1$d)।</string>
-    <string name="pdf_footer">Goze पूछें से बिना इंटरनेट बनाया गया; जवाब गलत हो सकते हैं। जान का खतरा हो तो 112 पर कॉल करें।</string>
+    <string name="pdf_footer">Goze पूछें से बिना इंटरनेट बनाया गया; जवाब गलत हो सकते हैं। जान का खतरा हो तो स्थानीय आपातकालीन नंबर पर कॉल करें।</string>
 </resources>

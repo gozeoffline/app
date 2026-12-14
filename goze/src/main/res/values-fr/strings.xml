@@ -26,7 +26,7 @@
     <string name="home_ask_description">Des conseils sans internet en cas de séisme, d\'incendie, d\'inondation, d\'accident ou si vous êtes perdu, et pour toute autre question.</string>
     <string name="home_translate_description">Traduit un texte dans une autre langue sans internet et le lit à voix haute.</string>
     <string name="home_models_description">Importez et vérifiez les modèles ; envoyez l\'application et les modèles à un autre téléphone sans internet.</string>
-    <string name="home_note">Tout fonctionne sur ce téléphone ; ce que vous écrivez n\'en sort jamais. Si une vie est en danger, appelez d\'abord le numéro d\'urgence (112).</string>
+    <string name="home_note">Tout fonctionne sur ce téléphone ; ce que vous écrivez n\'en sort jamais. Si une vie est en danger, appelez d\'abord le numéro d\'urgence local.</string>
     <string name="share_no_transfers">Aucun téléchargement pour l\'instant.</string>
     <string name="share_quick_button">Envoyer avec Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Modèles sur ce téléphone</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Impossible d\'utiliser le micro (une autre application l\'utilise peut-être).</string>
     <string name="speech_package_missing">Aucun paquet vocal sur l\'appareil pour cette langue. Téléchargez des langues hors ligne dans Paramètres → Google → Reconnaissance vocale.</string>
     <string name="speech_error">Erreur de reconnaissance vocale (%1$d).</string>
-    <string name="pdf_footer">Généré sans internet avec Goze Demander ; les réponses peuvent être fausses. En cas d\'urgence vitale, appelez le 112.</string>
+    <string name="pdf_footer">Généré sans internet avec Goze Demander ; les réponses peuvent être fausses. En cas d\'urgence vitale, appelez le numéro d\'urgence local.</string>
 </resources>

@@ -26,7 +26,7 @@
     <string name="home_ask_description">Mwongozo bila intaneti wakati wa tetemeko la ardhi, moto, mafuriko, ajali au ukipotea, na majibu ya maswali mengine yoyote.</string>
     <string name="home_translate_description">Hutafsiri maandishi kwa lugha nyingine bila intaneti na huyasoma kwa sauti.</string>
     <string name="home_models_description">Leta na kagua modeli; tuma programu na modeli kwa simu nyingine bila intaneti.</string>
-    <string name="home_note">Kila kitu kinafanya kazi kwenye simu hii; unachoandika hakitoki kwenye simu. Maisha yakiwa hatarini, piga kwanza namba ya dharura (112).</string>
+    <string name="home_note">Kila kitu kinafanya kazi kwenye simu hii; unachoandika hakitoki kwenye simu. Maisha yakiwa hatarini, piga kwanza namba ya dharura ya eneo lako.</string>
     <string name="share_no_transfers">Bado hakuna upakuaji.</string>
     <string name="share_quick_button">Tuma kwa Quick Share / Bluetooth</string>
     <string name="models_on_this_phone">Modeli kwenye simu hii</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Haiwezi kutumia maikrofoni (huenda programu nyingine inaitumia).</string>
     <string name="speech_package_missing">Hakuna kifurushi cha sauti ndani ya kifaa kwa lugha hii. Pakua lugha za nje ya mtandao katika Mipangilio → Google → Utambuzi wa sauti.</string>
     <string name="speech_error">Hitilafu ya utambuzi wa sauti (%1$d).</string>
-    <string name="pdf_footer">Imetengenezwa bila intaneti kwa Goze Uliza; majibu yanaweza kuwa si sahihi. Maisha yakiwa hatarini, piga 112.</string>
+    <string name="pdf_footer">Imetengenezwa bila intaneti kwa Goze Uliza; majibu yanaweza kuwa si sahihi. Maisha yakiwa hatarini, piga namba ya dharura ya eneo lako.</string>
 </resources>

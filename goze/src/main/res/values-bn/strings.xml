@@ -26,7 +26,7 @@
     <string name="home_ask_description">ভূমিকম্প, আগুন, বন্যা, দুর্ঘটনা বা পথ হারালে ইন্টারনেট ছাড়াই নির্দেশনা, এবং অন্য যেকোনো প্রশ্নের উত্তর।</string>
     <string name="home_translate_description">ইন্টারনেট ছাড়াই লেখা অন্য ভাষায় অনুবাদ করে এবং জোরে পড়ে শোনায়।</string>
     <string name="home_models_description">মডেল আমদানি ও যাচাই করুন; অ্যাপ ও মডেল ইন্টারনেট ছাড়াই অন্য ফোনে পাঠান।</string>
-    <string name="home_note">সবকিছু এই ফোনেই চলে; আপনি যা লেখেন তা ফোনের বাইরে যায় না। কারও জীবন বিপদে থাকলে আগে জরুরি নম্বরে (112) কল করুন।</string>
+    <string name="home_note">সবকিছু এই ফোনেই চলে; আপনি যা লেখেন তা ফোনের বাইরে যায় না। কারও জীবন বিপদে থাকলে আগে স্থানীয় জরুরি নম্বরে কল করুন।</string>
     <string name="share_no_transfers">এখনও কোনো ডাউনলোড নেই।</string>
     <string name="share_quick_button">Quick Share / ব্লুটুথ দিয়ে পাঠান</string>
     <string name="models_on_this_phone">এই ফোনের মডেল</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">মাইক্রোফোন ব্যবহার করা যাচ্ছে না (হয়তো অন্য অ্যাপ ব্যবহার করছে)।</string>
     <string name="speech_package_missing">এই ভাষার জন্য ডিভাইসে কোনো ভাষা প্যাক নেই। সেটিংস → Google → কণ্ঠ শনাক্তকরণ থেকে অফলাইন ভাষা ডাউনলোড করুন।</string>
     <string name="speech_error">কণ্ঠ শনাক্তকরণে ত্রুটি (%1$d)।</string>
-    <string name="pdf_footer">Goze জিজ্ঞাসা দিয়ে ইন্টারনেট ছাড়া তৈরি; উত্তর ভুল হতে পারে। জীবনের ঝুঁকি থাকলে 112-এ কল করুন।</string>
+    <string name="pdf_footer">Goze জিজ্ঞাসা দিয়ে ইন্টারনেট ছাড়া তৈরি; উত্তর ভুল হতে পারে। জীবনের ঝুঁকি থাকলে স্থানীয় জরুরি নম্বরে কল করুন।</string>
 </resources>

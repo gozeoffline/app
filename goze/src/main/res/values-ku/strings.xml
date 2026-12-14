@@ -26,7 +26,7 @@
     <string name="home_ask_description">Di erdhej, agir, lehî, qeza an winda bûnê de bê înternet rêberî dike, û bersiva pirsên din jî dide.</string>
     <string name="home_translate_description">Nivîsê bê înternet werdigerîne zimanekî din û bi deng dixwîne.</string>
     <string name="home_models_description">Modelan îthal bike û kontrol bike; sepanê û modelan bê înternet bişîne telefoneke din.</string>
-    <string name="home_note">Her tişt li ser vê telefonê dixebite; tiştê tu dinivîsî qet dernakeve derveyî telefonê. Heke jiyana kesekî di xeterê de be, pêşî li hejmara acîl (112) bigere.</string>
+    <string name="home_note">Her tişt li ser vê telefonê dixebite; tiştê tu dinivîsî qet dernakeve derveyî telefonê. Heke jiyana kesekî di xeterê de be, pêşî li hejmara acîl a cihê xwe bigere.</string>
     <string name="share_no_transfers">Hêj tu daxistin tune.</string>
     <string name="share_quick_button">Bi Quick Share / Bluetooth bişîne</string>
     <string name="models_on_this_phone">Modelên li ser vê telefonê</string>
@@ -176,5 +176,5 @@
     <string name="speech_microphone_failed">Mîkrofon nayê bikaranîn (dibe ku sepaneke din bi kar tîne).</string>
     <string name="speech_package_missing">Ji bo vî zimanî pakêta dengî li ser cîhazê tune. Zimanên derhêl ji Mîheng → Google → Naskirina axaftinê dakêşe.</string>
     <string name="speech_error">Çewtiya naskirina dengî (%1$d).</string>
-    <string name="pdf_footer">Bê înternet bi Goze Bipirse hat amadekirin; dibe ku bersiv şaş bin. Heke jiyan di xeterê de be, li 112 bigere.</string>
+    <string name="pdf_footer">Bê înternet bi Goze Bipirse hat amadekirin; dibe ku bersiv şaş bin. Heke jiyan di xeterê de be, li hejmara acîl a cihê xwe bigere.</string>
 </resources>
