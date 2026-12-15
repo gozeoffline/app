@@ -25,6 +25,20 @@ On the phone, 18 of the sentences with both prompts gave the same result as the 
 format of the template, and in 29 of 36 with the earlier one. The other `translation_*.tsv` files were made with the
 earlier format.
 
+`chat_cpr_*.tsv` compare the instructions of the built-in Emergency package before and after a sentence about people who
+do not respond and do not breathe normally (Gemma 4 E2B on the phone, short answers, one sampled answer per question,
+each question in a new chat). Questions in Turkish, English, Spanish, German and Arabic; the first 11 were asked in all
+three runs, the last 3 (a child, a baby in English, the Turkish baby question again) only in the later two.
+
+| Instructions | Not breathing: emergency number and chest compressions | Other problems |
+|---|---|---|
+| Before (`before`) | 1 of 7 clearly; others suggest waiting, the recovery position or stopping bleeding | |
+| With depths, "5–6 cm in adults, one third of the chest in children and babies" (`depth`) | 9 of 9 | the Turkish baby question got the adult depth |
+| Without depths, as shipped (`after`) | 10 of 10 | German answer says "30" compressions a minute; English baby answer says "hands" |
+
+The sentence makes the first steps right more often; it does not make the model reliable. Other first-aid topics did not
+change (the person who is unconscious but breathing still gets no recovery position).
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -33,4 +47,5 @@ earlier format.
 | `chat_Q*.tsv`, `chat_S1.tsv`, `chat_G2*.tsv`, `chat_B2_memory.tsv` | chat models compared (Qwen3.5 2B, Gemma 4) and memory use |
 | `chat_H_*.tsv` | threads for generation and for reading the prompt (`H_generation_prompt`) |
 | `chat_W1_warmup.tsv` | first answer with the system instructions prepared in advance |
+| `chat_cpr_input.txt`, `chat_cpr_*.tsv` | instructions for people who do not respond and do not breathe, see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |
