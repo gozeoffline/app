@@ -44,6 +44,9 @@ First public version.
 
 ### Fixed
 
+- Ask: when a person does not respond and does not breathe normally, the first steps are now to call the emergency number
+  and to start chest compressions. Before, the chat model often left this out ([measurement](benchmarks/README.md)). It can
+  still be wrong: check its answers against a first-aid course.
 - Texts told everybody to call 112. They now say "your local emergency number", and Ask names 112 only for Turkey and the
   European Union.
 - Translate and the text selection menu tell the model the language of the text when it is clear. Short sentences are
