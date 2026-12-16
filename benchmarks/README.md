@@ -39,6 +39,13 @@ three runs, the last 3 (a child, a baby in English, the Turkish baby question ag
 The sentence makes the first steps right more often; it does not make the model reliable. Other first-aid topics did not
 change (the person who is unconscious but breathing still gets no recovery position).
 
+`chat_language_*.tsv`: one chat of 10 questions in six languages (English, Spanish, Turkish, German, French, Arabic), with
+the instructions of the Emergency package, on the phone. Without a note (`before`), 4 of 10 answers were in another
+language: Turkish questions got Spanish or mixed English, German got English, Arabic got Spanish. With "(Answer in
+Spanish.)" and so on after each question (`after`), 10 of 10 were in the right language. In the app the note is added only
+when `LanguageGuess` finds the language; on a computer it found 9 of these 10 questions and named no language for the
+other one, which the model answered in the right language without a note.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -48,4 +55,5 @@ change (the person who is unconscious but breathing still gets no recovery posit
 | `chat_H_*.tsv` | threads for generation and for reading the prompt (`H_generation_prompt`) |
 | `chat_W1_warmup.tsv` | first answer with the system instructions prepared in advance |
 | `chat_cpr_input.txt`, `chat_cpr_*.tsv` | instructions for people who do not respond and do not breathe, see above |
+| `chat_language_input.txt`, `chat_language_*.tsv` | language of the answers in a chat with several languages |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

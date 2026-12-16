@@ -42,6 +42,7 @@ import core.goze.api.IChatService;
 import core.goze.api.IChatCallback;
 import core.goze.R;
 import core.goze.theme.AppLanguage;
+import core.goze.theme.AppLocale;
 import core.goze.theme.Texts;
 import core.goze.translate.Voices;
 import core.goze.theme.Ui;
@@ -371,9 +372,11 @@ public class ChatActivity extends Activity {
             total += m.get(start).content.length();
         }
         while (start < m.size() - 1 && !"user".equals(m.get(start).role)) start++;
+        AppLocale appLanguage = AppLanguage.active(this);
         for (int i = start; i < m.size(); i++) {
             roles.add(m.get(i).role);
-            contents.add(m.get(i).content);
+            contents.add("user".equals(m.get(i).role)
+                    ? AnswerLanguage.forModel(m.get(i).content, appLanguage) : m.get(i).content);
         }
 
         answer = new StringBuilder();

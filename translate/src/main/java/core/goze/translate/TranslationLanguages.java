@@ -79,6 +79,11 @@ public final class TranslationLanguages {
         return source(text, target, target == main ? other(c) : main);
     }
 
+    /** The language of a text if it is clear, for other parts of the app (Ask); null otherwise. */
+    public static AppLocale languageOf(String text, AppLocale expected) {
+        return AppLocale.byTag(LanguageGuess.of(text, expected.tag));
+    }
+
     static AppLocale source(String text, AppLocale target, AppLocale expected) {
         AppLocale found = AppLocale.byTag(LanguageGuess.of(text, expected.tag));
         return found == target ? null : found;
