@@ -92,4 +92,5 @@
     <string name="card_not_found">Fiche introuvable ; le paquet a peut-être été supprimé.</string>
     <string name="card_unreadable">Impossible de lire la fiche.</string>
     <string name="card_source">Source : %1$s · %2$s</string>
+    <string name="card_not_checked">Pas encore vérifié par un spécialiste des premiers secours. Si une vie est en danger, appelez d’abord le numéro d’urgence local.</string>
 </resources>

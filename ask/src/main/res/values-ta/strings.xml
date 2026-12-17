@@ -92,4 +92,5 @@
     <string name="card_not_found">அட்டை கிடைக்கவில்லை; தொகுப்பு அகற்றப்பட்டிருக்கலாம்.</string>
     <string name="card_unreadable">அட்டையைப் படிக்க முடியவில்லை.</string>
     <string name="card_source">மூலம்: %1$s · %2$s</string>
+    <string name="card_not_checked">இதை இன்னும் முதலுதவி நிபுணர் ஒருவர் சரிபார்க்கவில்லை. ஒருவரின் உயிருக்கு ஆபத்து என்றால், முதலில் உங்கள் பகுதியின் அவசர எண்ணை அழையுங்கள்.</string>
 </resources>

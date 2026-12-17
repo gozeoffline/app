@@ -92,4 +92,5 @@
     <string name="card_not_found">Không tìm thấy thẻ; có thể gói đã bị gỡ.</string>
     <string name="card_unreadable">Không đọc được thẻ.</string>
     <string name="card_source">Nguồn: %1$s · %2$s</string>
+    <string name="card_not_checked">Chưa được chuyên gia sơ cứu kiểm tra. Nếu có tính mạng đang gặp nguy hiểm, hãy gọi số khẩn cấp tại nơi bạn ở trước.</string>
 </resources>

@@ -92,4 +92,5 @@
     <string name="card_not_found">Kart bulunamadı; paket kaldırılmış olabilir.</string>
     <string name="card_unreadable">Kart okunamadı.</string>
     <string name="card_source">Kaynak: %1$s · %2$s</string>
+    <string name="card_not_checked">Henüz bir ilk yardım uzmanı denetlemedi. Bir can tehlikedeyse önce bulunduğunuz yerin acil numarasını arayın.</string>
 </resources>

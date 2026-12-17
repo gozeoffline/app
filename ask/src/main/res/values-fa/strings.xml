@@ -92,4 +92,5 @@
     <string name="card_not_found">کارت پیدا نشد؛ شاید بسته حذف شده باشد.</string>
     <string name="card_unreadable">کارت خوانده نشد.</string>
     <string name="card_source">منبع: %1$s · %2$s</string>
+    <string name="card_not_checked">هنوز کارشناس کمک‌های اولیه آن را بررسی نکرده است. اگر جان کسی در خطر است، اول با شمارهٔ اضطراری محل خود تماس بگیرید.</string>
 </resources>

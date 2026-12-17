@@ -92,4 +92,5 @@
     <string name="card_not_found">Hindi nahanap ang card; baka naalis na ang package.</string>
     <string name="card_unreadable">Hindi mabasa ang card.</string>
     <string name="card_source">Pinagmulan: %1$s · %2$s</string>
+    <string name="card_not_checked">Hindi pa nasusuri ng isang eksperto sa first aid. Kung may buhay na nanganganib, tawagan muna ang lokal na emergency number.</string>
 </resources>

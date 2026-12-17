@@ -92,4 +92,5 @@
     <string name="card_not_found">ไม่พบการ์ด แพ็กเกจอาจถูกลบไปแล้ว</string>
     <string name="card_unreadable">อ่านการ์ดไม่ได้</string>
     <string name="card_source">แหล่งที่มา: %1$s · %2$s</string>
+    <string name="card_not_checked">ยังไม่ได้รับการตรวจสอบจากผู้เชี่ยวชาญด้านการปฐมพยาบาล หากมีชีวิตตกอยู่ในอันตราย ให้โทรหาหมายเลขฉุกเฉินในพื้นที่ของคุณก่อน</string>
 </resources>

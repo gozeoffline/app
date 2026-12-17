@@ -92,4 +92,5 @@
     <string name="card_not_found">کارڈ نہیں ملا؛ شاید پیکج ہٹا دیا گیا ہے۔</string>
     <string name="card_unreadable">کارڈ پڑھا نہیں جا سکا۔</string>
     <string name="card_source">ماخذ: %1$s · %2$s</string>
+    <string name="card_not_checked">ابھی تک ابتدائی طبی امداد کے کسی ماہر نے اسے نہیں جانچا۔ اگر کسی کی جان خطرے میں ہو تو پہلے اپنے علاقے کے ہنگامی نمبر پر کال کریں۔</string>
 </resources>

@@ -92,4 +92,5 @@
     <string name="card_not_found">ካርዱ አልተገኘም፤ ጥቅሉ ተወግዶ ሊሆን ይችላል።</string>
     <string name="card_unreadable">ካርዱን ማንበብ አልተቻለም።</string>
     <string name="card_source">ምንጭ፦ %1$s · %2$s</string>
+    <string name="card_not_checked">እስካሁን በመጀመሪያ እርዳታ ባለሙያ አልተረጋገጠም። የሰው ሕይወት አደጋ ላይ ከሆነ መጀመሪያ የአካባቢዎን የአደጋ ጊዜ ቁጥር ይደውሉ።</string>
 </resources>

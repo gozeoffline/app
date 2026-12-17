@@ -92,4 +92,5 @@
     <string name="card_not_found">Kartu tidak ditemukan; paket mungkin sudah dihapus.</string>
     <string name="card_unreadable">Kartu tidak dapat dibaca.</string>
     <string name="card_source">Sumber: %1$s · %2$s</string>
+    <string name="card_not_checked">Belum diperiksa oleh ahli pertolongan pertama. Jika ada nyawa dalam bahaya, hubungi dulu nomor darurat setempat.</string>
 </resources>

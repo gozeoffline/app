@@ -112,6 +112,15 @@ class Project(unittest.TestCase):
         self.change(vi.GUIDE, "|---|---|---|---|\n", "|---|---|---|---|\n| de | emergency phrases | A. Person, nurse | 2026-12-14 |\n")
         self.assertEqual([], vi.check_content(self.root))
 
+    def test_card_with_other_numbers_or_missing(self):
+        cards = (self.root / vi.PACKAGE).parent / "cards"
+        card = cards / "de_cpr-adult.md"
+        card.write_text(card.read_text(encoding="utf-8").replace("100", "10", 1), encoding="utf-8")
+        self.finds(vi.check_content, "de: cards/de_cpr-adult.md does not have the numbers")
+        self.assertEqual(vi.card_numbers("٣٠ و2"), [2, 30])
+        (cards / "fr_burns.md").unlink()
+        self.finds(vi.check_content, "fr: card file cards/fr_burns.md is missing")
+
     # code
 
     def test_fixed_texts_in_the_code(self):
@@ -143,6 +152,8 @@ class Project(unittest.TestCase):
     def test_translations_and_quotes_are_allowed(self):
         self.assertEqual([], vi.english_findings("goze/src/main/res/values-tr/strings.xml", "Ayarlar dosya"))
         self.assertEqual([], vi.english_findings("README.tr.md", "Uygulama ve ayarlar"))
+        self.assertEqual([], vi.english_findings("ask/src/main/assets/packages/emergency/cards/tr_burns.md", "Yardım için"))
+        self.assertNotEqual([], vi.english_findings("ask/src/main/assets/packages/emergency/cards/burns.md", "Yardım için"))
         self.assertEqual([], vi.english_findings("a/B.java", 'String s = "Sayfa yok"; // "Ayarlar"'))
         self.assertEqual([], vi.english_findings("a/B.java", "public final class ModelStore {}"))
 

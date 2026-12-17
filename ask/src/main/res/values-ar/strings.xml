@@ -92,4 +92,5 @@
     <string name="card_not_found">لم يُعثر على البطاقة؛ ربما أُزيلت الحزمة.</string>
     <string name="card_unreadable">تعذّرت قراءة البطاقة.</string>
     <string name="card_source">المصدر: %1$s · %2$s</string>
+    <string name="card_not_checked">لم يراجعه بعد خبير في الإسعافات الأولية. إذا كانت حياة شخص في خطر، فاتصل أولًا برقم الطوارئ المحلي.</string>
 </resources>
