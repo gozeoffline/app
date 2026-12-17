@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">ఈ ఫోన్‌లో ఇంటర్నెట్ లేకుండా సమాధానమిస్తుంది; సమాధానాలు తప్పు కావచ్చు.</string>
     <string name="ask_package_origin">ప్యాకేజీ: %1$s · %2$s</string>
     <string name="ask_ready_cards">సిద్ధమైన సమాచారం · మోడల్ లేకుండా</string>
+    <string name="ask_open_card">కార్డ్ తెరవండి: %1$s</string>
     <string name="ask_questions">ప్రశ్నలు</string>
     <string name="ask_save_pdf">PDF గా సేవ్ చేయండి</string>
     <string name="ask_choose_location">సేవ్ చేయాల్సిన చోటు ఎంచుకోండి</string>

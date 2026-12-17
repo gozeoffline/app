@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">이 휴대폰에서 인터넷 없이 답합니다. 답변이 틀릴 수 있습니다.</string>
     <string name="ask_package_origin">패키지: %1$s · %2$s</string>
     <string name="ask_ready_cards">준비된 정보 · 모델 없이</string>
+    <string name="ask_open_card">카드 열기: %1$s</string>
     <string name="ask_questions">질문</string>
     <string name="ask_save_pdf">PDF로 저장</string>
     <string name="ask_choose_location">저장할 위치를 선택하세요</string>

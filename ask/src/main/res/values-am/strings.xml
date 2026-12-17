@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">በዚህ ስልክ ላይ ያለ ኢንተርኔት ይመልሳል፤ መልሶች ስህተት ሊሆኑ ይችላሉ።</string>
     <string name="ask_package_origin">ጥቅል፦ %1$s · %2$s</string>
     <string name="ask_ready_cards">ዝግጁ መረጃ · ያለ ሞዴል</string>
+    <string name="ask_open_card">ካርዱን ክፈት፦ %1$s</string>
     <string name="ask_questions">ጥያቄዎች</string>
     <string name="ask_save_pdf">እንደ PDF አስቀምጥ</string>
     <string name="ask_choose_location">የሚቀመጥበትን ቦታ ይምረጡ</string>

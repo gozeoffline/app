@@ -5,6 +5,12 @@ Notable changes for users and for developers who use the services. The format fo
 
 ## [Unreleased]
 
+### Added
+
+- **Ask**: when a question is about the situation of a card (not breathing, bleeding, choking, earthquake…), a button
+  under the answer opens that card. The model chooses the card; on a phone it chose the right one for 11 of 12 such
+  questions, and sometimes adds one that does not fit, whose title shows it.
+
 ### Fixed
 
 - First-aid cards: a number and the word after it ("5–6 cm", "30 pushes") no longer break across two lines.

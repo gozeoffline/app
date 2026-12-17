@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">İnternet olmadan, bu telefonda cevap verir; cevaplar yanlış olabilir.</string>
     <string name="ask_package_origin">Paket: %1$s · %2$s</string>
     <string name="ask_ready_cards">Hazır bilgiler · model gerekmez</string>
+    <string name="ask_open_card">Kartı aç: %1$s</string>
     <string name="ask_questions">Sorular</string>
     <string name="ask_save_pdf">PDF olarak kaydet</string>
     <string name="ask_choose_location">Kaydedilecek yeri seçin</string>

@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">ตอบบนโทรศัพท์เครื่องนี้โดยไม่ใช้อินเทอร์เน็ต คำตอบอาจผิดได้</string>
     <string name="ask_package_origin">แพ็กเกจ: %1$s · %2$s</string>
     <string name="ask_ready_cards">ข้อมูลพร้อมใช้ · ไม่ต้องใช้โมเดล</string>
+    <string name="ask_open_card">เปิดการ์ด: %1$s</string>
     <string name="ask_questions">คำถาม</string>
     <string name="ask_save_pdf">บันทึกเป็น PDF</string>
     <string name="ask_choose_location">เลือกที่บันทึก</string>

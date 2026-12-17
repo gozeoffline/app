@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">Отвечает на этом телефоне без интернета; ответы могут быть ошибочными.</string>
     <string name="ask_package_origin">Пакет: %1$s · %2$s</string>
     <string name="ask_ready_cards">Готовая информация · без модели</string>
+    <string name="ask_open_card">Открыть карточку: %1$s</string>
     <string name="ask_questions">Вопросы</string>
     <string name="ask_save_pdf">Сохранить в PDF</string>
     <string name="ask_choose_location">Выберите, куда сохранить</string>

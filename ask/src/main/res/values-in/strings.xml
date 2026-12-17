@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">Menjawab di ponsel ini tanpa internet; jawaban bisa salah.</string>
     <string name="ask_package_origin">Paket: %1$s · %2$s</string>
     <string name="ask_ready_cards">Informasi siap · tanpa model</string>
+    <string name="ask_open_card">Buka kartu: %1$s</string>
     <string name="ask_questions">Pertanyaan</string>
     <string name="ask_save_pdf">Simpan sebagai PDF</string>
     <string name="ask_choose_location">Pilih tempat menyimpan</string>

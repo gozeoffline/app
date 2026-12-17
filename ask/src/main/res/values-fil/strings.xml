@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">Sumasagot sa teleponong ito nang walang internet; maaaring mali ang mga sagot.</string>
     <string name="ask_package_origin">Package: %1$s · %2$s</string>
     <string name="ask_ready_cards">Handang impormasyon · walang model</string>
+    <string name="ask_open_card">Buksan ang card: %1$s</string>
     <string name="ask_questions">Mga tanong</string>
     <string name="ask_save_pdf">I-save bilang PDF</string>
     <string name="ask_choose_location">Piliin kung saan ise-save</string>
