@@ -3,7 +3,7 @@
 3. Jeśli krew przesiąka, nie zdejmuj materiału: **połóż na nim kolejny** i uciskaj dalej.
 4. **Nie** wyciągaj przedmiotu wbitego w ranę. Uciskaj po obu jego stronach, nie na nim.
 5. Zagrażające życiu krwawienie z ręki lub nogi, którego ucisk nie zatrzymuje: opaska uciskowa.
-- 5–7 cm powyżej rany, nie na stawie.
+- 5–7 cm powyżej rany, nie na stawie.
 - Bez gotowej opaski: szeroki pas materiału i mocny patyk do skręcania.
 - Zaciskaj, aż krwawienie ustanie. To boli.
 - Zapisz godzinę. **Nie poluzowuj**; zrobią to ratownicy.

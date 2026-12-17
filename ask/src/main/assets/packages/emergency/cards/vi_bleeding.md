@@ -3,7 +3,7 @@
 3. Nếu máu thấm qua, đừng bỏ vải ra: **đặt thêm miếng khác lên trên** và tiếp tục ấn.
 4. **Không** rút vật đang cắm trong vết thương. Ấn ở hai bên, không ấn lên vật.
 5. Chảy máu ở tay hoặc chân không cầm được bằng ấn và đe dọa tính mạng: garô.
-- Trên vết thương 5–7 cm, không đặt lên khớp.
+- Trên vết thương 5–7 cm, không đặt lên khớp.
 - Không có garô sẵn: dải vải rộng và một que chắc để xoắn.
 - Siết đến khi máu ngừng chảy. Sẽ đau.
 - Ghi lại giờ. **Không nới lỏng**; nhân viên y tế sẽ làm việc đó.

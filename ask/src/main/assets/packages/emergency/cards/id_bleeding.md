@@ -3,7 +3,7 @@
 3. Jika darah merembes, jangan angkat kainnya: **tambahkan kain lain di atasnya** dan terus tekan.
 4. **Jangan** cabut benda yang menancap di luka. Tekan di kedua sisinya, bukan di atasnya.
 5. Perdarahan lengan atau kaki yang tidak berhenti dengan tekanan dan mengancam nyawa: torniket.
-- 5–7 cm di atas luka, tidak di atas sendi.
+- 5–7 cm di atas luka, tidak di atas sendi.
 - Tanpa torniket siap pakai: kain lebar dan tongkat kuat untuk memutarnya.
 - Kencangkan sampai perdarahan berhenti. Ini sakit.
 - Catat waktunya. **Jangan dilonggarkan**; petugas kesehatan yang akan melakukannya.

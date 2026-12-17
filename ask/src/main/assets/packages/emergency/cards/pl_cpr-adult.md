@@ -3,9 +3,9 @@
 3. Sprawdź oddech. **Wolne, głośne westchnienia (oddech agonalny) to nie jest prawidłowy oddech.** W razie wątpliwości działaj tak, jakby serce stanęło.
 4. Zacznij uciski klatki piersiowej, osoba leży na plecach na twardym podłożu:
 - Nasada jednej dłoni na środku klatki piersiowej (dolna połowa mostka), druga dłoń na niej, ręce wyprostowane.
-- Uciskaj mocno i szybko: **100–120 razy na minutę, na głębokość 5–6 cm**.
+- Uciskaj mocno i szybko: **100–120 razy na minutę, na głębokość 5–6 cm**.
 - Po każdym ucisku pozwól klatce w pełni się unieść. Bez przerw.
-5. Jeśli umiesz robić oddechy ratownicze: 30 uciśnięć, 2 oddechy. Jeśli nie: **tylko uciski, bez przerwy**.
+5. Jeśli umiesz robić oddechy ratownicze: 30 uciśnięć, 2 oddechy. Jeśli nie: **tylko uciski, bez przerwy**.
 6. Gdy pojawi się defibrylator (AED), włącz go i rób, co mówi. Każdy może go użyć.
 7. Kontynuuj, aż przejmą ratownicy, osoba się obudzi albo nie będziesz w stanie dalej.
 

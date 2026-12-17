@@ -3,7 +3,7 @@
 3. Se o sangue atravessar, não tire o pano: **coloque outro por cima** e continue pressionando.
 4. **Não** retire um objeto cravado no ferimento. Pressione dos dois lados, não em cima.
 5. Sangramento de braço ou perna que não para com pressão e ameaça a vida: torniquete.
-- 5–7 cm acima do ferimento, não sobre uma articulação.
+- 5–7 cm acima do ferimento, não sobre uma articulação.
 - Sem torniquete pronto: uma tira larga de pano e um pau firme para torcer.
 - Aperte até o sangramento parar. Dói.
 - Anote o horário. **Não afrouxe**; a equipe de saúde fará isso.

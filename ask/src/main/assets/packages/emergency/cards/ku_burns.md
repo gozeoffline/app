@@ -1,4 +1,4 @@
-1. Cihê şewitî **20 deqîqeyan** bixe bin ava sar a diherike; tavilê dest pê bike. Ava diherike tune: qumaşekî şil û sar.
+1. Cihê şewitî **20 deqîqeyan** bixe bin ava sar a diherike; tavilê dest pê bike. Ava diherike tune: qumaşekî şil û sar.
 2. Zêr û cilên nêzî şewatê derxe; **tiştê ku bi çerm ve zeliqiye nekişîne**.
 3. Piştî sarkirinê, naylona xwarinê sist deyne ser; bi hişkî nepêçe.
 4. Cemed, krem an tiştên rûnî wek nivîşk bi kar neyîne. Pilikan neteqîne.

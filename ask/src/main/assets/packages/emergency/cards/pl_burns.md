@@ -1,4 +1,4 @@
-1. Trzymaj oparzenie pod chłodną bieżącą wodą przez **20 minut**; zacznij od razu. Brak bieżącej wody: chłodny mokry materiał.
+1. Trzymaj oparzenie pod chłodną bieżącą wodą przez **20 minut**; zacznij od razu. Brak bieżącej wody: chłodny mokry materiał.
 2. Zdejmij biżuterię i ubranie w pobliżu oparzenia; **nie odrywaj tego, co przywarło do skóry**.
 3. Po schłodzeniu luźno połóż folię spożywczą; nie owijaj ciasno.
 4. Nie używaj lodu, kremów ani tłustych rzeczy jak masło. Nie przekłuwaj pęcherzy.

@@ -1,4 +1,4 @@
-1. Aliri luka bakar dengan air mengalir yang sejuk selama **20 menit**; segera mulai. Tanpa air mengalir: kain basah yang sejuk.
+1. Aliri luka bakar dengan air mengalir yang sejuk selama **20 menit**; segera mulai. Tanpa air mengalir: kain basah yang sejuk.
 2. Lepaskan perhiasan dan pakaian di dekat luka bakar; **jangan tarik yang menempel di kulit**.
 3. Setelah didinginkan, letakkan plastik pembungkus makanan dengan longgar; jangan dibalut ketat.
 4. Jangan pakai es, krim, atau bahan berminyak seperti mentega. Jangan pecahkan lepuh.

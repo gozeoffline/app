@@ -3,7 +3,7 @@
 3. Kung tumagos ang dugo, huwag alisin ang tela: **magpatong ng isa pa** at ituloy ang pagdiin.
 4. **Huwag** bunutin ang bagay na nakabaon sa sugat. Diinan ang magkabilang gilid nito, hindi ang ibabaw.
 5. Pagdurugo sa braso o binti na hindi tumitigil sa diin at nagbabanta sa buhay: tourniquet.
-- 5–7 cm sa itaas ng sugat, hindi sa ibabaw ng kasukasuan.
+- 5–7 cm sa itaas ng sugat, hindi sa ibabaw ng kasukasuan.
 - Walang nakahandang tourniquet: malapad na piraso ng tela at matibay na patpat na pampilipit.
 - Higpitan hanggang tumigil ang pagdurugo. Masakit ito.
 - Isulat ang oras. **Huwag luwagan**; ang mga health worker ang gagawa nito.

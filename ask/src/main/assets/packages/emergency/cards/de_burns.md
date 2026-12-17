@@ -1,4 +1,4 @@
-1. Die Verbrennung **20 Minuten** unter kühles fließendes Wasser halten; sofort beginnen. Kein fließendes Wasser: ein kühles nasses Tuch.
+1. Die Verbrennung **20 Minuten** unter kühles fließendes Wasser halten; sofort beginnen. Kein fließendes Wasser: ein kühles nasses Tuch.
 2. Schmuck und Kleidung nahe der Verbrennung entfernen; **nichts abziehen, was an der Haut klebt**.
 3. Nach dem Kühlen Frischhaltefolie locker auflegen; nicht fest wickeln.
 4. Kein Eis, keine Cremes und nichts Fettiges wie Butter. Blasen nicht öffnen.

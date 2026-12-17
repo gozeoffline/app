@@ -1,5 +1,5 @@
 - Nenda mahali pa juu; ukiwa jengoni, panda ghorofa ya juu. Ukiambiwa uhame, ondoka mara moja.
-- **Usitembee wala kuendesha gari ndani ya maji ya mafuriko.** Sentimita 15 za maji yanayokwenda kasi zinaweza kumwangusha mtu mzima, sentimita 30 kubeba magari mengi, sentimita 60 magari makubwa zaidi.
+- **Usitembee wala kuendesha gari ndani ya maji ya mafuriko.** Sentimita 15 za maji yanayokwenda kasi zinaweza kumwangusha mtu mzima, sentimita 30 kubeba magari mengi, sentimita 60 magari makubwa zaidi.
 - Kabla maji hayajaingia, na ikiwa salama tu, zima umeme na gesi. Kaa mbali na nyaya zilizo majini.
 - Maji ya mafuriko ni machafu: osha ngozi iliyoguswa nayo kwa sabuni na maji safi.
 - Mtu akizama na hujafunzwa, usiingie majini: mpe kamba, tawi au kitu kinachoelea. Aliyeokolewa asipopumua: pumzi 5, kisha kukandamiza kifua (kadi ya mtoto au ya mtu mzima).

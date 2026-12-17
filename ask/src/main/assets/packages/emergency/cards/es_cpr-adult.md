@@ -3,9 +3,9 @@
 3. Observe su respiración. **Las bocanadas lentas y ruidosas no son respiración normal.** Si duda, actúe como si el corazón se hubiera parado.
 4. Empiece las compresiones con la persona boca arriba sobre una superficie firme:
 - Talón de una mano en el centro del pecho (mitad inferior del esternón), la otra mano encima, brazos rectos.
-- Empuje fuerte y rápido: **100–120 por minuto, 5–6 cm de profundidad**.
+- Empuje fuerte y rápido: **100–120 por minuto, 5–6 cm de profundidad**.
 - Deje que el pecho vuelva a subir del todo tras cada compresión. No pare.
-5. Si sabe dar respiraciones de rescate: 30 compresiones, 2 respiraciones. Si no: **solo compresiones, sin parar**.
+5. Si sabe dar respiraciones de rescate: 30 compresiones, 2 respiraciones. Si no: **solo compresiones, sin parar**.
 6. Si llega un desfibrilador (DEA), enciéndalo y haga lo que diga. Cualquiera puede usarlo.
 7. Siga hasta que la ayuda le releve, la persona despierte o ya no pueda continuar.
 
