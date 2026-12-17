@@ -1,4 +1,4 @@
-1. Yanığı **20 dakika** serin akan suyun altında tutun; hemen başlayın. Akan su yoksa serin ıslak bez.
+1. Yanığı **20 dakika** serin akan suyun altında tutun; hemen başlayın. Akan su yoksa serin ıslak bez.
 2. Yanığın yakınındaki takı ve giysiyi çıkarın; **deriye yapışanı çekmeyin**.
 3. Soğuttuktan sonra üstüne gevşekçe streç film serin; sıkıca sarmayın.
 4. Buz, krem ya da tereyağı gibi yağlı şeyler kullanmayın. Su toplayan yeri patlatmayın.

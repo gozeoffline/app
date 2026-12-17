@@ -3,6 +3,12 @@
 Notable changes for users and for developers who use the services. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- First-aid cards: a number and the word after it ("5–6 cm", "30 pushes") no longer break across two lines.
+
 ## [0.4] - 2026-12-17
 
 First public version.

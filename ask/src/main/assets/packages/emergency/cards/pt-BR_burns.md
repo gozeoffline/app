@@ -1,4 +1,4 @@
-1. Deixe a queimadura sob água fria corrente por **20 minutos**; comece já. Sem água corrente: um pano frio e molhado.
+1. Deixe a queimadura sob água fria corrente por **20 minutos**; comece já. Sem água corrente: um pano frio e molhado.
 2. Tire joias e roupas perto da queimadura; **não puxe o que estiver grudado na pele**.
 3. Depois de esfriar, cubra com filme plástico sem apertar; não enrole apertado.
 4. Não use gelo, cremes nem coisas gordurosas como manteiga. Não estoure bolhas.

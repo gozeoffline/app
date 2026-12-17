@@ -3,7 +3,7 @@
 3. Si la sangre traspasa, no levante el paño: **ponga otro encima** y siga presionando.
 4. **No** saque un objeto clavado en la herida. Presione a ambos lados, no encima.
 5. Hemorragia de brazo o pierna que no para con presión y amenaza la vida: torniquete.
-- 5–7 cm por encima de la herida, no sobre una articulación.
+- 5–7 cm por encima de la herida, no sobre una articulación.
 - Sin torniquete preparado: una tira ancha de tela y un palo firme para girarla.
 - Apriete hasta que pare la hemorragia. Duele.
 - Anote la hora. **No lo afloje**; lo harán los sanitarios.

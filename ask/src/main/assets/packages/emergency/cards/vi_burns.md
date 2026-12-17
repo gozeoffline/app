@@ -1,4 +1,4 @@
-1. Để vết bỏng dưới vòi nước mát đang chảy trong **20 phút**; bắt đầu ngay. Không có nước chảy: khăn ướt mát.
+1. Để vết bỏng dưới vòi nước mát đang chảy trong **20 phút**; bắt đầu ngay. Không có nước chảy: khăn ướt mát.
 2. Tháo trang sức và quần áo gần vết bỏng; **không giật những gì dính vào da**.
 3. Sau khi làm mát, phủ màng bọc thực phẩm lỏng lên; không quấn chặt.
 4. Không dùng đá, kem hay thứ có dầu mỡ như bơ. Không chọc vỡ bọng nước.

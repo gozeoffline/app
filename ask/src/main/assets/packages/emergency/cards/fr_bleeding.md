@@ -3,7 +3,7 @@
 3. Si le sang traverse, ne retirez pas le tissu : **ajoutez-en un autre par-dessus** et continuez d'appuyer.
 4. Ne retirez **pas** un objet planté dans la plaie. Appuyez des deux côtés, pas dessus.
 5. Saignement d'un bras ou d'une jambe que la pression n'arrête pas et qui menace la vie : garrot.
-- 5–7 cm au-dessus de la plaie, pas sur une articulation.
+- 5–7 cm au-dessus de la plaie, pas sur une articulation.
 - Sans garrot tout prêt : une large bande de tissu et un bâton solide pour la tordre.
 - Serrez jusqu'à l'arrêt du saignement. Cela fait mal.
 - Notez l'heure. **Ne le desserrez pas** ; les secours s'en chargeront.

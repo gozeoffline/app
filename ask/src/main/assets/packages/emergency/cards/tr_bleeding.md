@@ -3,7 +3,7 @@
 3. Kan bezden geçerse bezi kaldırmayın: **üstüne bir tane daha koyun** ve bastırmayı sürdürün.
 4. Yaraya saplanmış cismi **çıkarmayın**. Üstüne değil, iki yanına bastırın.
 5. Kol ya da bacakta bastırmakla durmayan, hayatı tehdit eden kanama: turnike.
-- Yaranın 5–7 cm yukarısına, eklemin üstüne gelmeden.
+- Yaranın 5–7 cm yukarısına, eklemin üstüne gelmeden.
 - Hazır turnike yoksa: geniş bir bez şerit ve bükmek için sağlam bir çubuk.
 - Kanama durana kadar sıkın. Acıtır.
 - Saati yazın. **Gevşetmeyin**; bunu sağlık görevlileri yapar.

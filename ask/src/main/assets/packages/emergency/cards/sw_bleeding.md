@@ -3,7 +3,7 @@
 3. Damu ikipenya, usiondoe kitambaa: **weka kingine juu yake** na uendelee kukandamiza.
 4. **Usichomoe** kitu kilichokwama kwenye jeraha. Kandamiza pande zake mbili, si juu yake.
 5. Damu ya mkono au mguu isiyokoma kwa kukandamiza na inayohatarisha maisha: kifungo (tourniquet).
-- Sentimita 5–7 juu ya jeraha, si juu ya kiungo.
+- Sentimita 5–7 juu ya jeraha, si juu ya kiungo.
 - Bila kifungo kilichotengenezwa: kipande kipana cha kitambaa na fimbo imara ya kukisokota.
 - Kaza hadi damu ikome. Inauma.
 - Andika saa. **Usikilegeze**; wahudumu wa afya watafanya hivyo.

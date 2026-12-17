@@ -1,4 +1,4 @@
-1. Tenete l'ustione sotto acqua fresca corrente per **20 minuti**; iniziate subito. Senza acqua corrente: un panno fresco e bagnato.
+1. Tenete l'ustione sotto acqua fresca corrente per **20 minuti**; iniziate subito. Senza acqua corrente: un panno fresco e bagnato.
 2. Togliete gioielli e vestiti vicino all'ustione; **non strappate ciò che è attaccato alla pelle**.
 3. Dopo il raffreddamento, appoggiate pellicola trasparente senza stringere; non avvolgetela stretta.
 4. Niente ghiaccio, creme o sostanze grasse come il burro. Non bucate le vesciche.

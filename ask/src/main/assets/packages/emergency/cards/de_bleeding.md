@@ -3,7 +3,7 @@
 3. Wenn Blut durchsickert, das Tuch nicht abnehmen: **ein weiteres darauflegen** und weiter drücken.
 4. Einen Gegenstand in der Wunde **nicht** herausziehen. Auf beide Seiten daneben drücken, nicht darauf.
 5. Lebensbedrohliche Blutung an Arm oder Bein, die durch Druck nicht stoppt: Abbinden.
-- 5–7 cm oberhalb der Wunde, nicht über einem Gelenk.
+- 5–7 cm oberhalb der Wunde, nicht über einem Gelenk.
 - Ohne fertiges Tourniquet: ein breiter Stoffstreifen und ein fester Stab zum Drehen.
 - Fest anziehen, bis die Blutung stoppt. Es tut weh.
 - Uhrzeit notieren. **Nicht lockern**; das macht das Rettungspersonal.

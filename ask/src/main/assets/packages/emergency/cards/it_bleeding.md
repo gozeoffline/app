@@ -3,7 +3,7 @@
 3. Se il sangue passa, non togliete il panno: **mettetene un altro sopra** e continuate a premere.
 4. **Non** estraete un oggetto conficcato nella ferita. Premete ai due lati, non sopra.
 5. Emorragia di braccio o gamba che la pressione non ferma e che minaccia la vita: laccio emostatico.
-- 5–7 cm sopra la ferita, non su un'articolazione.
+- 5–7 cm sopra la ferita, non su un'articolazione.
 - Senza laccio pronto: una striscia larga di stoffa e un bastone robusto per torcerla.
 - Stringete finché l'emorragia si ferma. Fa male.
 - Annotate l'ora. **Non allentatelo**; lo faranno i soccorritori.

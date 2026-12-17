@@ -3,9 +3,9 @@
 3. Tingnan ang kanyang paghinga. **Ang mabagal at maingay na paghingal ay hindi normal na paghinga.** Kung hindi sigurado, ituring na tumigil ang puso.
 4. Simulan ang pagdiin sa dibdib habang nakahiga siya nang patihaya sa matigas na sahig:
 - Ilagay ang sakong ng isang palad sa gitna ng dibdib (ibabang kalahati ng buto ng dibdib), ang isa pang kamay sa ibabaw, tuwid ang mga braso.
-- Diinan nang malakas at mabilis: **100–120 bawat minuto, 5–6 cm ang lalim**.
+- Diinan nang malakas at mabilis: **100–120 bawat minuto, 5–6 cm ang lalim**.
 - Hayaang bumalik nang buo ang dibdib pagkatapos ng bawat diin. Huwag tumigil.
-5. Kung sanay ka sa rescue breath: 30 diin, 2 hinga. Kung hindi: **diin lang, walang tigil**.
+5. Kung sanay ka sa rescue breath: 30 diin, 2 hinga. Kung hindi: **diin lang, walang tigil**.
 6. Kung may dumating na defibrillator (AED), buksan ito at sundin ang sinasabi nito. Kahit sino ay puwedeng gumamit nito.
 7. Ituloy hanggang pumalit ang mga tagasagip, magising ang tao, o hindi mo na kaya.
 
