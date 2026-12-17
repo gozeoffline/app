@@ -92,4 +92,5 @@
     <string name="card_not_found">Карточка не найдена; возможно, пакет удалён.</string>
     <string name="card_unreadable">Не удалось прочитать карточку.</string>
     <string name="card_source">Источник: %1$s · %2$s</string>
+    <string name="card_not_checked">Пока не проверено специалистом по первой помощи. Если жизнь в опасности, сначала позвоните по местному номеру экстренной помощи.</string>
 </resources>

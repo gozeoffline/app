@@ -92,4 +92,5 @@
     <string name="card_not_found">కార్డు కనుగొనబడలేదు; ప్యాకేజీ తీసివేయబడి ఉండవచ్చు.</string>
     <string name="card_unreadable">కార్డును చదవలేకపోయింది.</string>
     <string name="card_source">మూలం: %1$s · %2$s</string>
+    <string name="card_not_checked">దీన్ని ఇంకా ప్రథమ చికిత్స నిపుణులు ఎవరూ తనిఖీ చేయలేదు. ఎవరి ప్రాణమైనా ప్రమాదంలో ఉంటే, ముందుగా మీ ప్రాంతంలోని అత్యవసర నంబర్‌కు కాల్ చేయండి.</string>
 </resources>

@@ -92,4 +92,5 @@
     <string name="card_not_found">Kart nehat dîtin; dibe ku pakêt hatibe rakirin.</string>
     <string name="card_unreadable">Kart nehat xwendin.</string>
     <string name="card_source">Çavkanî: %1$s · %2$s</string>
+    <string name="card_not_checked">Hê ji aliyê pisporekî alîkariya pêşîn ve nehatiye kontrolkirin. Ger jiyanek di xeterê de be, pêşî li hejmara acîl a herêma xwe bigerin.</string>
 </resources>

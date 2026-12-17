@@ -1,0 +1,62 @@
+# First-aid and disaster cards
+
+The built-in Ask package (`ask/src/main/assets/packages/emergency`) carries 12 cards. They open without a model and
+without internet, from the empty Ask screen.
+
+## Status
+
+- **No first-aid expert has checked them yet.** The card screen says so above the text, in every language, and tells the
+  reader to call the local emergency number first when a life is in danger.
+- The English text is the original. The other 29 languages are machine translations and the card screen says so; none
+  has been checked by a native speaker. A review is recorded in [localization.md](localization.md#reviews), and only then
+  may the notice change.
+- `scripts/verify-i18n.py` checks that every card file exists and that each translation keeps every number of the
+  English card (rates, depths, counts, minutes, centimetres), in any script.
+
+## How the cards were written
+
+The texts are written in our own words from the sources below; no source text is copied. Each card names its sources and
+says that they have not reviewed or endorsed it.
+
+| Card | Sources |
+|---|---|
+| Adult not breathing (`cpr-adult`) | ERC 2025, RCUK 2025 |
+| Child or baby not breathing (`cpr-child`) | RCUK 2025, OGL |
+| Unconscious but breathing (`unconscious-breathing`) | RCUK 2025, St John Ambulance |
+| Severe bleeding (`bleeding`) | RCUK 2025, WHO, OGL |
+| Choking (`choking`) | RCUK 2025, OGL |
+| Burns (`burns`) | OGL |
+| Broken bones, neck or back injury (`fracture-spine`) | RCUK 2025, WHO, OGL |
+| Too cold, too hot (`cold-heat`) | RCUK 2025, OGL |
+| Earthquake (`earthquake`) | CDC, USGS, AFAD |
+| Fire, smoke, carbon monoxide (`fire-smoke`) | CDC, OGL |
+| Flood (`flood`) | NWS, CDC, RCUK 2025, OGL |
+| Lost (`lost`) | NPS |
+
+- **ERC**: European Resuscitation Council Guidelines 2025, Adult Basic Life Support (doi 10.1016/j.resuscitation.2025.110771).
+- **RCUK 2025**: Resuscitation Council UK, 2025 guidelines: adult basic life support, paediatric basic life support, first
+  aid (https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines). Their text may not be reproduced or
+  changed without permission, so it is not.
+- **WHO**: Community First Aid Responder pocket guide.
+- **St John Ambulance**: recovery position (https://www.sja.org.uk/first-aid-advice/recovery-position/).
+- **OGL**: UK public sector information licensed under the Open Government Licence v3.0, adapted, for example
+  https://www.gov.uk/government/publications/make-your-home-safe-from-fire and
+  https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do.
+- **CDC**: US Centers for Disease Control and Prevention, earthquake, flood and carbon monoxide safety pages. Use of
+  this material does not imply endorsement by CDC or the US government.
+- **USGS**: https://www.usgs.gov/faqs/what-should-i-do-during-earthquake
+- **NWS**: https://www.weather.gov/safety/flood-turn-around-dont-drown
+- **NPS**: https://www.nps.gov/articles/gtgemergencyplan.htm
+- **AFAD**: Disaster and Emergency Management Authority of Türkiye, advice during an earthquake. Read as quoted by
+  others; the original page could not be opened and still has to be compared.
+
+## Open questions for the expert
+
+1. Infant compressions: two fingers (used now) or two thumbs encircling the chest (RCUK 2025)?
+2. An injured, unconscious person who vomits, with one helper: turn them or not?
+3. Bleeding: should the card say to raise the arm or leg?
+4. Burns: is the warning against ice, creams and greasy things right and enough?
+5. Crush injury under rubble: there is no card, because no source was found.
+6. Rescue breaths: does the card need a sentence about the fear of infection?
+
+Not written yet: chest pain and stroke, severe allergy, low blood sugar, seizure, poisoning, snake bite, childbirth.

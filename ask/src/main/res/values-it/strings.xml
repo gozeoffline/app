@@ -92,4 +92,5 @@
     <string name="card_not_found">Scheda non trovata; il pacchetto potrebbe essere stato rimosso.</string>
     <string name="card_unreadable">Impossibile leggere la scheda.</string>
     <string name="card_source">Fonte: %1$s · %2$s</string>
+    <string name="card_not_checked">Non ancora verificato da un esperto di primo soccorso. Se una vita è in pericolo, chiama prima il numero di emergenza locale.</string>
 </resources>

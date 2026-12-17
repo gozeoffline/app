@@ -92,4 +92,5 @@
     <string name="card_not_found">Nie znaleziono karty; pakiet mógł zostać usunięty.</string>
     <string name="card_unreadable">Nie udało się odczytać karty.</string>
     <string name="card_source">Źródło: %1$s · %2$s</string>
+    <string name="card_not_checked">Jeszcze nie sprawdzone przez eksperta od pierwszej pomocy. Jeśli życie jest zagrożone, najpierw zadzwoń pod lokalny numer alarmowy.</string>
 </resources>

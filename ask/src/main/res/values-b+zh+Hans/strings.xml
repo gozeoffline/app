@@ -92,4 +92,5 @@
     <string name="card_not_found">找不到卡片；数据包可能已被移除。</string>
     <string name="card_unreadable">无法读取卡片。</string>
     <string name="card_source">来源：%1$s · %2$s</string>
+    <string name="card_not_checked">尚未经过急救专家审核。如有生命危险，请先拨打当地急救电话。</string>
 </resources>

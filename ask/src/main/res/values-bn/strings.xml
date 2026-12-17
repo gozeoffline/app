@@ -92,4 +92,5 @@
     <string name="card_not_found">কার্ড পাওয়া যায়নি; হয়তো প্যাকেজ সরানো হয়েছে।</string>
     <string name="card_unreadable">কার্ড পড়া যায়নি।</string>
     <string name="card_source">উৎস: %1$s · %2$s</string>
+    <string name="card_not_checked">এখনও কোনো প্রাথমিক চিকিৎসা বিশেষজ্ঞ এটি যাচাই করেননি। কারও জীবন বিপদে থাকলে আগে আপনার এলাকার জরুরি নম্বরে ফোন করুন।</string>
 </resources>

@@ -208,6 +208,7 @@ def check_content(root):
                     and len(b.get("cards", [])) == len(package.get("cards", [])))
         if not complete:
             found.append(f"{PACKAGE}: {t} is incomplete")
+    found += check_cards(root, package)
     guide = (root / GUIDE).read_text(encoding="utf-8")
     for t in phrases.get("reviewed", []):
         if t != "en" and not re.search(rf"(?m)^\| *`?{re.escape(t)}`? *\| *emergency phrases *\| *[^|\s][^|]*\| *\d{{4}}-\d\d-\d\d",
@@ -217,6 +218,30 @@ def check_content(root):
         languages = {t.split("-")[0] for t in tags}
         found += [f"{STORE}/{d.name}: not a language of Goze" for d in (root / STORE).iterdir()
                   if d.is_dir() and d.name.split("-")[0] not in languages]
+    return found
+
+
+def card_numbers(text):
+    """The numbers of a card in any script: a translation must keep every dose, count and depth of the English one."""
+    text = "".join(str(unicodedata.decimal(ch)) if unicodedata.decimal(ch, None) is not None else ch for ch in text)
+    return sorted(int(n) for n in re.findall(r"\d+", text))
+
+
+def check_cards(root, package):
+    """Every card file of the built-in package is there, and each translated card has the numbers of the English one."""
+    found = []
+    folder = (root / PACKAGE).parent
+    english = package.get("cards", [])
+    lists = [("en", english)] + [(t, b.get("cards", [])) for t, b in package.get("translations", {}).items()]
+    for t, cards in lists:
+        for i, c in enumerate(cards):
+            path = folder / c.get("file", "")
+            if not path.is_file():
+                found.append(f"{PACKAGE}: {t}: card file {c.get('file')} is missing")
+            elif t != "en" and i < len(english) and (folder / english[i]["file"]).is_file():
+                original = (folder / english[i]["file"]).read_text(encoding="utf-8")
+                if card_numbers(path.read_text(encoding="utf-8")) != card_numbers(original):
+                    found.append(f"{PACKAGE}: {t}: {c['file']} does not have the numbers of {english[i]['file']}")
     return found
 
 
@@ -337,7 +362,7 @@ def is_translation(name):
     """Content in other languages, kept apart from the technical text."""
     return bool(re.search(r"/values-(?!night|v\d)|(^|/)licenses/|\.[a-z]{2,3}(-\w+)?\.md$|^docs/[a-z]{2}(-\w+)?/|"
                           r"^benchmarks/.*\.(txt|tsv)$|^fastlane/metadata/android/(?!en)|^scripts/.*-requirements\.txt$", name)) \
-        or name in (PHRASES, PACKAGE)
+        or name in (PHRASES, PACKAGE) or bool(re.search(r"/packages/[^/]+/cards/[a-z]{2,3}(-\w+)?_[^/]+\.md$", name))
 
 
 def words(text):

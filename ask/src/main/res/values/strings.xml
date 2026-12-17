@@ -92,4 +92,5 @@
     <string name="card_not_found">Card not found; the package may have been removed.</string>
     <string name="card_unreadable">Could not read the card.</string>
     <string name="card_source">Source: %1$s · %2$s</string>
+    <string name="card_not_checked">Not yet checked by a first-aid expert. If a life is in danger, call your local emergency number first.</string>
 </resources>

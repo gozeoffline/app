@@ -92,4 +92,5 @@
     <string name="card_not_found">کارت ونه موندل شو؛ کېدای شي بسته لرې شوې وي.</string>
     <string name="card_unreadable">کارت ونه لوستل شو.</string>
     <string name="card_source">سرچینه: %1$s · %2$s</string>
+    <string name="card_not_checked">لا تر اوسه د لومړنیو مرستو کوم کارپوه نه دی کتلی. که د چا ژوند په خطر کې وي، لومړی د خپلې سیمې بیړني شمېرې ته زنګ ووهئ.</string>
 </resources>

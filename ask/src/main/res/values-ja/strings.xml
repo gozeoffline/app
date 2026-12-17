@@ -92,4 +92,5 @@
     <string name="card_not_found">カードが見つかりません。パッケージが削除された可能性があります。</string>
     <string name="card_unreadable">カードを読み込めません。</string>
     <string name="card_source">出典: %1$s · %2$s</string>
+    <string name="card_not_checked">まだ応急手当の専門家による確認を受けていません。命にかかわる場合は、まず地域の緊急通報番号に電話してください。</string>
 </resources>

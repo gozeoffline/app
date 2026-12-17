@@ -92,4 +92,5 @@
     <string name="card_not_found">Картку не знайдено; можливо, пакет видалено.</string>
     <string name="card_unreadable">Не вдалося прочитати картку.</string>
     <string name="card_source">Джерело: %1$s · %2$s</string>
+    <string name="card_not_checked">Ще не перевірено фахівцем із першої допомоги. Якщо життя в небезпеці, спершу зателефонуйте за місцевим номером екстреної допомоги.</string>
 </resources>

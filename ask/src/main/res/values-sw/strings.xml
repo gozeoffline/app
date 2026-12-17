@@ -92,4 +92,5 @@
     <string name="card_not_found">Kadi haikupatikana; huenda kifurushi kimeondolewa.</string>
     <string name="card_unreadable">Kadi haikuweza kusomwa.</string>
     <string name="card_source">Chanzo: %1$s · %2$s</string>
+    <string name="card_not_checked">Bado haijakaguliwa na mtaalamu wa huduma ya kwanza. Ikiwa maisha yako hatarini, piga kwanza namba ya dharura ya eneo lako.</string>
 </resources>

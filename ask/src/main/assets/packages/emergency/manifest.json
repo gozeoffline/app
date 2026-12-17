@@ -20,7 +20,56 @@
     "There's a fire at home. How do I get out safely?",
     "Flood water is rising. What should I do?"
   ],
-  "cards": [],
+  "cards": [
+    {
+      "title": "Not responding, not breathing normally (adult)",
+      "file": "cards/cpr-adult.md"
+    },
+    {
+      "title": "Not responding, not breathing normally (child or baby)",
+      "file": "cards/cpr-child.md"
+    },
+    {
+      "title": "Not responding, but breathing normally",
+      "file": "cards/unconscious-breathing.md"
+    },
+    {
+      "title": "Severe bleeding",
+      "file": "cards/bleeding.md"
+    },
+    {
+      "title": "Choking",
+      "file": "cards/choking.md"
+    },
+    {
+      "title": "Burns",
+      "file": "cards/burns.md"
+    },
+    {
+      "title": "Broken bone, neck or back injury",
+      "file": "cards/fracture-spine.md"
+    },
+    {
+      "title": "Too cold, too hot",
+      "file": "cards/cold-heat.md"
+    },
+    {
+      "title": "Earthquake",
+      "file": "cards/earthquake.md"
+    },
+    {
+      "title": "Fire, smoke, carbon monoxide",
+      "file": "cards/fire-smoke.md"
+    },
+    {
+      "title": "Flood",
+      "file": "cards/flood.md"
+    },
+    {
+      "title": "Lost",
+      "file": "cards/lost.md"
+    }
+  ],
   "translations": {
     "zh-Hans": {
       "name": "紧急情况",
@@ -35,6 +84,56 @@
         "我在野外迷路了，该怎么办？",
         "家里着火了，怎样安全逃出去？",
         "洪水在上涨，我该怎么办？"
+      ],
+      "cards": [
+        {
+          "title": "没有反应，呼吸不正常（成人）",
+          "file": "cards/zh-Hans_cpr-adult.md"
+        },
+        {
+          "title": "没有反应，呼吸不正常（儿童或婴儿）",
+          "file": "cards/zh-Hans_cpr-child.md"
+        },
+        {
+          "title": "没有反应，但呼吸正常",
+          "file": "cards/zh-Hans_unconscious-breathing.md"
+        },
+        {
+          "title": "严重出血",
+          "file": "cards/zh-Hans_bleeding.md"
+        },
+        {
+          "title": "异物卡喉",
+          "file": "cards/zh-Hans_choking.md"
+        },
+        {
+          "title": "烧伤烫伤",
+          "file": "cards/zh-Hans_burns.md"
+        },
+        {
+          "title": "骨折、颈部或背部受伤",
+          "file": "cards/zh-Hans_fracture-spine.md"
+        },
+        {
+          "title": "过冷、过热",
+          "file": "cards/zh-Hans_cold-heat.md"
+        },
+        {
+          "title": "地震",
+          "file": "cards/zh-Hans_earthquake.md"
+        },
+        {
+          "title": "火灾、烟雾、一氧化碳",
+          "file": "cards/zh-Hans_fire-smoke.md"
+        },
+        {
+          "title": "洪水",
+          "file": "cards/zh-Hans_flood.md"
+        },
+        {
+          "title": "迷路",
+          "file": "cards/zh-Hans_lost.md"
+        }
       ]
     },
     "hi": {
@@ -50,6 +149,56 @@
         "जंगल में रास्ता नहीं मिल रहा। मुझे क्या करना चाहिए?",
         "घर में आग लगी है। सुरक्षित बाहर कैसे निकलूँ?",
         "बाढ़ का पानी बढ़ रहा है। मुझे क्या करना चाहिए?"
+      ],
+      "cards": [
+        {
+          "title": "जवाब नहीं दे रहा, सामान्य साँस नहीं ले रहा (वयस्क)",
+          "file": "cards/hi_cpr-adult.md"
+        },
+        {
+          "title": "जवाब नहीं दे रहा, सामान्य साँस नहीं ले रहा (बच्चा या शिशु)",
+          "file": "cards/hi_cpr-child.md"
+        },
+        {
+          "title": "जवाब नहीं दे रहा, पर सामान्य साँस ले रहा है",
+          "file": "cards/hi_unconscious-breathing.md"
+        },
+        {
+          "title": "बहुत ज़्यादा खून बहना",
+          "file": "cards/hi_bleeding.md"
+        },
+        {
+          "title": "गले में कुछ फँस गया",
+          "file": "cards/hi_choking.md"
+        },
+        {
+          "title": "जलना",
+          "file": "cards/hi_burns.md"
+        },
+        {
+          "title": "हड्डी टूटना, गर्दन या पीठ की चोट",
+          "file": "cards/hi_fracture-spine.md"
+        },
+        {
+          "title": "बहुत ठंड, बहुत गर्मी",
+          "file": "cards/hi_cold-heat.md"
+        },
+        {
+          "title": "भूकंप",
+          "file": "cards/hi_earthquake.md"
+        },
+        {
+          "title": "आग, धुआँ, कार्बन मोनोऑक्साइड",
+          "file": "cards/hi_fire-smoke.md"
+        },
+        {
+          "title": "बाढ़",
+          "file": "cards/hi_flood.md"
+        },
+        {
+          "title": "रास्ता भटक गए",
+          "file": "cards/hi_lost.md"
+        }
       ]
     },
     "es": {
@@ -65,6 +214,56 @@
         "Me he perdido en la naturaleza. ¿Qué hago?",
         "Hay un incendio en casa. ¿Cómo salgo sin peligro?",
         "El agua de la inundación está subiendo. ¿Qué hago?"
+      ],
+      "cards": [
+        {
+          "title": "No responde, no respira con normalidad (adulto)",
+          "file": "cards/es_cpr-adult.md"
+        },
+        {
+          "title": "No responde, no respira con normalidad (niño o bebé)",
+          "file": "cards/es_cpr-child.md"
+        },
+        {
+          "title": "No responde, pero respira con normalidad",
+          "file": "cards/es_unconscious-breathing.md"
+        },
+        {
+          "title": "Hemorragia grave",
+          "file": "cards/es_bleeding.md"
+        },
+        {
+          "title": "Atragantamiento",
+          "file": "cards/es_choking.md"
+        },
+        {
+          "title": "Quemaduras",
+          "file": "cards/es_burns.md"
+        },
+        {
+          "title": "Fractura, lesión de cuello o espalda",
+          "file": "cards/es_fracture-spine.md"
+        },
+        {
+          "title": "Demasiado frío, demasiado calor",
+          "file": "cards/es_cold-heat.md"
+        },
+        {
+          "title": "Terremoto",
+          "file": "cards/es_earthquake.md"
+        },
+        {
+          "title": "Fuego, humo, monóxido de carbono",
+          "file": "cards/es_fire-smoke.md"
+        },
+        {
+          "title": "Inundación",
+          "file": "cards/es_flood.md"
+        },
+        {
+          "title": "Perdido",
+          "file": "cards/es_lost.md"
+        }
       ]
     },
     "ar": {
@@ -80,6 +279,56 @@
         "ضللت الطريق في الطبيعة. ماذا أفعل؟",
         "هناك حريق في المنزل. كيف أخرج بأمان؟",
         "مياه الفيضان ترتفع. ماذا أفعل؟"
+      ],
+      "cards": [
+        {
+          "title": "لا يستجيب ولا يتنفس بشكل طبيعي (بالغ)",
+          "file": "cards/ar_cpr-adult.md"
+        },
+        {
+          "title": "لا يستجيب ولا يتنفس بشكل طبيعي (طفل أو رضيع)",
+          "file": "cards/ar_cpr-child.md"
+        },
+        {
+          "title": "لا يستجيب لكنه يتنفس بشكل طبيعي",
+          "file": "cards/ar_unconscious-breathing.md"
+        },
+        {
+          "title": "نزيف شديد",
+          "file": "cards/ar_bleeding.md"
+        },
+        {
+          "title": "الاختناق بجسم في الحلق",
+          "file": "cards/ar_choking.md"
+        },
+        {
+          "title": "الحروق",
+          "file": "cards/ar_burns.md"
+        },
+        {
+          "title": "كسر، إصابة الرقبة أو الظهر",
+          "file": "cards/ar_fracture-spine.md"
+        },
+        {
+          "title": "برد شديد، حر شديد",
+          "file": "cards/ar_cold-heat.md"
+        },
+        {
+          "title": "الزلزال",
+          "file": "cards/ar_earthquake.md"
+        },
+        {
+          "title": "حريق، دخان، أول أكسيد الكربون",
+          "file": "cards/ar_fire-smoke.md"
+        },
+        {
+          "title": "الفيضان",
+          "file": "cards/ar_flood.md"
+        },
+        {
+          "title": "تائه",
+          "file": "cards/ar_lost.md"
+        }
       ]
     },
     "fr": {
@@ -95,6 +344,56 @@
         "Je ne retrouve plus mon chemin dans la nature. Que dois-je faire ?",
         "Il y a le feu à la maison. Comment sortir en sécurité ?",
         "L'eau monte à cause de l'inondation. Que dois-je faire ?"
+      ],
+      "cards": [
+        {
+          "title": "Ne réagit pas, ne respire pas normalement (adulte)",
+          "file": "cards/fr_cpr-adult.md"
+        },
+        {
+          "title": "Ne réagit pas, ne respire pas normalement (enfant ou bébé)",
+          "file": "cards/fr_cpr-child.md"
+        },
+        {
+          "title": "Ne réagit pas, mais respire normalement",
+          "file": "cards/fr_unconscious-breathing.md"
+        },
+        {
+          "title": "Saignement grave",
+          "file": "cards/fr_bleeding.md"
+        },
+        {
+          "title": "Étouffement",
+          "file": "cards/fr_choking.md"
+        },
+        {
+          "title": "Brûlures",
+          "file": "cards/fr_burns.md"
+        },
+        {
+          "title": "Fracture, blessure du cou ou du dos",
+          "file": "cards/fr_fracture-spine.md"
+        },
+        {
+          "title": "Trop froid, trop chaud",
+          "file": "cards/fr_cold-heat.md"
+        },
+        {
+          "title": "Séisme",
+          "file": "cards/fr_earthquake.md"
+        },
+        {
+          "title": "Incendie, fumée, monoxyde de carbone",
+          "file": "cards/fr_fire-smoke.md"
+        },
+        {
+          "title": "Inondation",
+          "file": "cards/fr_flood.md"
+        },
+        {
+          "title": "Perdu",
+          "file": "cards/fr_lost.md"
+        }
       ]
     },
     "bn": {
@@ -110,6 +409,56 @@
         "আমি বনে পথ হারিয়েছি। কী করব?",
         "বাড়িতে আগুন লেগেছে। নিরাপদে কীভাবে বের হব?",
         "বন্যার পানি বাড়ছে। আমি কী করব?"
+      ],
+      "cards": [
+        {
+          "title": "সাড়া দিচ্ছে না, স্বাভাবিকভাবে শ্বাস নিচ্ছে না (প্রাপ্তবয়স্ক)",
+          "file": "cards/bn_cpr-adult.md"
+        },
+        {
+          "title": "সাড়া দিচ্ছে না, স্বাভাবিকভাবে শ্বাস নিচ্ছে না (শিশু বা নবজাতক)",
+          "file": "cards/bn_cpr-child.md"
+        },
+        {
+          "title": "সাড়া দিচ্ছে না, কিন্তু স্বাভাবিকভাবে শ্বাস নিচ্ছে",
+          "file": "cards/bn_unconscious-breathing.md"
+        },
+        {
+          "title": "প্রচুর রক্তপাত",
+          "file": "cards/bn_bleeding.md"
+        },
+        {
+          "title": "গলায় কিছু আটকে গেছে",
+          "file": "cards/bn_choking.md"
+        },
+        {
+          "title": "পুড়ে যাওয়া",
+          "file": "cards/bn_burns.md"
+        },
+        {
+          "title": "হাড় ভাঙা, ঘাড় বা পিঠে আঘাত",
+          "file": "cards/bn_fracture-spine.md"
+        },
+        {
+          "title": "অতিরিক্ত ঠান্ডা, অতিরিক্ত গরম",
+          "file": "cards/bn_cold-heat.md"
+        },
+        {
+          "title": "ভূমিকম্প",
+          "file": "cards/bn_earthquake.md"
+        },
+        {
+          "title": "আগুন, ধোঁয়া, কার্বন মনোক্সাইড",
+          "file": "cards/bn_fire-smoke.md"
+        },
+        {
+          "title": "বন্যা",
+          "file": "cards/bn_flood.md"
+        },
+        {
+          "title": "পথ হারিয়েছেন",
+          "file": "cards/bn_lost.md"
+        }
       ]
     },
     "pt-BR": {
@@ -125,6 +474,56 @@
         "Eu me perdi na mata. O que devo fazer?",
         "A casa está pegando fogo. Como sair em segurança?",
         "A água da enchente está subindo. O que devo fazer?"
+      ],
+      "cards": [
+        {
+          "title": "Não responde, não respira normalmente (adulto)",
+          "file": "cards/pt-BR_cpr-adult.md"
+        },
+        {
+          "title": "Não responde, não respira normalmente (criança ou bebê)",
+          "file": "cards/pt-BR_cpr-child.md"
+        },
+        {
+          "title": "Não responde, mas respira normalmente",
+          "file": "cards/pt-BR_unconscious-breathing.md"
+        },
+        {
+          "title": "Sangramento grave",
+          "file": "cards/pt-BR_bleeding.md"
+        },
+        {
+          "title": "Engasgo",
+          "file": "cards/pt-BR_choking.md"
+        },
+        {
+          "title": "Queimaduras",
+          "file": "cards/pt-BR_burns.md"
+        },
+        {
+          "title": "Fratura, lesão no pescoço ou nas costas",
+          "file": "cards/pt-BR_fracture-spine.md"
+        },
+        {
+          "title": "Frio demais, calor demais",
+          "file": "cards/pt-BR_cold-heat.md"
+        },
+        {
+          "title": "Terremoto",
+          "file": "cards/pt-BR_earthquake.md"
+        },
+        {
+          "title": "Incêndio, fumaça, monóxido de carbono",
+          "file": "cards/pt-BR_fire-smoke.md"
+        },
+        {
+          "title": "Enchente",
+          "file": "cards/pt-BR_flood.md"
+        },
+        {
+          "title": "Perdido",
+          "file": "cards/pt-BR_lost.md"
+        }
       ]
     },
     "ru": {
@@ -140,6 +539,56 @@
         "Я в лесу и не могу найти дорогу. Что мне делать?",
         "Дома пожар. Как безопасно выйти?",
         "Вода при наводнении поднимается. Что мне делать?"
+      ],
+      "cards": [
+        {
+          "title": "Не реагирует, не дышит нормально (взрослый)",
+          "file": "cards/ru_cpr-adult.md"
+        },
+        {
+          "title": "Не реагирует, не дышит нормально (ребёнок или младенец)",
+          "file": "cards/ru_cpr-child.md"
+        },
+        {
+          "title": "Не реагирует, но дышит нормально",
+          "file": "cards/ru_unconscious-breathing.md"
+        },
+        {
+          "title": "Сильное кровотечение",
+          "file": "cards/ru_bleeding.md"
+        },
+        {
+          "title": "Подавился",
+          "file": "cards/ru_choking.md"
+        },
+        {
+          "title": "Ожоги",
+          "file": "cards/ru_burns.md"
+        },
+        {
+          "title": "Перелом, травма шеи или спины",
+          "file": "cards/ru_fracture-spine.md"
+        },
+        {
+          "title": "Сильный холод, сильная жара",
+          "file": "cards/ru_cold-heat.md"
+        },
+        {
+          "title": "Землетрясение",
+          "file": "cards/ru_earthquake.md"
+        },
+        {
+          "title": "Пожар, дым, угарный газ",
+          "file": "cards/ru_fire-smoke.md"
+        },
+        {
+          "title": "Наводнение",
+          "file": "cards/ru_flood.md"
+        },
+        {
+          "title": "Заблудились",
+          "file": "cards/ru_lost.md"
+        }
       ]
     },
     "id": {
@@ -155,6 +604,56 @@
         "Saya tersesat di alam. Apa yang harus saya lakukan?",
         "Ada kebakaran di rumah. Bagaimana keluar dengan selamat?",
         "Air banjir terus naik. Apa yang harus saya lakukan?"
+      ],
+      "cards": [
+        {
+          "title": "Tidak merespons, tidak bernapas normal (dewasa)",
+          "file": "cards/id_cpr-adult.md"
+        },
+        {
+          "title": "Tidak merespons, tidak bernapas normal (anak atau bayi)",
+          "file": "cards/id_cpr-child.md"
+        },
+        {
+          "title": "Tidak merespons, tetapi bernapas normal",
+          "file": "cards/id_unconscious-breathing.md"
+        },
+        {
+          "title": "Perdarahan berat",
+          "file": "cards/id_bleeding.md"
+        },
+        {
+          "title": "Tersedak",
+          "file": "cards/id_choking.md"
+        },
+        {
+          "title": "Luka bakar",
+          "file": "cards/id_burns.md"
+        },
+        {
+          "title": "Patah tulang, cedera leher atau punggung",
+          "file": "cards/id_fracture-spine.md"
+        },
+        {
+          "title": "Terlalu dingin, terlalu panas",
+          "file": "cards/id_cold-heat.md"
+        },
+        {
+          "title": "Gempa bumi",
+          "file": "cards/id_earthquake.md"
+        },
+        {
+          "title": "Kebakaran, asap, karbon monoksida",
+          "file": "cards/id_fire-smoke.md"
+        },
+        {
+          "title": "Banjir",
+          "file": "cards/id_flood.md"
+        },
+        {
+          "title": "Tersesat",
+          "file": "cards/id_lost.md"
+        }
       ]
     },
     "ur": {
@@ -170,6 +669,56 @@
         "جنگل میں راستہ نہیں مل رہا۔ مجھے کیا کرنا چاہیے؟",
         "گھر میں آگ لگی ہے۔ محفوظ طریقے سے باہر کیسے نکلوں؟",
         "سیلاب کا پانی بڑھ رہا ہے۔ مجھے کیا کرنا چاہیے؟"
+      ],
+      "cards": [
+        {
+          "title": "جواب نہیں دے رہا، ٹھیک سے سانس نہیں لے رہا (بالغ)",
+          "file": "cards/ur_cpr-adult.md"
+        },
+        {
+          "title": "جواب نہیں دے رہا، ٹھیک سے سانس نہیں لے رہا (بچہ یا شیرخوار)",
+          "file": "cards/ur_cpr-child.md"
+        },
+        {
+          "title": "جواب نہیں دے رہا مگر ٹھیک سے سانس لے رہا ہے",
+          "file": "cards/ur_unconscious-breathing.md"
+        },
+        {
+          "title": "شدید خون بہنا",
+          "file": "cards/ur_bleeding.md"
+        },
+        {
+          "title": "گلے میں کچھ پھنس گیا",
+          "file": "cards/ur_choking.md"
+        },
+        {
+          "title": "جلنا",
+          "file": "cards/ur_burns.md"
+        },
+        {
+          "title": "ہڈی ٹوٹنا، گردن یا کمر کی چوٹ",
+          "file": "cards/ur_fracture-spine.md"
+        },
+        {
+          "title": "بہت زیادہ سردی، بہت زیادہ گرمی",
+          "file": "cards/ur_cold-heat.md"
+        },
+        {
+          "title": "زلزلہ",
+          "file": "cards/ur_earthquake.md"
+        },
+        {
+          "title": "آگ، دھواں، کاربن مونو آکسائیڈ",
+          "file": "cards/ur_fire-smoke.md"
+        },
+        {
+          "title": "سیلاب",
+          "file": "cards/ur_flood.md"
+        },
+        {
+          "title": "راستہ بھٹک گئے",
+          "file": "cards/ur_lost.md"
+        }
       ]
     },
     "de": {
@@ -185,6 +734,56 @@
         "Ich habe mich in der Natur verirrt. Was soll ich tun?",
         "Zu Hause brennt es. Wie komme ich sicher hinaus?",
         "Das Hochwasser steigt. Was soll ich tun?"
+      ],
+      "cards": [
+        {
+          "title": "Reagiert nicht, atmet nicht normal (Erwachsene)",
+          "file": "cards/de_cpr-adult.md"
+        },
+        {
+          "title": "Reagiert nicht, atmet nicht normal (Kind oder Baby)",
+          "file": "cards/de_cpr-child.md"
+        },
+        {
+          "title": "Reagiert nicht, atmet aber normal",
+          "file": "cards/de_unconscious-breathing.md"
+        },
+        {
+          "title": "Starke Blutung",
+          "file": "cards/de_bleeding.md"
+        },
+        {
+          "title": "Verschlucken, Ersticken",
+          "file": "cards/de_choking.md"
+        },
+        {
+          "title": "Verbrennungen",
+          "file": "cards/de_burns.md"
+        },
+        {
+          "title": "Knochenbruch, Verletzung von Hals oder Rücken",
+          "file": "cards/de_fracture-spine.md"
+        },
+        {
+          "title": "Zu kalt, zu heiß",
+          "file": "cards/de_cold-heat.md"
+        },
+        {
+          "title": "Erdbeben",
+          "file": "cards/de_earthquake.md"
+        },
+        {
+          "title": "Feuer, Rauch, Kohlenmonoxid",
+          "file": "cards/de_fire-smoke.md"
+        },
+        {
+          "title": "Hochwasser",
+          "file": "cards/de_flood.md"
+        },
+        {
+          "title": "Verirrt",
+          "file": "cards/de_lost.md"
+        }
       ]
     },
     "ja": {
@@ -200,6 +799,56 @@
         "自然の中で道に迷いました。どうすればいいですか？",
         "家が火事です。どうすれば安全に外へ出られますか？",
         "洪水で水位が上がっています。どうすればいいですか？"
+      ],
+      "cards": [
+        {
+          "title": "反応がなく、普段どおりの呼吸がない（大人）",
+          "file": "cards/ja_cpr-adult.md"
+        },
+        {
+          "title": "反応がなく、普段どおりの呼吸がない（子ども・乳児）",
+          "file": "cards/ja_cpr-child.md"
+        },
+        {
+          "title": "反応はないが、普段どおりの呼吸がある",
+          "file": "cards/ja_unconscious-breathing.md"
+        },
+        {
+          "title": "ひどい出血",
+          "file": "cards/ja_bleeding.md"
+        },
+        {
+          "title": "のどに物が詰まった",
+          "file": "cards/ja_choking.md"
+        },
+        {
+          "title": "やけど",
+          "file": "cards/ja_burns.md"
+        },
+        {
+          "title": "骨折、首や背中のけが",
+          "file": "cards/ja_fracture-spine.md"
+        },
+        {
+          "title": "ひどい寒さ、ひどい暑さ",
+          "file": "cards/ja_cold-heat.md"
+        },
+        {
+          "title": "地震",
+          "file": "cards/ja_earthquake.md"
+        },
+        {
+          "title": "火事、煙、一酸化炭素",
+          "file": "cards/ja_fire-smoke.md"
+        },
+        {
+          "title": "洪水",
+          "file": "cards/ja_flood.md"
+        },
+        {
+          "title": "道に迷った",
+          "file": "cards/ja_lost.md"
+        }
       ]
     },
     "tr": {
@@ -215,6 +864,56 @@
         "Doğada kayboldum, ne yapmalıyım?",
         "Evde yangın çıktı, nasıl güvenle çıkarım?",
         "Sel suyu yükseliyor, ne yapmalıyım?"
+      ],
+      "cards": [
+        {
+          "title": "Cevap vermiyor, normal nefes almıyor (yetişkin)",
+          "file": "cards/tr_cpr-adult.md"
+        },
+        {
+          "title": "Cevap vermiyor, normal nefes almıyor (çocuk ya da bebek)",
+          "file": "cards/tr_cpr-child.md"
+        },
+        {
+          "title": "Cevap vermiyor ama normal nefes alıyor",
+          "file": "cards/tr_unconscious-breathing.md"
+        },
+        {
+          "title": "Ağır kanama",
+          "file": "cards/tr_bleeding.md"
+        },
+        {
+          "title": "Boğazına bir şey kaçtı",
+          "file": "cards/tr_choking.md"
+        },
+        {
+          "title": "Yanık",
+          "file": "cards/tr_burns.md"
+        },
+        {
+          "title": "Kırık, boyun ya da bel yaralanması",
+          "file": "cards/tr_fracture-spine.md"
+        },
+        {
+          "title": "Aşırı soğuk, aşırı sıcak",
+          "file": "cards/tr_cold-heat.md"
+        },
+        {
+          "title": "Deprem",
+          "file": "cards/tr_earthquake.md"
+        },
+        {
+          "title": "Yangın, duman, karbonmonoksit",
+          "file": "cards/tr_fire-smoke.md"
+        },
+        {
+          "title": "Sel",
+          "file": "cards/tr_flood.md"
+        },
+        {
+          "title": "Kayboldunuz",
+          "file": "cards/tr_lost.md"
+        }
       ]
     },
     "vi": {
@@ -230,6 +929,56 @@
         "Tôi bị lạc ngoài thiên nhiên. Tôi nên làm gì?",
         "Nhà đang cháy. Làm sao để thoát ra an toàn?",
         "Nước lũ đang dâng. Tôi nên làm gì?"
+      ],
+      "cards": [
+        {
+          "title": "Không phản ứng, không thở bình thường (người lớn)",
+          "file": "cards/vi_cpr-adult.md"
+        },
+        {
+          "title": "Không phản ứng, không thở bình thường (trẻ em hoặc trẻ sơ sinh)",
+          "file": "cards/vi_cpr-child.md"
+        },
+        {
+          "title": "Không phản ứng nhưng thở bình thường",
+          "file": "cards/vi_unconscious-breathing.md"
+        },
+        {
+          "title": "Chảy máu nặng",
+          "file": "cards/vi_bleeding.md"
+        },
+        {
+          "title": "Hóc dị vật",
+          "file": "cards/vi_choking.md"
+        },
+        {
+          "title": "Bỏng",
+          "file": "cards/vi_burns.md"
+        },
+        {
+          "title": "Gãy xương, chấn thương cổ hoặc lưng",
+          "file": "cards/vi_fracture-spine.md"
+        },
+        {
+          "title": "Quá lạnh, quá nóng",
+          "file": "cards/vi_cold-heat.md"
+        },
+        {
+          "title": "Động đất",
+          "file": "cards/vi_earthquake.md"
+        },
+        {
+          "title": "Cháy, khói, khí CO",
+          "file": "cards/vi_fire-smoke.md"
+        },
+        {
+          "title": "Lũ lụt",
+          "file": "cards/vi_flood.md"
+        },
+        {
+          "title": "Bị lạc",
+          "file": "cards/vi_lost.md"
+        }
       ]
     },
     "ko": {
@@ -245,6 +994,56 @@
         "산에서 길을 잃었습니다. 어떻게 해야 하나요?",
         "집에 불이 났습니다. 어떻게 안전하게 나가나요?",
         "홍수로 물이 차오르고 있습니다. 어떻게 해야 하나요?"
+      ],
+      "cards": [
+        {
+          "title": "반응이 없고 정상적으로 숨을 쉬지 않음 (성인)",
+          "file": "cards/ko_cpr-adult.md"
+        },
+        {
+          "title": "반응이 없고 정상적으로 숨을 쉬지 않음 (어린이 또는 영아)",
+          "file": "cards/ko_cpr-child.md"
+        },
+        {
+          "title": "반응은 없지만 정상적으로 숨을 쉼",
+          "file": "cards/ko_unconscious-breathing.md"
+        },
+        {
+          "title": "심한 출혈",
+          "file": "cards/ko_bleeding.md"
+        },
+        {
+          "title": "목에 무언가 걸림",
+          "file": "cards/ko_choking.md"
+        },
+        {
+          "title": "화상",
+          "file": "cards/ko_burns.md"
+        },
+        {
+          "title": "골절, 목이나 허리 부상",
+          "file": "cards/ko_fracture-spine.md"
+        },
+        {
+          "title": "너무 추울 때, 너무 더울 때",
+          "file": "cards/ko_cold-heat.md"
+        },
+        {
+          "title": "지진",
+          "file": "cards/ko_earthquake.md"
+        },
+        {
+          "title": "화재, 연기, 일산화탄소",
+          "file": "cards/ko_fire-smoke.md"
+        },
+        {
+          "title": "홍수",
+          "file": "cards/ko_flood.md"
+        },
+        {
+          "title": "길을 잃었을 때",
+          "file": "cards/ko_lost.md"
+        }
       ]
     },
     "fa": {
@@ -260,6 +1059,56 @@
         "در طبیعت گم شده‌ام. چه کار کنم؟",
         "خانه آتش گرفته است. چطور سالم بیرون بروم؟",
         "آب سیل بالا می‌آید. چه کار کنم؟"
+      ],
+      "cards": [
+        {
+          "title": "پاسخ نمی‌دهد و عادی نفس نمی‌کشد (بزرگسال)",
+          "file": "cards/fa_cpr-adult.md"
+        },
+        {
+          "title": "پاسخ نمی‌دهد و عادی نفس نمی‌کشد (کودک یا نوزاد)",
+          "file": "cards/fa_cpr-child.md"
+        },
+        {
+          "title": "پاسخ نمی‌دهد ولی عادی نفس می‌کشد",
+          "file": "cards/fa_unconscious-breathing.md"
+        },
+        {
+          "title": "خونریزی شدید",
+          "file": "cards/fa_bleeding.md"
+        },
+        {
+          "title": "خفگی با جسم خارجی",
+          "file": "cards/fa_choking.md"
+        },
+        {
+          "title": "سوختگی",
+          "file": "cards/fa_burns.md"
+        },
+        {
+          "title": "شکستگی، آسیب گردن یا کمر",
+          "file": "cards/fa_fracture-spine.md"
+        },
+        {
+          "title": "سرمای شدید، گرمای شدید",
+          "file": "cards/fa_cold-heat.md"
+        },
+        {
+          "title": "زلزله",
+          "file": "cards/fa_earthquake.md"
+        },
+        {
+          "title": "آتش، دود، مونوکسید کربن",
+          "file": "cards/fa_fire-smoke.md"
+        },
+        {
+          "title": "سیل",
+          "file": "cards/fa_flood.md"
+        },
+        {
+          "title": "گم شده‌اید",
+          "file": "cards/fa_lost.md"
+        }
       ]
     },
     "it": {
@@ -275,6 +1124,56 @@
         "Non trovo più la strada in mezzo alla natura. Cosa devo fare?",
         "C'è un incendio in casa. Come esco in sicurezza?",
         "L'acqua dell'alluvione sta salendo. Cosa devo fare?"
+      ],
+      "cards": [
+        {
+          "title": "Non risponde, non respira normalmente (adulto)",
+          "file": "cards/it_cpr-adult.md"
+        },
+        {
+          "title": "Non risponde, non respira normalmente (bambino o neonato)",
+          "file": "cards/it_cpr-child.md"
+        },
+        {
+          "title": "Non risponde, ma respira normalmente",
+          "file": "cards/it_unconscious-breathing.md"
+        },
+        {
+          "title": "Emorragia grave",
+          "file": "cards/it_bleeding.md"
+        },
+        {
+          "title": "Soffocamento da corpo estraneo",
+          "file": "cards/it_choking.md"
+        },
+        {
+          "title": "Ustioni",
+          "file": "cards/it_burns.md"
+        },
+        {
+          "title": "Frattura, lesione al collo o alla schiena",
+          "file": "cards/it_fracture-spine.md"
+        },
+        {
+          "title": "Troppo freddo, troppo caldo",
+          "file": "cards/it_cold-heat.md"
+        },
+        {
+          "title": "Terremoto",
+          "file": "cards/it_earthquake.md"
+        },
+        {
+          "title": "Incendio, fumo, monossido di carbonio",
+          "file": "cards/it_fire-smoke.md"
+        },
+        {
+          "title": "Alluvione",
+          "file": "cards/it_flood.md"
+        },
+        {
+          "title": "Persi",
+          "file": "cards/it_lost.md"
+        }
       ]
     },
     "th": {
@@ -290,6 +1189,56 @@
         "ฉันหลงทางในป่า ควรทำอย่างไร",
         "ไฟไหม้บ้าน จะออกไปอย่างปลอดภัยได้อย่างไร",
         "น้ำท่วมกำลังสูงขึ้น ฉันควรทำอย่างไร"
+      ],
+      "cards": [
+        {
+          "title": "ไม่ตอบสนอง หายใจไม่ปกติ (ผู้ใหญ่)",
+          "file": "cards/th_cpr-adult.md"
+        },
+        {
+          "title": "ไม่ตอบสนอง หายใจไม่ปกติ (เด็กหรือทารก)",
+          "file": "cards/th_cpr-child.md"
+        },
+        {
+          "title": "ไม่ตอบสนอง แต่หายใจปกติ",
+          "file": "cards/th_unconscious-breathing.md"
+        },
+        {
+          "title": "เลือดออกมาก",
+          "file": "cards/th_bleeding.md"
+        },
+        {
+          "title": "สำลักสิ่งแปลกปลอม",
+          "file": "cards/th_choking.md"
+        },
+        {
+          "title": "แผลไฟไหม้ น้ำร้อนลวก",
+          "file": "cards/th_burns.md"
+        },
+        {
+          "title": "กระดูกหัก บาดเจ็บที่คอหรือหลัง",
+          "file": "cards/th_fracture-spine.md"
+        },
+        {
+          "title": "หนาวจัด ร้อนจัด",
+          "file": "cards/th_cold-heat.md"
+        },
+        {
+          "title": "แผ่นดินไหว",
+          "file": "cards/th_earthquake.md"
+        },
+        {
+          "title": "ไฟไหม้ ควัน คาร์บอนมอนอกไซด์",
+          "file": "cards/th_fire-smoke.md"
+        },
+        {
+          "title": "น้ำท่วม",
+          "file": "cards/th_flood.md"
+        },
+        {
+          "title": "หลงทาง",
+          "file": "cards/th_lost.md"
+        }
       ]
     },
     "fil": {
@@ -305,6 +1254,56 @@
         "Naligaw ako sa gubat. Ano ang dapat kong gawin?",
         "May sunog sa bahay. Paano ako ligtas na makakalabas?",
         "Tumataas ang tubig-baha. Ano ang dapat kong gawin?"
+      ],
+      "cards": [
+        {
+          "title": "Hindi tumutugon, hindi humihinga nang normal (adulto)",
+          "file": "cards/fil_cpr-adult.md"
+        },
+        {
+          "title": "Hindi tumutugon, hindi humihinga nang normal (bata o sanggol)",
+          "file": "cards/fil_cpr-child.md"
+        },
+        {
+          "title": "Hindi tumutugon, pero humihinga nang normal",
+          "file": "cards/fil_unconscious-breathing.md"
+        },
+        {
+          "title": "Matinding pagdurugo",
+          "file": "cards/fil_bleeding.md"
+        },
+        {
+          "title": "Nabulunan",
+          "file": "cards/fil_choking.md"
+        },
+        {
+          "title": "Paso",
+          "file": "cards/fil_burns.md"
+        },
+        {
+          "title": "Bali sa buto, pinsala sa leeg o likod",
+          "file": "cards/fil_fracture-spine.md"
+        },
+        {
+          "title": "Sobrang lamig, sobrang init",
+          "file": "cards/fil_cold-heat.md"
+        },
+        {
+          "title": "Lindol",
+          "file": "cards/fil_earthquake.md"
+        },
+        {
+          "title": "Sunog, usok, carbon monoxide",
+          "file": "cards/fil_fire-smoke.md"
+        },
+        {
+          "title": "Baha",
+          "file": "cards/fil_flood.md"
+        },
+        {
+          "title": "Naligaw",
+          "file": "cards/fil_lost.md"
+        }
       ]
     },
     "sw": {
@@ -320,6 +1319,56 @@
         "Nimepotea porini. Nifanye nini?",
         "Kuna moto nyumbani. Nitatokaje kwa usalama?",
         "Maji ya mafuriko yanapanda. Nifanye nini?"
+      ],
+      "cards": [
+        {
+          "title": "Haitikii, hapumui kawaida (mtu mzima)",
+          "file": "cards/sw_cpr-adult.md"
+        },
+        {
+          "title": "Haitikii, hapumui kawaida (mtoto au mtoto mchanga)",
+          "file": "cards/sw_cpr-child.md"
+        },
+        {
+          "title": "Haitikii, lakini anapumua kawaida",
+          "file": "cards/sw_unconscious-breathing.md"
+        },
+        {
+          "title": "Kuvuja damu nyingi",
+          "file": "cards/sw_bleeding.md"
+        },
+        {
+          "title": "Kukabwa na kitu kooni",
+          "file": "cards/sw_choking.md"
+        },
+        {
+          "title": "Kuungua",
+          "file": "cards/sw_burns.md"
+        },
+        {
+          "title": "Kuvunjika mfupa, jeraha la shingo au mgongo",
+          "file": "cards/sw_fracture-spine.md"
+        },
+        {
+          "title": "Baridi kali, joto kali",
+          "file": "cards/sw_cold-heat.md"
+        },
+        {
+          "title": "Tetemeko la ardhi",
+          "file": "cards/sw_earthquake.md"
+        },
+        {
+          "title": "Moto, moshi, monoksidi ya kaboni",
+          "file": "cards/sw_fire-smoke.md"
+        },
+        {
+          "title": "Mafuriko",
+          "file": "cards/sw_flood.md"
+        },
+        {
+          "title": "Umepotea",
+          "file": "cards/sw_lost.md"
+        }
       ]
     },
     "uk": {
@@ -335,6 +1384,56 @@
         "Я в лісі й не можу знайти дорогу. Що мені робити?",
         "Удома пожежа. Як безпечно вийти?",
         "Вода під час повені піднімається. Що мені робити?"
+      ],
+      "cards": [
+        {
+          "title": "Не реагує, не дихає нормально (дорослий)",
+          "file": "cards/uk_cpr-adult.md"
+        },
+        {
+          "title": "Не реагує, не дихає нормально (дитина або немовля)",
+          "file": "cards/uk_cpr-child.md"
+        },
+        {
+          "title": "Не реагує, але дихає нормально",
+          "file": "cards/uk_unconscious-breathing.md"
+        },
+        {
+          "title": "Сильна кровотеча",
+          "file": "cards/uk_bleeding.md"
+        },
+        {
+          "title": "Вдавився",
+          "file": "cards/uk_choking.md"
+        },
+        {
+          "title": "Опіки",
+          "file": "cards/uk_burns.md"
+        },
+        {
+          "title": "Перелом, травма шиї або спини",
+          "file": "cards/uk_fracture-spine.md"
+        },
+        {
+          "title": "Сильний холод, сильна спека",
+          "file": "cards/uk_cold-heat.md"
+        },
+        {
+          "title": "Землетрус",
+          "file": "cards/uk_earthquake.md"
+        },
+        {
+          "title": "Пожежа, дим, чадний газ",
+          "file": "cards/uk_fire-smoke.md"
+        },
+        {
+          "title": "Повінь",
+          "file": "cards/uk_flood.md"
+        },
+        {
+          "title": "Заблукали",
+          "file": "cards/uk_lost.md"
+        }
       ]
     },
     "pl": {
@@ -350,6 +1449,56 @@
         "Nie mogę znaleźć drogi w lesie. Co mam robić?",
         "W domu jest pożar. Jak bezpiecznie wyjść?",
         "Woda powodziowa się podnosi. Co mam robić?"
+      ],
+      "cards": [
+        {
+          "title": "Nie reaguje, nie oddycha prawidłowo (dorosły)",
+          "file": "cards/pl_cpr-adult.md"
+        },
+        {
+          "title": "Nie reaguje, nie oddycha prawidłowo (dziecko lub niemowlę)",
+          "file": "cards/pl_cpr-child.md"
+        },
+        {
+          "title": "Nie reaguje, ale oddycha prawidłowo",
+          "file": "cards/pl_unconscious-breathing.md"
+        },
+        {
+          "title": "Silne krwawienie",
+          "file": "cards/pl_bleeding.md"
+        },
+        {
+          "title": "Zadławienie",
+          "file": "cards/pl_choking.md"
+        },
+        {
+          "title": "Oparzenia",
+          "file": "cards/pl_burns.md"
+        },
+        {
+          "title": "Złamanie, uraz szyi lub pleców",
+          "file": "cards/pl_fracture-spine.md"
+        },
+        {
+          "title": "Za zimno, za gorąco",
+          "file": "cards/pl_cold-heat.md"
+        },
+        {
+          "title": "Trzęsienie ziemi",
+          "file": "cards/pl_earthquake.md"
+        },
+        {
+          "title": "Pożar, dym, tlenek węgla",
+          "file": "cards/pl_fire-smoke.md"
+        },
+        {
+          "title": "Powódź",
+          "file": "cards/pl_flood.md"
+        },
+        {
+          "title": "Zgubiłeś się",
+          "file": "cards/pl_lost.md"
+        }
       ]
     },
     "mr": {
@@ -365,6 +1514,56 @@
         "जंगलात वाट सापडत नाही. मी काय करावे?",
         "घरात आग लागली आहे. सुरक्षित बाहेर कसे पडावे?",
         "पुराचे पाणी वाढत आहे. मी काय करावे?"
+      ],
+      "cards": [
+        {
+          "title": "प्रतिसाद देत नाही, नीट श्वास घेत नाही (प्रौढ)",
+          "file": "cards/mr_cpr-adult.md"
+        },
+        {
+          "title": "प्रतिसाद देत नाही, नीट श्वास घेत नाही (मूल किंवा बाळ)",
+          "file": "cards/mr_cpr-child.md"
+        },
+        {
+          "title": "प्रतिसाद देत नाही, पण नीट श्वास घेत आहे",
+          "file": "cards/mr_unconscious-breathing.md"
+        },
+        {
+          "title": "खूप रक्तस्राव",
+          "file": "cards/mr_bleeding.md"
+        },
+        {
+          "title": "घशात काहीतरी अडकले",
+          "file": "cards/mr_choking.md"
+        },
+        {
+          "title": "भाजणे",
+          "file": "cards/mr_burns.md"
+        },
+        {
+          "title": "हाड मोडणे, मान किंवा पाठीची इजा",
+          "file": "cards/mr_fracture-spine.md"
+        },
+        {
+          "title": "खूप थंडी, खूप उष्णता",
+          "file": "cards/mr_cold-heat.md"
+        },
+        {
+          "title": "भूकंप",
+          "file": "cards/mr_earthquake.md"
+        },
+        {
+          "title": "आग, धूर, कार्बन मोनॉक्साइड",
+          "file": "cards/mr_fire-smoke.md"
+        },
+        {
+          "title": "पूर",
+          "file": "cards/mr_flood.md"
+        },
+        {
+          "title": "वाट चुकलात",
+          "file": "cards/mr_lost.md"
+        }
       ]
     },
     "te": {
@@ -380,6 +1579,56 @@
         "నేను అడవిలో దారి తప్పాను. నేను ఏం చేయాలి?",
         "ఇంట్లో మంటలు అంటుకున్నాయి. సురక్షితంగా ఎలా బయటపడాలి?",
         "వరద నీరు పెరుగుతోంది. నేను ఏం చేయాలి?"
+      ],
+      "cards": [
+        {
+          "title": "స్పందించడం లేదు, సాధారణంగా శ్వాస తీసుకోవడం లేదు (పెద్దవారు)",
+          "file": "cards/te_cpr-adult.md"
+        },
+        {
+          "title": "స్పందించడం లేదు, సాధారణంగా శ్వాస తీసుకోవడం లేదు (పిల్లలు లేదా పసిబిడ్డ)",
+          "file": "cards/te_cpr-child.md"
+        },
+        {
+          "title": "స్పందించడం లేదు, కానీ సాధారణంగా శ్వాస తీసుకుంటున్నారు",
+          "file": "cards/te_unconscious-breathing.md"
+        },
+        {
+          "title": "తీవ్ర రక్తస్రావం",
+          "file": "cards/te_bleeding.md"
+        },
+        {
+          "title": "గొంతులో ఏదో ఇరుక్కుంది",
+          "file": "cards/te_choking.md"
+        },
+        {
+          "title": "కాలిన గాయం",
+          "file": "cards/te_burns.md"
+        },
+        {
+          "title": "ఎముక విరగడం, మెడ లేదా వీపు గాయం",
+          "file": "cards/te_fracture-spine.md"
+        },
+        {
+          "title": "అతి చలి, అతి వేడి",
+          "file": "cards/te_cold-heat.md"
+        },
+        {
+          "title": "భూకంపం",
+          "file": "cards/te_earthquake.md"
+        },
+        {
+          "title": "మంటలు, పొగ, కార్బన్ మోనాక్సైడ్",
+          "file": "cards/te_fire-smoke.md"
+        },
+        {
+          "title": "వరద",
+          "file": "cards/te_flood.md"
+        },
+        {
+          "title": "దారి తప్పారు",
+          "file": "cards/te_lost.md"
+        }
       ]
     },
     "ta": {
@@ -395,6 +1644,56 @@
         "நான் காட்டில் வழி தவறிவிட்டேன். என்ன செய்ய வேண்டும்?",
         "வீட்டில் தீப்பிடித்துள்ளது. பாதுகாப்பாக எப்படி வெளியேறுவது?",
         "வெள்ள நீர் உயர்கிறது. நான் என்ன செய்ய வேண்டும்?"
+      ],
+      "cards": [
+        {
+          "title": "பதிலளிக்கவில்லை, இயல்பாக மூச்சுவிடவில்லை (பெரியவர்)",
+          "file": "cards/ta_cpr-adult.md"
+        },
+        {
+          "title": "பதிலளிக்கவில்லை, இயல்பாக மூச்சுவிடவில்லை (குழந்தை அல்லது கைக்குழந்தை)",
+          "file": "cards/ta_cpr-child.md"
+        },
+        {
+          "title": "பதிலளிக்கவில்லை, ஆனால் இயல்பாக மூச்சுவிடுகிறார்",
+          "file": "cards/ta_unconscious-breathing.md"
+        },
+        {
+          "title": "கடுமையான இரத்தப்போக்கு",
+          "file": "cards/ta_bleeding.md"
+        },
+        {
+          "title": "தொண்டையில் ஏதோ சிக்கியது",
+          "file": "cards/ta_choking.md"
+        },
+        {
+          "title": "தீக்காயம்",
+          "file": "cards/ta_burns.md"
+        },
+        {
+          "title": "எலும்பு முறிவு, கழுத்து அல்லது முதுகுக் காயம்",
+          "file": "cards/ta_fracture-spine.md"
+        },
+        {
+          "title": "கடும் குளிர், கடும் வெப்பம்",
+          "file": "cards/ta_cold-heat.md"
+        },
+        {
+          "title": "நிலநடுக்கம்",
+          "file": "cards/ta_earthquake.md"
+        },
+        {
+          "title": "தீ, புகை, கார்பன் மோனாக்சைடு",
+          "file": "cards/ta_fire-smoke.md"
+        },
+        {
+          "title": "வெள்ளம்",
+          "file": "cards/ta_flood.md"
+        },
+        {
+          "title": "வழி தவறிவிட்டீர்கள்",
+          "file": "cards/ta_lost.md"
+        }
       ]
     },
     "ku": {
@@ -410,6 +1709,56 @@
         "Ez di xwezayê de winda bûme. Divê ez çi bikim?",
         "Li malê agir ketiye. Ez çawa bi ewlehî derkevim?",
         "Ava lehiyê bilind dibe. Divê ez çi bikim?"
+      ],
+      "cards": [
+        {
+          "title": "Bersiv nade, bi awayê normal bêhn nastîne (mezin)",
+          "file": "cards/ku_cpr-adult.md"
+        },
+        {
+          "title": "Bersiv nade, bi awayê normal bêhn nastîne (zarok an pitik)",
+          "file": "cards/ku_cpr-child.md"
+        },
+        {
+          "title": "Bersiv nade, lê bi awayê normal bêhn distîne",
+          "file": "cards/ku_unconscious-breathing.md"
+        },
+        {
+          "title": "Xwînrijandina giran",
+          "file": "cards/ku_bleeding.md"
+        },
+        {
+          "title": "Tiştek di qirikê de ma",
+          "file": "cards/ku_choking.md"
+        },
+        {
+          "title": "Şewitîn",
+          "file": "cards/ku_burns.md"
+        },
+        {
+          "title": "Hestî şikestî, birîna stû an piştê",
+          "file": "cards/ku_fracture-spine.md"
+        },
+        {
+          "title": "Pir sar, pir germ",
+          "file": "cards/ku_cold-heat.md"
+        },
+        {
+          "title": "Erdhej",
+          "file": "cards/ku_earthquake.md"
+        },
+        {
+          "title": "Agir, dû, karbonmonoksît",
+          "file": "cards/ku_fire-smoke.md"
+        },
+        {
+          "title": "Lehî",
+          "file": "cards/ku_flood.md"
+        },
+        {
+          "title": "Tu winda bûyî",
+          "file": "cards/ku_lost.md"
+        }
       ]
     },
     "ps": {
@@ -425,6 +1774,56 @@
         "په غره کې مې لاره ورکه کړې. څه باید وکړم؟",
         "په کور کې اور لګېدلی. څنګه په خوندي توګه ووځم؟",
         "د سېلاب اوبه لوړېږي. څه باید وکړم؟"
+      ],
+      "cards": [
+        {
+          "title": "ځواب نه ورکوي، په عادي ډول ساه نه اخلي (لوی سړی)",
+          "file": "cards/ps_cpr-adult.md"
+        },
+        {
+          "title": "ځواب نه ورکوي، په عادي ډول ساه نه اخلي (ماشوم یا نوی زېږېدلی)",
+          "file": "cards/ps_cpr-child.md"
+        },
+        {
+          "title": "ځواب نه ورکوي، خو په عادي ډول ساه اخلي",
+          "file": "cards/ps_unconscious-breathing.md"
+        },
+        {
+          "title": "سخته وینه بهېدنه",
+          "file": "cards/ps_bleeding.md"
+        },
+        {
+          "title": "په ستوني کې یو شی بند شو",
+          "file": "cards/ps_choking.md"
+        },
+        {
+          "title": "سوځېدنه",
+          "file": "cards/ps_burns.md"
+        },
+        {
+          "title": "مات هډوکی، د غاړې یا ملا ټپ",
+          "file": "cards/ps_fracture-spine.md"
+        },
+        {
+          "title": "ډېره یخني، ډېره ګرمي",
+          "file": "cards/ps_cold-heat.md"
+        },
+        {
+          "title": "زلزله",
+          "file": "cards/ps_earthquake.md"
+        },
+        {
+          "title": "اور، لوګی، کاربن مونوکسایډ",
+          "file": "cards/ps_fire-smoke.md"
+        },
+        {
+          "title": "سېلاب",
+          "file": "cards/ps_flood.md"
+        },
+        {
+          "title": "ورک شوي یاست",
+          "file": "cards/ps_lost.md"
+        }
       ]
     },
     "ne": {
@@ -440,6 +1839,56 @@
         "म जंगलमा बाटो बिराएँ। मैले के गर्नुपर्छ?",
         "घरमा आगो लागेको छ। सुरक्षित रूपमा कसरी बाहिर निस्कने?",
         "बाढीको पानी बढिरहेको छ। मैले के गर्नुपर्छ?"
+      ],
+      "cards": [
+        {
+          "title": "प्रतिक्रिया दिँदैन, सामान्य सास फेर्दैन (वयस्क)",
+          "file": "cards/ne_cpr-adult.md"
+        },
+        {
+          "title": "प्रतिक्रिया दिँदैन, सामान्य सास फेर्दैन (बालबालिका वा शिशु)",
+          "file": "cards/ne_cpr-child.md"
+        },
+        {
+          "title": "प्रतिक्रिया दिँदैन, तर सामान्य सास फेर्छ",
+          "file": "cards/ne_unconscious-breathing.md"
+        },
+        {
+          "title": "धेरै रगत बग्नु",
+          "file": "cards/ne_bleeding.md"
+        },
+        {
+          "title": "घाँटीमा केही अड्कियो",
+          "file": "cards/ne_choking.md"
+        },
+        {
+          "title": "पोलेको",
+          "file": "cards/ne_burns.md"
+        },
+        {
+          "title": "हड्डी भाँचिनु, घाँटी वा ढाडको चोट",
+          "file": "cards/ne_fracture-spine.md"
+        },
+        {
+          "title": "धेरै चिसो, धेरै गर्मी",
+          "file": "cards/ne_cold-heat.md"
+        },
+        {
+          "title": "भूकम्प",
+          "file": "cards/ne_earthquake.md"
+        },
+        {
+          "title": "आगो, धुवाँ, कार्बन मोनोअक्साइड",
+          "file": "cards/ne_fire-smoke.md"
+        },
+        {
+          "title": "बाढी",
+          "file": "cards/ne_flood.md"
+        },
+        {
+          "title": "बाटो बिराउनुभयो",
+          "file": "cards/ne_lost.md"
+        }
       ]
     },
     "am": {
@@ -455,6 +1904,56 @@
         "በጫካ ውስጥ መንገድ ጠፍቶብኛል። ምን ላድርግ?",
         "ቤት ውስጥ እሳት ተነስቷል። በደህና እንዴት ልውጣ?",
         "የጎርፉ ውኃ እየጨመረ ነው። ምን ላድርግ?"
+      ],
+      "cards": [
+        {
+          "title": "ምላሽ አይሰጥም፣ በተለመደው መንገድ አይተነፍስም (አዋቂ)",
+          "file": "cards/am_cpr-adult.md"
+        },
+        {
+          "title": "ምላሽ አይሰጥም፣ በተለመደው መንገድ አይተነፍስም (ልጅ ወይም ሕፃን)",
+          "file": "cards/am_cpr-child.md"
+        },
+        {
+          "title": "ምላሽ አይሰጥም፣ ግን በተለመደው መንገድ ይተነፍሳል",
+          "file": "cards/am_unconscious-breathing.md"
+        },
+        {
+          "title": "ከባድ ደም መፍሰስ",
+          "file": "cards/am_bleeding.md"
+        },
+        {
+          "title": "ጉሮሮ ውስጥ ነገር ተቀርቅሯል",
+          "file": "cards/am_choking.md"
+        },
+        {
+          "title": "ቃጠሎ",
+          "file": "cards/am_burns.md"
+        },
+        {
+          "title": "የአጥንት ስብራት፣ የአንገት ወይም የጀርባ ጉዳት",
+          "file": "cards/am_fracture-spine.md"
+        },
+        {
+          "title": "ከልክ ያለፈ ብርድ፣ ከልክ ያለፈ ሙቀት",
+          "file": "cards/am_cold-heat.md"
+        },
+        {
+          "title": "የመሬት መንቀጥቀጥ",
+          "file": "cards/am_earthquake.md"
+        },
+        {
+          "title": "እሳት፣ ጭስ፣ ካርቦን ሞኖክሳይድ",
+          "file": "cards/am_fire-smoke.md"
+        },
+        {
+          "title": "ጎርፍ",
+          "file": "cards/am_flood.md"
+        },
+        {
+          "title": "ጠፍተዋል",
+          "file": "cards/am_lost.md"
+        }
       ]
     }
   }
