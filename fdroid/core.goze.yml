@@ -1,13 +1,15 @@
-# F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml once the source repository is public.
-# TODO before submitting: tag v0.4, add fdroid/srclibs/llama.cpp.yml to fdroiddata as srclibs/llama.cpp.yml, keep WebSite
-# only if gozeoffline.org is live. Categories checked against fdroiddata on 2026-12-14.
+# F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml without these comment lines; the rest is in
+# the form `fdroid rewritemeta` writes and passes `fdroid lint` (fdroidserver 2.4.6, 2026-12-17).
+# Before submitting: keep WebSite only if gozeoffline.org is live; add fdroid/srclibs/llama.cpp.yml to fdroiddata as
+# srclibs/llama.cpp.yml (fdroiddata had none on 2026-12-17). llama.cpp is built from source at the commit pinned in
+# goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT); goze/build.gradle asks for the SDK's CMake 3.22.1.
 Categories:
   - AI Chat
   - Translation & Dictionary
 License: Apache-2.0
 AuthorName: The Goze authors
-SourceCode: https://github.com/gozeoffline/app
 WebSite: https://gozeoffline.org
+SourceCode: https://github.com/gozeoffline/app
 IssueTracker: https://github.com/gozeoffline/app/issues
 
 AutoName: Goze
@@ -20,17 +22,14 @@ Builds:
     versionCode: 4
     commit: v0.4
     subdir: goze
-    # goze/build.gradle asks for the SDK's CMake 3.22.1 (to be checked on the F-Droid build server).
-    prebuild: sdkmanager 'cmake;3.22.1'
     gradle:
       - yes
-    # llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT).
-    # Needs srclibs/llama.cpp.yml in fdroiddata: a copy is in fdroid/srclibs/.
     srclibs:
       - llama.cpp@0a59041a37667478c8dd35f5b37ed264455372ef
+    prebuild: sdkmanager 'cmake;3.22.1'
+    ndk: 27.0.12077973
     gradleprops:
       - goze.llamaSrc=$$llama.cpp$$
-    ndk: 27.0.12077973
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
