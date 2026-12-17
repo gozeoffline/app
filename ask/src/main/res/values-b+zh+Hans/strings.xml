@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">在这部手机上离线回答；回答可能有误。</string>
     <string name="ask_package_origin">数据包：%1$s · %2$s</string>
     <string name="ask_ready_cards">现成信息 · 无需模型</string>
+    <string name="ask_open_card">打开卡片：%1$s</string>
     <string name="ask_questions">问题</string>
     <string name="ask_save_pdf">保存为 PDF</string>
     <string name="ask_choose_location">选择保存位置</string>

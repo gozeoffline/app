@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">Trả lời trên điện thoại này không cần internet; câu trả lời có thể sai.</string>
     <string name="ask_package_origin">Gói: %1$s · %2$s</string>
     <string name="ask_ready_cards">Thông tin có sẵn · không cần mô hình</string>
+    <string name="ask_open_card">Mở thẻ: %1$s</string>
     <string name="ask_questions">Câu hỏi</string>
     <string name="ask_save_pdf">Lưu thành PDF</string>
     <string name="ask_choose_location">Chọn nơi lưu</string>

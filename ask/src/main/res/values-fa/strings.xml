@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">روی همین گوشی بدون اینترنت پاسخ می‌دهد؛ پاسخ‌ها ممکن است نادرست باشند.</string>
     <string name="ask_package_origin">بسته: %1$s · %2$s</string>
     <string name="ask_ready_cards">اطلاعات آماده · بدون مدل</string>
+    <string name="ask_open_card">باز کردن کارت: %1$s</string>
     <string name="ask_questions">پرسش‌ها</string>
     <string name="ask_save_pdf">ذخیره به‌صورت PDF</string>
     <string name="ask_choose_location">محل ذخیره را انتخاب کنید</string>

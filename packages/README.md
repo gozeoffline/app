@@ -62,7 +62,7 @@ cards/
 | `welcome` | no | 80 / 500 | Title and text of an empty chat. |
 | `instructions` | no | 3000 | Added to the model's instructions (English works best). Goze's own rules (language, PDF, honesty, answer length) still apply. |
 | `suggestions` | no | 8 × 200 | Questions sent as soon as they are tapped. |
-| `cards` | no | 30 | `{ "title", "file" }`. A card opens without the model and without internet. |
+| `cards` | no | 30 | `{ "title", "file" }`. A card opens without the model and without internet. The model is told the title and the file name of each card (without `cards/`, `.md` and a leading `tr_`-style language prefix); when it names one under an answer, the app shows a button that opens it. Give files short English names that say what the card is about (`choking.md`). |
 | `translations` | no | | Per-language overrides, keyed by BCP 47 tag (`"tr"`, `"pt-BR"`, `"zh-Hans"`…). See below. |
 
 ### Translations

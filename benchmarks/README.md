@@ -46,6 +46,24 @@ Spanish.)" and so on after each question (`after`), 10 of 10 were in the right l
 when `LanguageGuess` finds the language; on a computer it found 9 of these 10 questions and named no language for the
 other one, which the model answered in the right language without a note.
 
+`chat_card_link_*.tsv`: does the model name the right card? 16 questions, each in a new chat, on the phone: 12 situations
+that have a card (English, Turkish, German, Spanish, French, Arabic) and 4 that have none (a nosebleed, cooking rice, an
+emergency kit, cleaning water). The instructions list the cards of the Emergency package and ask for a last line like
+`[card: choking]`. A card counts as named as the app reads it (`CardLink`, also `[choking]` and a name at the end of
+the last sentence).
+
+| Run | Card list in the instructions | Right card (of 12) | Wrong card | Other |
+|---|---|---|---|---|
+| `numbers` | numbered, English titles | 0 as the app reads it; 10 by hand | 4 by hand | `[Card 1]`, `[9]`, a bare `4`: no stable form |
+| `names` | names, English titles, "write no such line" | 11 | 1 (nosebleed: burns) | |
+| `app` | names, Turkish titles (as in the app in Turkish) | 10 | 2 (unconscious but breathing: adult CPR; nosebleed: burns) | one answer ended with the words "no such line" |
+| `normally` | "Otherwise end the answer normally." | 11 | 3 (nosebleed, emergency kit and cleaning water) | |
+| `after` (as shipped) | "If no card clearly fits, for example for a general question, do not add the line." | 11 | 2 (nosebleed: burns; cleaning water: lost) | |
+
+The person who is too hot and confused got no card in any run. In every run where the model named a wrong card for a
+real emergency, its answer gave the same wrong advice, so the card is no worse than the answer; the button shows the
+title of the card. Few questions, one run each: the numbers show a tendency, not a rate.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -56,4 +74,5 @@ other one, which the model answered in the right language without a note.
 | `chat_W1_warmup.tsv` | first answer with the system instructions prepared in advance |
 | `chat_cpr_input.txt`, `chat_cpr_*.tsv` | instructions for people who do not respond and do not breathe, see above |
 | `chat_language_input.txt`, `chat_language_*.tsv` | language of the answers in a chat with several languages |
+| `chat_card_link_input.txt`, `chat_card_link_*.tsv` | the card the model names under its answer, see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

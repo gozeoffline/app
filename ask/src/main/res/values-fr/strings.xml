@@ -20,6 +20,7 @@
     <string name="ask_welcome_text">Répond sur ce téléphone sans internet ; les réponses peuvent être fausses.</string>
     <string name="ask_package_origin">Paquet : %1$s · %2$s</string>
     <string name="ask_ready_cards">Informations prêtes · sans modèle</string>
+    <string name="ask_open_card">Ouvrir la fiche : %1$s</string>
     <string name="ask_questions">Questions</string>
     <string name="ask_save_pdf">Enregistrer en PDF</string>
     <string name="ask_choose_location">Choisissez où enregistrer</string>

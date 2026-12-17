@@ -25,12 +25,16 @@ import java.util.ArrayList;
 import java.util.List;
 
 import core.goze.R;
+import core.goze.theme.AppLanguage;
 import core.goze.theme.Texts;
 import core.goze.theme.Ui;
 import core.goze.theme.Theme;
 
 /** Chat history: search, open, rename, delete. Result: EXTRA_CHAT (0 = new chat). */
 public class ChatHistoryActivity extends Activity {
+    /** Cards of the selected package, to hide the card line of the model in the previews (see {@link CardLink}). */
+    private List<AskPackage.Card> cards;
+
     private ChatStore store;
     private EditText search;
     private TextView empty;
@@ -246,7 +250,9 @@ public class ChatHistoryActivity extends Activity {
             title.setText(s.title);
             CharSequence time = DateUtils.getRelativeTimeSpanString(s.updated,
                     System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS);
-            String last = Markdown.format(ChatHistoryActivity.this, Texts.start(s.last, 200)).toString();
+            if (cards == null) cards = PackageStore.selected(ChatHistoryActivity.this).cards;
+            String shown = CardLink.text(s.last, cards, AppLanguage.active(ChatHistoryActivity.this).tag);
+            String last = Markdown.format(ChatHistoryActivity.this, Texts.start(shown, 200)).toString();
             preview.setText(time + " · " + Ui.isolate(last.replaceAll("\\s+", " ")));
             return line;
         }

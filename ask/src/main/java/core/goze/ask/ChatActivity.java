@@ -52,6 +52,7 @@ import core.goze.theme.Theme;
 public class ChatActivity extends Activity {
     private static final int HISTORY = 1;
     private static final int SAVE_PDF = 2;
+    private static final String CARD_LINK = "card-link";
     /** Upper limit of the history sent to the model; the service also trims what does not fit the context. */
     private static final int HISTORY_CHARACTERS = 24000;
 
@@ -269,7 +270,7 @@ public class ChatActivity extends Activity {
                     if (answerView == null) return; // another chat is open
                     boolean atBottom = isAtBottom();
                     state.setText("");
-                    answerView.setText(Markdown.format(ChatActivity.this, answer));
+                    answerView.setText(Markdown.format(ChatActivity.this, shown(answer.toString())));
                     if (atBottom) scrollDown();
                 }
             });
@@ -427,6 +428,7 @@ public class ChatActivity extends Activity {
                 // The purpose of the package (built-in "Emergency": safety first, short steps, emergency number). When
                 // the package changes, the cache recomputes everything after this point.
                 + pack.instructionsSuffix()
+                + CardLink.instructions(pack.cards, AppLanguage.active(this).tag)
                 + " The app (not you) can save any answer as a PDF: the user taps the PDF button under the answer."
                 + " If the user asks for a PDF, document or file: write only the content itself as plain text or"
                 + " Markdown, then add one short plain sentence in the user's language saying they can tap the PDF"
@@ -473,7 +475,9 @@ public class ChatActivity extends Activity {
         if (visible) {
             if (id != 0) {
                 messages.add(new ChatStore.Message(id, "assistant", c));
-                answerView.setText(Markdown.format(this, c));
+                answerView.setText(Markdown.format(this, shown(c)));
+                View link = cardButton(c);
+                if (link != null) list.addView(link, list.indexOfChild(answerView) + 1);
             } else {
                 list.removeView(answerView);
             }
@@ -493,6 +497,9 @@ public class ChatActivity extends Activity {
         if ("assistant".equals(last.role)) {
             store.deleteMessage(last.id);
             messages.remove(messages.size() - 1);
+            if (CARD_LINK.equals(list.getChildAt(list.getChildCount() - 1).getTag())) {
+                list.removeViewAt(list.getChildCount() - 1);
+            }
             list.removeViewAt(list.getChildCount() - 1);
         }
         if (!messages.isEmpty()) start(chatId);
@@ -573,9 +580,13 @@ public class ChatActivity extends Activity {
         setTitle(store.title(id));
         list.removeAllViews();
         actions = null;
-        for (ChatStore.Message m : messages) bubble(m.role, m.content);
+        for (ChatStore.Message m : messages) {
+            bubble(m.role, m.content);
+            View link = "assistant".equals(m.role) ? cardButton(m.content) : null;
+            if (link != null) list.addView(link);
+        }
         if (activeRequest != null && id == activeChat) {
-            answerView = bubble("assistant", answer.length() == 0 ? "…" : answer.toString()); // still being written
+            answerView = bubble("assistant", answer.length() == 0 ? "…" : shown(answer.toString())); // still being written
         } else if (queue.contains(id)) {
             showQueueBubble();
         } else if (messages.isEmpty()) {
@@ -684,7 +695,7 @@ public class ChatActivity extends Activity {
             p.setMarginStart(dp(Theme.X5));
             p.topMargin = dp(Theme.L);
         } else {
-            t.setText(Markdown.format(this, text));
+            t.setText(Markdown.format(this, shown(text)));
             t.setPadding(0, dp(Theme.XS), 0, dp(Theme.XS));
             p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
                     ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -693,6 +704,34 @@ public class ChatActivity extends Activity {
         list.addView(t, p);
         scrollDown();
         return t;
+    }
+
+    /** An answer without the card line of the model (see {@link CardLink}). */
+    private String shown(String answer) {
+        return CardLink.text(answer, pack.cards, AppLanguage.active(this).tag);
+    }
+
+    /** The button under an answer that opens the card the model named, or null. */
+    private View cardButton(String answer) {
+        final AskPackage.Card card = CardLink.card(answer, pack.cards, AppLanguage.active(this).tag);
+        if (card == null) return null;
+        Button b = Ui.button(this, Ui.Kind.OUTLINED, getString(R.string.ask_open_card, card.title));
+        Ui.style(b, Theme.Style.BODY_S_STRONG);
+        Ui.useContentDirection(b);
+        b.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);
+        b.setTag(CARD_LINK);
+        b.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(new Intent(ChatActivity.this, CardActivity.class)
+                        .putExtra(CardActivity.PACKAGE, pack.id).putExtra(CardActivity.FILE, card.file));
+            }
+        });
+        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT);
+        p.topMargin = dp(Theme.S);
+        b.setLayoutParams(p);
+        return b;
     }
 
     /** Actions with icons under the last answer: Copy, Read aloud, PDF, Regenerate. */
@@ -705,7 +744,7 @@ public class ChatActivity extends Activity {
             line.addView(smallButton("copy", getString(R.string.action_copy), new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    copy(last.content);
+                    copy(shown(last.content));
                     Ui.hint(v, getString(R.string.copied));
                 }
             }));
@@ -715,7 +754,7 @@ public class ChatActivity extends Activity {
                     new View.OnClickListener() {
                         @Override
                         public void onClick(View v) {
-                            readAloud(last.content);
+                            readAloud(shown(last.content));
                         }
                     });
             line.addView(readButton);
@@ -823,7 +862,7 @@ public class ChatActivity extends Activity {
     private void requestPdf(ChatStore.Message answer) {
         int i = messages.indexOf(answer);
         pdfQuestion = i > 0 && "user".equals(messages.get(i - 1).role) ? messages.get(i - 1).content : null;
-        pdfAnswer = answer.content;
+        pdfAnswer = shown(answer.content);
         String title = chatId != 0 ? store.title(chatId) : null;
         String name = (getString(R.string.app_name_ask) + " - "
                 + (title == null ? getString(R.string.ask_answer_file_name) : title))
