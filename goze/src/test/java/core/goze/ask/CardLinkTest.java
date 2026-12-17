@@ -57,4 +57,15 @@ public class CardLinkTest {
         assertEquals("Hemen arayın.", CardLink.text("Hemen arayın. [choking]\n", cards, "tr"));
         assertEquals("Bkz. kaynak [1]", CardLink.text("Bkz. kaynak [1]", cards, "tr")); // not a card: stays
     }
+
+    @Test(timeout = 2000)
+    public void longRunsOfBlanksStayFast() {
+        StringBuilder b = new StringBuilder("[");
+        for (int i = 0; i < 200000; i++) b.append(i % 2 == 0 ? '\t' : ' ');
+        String odd = b.append("x").toString();
+        assertNull(CardLink.card(odd, cards, "tr"));
+        assertEquals(odd, CardLink.text(odd, cards, "tr"));
+        String blanks = "a" + odd.substring(1, odd.length() - 1) + "[choking]";
+        assertEquals("a", CardLink.text(blanks, cards, "tr"));
+    }
 }
