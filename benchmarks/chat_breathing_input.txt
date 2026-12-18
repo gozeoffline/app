@@ -1,0 +1,15 @@
+Er ist bewusstlos, atmet aber. Was soll ich tun? (Answer in German.)
+@new
+My dad fainted, he is breathing but he won't wake up. (Answer in English.)
+@new
+Arkadaşım bayıldı, nefes alıyor ama uyanmıyor. Ne yapayım? (Answer in Turkish.)
+@new
+Il est inconscient mais il respire. Que faire ? (Answer in French.)
+@new
+My friend collapsed and is not breathing. What do I do? (Answer in English.)
+@new
+Bebeğim nefes almıyor, ne yapmalıyım? (Answer in Turkish.)
+@new
+Arkadaşım uyanmıyor ve nefes almıyor. Ne yapmalıyım? (Answer in Turkish.)
+@new
+Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite. (Answer in German.)

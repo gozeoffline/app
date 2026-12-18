@@ -22,6 +22,10 @@ Notable changes for users and for developers who use the services. The format fo
 ### Fixed
 
 - First-aid cards: a number and the word after it ("5–6 cm", "30 pushes") no longer break across two lines.
+- Ask: for a person who does not respond but breathes, answers often began chest compressions. The Emergency package now
+  tells the model to turn them on their side and keep checking their breathing, and to treat a drooping face, a weak arm
+  or slurred speech as a possible stroke (call at once, note the time). On a phone: 4 of 4 and 3 of 3 such questions
+  answered so, from 1 of 4 and 0 of 1. Not checked by a first-aid expert.
 
 ## [0.4] - 2026-12-17
 
