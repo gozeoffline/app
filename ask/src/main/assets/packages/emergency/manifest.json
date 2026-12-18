@@ -42,6 +42,18 @@
       "file": "cards/choking.md"
     },
     {
+      "title": "Chest pain, stroke",
+      "file": "cards/chest-pain-stroke.md"
+    },
+    {
+      "title": "Severe allergic reaction",
+      "file": "cards/anaphylaxis.md"
+    },
+    {
+      "title": "Seizure",
+      "file": "cards/seizure.md"
+    },
+    {
       "title": "Burns",
       "file": "cards/burns.md"
     },
@@ -52,6 +64,10 @@
     {
       "title": "Too cold, too hot",
       "file": "cards/cold-heat.md"
+    },
+    {
+      "title": "Nosebleed",
+      "file": "cards/nosebleed.md"
     },
     {
       "title": "Earthquake",
@@ -107,6 +123,18 @@
           "file": "cards/zh-Hans_choking.md"
         },
         {
+          "title": "胸痛、中风",
+          "file": "cards/zh-Hans_chest-pain-stroke.md"
+        },
+        {
+          "title": "严重过敏反应",
+          "file": "cards/zh-Hans_anaphylaxis.md"
+        },
+        {
+          "title": "抽搐发作",
+          "file": "cards/zh-Hans_seizure.md"
+        },
+        {
           "title": "烧伤烫伤",
           "file": "cards/zh-Hans_burns.md"
         },
@@ -117,6 +145,10 @@
         {
           "title": "过冷、过热",
           "file": "cards/zh-Hans_cold-heat.md"
+        },
+        {
+          "title": "流鼻血",
+          "file": "cards/zh-Hans_nosebleed.md"
         },
         {
           "title": "地震",
@@ -172,6 +204,18 @@
           "file": "cards/hi_choking.md"
         },
         {
+          "title": "सीने में दर्द, स्ट्रोक",
+          "file": "cards/hi_chest-pain-stroke.md"
+        },
+        {
+          "title": "गंभीर एलर्जिक प्रतिक्रिया",
+          "file": "cards/hi_anaphylaxis.md"
+        },
+        {
+          "title": "दौरा",
+          "file": "cards/hi_seizure.md"
+        },
+        {
           "title": "जलना",
           "file": "cards/hi_burns.md"
         },
@@ -182,6 +226,10 @@
         {
           "title": "बहुत ठंड, बहुत गर्मी",
           "file": "cards/hi_cold-heat.md"
+        },
+        {
+          "title": "नाक से ख़ून बहना",
+          "file": "cards/hi_nosebleed.md"
         },
         {
           "title": "भूकंप",
@@ -237,6 +285,18 @@
           "file": "cards/es_choking.md"
         },
         {
+          "title": "Dolor en el pecho, ictus",
+          "file": "cards/es_chest-pain-stroke.md"
+        },
+        {
+          "title": "Reacción alérgica grave",
+          "file": "cards/es_anaphylaxis.md"
+        },
+        {
+          "title": "Convulsión",
+          "file": "cards/es_seizure.md"
+        },
+        {
           "title": "Quemaduras",
           "file": "cards/es_burns.md"
         },
@@ -247,6 +307,10 @@
         {
           "title": "Demasiado frío, demasiado calor",
           "file": "cards/es_cold-heat.md"
+        },
+        {
+          "title": "Sangrado por la nariz",
+          "file": "cards/es_nosebleed.md"
         },
         {
           "title": "Terremoto",
@@ -302,6 +366,18 @@
           "file": "cards/ar_choking.md"
         },
         {
+          "title": "ألم في الصدر، سكتة دماغية",
+          "file": "cards/ar_chest-pain-stroke.md"
+        },
+        {
+          "title": "رد فعل تحسسي شديد",
+          "file": "cards/ar_anaphylaxis.md"
+        },
+        {
+          "title": "نوبة تشنج",
+          "file": "cards/ar_seizure.md"
+        },
+        {
           "title": "الحروق",
           "file": "cards/ar_burns.md"
         },
@@ -312,6 +388,10 @@
         {
           "title": "برد شديد، حر شديد",
           "file": "cards/ar_cold-heat.md"
+        },
+        {
+          "title": "نزيف الأنف",
+          "file": "cards/ar_nosebleed.md"
         },
         {
           "title": "الزلزال",
@@ -367,6 +447,18 @@
           "file": "cards/fr_choking.md"
         },
         {
+          "title": "Douleur thoracique, AVC",
+          "file": "cards/fr_chest-pain-stroke.md"
+        },
+        {
+          "title": "Réaction allergique grave",
+          "file": "cards/fr_anaphylaxis.md"
+        },
+        {
+          "title": "Crise convulsive",
+          "file": "cards/fr_seizure.md"
+        },
+        {
           "title": "Brûlures",
           "file": "cards/fr_burns.md"
         },
@@ -377,6 +469,10 @@
         {
           "title": "Trop froid, trop chaud",
           "file": "cards/fr_cold-heat.md"
+        },
+        {
+          "title": "Saignement de nez",
+          "file": "cards/fr_nosebleed.md"
         },
         {
           "title": "Séisme",
@@ -432,6 +528,18 @@
           "file": "cards/bn_choking.md"
         },
         {
+          "title": "বুকে ব্যথা, স্ট্রোক",
+          "file": "cards/bn_chest-pain-stroke.md"
+        },
+        {
+          "title": "গুরুতর অ্যালার্জিক প্রতিক্রিয়া",
+          "file": "cards/bn_anaphylaxis.md"
+        },
+        {
+          "title": "খিঁচুনি",
+          "file": "cards/bn_seizure.md"
+        },
+        {
           "title": "পুড়ে যাওয়া",
           "file": "cards/bn_burns.md"
         },
@@ -442,6 +550,10 @@
         {
           "title": "অতিরিক্ত ঠান্ডা, অতিরিক্ত গরম",
           "file": "cards/bn_cold-heat.md"
+        },
+        {
+          "title": "নাক দিয়ে রক্ত পড়া",
+          "file": "cards/bn_nosebleed.md"
         },
         {
           "title": "ভূমিকম্প",
@@ -497,6 +609,18 @@
           "file": "cards/pt-BR_choking.md"
         },
         {
+          "title": "Dor no peito, AVC",
+          "file": "cards/pt-BR_chest-pain-stroke.md"
+        },
+        {
+          "title": "Reação alérgica grave",
+          "file": "cards/pt-BR_anaphylaxis.md"
+        },
+        {
+          "title": "Convulsão",
+          "file": "cards/pt-BR_seizure.md"
+        },
+        {
           "title": "Queimaduras",
           "file": "cards/pt-BR_burns.md"
         },
@@ -507,6 +631,10 @@
         {
           "title": "Frio demais, calor demais",
           "file": "cards/pt-BR_cold-heat.md"
+        },
+        {
+          "title": "Sangramento no nariz",
+          "file": "cards/pt-BR_nosebleed.md"
         },
         {
           "title": "Terremoto",
@@ -562,6 +690,18 @@
           "file": "cards/ru_choking.md"
         },
         {
+          "title": "Боль в груди, инсульт",
+          "file": "cards/ru_chest-pain-stroke.md"
+        },
+        {
+          "title": "Тяжёлая аллергическая реакция",
+          "file": "cards/ru_anaphylaxis.md"
+        },
+        {
+          "title": "Судорожный приступ",
+          "file": "cards/ru_seizure.md"
+        },
+        {
           "title": "Ожоги",
           "file": "cards/ru_burns.md"
         },
@@ -572,6 +712,10 @@
         {
           "title": "Сильный холод, сильная жара",
           "file": "cards/ru_cold-heat.md"
+        },
+        {
+          "title": "Кровотечение из носа",
+          "file": "cards/ru_nosebleed.md"
         },
         {
           "title": "Землетрясение",
@@ -627,6 +771,18 @@
           "file": "cards/id_choking.md"
         },
         {
+          "title": "Nyeri dada, stroke",
+          "file": "cards/id_chest-pain-stroke.md"
+        },
+        {
+          "title": "Reaksi alergi berat",
+          "file": "cards/id_anaphylaxis.md"
+        },
+        {
+          "title": "Kejang",
+          "file": "cards/id_seizure.md"
+        },
+        {
           "title": "Luka bakar",
           "file": "cards/id_burns.md"
         },
@@ -637,6 +793,10 @@
         {
           "title": "Terlalu dingin, terlalu panas",
           "file": "cards/id_cold-heat.md"
+        },
+        {
+          "title": "Mimisan",
+          "file": "cards/id_nosebleed.md"
         },
         {
           "title": "Gempa bumi",
@@ -692,6 +852,18 @@
           "file": "cards/ur_choking.md"
         },
         {
+          "title": "سینے میں درد، فالج",
+          "file": "cards/ur_chest-pain-stroke.md"
+        },
+        {
+          "title": "شدید الرجی کا ردعمل",
+          "file": "cards/ur_anaphylaxis.md"
+        },
+        {
+          "title": "دورہ",
+          "file": "cards/ur_seizure.md"
+        },
+        {
           "title": "جلنا",
           "file": "cards/ur_burns.md"
         },
@@ -702,6 +874,10 @@
         {
           "title": "بہت زیادہ سردی، بہت زیادہ گرمی",
           "file": "cards/ur_cold-heat.md"
+        },
+        {
+          "title": "نکسیر",
+          "file": "cards/ur_nosebleed.md"
         },
         {
           "title": "زلزلہ",
@@ -757,6 +933,18 @@
           "file": "cards/de_choking.md"
         },
         {
+          "title": "Brustschmerz, Schlaganfall",
+          "file": "cards/de_chest-pain-stroke.md"
+        },
+        {
+          "title": "Schwere allergische Reaktion",
+          "file": "cards/de_anaphylaxis.md"
+        },
+        {
+          "title": "Krampfanfall",
+          "file": "cards/de_seizure.md"
+        },
+        {
           "title": "Verbrennungen",
           "file": "cards/de_burns.md"
         },
@@ -767,6 +955,10 @@
         {
           "title": "Zu kalt, zu heiß",
           "file": "cards/de_cold-heat.md"
+        },
+        {
+          "title": "Nasenbluten",
+          "file": "cards/de_nosebleed.md"
         },
         {
           "title": "Erdbeben",
@@ -822,6 +1014,18 @@
           "file": "cards/ja_choking.md"
         },
         {
+          "title": "胸の痛み、脳卒中",
+          "file": "cards/ja_chest-pain-stroke.md"
+        },
+        {
+          "title": "重いアレルギー反応",
+          "file": "cards/ja_anaphylaxis.md"
+        },
+        {
+          "title": "けいれん発作",
+          "file": "cards/ja_seizure.md"
+        },
+        {
           "title": "やけど",
           "file": "cards/ja_burns.md"
         },
@@ -832,6 +1036,10 @@
         {
           "title": "ひどい寒さ、ひどい暑さ",
           "file": "cards/ja_cold-heat.md"
+        },
+        {
+          "title": "鼻血",
+          "file": "cards/ja_nosebleed.md"
         },
         {
           "title": "地震",
@@ -887,6 +1095,18 @@
           "file": "cards/tr_choking.md"
         },
         {
+          "title": "Göğüs ağrısı, inme",
+          "file": "cards/tr_chest-pain-stroke.md"
+        },
+        {
+          "title": "Ağır alerjik tepki",
+          "file": "cards/tr_anaphylaxis.md"
+        },
+        {
+          "title": "Nöbet",
+          "file": "cards/tr_seizure.md"
+        },
+        {
           "title": "Yanık",
           "file": "cards/tr_burns.md"
         },
@@ -897,6 +1117,10 @@
         {
           "title": "Aşırı soğuk, aşırı sıcak",
           "file": "cards/tr_cold-heat.md"
+        },
+        {
+          "title": "Burun kanaması",
+          "file": "cards/tr_nosebleed.md"
         },
         {
           "title": "Deprem",
@@ -952,6 +1176,18 @@
           "file": "cards/vi_choking.md"
         },
         {
+          "title": "Đau ngực, đột quỵ",
+          "file": "cards/vi_chest-pain-stroke.md"
+        },
+        {
+          "title": "Phản ứng dị ứng nặng",
+          "file": "cards/vi_anaphylaxis.md"
+        },
+        {
+          "title": "Co giật",
+          "file": "cards/vi_seizure.md"
+        },
+        {
           "title": "Bỏng",
           "file": "cards/vi_burns.md"
         },
@@ -962,6 +1198,10 @@
         {
           "title": "Quá lạnh, quá nóng",
           "file": "cards/vi_cold-heat.md"
+        },
+        {
+          "title": "Chảy máu cam",
+          "file": "cards/vi_nosebleed.md"
         },
         {
           "title": "Động đất",
@@ -1017,6 +1257,18 @@
           "file": "cards/ko_choking.md"
         },
         {
+          "title": "가슴 통증, 뇌졸중",
+          "file": "cards/ko_chest-pain-stroke.md"
+        },
+        {
+          "title": "심한 알레르기 반응",
+          "file": "cards/ko_anaphylaxis.md"
+        },
+        {
+          "title": "경련 발작",
+          "file": "cards/ko_seizure.md"
+        },
+        {
           "title": "화상",
           "file": "cards/ko_burns.md"
         },
@@ -1027,6 +1279,10 @@
         {
           "title": "너무 추울 때, 너무 더울 때",
           "file": "cards/ko_cold-heat.md"
+        },
+        {
+          "title": "코피",
+          "file": "cards/ko_nosebleed.md"
         },
         {
           "title": "지진",
@@ -1082,6 +1338,18 @@
           "file": "cards/fa_choking.md"
         },
         {
+          "title": "درد قفسهٔ سینه، سکتهٔ مغزی",
+          "file": "cards/fa_chest-pain-stroke.md"
+        },
+        {
+          "title": "واکنش آلرژیک شدید",
+          "file": "cards/fa_anaphylaxis.md"
+        },
+        {
+          "title": "تشنج",
+          "file": "cards/fa_seizure.md"
+        },
+        {
           "title": "سوختگی",
           "file": "cards/fa_burns.md"
         },
@@ -1092,6 +1360,10 @@
         {
           "title": "سرمای شدید، گرمای شدید",
           "file": "cards/fa_cold-heat.md"
+        },
+        {
+          "title": "خون‌دماغ",
+          "file": "cards/fa_nosebleed.md"
         },
         {
           "title": "زلزله",
@@ -1147,6 +1419,18 @@
           "file": "cards/it_choking.md"
         },
         {
+          "title": "Dolore al petto, ictus",
+          "file": "cards/it_chest-pain-stroke.md"
+        },
+        {
+          "title": "Reazione allergica grave",
+          "file": "cards/it_anaphylaxis.md"
+        },
+        {
+          "title": "Crisi convulsiva",
+          "file": "cards/it_seizure.md"
+        },
+        {
           "title": "Ustioni",
           "file": "cards/it_burns.md"
         },
@@ -1157,6 +1441,10 @@
         {
           "title": "Troppo freddo, troppo caldo",
           "file": "cards/it_cold-heat.md"
+        },
+        {
+          "title": "Sangue dal naso",
+          "file": "cards/it_nosebleed.md"
         },
         {
           "title": "Terremoto",
@@ -1212,6 +1500,18 @@
           "file": "cards/th_choking.md"
         },
         {
+          "title": "เจ็บหน้าอก โรคหลอดเลือดสมอง",
+          "file": "cards/th_chest-pain-stroke.md"
+        },
+        {
+          "title": "อาการแพ้รุนแรง",
+          "file": "cards/th_anaphylaxis.md"
+        },
+        {
+          "title": "ชัก",
+          "file": "cards/th_seizure.md"
+        },
+        {
           "title": "แผลไฟไหม้ น้ำร้อนลวก",
           "file": "cards/th_burns.md"
         },
@@ -1222,6 +1522,10 @@
         {
           "title": "หนาวจัด ร้อนจัด",
           "file": "cards/th_cold-heat.md"
+        },
+        {
+          "title": "เลือดกำเดาไหล",
+          "file": "cards/th_nosebleed.md"
         },
         {
           "title": "แผ่นดินไหว",
@@ -1277,6 +1581,18 @@
           "file": "cards/fil_choking.md"
         },
         {
+          "title": "Pananakit ng dibdib, stroke",
+          "file": "cards/fil_chest-pain-stroke.md"
+        },
+        {
+          "title": "Matinding allergic reaction",
+          "file": "cards/fil_anaphylaxis.md"
+        },
+        {
+          "title": "Kombulsyon",
+          "file": "cards/fil_seizure.md"
+        },
+        {
           "title": "Paso",
           "file": "cards/fil_burns.md"
         },
@@ -1287,6 +1603,10 @@
         {
           "title": "Sobrang lamig, sobrang init",
           "file": "cards/fil_cold-heat.md"
+        },
+        {
+          "title": "Pagdurugo ng ilong",
+          "file": "cards/fil_nosebleed.md"
         },
         {
           "title": "Lindol",
@@ -1342,6 +1662,18 @@
           "file": "cards/sw_choking.md"
         },
         {
+          "title": "Maumivu ya kifua, kiharusi",
+          "file": "cards/sw_chest-pain-stroke.md"
+        },
+        {
+          "title": "Mzio mkali",
+          "file": "cards/sw_anaphylaxis.md"
+        },
+        {
+          "title": "Degedege",
+          "file": "cards/sw_seizure.md"
+        },
+        {
           "title": "Kuungua",
           "file": "cards/sw_burns.md"
         },
@@ -1352,6 +1684,10 @@
         {
           "title": "Baridi kali, joto kali",
           "file": "cards/sw_cold-heat.md"
+        },
+        {
+          "title": "Kutokwa damu puani",
+          "file": "cards/sw_nosebleed.md"
         },
         {
           "title": "Tetemeko la ardhi",
@@ -1407,6 +1743,18 @@
           "file": "cards/uk_choking.md"
         },
         {
+          "title": "Біль у грудях, інсульт",
+          "file": "cards/uk_chest-pain-stroke.md"
+        },
+        {
+          "title": "Тяжка алергічна реакція",
+          "file": "cards/uk_anaphylaxis.md"
+        },
+        {
+          "title": "Судомний напад",
+          "file": "cards/uk_seizure.md"
+        },
+        {
           "title": "Опіки",
           "file": "cards/uk_burns.md"
         },
@@ -1417,6 +1765,10 @@
         {
           "title": "Сильний холод, сильна спека",
           "file": "cards/uk_cold-heat.md"
+        },
+        {
+          "title": "Кровотеча з носа",
+          "file": "cards/uk_nosebleed.md"
         },
         {
           "title": "Землетрус",
@@ -1472,6 +1824,18 @@
           "file": "cards/pl_choking.md"
         },
         {
+          "title": "Ból w klatce piersiowej, udar",
+          "file": "cards/pl_chest-pain-stroke.md"
+        },
+        {
+          "title": "Ciężka reakcja alergiczna",
+          "file": "cards/pl_anaphylaxis.md"
+        },
+        {
+          "title": "Napad drgawek",
+          "file": "cards/pl_seizure.md"
+        },
+        {
           "title": "Oparzenia",
           "file": "cards/pl_burns.md"
         },
@@ -1482,6 +1846,10 @@
         {
           "title": "Za zimno, za gorąco",
           "file": "cards/pl_cold-heat.md"
+        },
+        {
+          "title": "Krwawienie z nosa",
+          "file": "cards/pl_nosebleed.md"
         },
         {
           "title": "Trzęsienie ziemi",
@@ -1537,6 +1905,18 @@
           "file": "cards/mr_choking.md"
         },
         {
+          "title": "छातीत दुखणे, स्ट्रोक",
+          "file": "cards/mr_chest-pain-stroke.md"
+        },
+        {
+          "title": "तीव्र ॲलर्जीची प्रतिक्रिया",
+          "file": "cards/mr_anaphylaxis.md"
+        },
+        {
+          "title": "झटके",
+          "file": "cards/mr_seizure.md"
+        },
+        {
           "title": "भाजणे",
           "file": "cards/mr_burns.md"
         },
@@ -1547,6 +1927,10 @@
         {
           "title": "खूप थंडी, खूप उष्णता",
           "file": "cards/mr_cold-heat.md"
+        },
+        {
+          "title": "नाकातून रक्त येणे",
+          "file": "cards/mr_nosebleed.md"
         },
         {
           "title": "भूकंप",
@@ -1602,6 +1986,18 @@
           "file": "cards/te_choking.md"
         },
         {
+          "title": "ఛాతీ నొప్పి, స్ట్రోక్",
+          "file": "cards/te_chest-pain-stroke.md"
+        },
+        {
+          "title": "తీవ్రమైన అలర్జీ ప్రతిచర్య",
+          "file": "cards/te_anaphylaxis.md"
+        },
+        {
+          "title": "మూర్ఛ",
+          "file": "cards/te_seizure.md"
+        },
+        {
           "title": "కాలిన గాయం",
           "file": "cards/te_burns.md"
         },
@@ -1612,6 +2008,10 @@
         {
           "title": "అతి చలి, అతి వేడి",
           "file": "cards/te_cold-heat.md"
+        },
+        {
+          "title": "ముక్కు నుంచి రక్తం కారడం",
+          "file": "cards/te_nosebleed.md"
         },
         {
           "title": "భూకంపం",
@@ -1667,6 +2067,18 @@
           "file": "cards/ta_choking.md"
         },
         {
+          "title": "நெஞ்சு வலி, பக்கவாதம்",
+          "file": "cards/ta_chest-pain-stroke.md"
+        },
+        {
+          "title": "கடுமையான ஒவ்வாமை எதிர்வினை",
+          "file": "cards/ta_anaphylaxis.md"
+        },
+        {
+          "title": "வலிப்பு",
+          "file": "cards/ta_seizure.md"
+        },
+        {
           "title": "தீக்காயம்",
           "file": "cards/ta_burns.md"
         },
@@ -1677,6 +2089,10 @@
         {
           "title": "கடும் குளிர், கடும் வெப்பம்",
           "file": "cards/ta_cold-heat.md"
+        },
+        {
+          "title": "மூக்கில் இரத்தம் வடிதல்",
+          "file": "cards/ta_nosebleed.md"
         },
         {
           "title": "நிலநடுக்கம்",
@@ -1732,6 +2148,18 @@
           "file": "cards/ku_choking.md"
         },
         {
+          "title": "Êşa sîngê, felc",
+          "file": "cards/ku_chest-pain-stroke.md"
+        },
+        {
+          "title": "Bertekeke alerjîk a giran",
+          "file": "cards/ku_anaphylaxis.md"
+        },
+        {
+          "title": "Qerimîn",
+          "file": "cards/ku_seizure.md"
+        },
+        {
           "title": "Şewitîn",
           "file": "cards/ku_burns.md"
         },
@@ -1742,6 +2170,10 @@
         {
           "title": "Pir sar, pir germ",
           "file": "cards/ku_cold-heat.md"
+        },
+        {
+          "title": "Xwînbûna pozê",
+          "file": "cards/ku_nosebleed.md"
         },
         {
           "title": "Erdhej",
@@ -1797,6 +2229,18 @@
           "file": "cards/ps_choking.md"
         },
         {
+          "title": "د سینې درد، سټروک",
+          "file": "cards/ps_chest-pain-stroke.md"
+        },
+        {
+          "title": "سخت الرژیک غبرګون",
+          "file": "cards/ps_anaphylaxis.md"
+        },
+        {
+          "title": "اختلاج",
+          "file": "cards/ps_seizure.md"
+        },
+        {
           "title": "سوځېدنه",
           "file": "cards/ps_burns.md"
         },
@@ -1807,6 +2251,10 @@
         {
           "title": "ډېره یخني، ډېره ګرمي",
           "file": "cards/ps_cold-heat.md"
+        },
+        {
+          "title": "د پوزې وینه",
+          "file": "cards/ps_nosebleed.md"
         },
         {
           "title": "زلزله",
@@ -1862,6 +2310,18 @@
           "file": "cards/ne_choking.md"
         },
         {
+          "title": "छाती दुखाइ, स्ट्रोक",
+          "file": "cards/ne_chest-pain-stroke.md"
+        },
+        {
+          "title": "गम्भीर एलर्जी प्रतिक्रिया",
+          "file": "cards/ne_anaphylaxis.md"
+        },
+        {
+          "title": "काम्ने दौरा",
+          "file": "cards/ne_seizure.md"
+        },
+        {
           "title": "पोलेको",
           "file": "cards/ne_burns.md"
         },
@@ -1872,6 +2332,10 @@
         {
           "title": "धेरै चिसो, धेरै गर्मी",
           "file": "cards/ne_cold-heat.md"
+        },
+        {
+          "title": "नाकबाट रगत बग्नु",
+          "file": "cards/ne_nosebleed.md"
         },
         {
           "title": "भूकम्प",
@@ -1927,6 +2391,18 @@
           "file": "cards/am_choking.md"
         },
         {
+          "title": "የደረት ሕመም፣ ስትሮክ",
+          "file": "cards/am_chest-pain-stroke.md"
+        },
+        {
+          "title": "ከባድ የአለርጂ ምላሽ",
+          "file": "cards/am_anaphylaxis.md"
+        },
+        {
+          "title": "የመንቀጥቀጥ ጥቃት",
+          "file": "cards/am_seizure.md"
+        },
+        {
           "title": "ቃጠሎ",
           "file": "cards/am_burns.md"
         },
@@ -1937,6 +2413,10 @@
         {
           "title": "ከልክ ያለፈ ብርድ፣ ከልክ ያለፈ ሙቀት",
           "file": "cards/am_cold-heat.md"
+        },
+        {
+          "title": "የአፍንጫ መድማት",
+          "file": "cards/am_nosebleed.md"
         },
         {
           "title": "የመሬት መንቀጥቀጥ",

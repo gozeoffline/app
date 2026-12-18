@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze に質問</string>
     <string name="ask_voice_typing">音声入力</string>
     <string name="ask_stop_listening">聞き取りを終了</string>
-    <string name="ask_no_model">チャットモデルがありません: Goze ホーム → モデルと共有 → 取り込む。</string>
+    <string name="ask_no_model">チャットモデルがありません: Goze ホーム → モデルと共有 → ダウンロード / 取り込む。</string>
     <string name="ask_service_stopped">モデルサービスが停止しました（メモリ不足の可能性があります）。もう一度お試しください。</string>
     <string name="ask_answer_truncated">回答は最大の長さで打ち切られました。</string>
     <string name="ask_message_too_long">メッセージが長すぎます。短くするか、新しい会話で試してください。</string>

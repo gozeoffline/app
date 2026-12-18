@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze\'ye sorun</string>
     <string name="ask_voice_typing">Sesle yaz</string>
     <string name="ask_stop_listening">Dinlemeyi bitir</string>
-    <string name="ask_no_model">Sohbet modeli yok: Goze ana ekranı → Modeller ve paylaşım → İçe aktar.</string>
+    <string name="ask_no_model">Sohbet modeli yok: Goze ana ekranı → Modeller ve paylaşım → İndir / İçe aktar.</string>
     <string name="ask_service_stopped">Model servisi kapandı (bellek yetmemiş olabilir). Yeniden deneyin.</string>
     <string name="ask_answer_truncated">Cevap uzunluk sınırında kesildi.</string>
     <string name="ask_message_too_long">Mesaj çok uzun. Kısaltıp ya da yeni sohbette deneyin.</string>

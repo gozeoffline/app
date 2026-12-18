@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze سے پوچھیں</string>
     <string name="ask_voice_typing">بول کر لکھیں</string>
     <string name="ask_stop_listening">سننا بند کریں</string>
-    <string name="ask_no_model">چیٹ ماڈل نہیں ہے: Goze ہوم ← ماڈل اور شیئرنگ ← درآمد کریں۔</string>
+    <string name="ask_no_model">چیٹ ماڈل نہیں ہے: Goze ہوم ← ماڈل اور شیئرنگ ← ڈاؤن لوڈ کریں / درآمد کریں۔</string>
     <string name="ask_service_stopped">ماڈل سروس بند ہو گئی (شاید میموری کم ہونے سے)۔ دوبارہ کوشش کریں۔</string>
     <string name="ask_answer_truncated">جواب زیادہ سے زیادہ لمبائی پر کٹ گیا۔</string>
     <string name="ask_message_too_long">پیغام بہت لمبا ہے۔ اسے مختصر کریں یا نئی گفتگو میں کوشش کریں۔</string>

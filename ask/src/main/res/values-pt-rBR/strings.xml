@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Pergunte ao Goze</string>
     <string name="ask_voice_typing">Digitar por voz</string>
     <string name="ask_stop_listening">Parar de ouvir</string>
-    <string name="ask_no_model">Sem modelo de conversa: início do Goze → Modelos e compartilhamento → Importar.</string>
+    <string name="ask_no_model">Sem modelo de conversa: início do Goze → Modelos e compartilhamento → Baixar / Importar.</string>
     <string name="ask_service_stopped">O serviço do modelo parou (talvez por falta de memória). Tente de novo.</string>
     <string name="ask_answer_truncated">A resposta foi cortada no tamanho máximo.</string>
     <string name="ask_message_too_long">A mensagem é longa demais. Encurte ou tente em uma nova conversa.</string>

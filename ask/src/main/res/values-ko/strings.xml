@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze에게 질문</string>
     <string name="ask_voice_typing">음성 입력</string>
     <string name="ask_stop_listening">듣기 끝내기</string>
-    <string name="ask_no_model">대화 모델이 없습니다: Goze 홈 → 모델 및 공유 → 가져오기.</string>
+    <string name="ask_no_model">대화 모델이 없습니다: Goze 홈 → 모델 및 공유 → 다운로드 / 가져오기.</string>
     <string name="ask_service_stopped">모델 서비스가 중지되었습니다(메모리 부족일 수 있음). 다시 시도하세요.</string>
     <string name="ask_answer_truncated">답변이 최대 길이에서 잘렸습니다.</string>
     <string name="ask_message_too_long">메시지가 너무 깁니다. 줄이거나 새 대화에서 시도하세요.</string>

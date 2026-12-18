@@ -12,6 +12,8 @@ Notable changes for users and for developers who use the services. The format fo
   questions, and sometimes adds one that does not fit, whose title shows it.
 - Ask and Translate: when there is no offline voice for a language, "Download a voice" opens the voice download screen
   of the phone's voice engine.
+- Ask: four more first-aid cards in 30 languages: chest pain and stroke, severe allergic reaction, seizure and
+  nosebleed. Like the others they have not been checked by a first-aid expert, and the card screen says so.
 - Models and sharing: **Download** on a missing model's card downloads the recommended model from Hugging Face. It
   asks first on a connection that may be charged by data, resumes after a dropped connection, and keeps the file only
   if its SHA-256 is that of the official file. This is the only connection Goze makes outside the local network, and
