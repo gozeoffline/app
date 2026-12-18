@@ -21,6 +21,10 @@ Notable changes for users and for developers who use the services. The format fo
 
 ### Fixed
 
+- Translate, Face to face and the text selection menu: Spanish, French or Arabic text was often returned untranslated
+  (on a computer 13 of 25 short Spanish sentences into English). The translation model is now told the language of the
+  text in a separate sentence; in a measurement of 17 language pairs no sentence came back untranslated, and the
+  translations between Turkish and English, German and Arabic stayed as good.
 - First-aid cards: a number and the word after it ("5–6 cm", "30 pushes") no longer break across two lines.
 - Ask: for a person who does not respond but breathes, answers often began chest compressions. The Emergency package now
   tells the model to turn them on their side and keep checking their breathing, and to treat a drooping face, a weak arm

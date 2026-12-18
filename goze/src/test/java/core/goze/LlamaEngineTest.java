@@ -16,7 +16,7 @@ public class LlamaEngineTest {
 
     @Test
     public void promptNamesTheSourceLanguage() {
-        assertEquals("Translate the following text from Turkish" + REST,
+        assertEquals("The following text is in Turkish. Translate it" + REST,
                 LlamaEngine.prompt("Kolum ağrıyor.", "Turkish", "German"));
     }
 }

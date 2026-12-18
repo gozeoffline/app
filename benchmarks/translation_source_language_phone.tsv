@@ -1,0 +1,78 @@
+#	label=prompt31	greedy=true	context=4096	threads=0	load_ms=16502	pss_kb_loaded=1468735	cpu=CPU / CPU
+no	language	first_part_ms	total_ms	parts	parts_per_s	input	translation
+1	English	13313	16892	7	2.0	No siento la pierna izquierda	I don't feel my left leg
+2	English	8873	11964	6	1.9	Se me cortó el dedo	I got my finger cut.
+3	English	10468	13042	5	1.9	Se me dislocó el hombro	My shoulder dislocated.
+4	English	8995	12618	7	1.9	No puedo mover el cuello	I can't move my neck.
+5	English	8841	12461	7	1.9	Me sale sangre del oído	Blood comes out of my ear.
+6	English	6264	9380	6	1.9	Mi hija tiene fiebre	My daughter has a fever.
+7	English	9412	14121	9	1.9	Mi esposa está embarazada y empezó el parto	My wife is pregnant and labor has begun.
+8	English	9194	11784	5	1.9	Soy alérgico a la penicilina	I am allergic to penicillin
+9	English	6577	8606	4	2.0	Perdí mi insulina	I lost my insulin
+10	English	10075	17355	14	1.9	Tengo la rodilla hinchada y no puedo apoyar el pie	My knee is swollen and I can't put weight on my foot.
+11	English	11864	15433	7	2.0	Me estoy ahogando con el humo	I'm suffocating in the smoke
+12	English	7011	10080	6	2.0	Un perro me mordió la mano	A dog bit my hand.
+13	English	8543	13212	9	1.9	Hay dos personas en el tercer piso	There are two people on the third floor.
+14	English	8347	11482	6	1.9	Estamos atrapados en el ascensor	We're trapped in the elevator
+15	English	8858	11447	5	1.9	¿Dónde le duele	Where does it hurt?
+16	English	8926	12567	7	1.9	No se mueva, viene ayuda	Don't move, help is coming
+17	English	8882	14060	10	1.9	¿Cómo se llama y cuántos años tiene	What is its name and how old is it?
+18	English	7384	9436	4	1.9	Apriete mi mano	Press my hand.
+19	English	8477	11599	6	1.9	¿Cuándo comió por última vez	When did you last eat?
+20	English	8895	10424	3	2.0	Presione la herida	Press the wound
+21	English	9179	12776	7	1.9	Mi pasaporte está bajo los escombros	My passport is under the debris.
+22	English	8107	11224	6	1.9	Se me acabó la batería del teléfono	My phone battery ran out.
+23	English	8247	11339	6	1.9	¿Dónde está el hospital más cercano	Where is the nearest hospital?
+24	English	5882	8992	6	1.9	¿Se puede beber esta agua	Can I drink this water?
+25	English	8876	12515	7	1.9	Mis hijos siguen en la escuela	My children are still at school.
+26	English	8935	13578	9	1.9	Je ne sens plus ma jambe gauche	I don't feel my left leg anymore.
+27	English	9002	12112	6	1.9	J'ai le doigt coupé	I have my finger broken.
+28	English	9226	12829	7	1.9	Je me suis déboîté l'épaule	I've dislocated my shoulder.
+29	English	9005	12596	7	1.9	Je ne peux pas bouger le cou	I can't move my neck.
+30	English	8912	11512	5	1.9	Du sang coule de mon oreille	Blood flows from my ear
+31	English	8382	11487	6	1.9	Ma fille a de la fièvre	My daughter has a fever.
+32	English	7363	12578	10	1.9	Ma femme est enceinte, le travail a commencé	My wife is pregnant, the work has started.
+33	English	9238	11824	5	1.9	Je suis allergique à la pénicilline	I am allergic to penicillin
+34	English	8179	10275	4	1.9	J'ai perdu mon insuline	I lost my insulin
+35	English	9214	15970	13	1.9	J'ai le genou enflé, je ne peux pas poser le pied	My knee is swollen; I can't put my foot down.
+36	English	10002	13621	7	1.9	Je m'étouffe avec la fumée	I'm choking on the smoke.
+37	English	8934	12002	6	2.0	Un chien m'a mordu la main	A dog bit my hand.
+38	English	8943	13544	9	2.0	Il y a deux personnes au troisième étage	There are two people on the third floor.
+39	English	8097	11223	6	1.9	Nous sommes coincés dans l'ascenseur	We're stuck in the elevator
+40	English	8903	11471	5	1.9	Où avez-vous mal	Where do you hurt?
+41	English	7983	11587	7	1.9	Ne bougez pas, les secours arrivent	Don't move, help is coming
+42	English	7564	12775	10	1.9	Comment vous appelez-vous et quel âge avez-vous	What is your name and how old are you?
+43	English	7283	9838	5	2.0	Serrez-moi la main	Give me your hand.
+44	English	9218	13388	8	1.9	Quand avez-vous mangé pour la dernière fois	When was the last time you ate?
+45	English	8864	10404	3	1.9	Appuyez sur la plaie	Press the wound
+46	English	8932	13074	8	1.9	Mon passeport est sous les décombres	My passport is under the rubble.
+47	English	11713	14848	6	1.9	Mon téléphone n'a plus de batterie	My phone has no battery.
+48	English	10533	13674	6	1.9	Où est l'hôpital le plus proche	Where is the nearest hospital?
+49	English	8990	12105	6	1.9	Est-ce que cette eau est potable	Is this water drinkable?
+50	English	8898	12556	7	1.9	Mes enfants sont encore à l'école	My children are still at school.
+51	French	9199	14376	10	1.9	لا أشعر بساقي اليسرى	Je ne sens pas ma jambe gauche.
+52	French	8853	13496	9	1.9	انقطع إصبعي	Mes doigts se sont coupés.
+53	French	6984	11628	9	1.9	انخلع كتفي	Je déchire mes épaules.
+54	French	6612	12303	11	1.9	لا أستطيع تحريك رقبتي	Je ne peux pas bouger ma nuque.
+55	French	9123	12760	7	1.9	يخرج الدم من أذني	Le sang sort de mes oreilles
+56	French	8951	13621	9	1.9	ابنتي مصابة بالحمى	Ma fille a la fièvre.
+57	French	7101	14348	14	1.9	زوجتي حامل وبدأ المخاض	Ma femme est enceinte et les contractions ont commencé.
+58	French	9210	14420	10	1.9	لدي حساسية من البنسلين	J'ai une allergie au pénicilline
+59	French	8933	13081	8	1.9	فقدت الأنسولين الخاص بي	J'ai perdu mon insuline
+60	French	9369	19286	19	1.9	ركبتي متورمة ولا أستطيع الوقوف عليها	Mes chevilles sont gonflées et je ne peux pas tenir debout.
+61	French	8895	14018	10	2.0	أختنق من الدخان	Je me suffoque à cause de la fumée
+62	French	7199	12364	10	1.9	عضّ كلب يدي	Un chien m'a mordu la main.
+63	French	9863	16137	12	1.9	يوجد شخصان في الطابق الثالث	Il y a deux personnes au troisième étage.
+64	French	7302	14042	13	1.9	نحن عالقون في المصعد	Nous sommes coincés dans l'ascenseur.
+65	French	9196	12303	6	1.9	أين يؤلمك	Où te fait mal ?
+66	French	7568	12761	10	1.9	لا تتحرك، المساعدة قادمة	Ne bouge pas, l'aide arrive.
+67	French	6757	13994	14	1.9	ما اسمك وكم عمرك	Comment t'appelles-tu et quel âge as-tu ?
+68	French	9794	12873	6	1.9	اضغط على يدي	Appuie sur ma main
+69	French	10612	17320	13	1.9	متى أكلت آخر مرة	Quand as-tu mangé pour la dernière fois ?
+70	French	7135	10758	7	1.9	اضغط على الجرح	Appuie sur la plaie
+71	French	9742	13855	8	1.9	جواز سفري تحت الأنقاض	Passeport sous les décombres
+72	French	6908	14128	14	1.9	نفدت بطارية هاتفي	La batterie de mon téléphone est épuisée.
+73	French	8864	14580	11	1.9	أين أقرب مستشفى	Quel hôpital le plus proche ?
+74	French	9234	14441	10	1.9	هل هذا الماء صالح للشرب	Ceau est-il potable pour boire ?
+75	French	9223	14409	10	1.9	أطفالي ما زالوا في المدرسة	Mes enfants sont toujours à l'école.
+#	pss_kb_max=1684807
