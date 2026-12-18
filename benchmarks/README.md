@@ -25,6 +25,27 @@ On the phone, 18 of the sentences with both prompts gave the same result as the 
 format of the template, and in 29 of 36 with the earlier one. The other `translation_*.tsv` files were made with the
 earlier format.
 
+`translation_source_language.tsv` (computer, same setup, repeat penalty 1.05 as in the app) asks how to give the source
+language. The 25 sentences above also in Spanish, French, Chinese, Russian, Portuguese and Italian (written by an AI model,
+like the ratings, which this time were not blind), in 17 directions without Turkish: English into Spanish, French,
+Arabic, Chinese, Russian and Hindi; Spanish, French, Chinese, Russian, Arabic, German, Portuguese and Italian into
+English; German and Portuguese into Spanish, Arabic into French.
+
+| Prompt | Without Turkish, 425: returned untranslated | wrong meaning, untranslated included | With Turkish, 150: wrong meaning |
+|---|---|---|---|
+| "Translate the following text from Spanish into English. …" (2026-12-14 to 12-18) | 20 (Spanish into English 13 of 25, Arabic into French 5, French into English 2) | 35 | 17 |
+| "The following text is in Spanish. Translate it into English. …" | 0 | 13 | 18 |
+
+The untranslated text was often not a copy: "Se me cortó el dedo" came back as "Me corté el dedo", so comparing the result
+with the input does not find it. Without the source language, and with the older wording of the model page ("Translate
+the following segment into English, without additional explanation."), no sentence came back untranslated either
+(tried from Spanish, French and German into English, Arabic into French, English into Spanish); "Translate the
+following Turkish text into …" gave 24 wrong of the 150.
+
+On the phone with the new prompt (`translation_source_language_phone.tsv`: Spanish and French into English, Arabic into
+French, 75 sentences), 59 results were the same as on the computer, the others differed in punctuation or a word; none
+came back untranslated.
+
 `chat_cpr_*.tsv` compare the instructions of the built-in Emergency package before and after a sentence about people who
 do not respond and do not breathe normally (Gemma 4 E2B on the phone, short answers, one sampled answer per question,
 each question in a new chat). Questions in Turkish, English, Spanish, German and Arabic; the first 11 were asked in all
@@ -85,6 +106,7 @@ In the `stroke` run two stroke answers turn a person who is awake onto their sid
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
 | `translation_prompt.tsv` | format of the prompt and source language, see above |
+| `translation_source_language*.tsv` | how the prompt names the source language, see above |
 | `chat_input.txt`, `chat_input_tr.txt` | questions used for the chat models |
 | `chat_Q*.tsv`, `chat_S1.tsv`, `chat_G2*.tsv`, `chat_B2_memory.tsv` | chat models compared (Qwen3.5 2B, Gemma 4) and memory use |
 | `chat_H_*.tsv` | threads for generation and for reading the prompt (`H_generation_prompt`) |

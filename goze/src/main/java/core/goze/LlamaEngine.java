@@ -76,12 +76,14 @@ public class LlamaEngine implements TranslationEngine {
     }
 
     /**
-     * The wording of the model page; "from …" is added to it. With the source language the model confuses fewer words
-     * in short sentences (benchmarks/README.md).
+     * The wording of the model page. With the source language the model confuses fewer words in short sentences; given
+     * as "from Spanish into English" it often returned Spanish, French or Arabic text untranslated, given as a sentence
+     * before the task it did not (benchmarks/README.md).
      */
     static String prompt(String text, String sourceLanguage, String targetLanguage) {
-        return "Translate the following text " + (sourceLanguage == null ? "" : "from " + sourceLanguage + " ")
-                + "into " + targetLanguage + ". Note that you should only output the translated result without any"
+        return (sourceLanguage == null ? "Translate the following text into "
+                : "The following text is in " + sourceLanguage + ". Translate it into ")
+                + targetLanguage + ". Note that you should only output the translated result without any"
                 + " additional explanation:\n\n" + text;
     }
 
