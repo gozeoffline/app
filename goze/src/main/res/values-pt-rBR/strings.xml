@@ -119,7 +119,7 @@
     <string name="voice_not_ready">O mecanismo de voz não está pronto.</string>
     <string name="voice_not_ready_short">Leitura em voz alta não está pronta</string>
     <string name="voice_missing">Não há voz instalada para %1$s neste celular. Baixe em Configurações → Conversão de texto em voz.</string>
-    <string name="voice_missing_short">Nenhuma voz instalada para este idioma</string>
+    <string name="voice_download">Baixar uma voz</string>
     <string name="service_busy">O Goze está ocupado; tente de novo em instantes.</string>
     <string name="web_download_app">Baixar o Goze</string>
     <string name="web_title">Goze · de um celular próximo</string>

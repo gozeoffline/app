@@ -941,8 +941,7 @@ public class ChatActivity extends Activity {
         pendingReading = null;
         Voice chosen = Voices.offline(reader, AppLanguage.active(this));
         if (chosen == null) {
-            state.setText(getString(R.string.voice_missing,
-                    AppLanguage.nameInSentence(AppLanguage.active(this), Locale.getDefault())));
+            Voices.offerDownload(this, AppLanguage.nameInSentence(AppLanguage.active(this), Locale.getDefault()), reader);
             return;
         }
         reader.setVoice(chosen);

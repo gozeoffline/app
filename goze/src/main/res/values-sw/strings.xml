@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Injini ya sauti haiko tayari.</string>
     <string name="voice_not_ready_short">Usomaji kwa sauti hauko tayari</string>
     <string name="voice_missing">Hakuna sauti ya %1$s iliyosakinishwa kwenye simu hii. Ipakue katika Mipangilio → Maandishi hadi sauti.</string>
-    <string name="voice_missing_short">Hakuna sauti ya lugha hii</string>
+    <string name="voice_download">Pata sauti</string>
     <string name="service_busy">Goze ina shughuli; jaribu tena baada ya muda mfupi.</string>
     <string name="web_download_app">Pakua Goze</string>
     <string name="web_title">Goze · kutoka simu iliyo karibu</string>

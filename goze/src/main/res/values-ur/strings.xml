@@ -119,7 +119,7 @@
     <string name="voice_not_ready">آواز کا انجن تیار نہیں ہے۔</string>
     <string name="voice_not_ready_short">بلند آواز میں پڑھنا تیار نہیں</string>
     <string name="voice_missing">اس فون پر %1$s کے لیے کوئی آواز انسٹال نہیں ہے۔ ترتیبات ← ٹیکسٹ ٹو اسپیچ سے ڈاؤن لوڈ کریں۔</string>
-    <string name="voice_missing_short">اس زبان کے لیے کوئی آواز انسٹال نہیں</string>
+    <string name="voice_download">آواز حاصل کریں</string>
     <string name="service_busy">Goze مصروف ہے؛ تھوڑی دیر بعد دوبارہ کوشش کریں۔</string>
     <string name="web_download_app">Goze ڈاؤن لوڈ کریں</string>
     <string name="web_title">Goze · قریبی فون سے</string>

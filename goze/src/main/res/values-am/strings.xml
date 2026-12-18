@@ -119,7 +119,7 @@
     <string name="voice_not_ready">የድምጽ ሞተሩ ዝግጁ አይደለም።</string>
     <string name="voice_not_ready_short">ጮክ ብሎ ማንበብ ዝግጁ አይደለም</string>
     <string name="voice_missing">በዚህ ስልክ ላይ የ%1$s ድምጽ አልተጫነም። ከቅንብሮች → ጽሑፍ ወደ ንግግር ያውርዱት።</string>
-    <string name="voice_missing_short">ለዚህ ቋንቋ ድምጽ የለም</string>
+    <string name="voice_download">ድምፅ ያውርዱ</string>
     <string name="service_busy">Goze ሥራ ላይ ነው፤ ትንሽ ቆይተው እንደገና ይሞክሩ።</string>
     <string name="web_download_app">Gozeን አውርድ</string>
     <string name="web_title">Goze · በአቅራቢያ ካለ ስልክ</string>

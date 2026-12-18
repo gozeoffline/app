@@ -411,9 +411,7 @@ public class TranslateActivity extends Activity {
         }
         Voice chosen = Voices.offline(tts, outputLanguage);
         if (chosen == null) {
-            statusText.setText(getString(R.string.voice_missing,
-                    TranslationLanguages.nameInSentence(outputLanguage)));
-            if (readButton != null) Ui.hint(readButton, getString(R.string.voice_missing_short));
+            Voices.offerDownload(this, TranslationLanguages.nameInSentence(outputLanguage), tts);
             return false;
         }
         tts.setVoice(chosen);

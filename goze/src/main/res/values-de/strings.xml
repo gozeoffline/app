@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Die Sprachausgabe ist nicht bereit.</string>
     <string name="voice_not_ready_short">Vorlesen nicht bereit</string>
     <string name="voice_missing">Auf diesem Telefon ist keine Stimme für %1$s installiert. Laden Sie sie unter Einstellungen → Sprachausgabe herunter.</string>
-    <string name="voice_missing_short">Keine Stimme für diese Sprache installiert</string>
+    <string name="voice_download">Stimme laden</string>
     <string name="service_busy">Goze ist beschäftigt; versuchen Sie es gleich noch einmal.</string>
     <string name="web_download_app">Goze herunterladen</string>
     <string name="web_title">Goze · von einem Telefon in der Nähe</string>

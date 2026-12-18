@@ -119,7 +119,7 @@
     <string name="voice_not_ready">குரல் இயந்திரம் தயாராக இல்லை.</string>
     <string name="voice_not_ready_short">உரக்கப் படிப்பது தயாராக இல்லை</string>
     <string name="voice_missing">இந்தத் தொலைபேசியில் %1$s-க்கான குரல் நிறுவப்படவில்லை. அமைப்புகள் → உரையிலிருந்து பேச்சு என்பதில் பதிவிறக்கவும்.</string>
-    <string name="voice_missing_short">இந்த மொழிக்குக் குரல் இல்லை</string>
+    <string name="voice_download">குரலைப் பதிவிறக்கு</string>
     <string name="service_busy">Goze பணியில் உள்ளது; சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</string>
     <string name="web_download_app">Goze-ஐப் பதிவிறக்கு</string>
     <string name="web_title">Goze · அருகிலுள்ள தொலைபேசியிலிருந்து</string>

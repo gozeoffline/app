@@ -119,7 +119,7 @@
     <string name="voice_not_ready">محرك تحويل النص إلى كلام غير جاهز.</string>
     <string name="voice_not_ready_short">القراءة بصوت عالٍ غير جاهزة</string>
     <string name="voice_missing">لا يوجد صوت مثبّت لـ %1$s على هذا الهاتف. نزّله من الإعدادات ← تحويل النص إلى كلام.</string>
-    <string name="voice_missing_short">لا يوجد صوت مثبّت لهذه اللغة</string>
+    <string name="voice_download">تنزيل صوت</string>
     <string name="service_busy">Goze مشغول؛ حاول بعد قليل.</string>
     <string name="web_download_app">نزّل Goze</string>
     <string name="web_title">Goze · من هاتف قريب</string>

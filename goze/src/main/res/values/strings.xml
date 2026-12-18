@@ -119,7 +119,7 @@
     <string name="voice_not_ready">The text-to-speech engine is not ready.</string>
     <string name="voice_not_ready_short">Read aloud not ready</string>
     <string name="voice_missing">No voice for %1$s is installed on this phone. Download it in Settings → Text-to-speech output.</string>
-    <string name="voice_missing_short">No voice installed for this language</string>
+    <string name="voice_download">Download a voice</string>
     <string name="service_busy">Goze is busy; try again shortly.</string>
     <string name="web_download_app">Download Goze</string>
     <string name="web_title">Goze · from a nearby phone</string>

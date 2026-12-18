@@ -10,8 +10,13 @@ import android.speech.RecognitionSupportCallback;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
 import android.speech.tts.TextToSpeech;
+import android.speech.tts.Voice;
 import android.util.Log;
 
+import java.util.Set;
+import java.util.TreeSet;
+
+import core.goze.theme.AppLanguage;
 import core.goze.theme.AppLocale;
 
 /**
@@ -35,6 +40,23 @@ public class VoiceCheckActivity extends Activity {
                 (has ? with : without).append(' ').append(l.tag);
             }
             Log.i(TAG, "voices without internet:" + with + " | none:" + without);
+            if (state == TextToSpeech.SUCCESS) {
+                // Voices the engine offers but has not downloaded yet, and the engine itself.
+                StringBuilder later = new StringBuilder();
+                Set<String> seen = new TreeSet<>();
+                try {
+                    for (Voice v : tts.getVoices()) {
+                        Set<String> f = v.getFeatures();
+                        if (f == null || !f.contains(TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED)) continue;
+                        AppLocale l = AppLanguage.match(v.getLocale());
+                        if (l != null && !v.isNetworkConnectionRequired()) seen.add(l.tag);
+                    }
+                } catch (RuntimeException e) {
+                    later.append(" (listing failed)");
+                }
+                for (String t : seen) later.append(' ').append(t);
+                Log.i(TAG, "engine " + tts.getDefaultEngine() + ", offline voices to download:" + later);
+            }
             tts.shutdown();
         });
         if (Build.VERSION.SDK_INT < 33 || !SpeechRecognizer.isOnDeviceRecognitionAvailable(c)) {

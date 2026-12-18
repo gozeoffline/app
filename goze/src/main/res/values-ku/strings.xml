@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Motora dengî ne amade ye.</string>
     <string name="voice_not_ready_short">Xwendina bi deng ne amade ye</string>
     <string name="voice_missing">Li ser vê telefonê dengekî ji bo %1$s nehatiye sazkirin. Ji Mîheng → Nivîs-bo-axaftin dakêşe.</string>
-    <string name="voice_missing_short">Ji bo vî zimanî deng tune</string>
+    <string name="voice_download">Dengekî daxe</string>
     <string name="service_busy">Goze mijûl e; piştî demekê dîsa biceribîne.</string>
     <string name="web_download_app">Goze dakêşe</string>
     <string name="web_title">Goze · ji telefona nêzîk</string>

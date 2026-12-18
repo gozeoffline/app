@@ -119,7 +119,7 @@
     <string name="voice_not_ready">వాయిస్ ఇంజిన్ సిద్ధంగా లేదు.</string>
     <string name="voice_not_ready_short">బిగ్గరగా చదవడం సిద్ధంగా లేదు</string>
     <string name="voice_missing">ఈ ఫోన్‌లో %1$s కోసం వాయిస్ ఇన్‌స్టాల్ కాలేదు. సెట్టింగ్‌లు → టెక్స్ట్-టు-స్పీచ్ నుండి డౌన్‌లోడ్ చేయండి.</string>
-    <string name="voice_missing_short">ఈ భాషకు వాయిస్ లేదు</string>
+    <string name="voice_download">వాయిస్ డౌన్‌లోడ్ చేయండి</string>
     <string name="service_busy">Goze బిజీగా ఉంది; కాసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</string>
     <string name="web_download_app">Goze ను డౌన్‌లోడ్ చేయండి</string>
     <string name="web_title">Goze · దగ్గరలోని ఫోన్ నుండి</string>

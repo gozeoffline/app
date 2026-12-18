@@ -1,12 +1,18 @@
 package core.goze.translate;
 
+import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.provider.Settings;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.Voice;
 
 import java.util.Set;
 
+import core.goze.R;
 import core.goze.theme.AppLanguage;
 import core.goze.theme.AppLocale;
+import core.goze.theme.Ui;
 
 /**
  * Choice of a voice for reading aloud: only voices installed on the phone that need no internet (text never leaves the
@@ -42,5 +48,32 @@ public final class Voices {
         String region = language.locale().getCountry();
         boolean sameRegion = !region.isEmpty() && region.equals(v.getLocale().getCountry());
         return v.getQuality() + (sameScript ? 10000 : 0) + (sameRegion ? 1000 : 0);
+    }
+
+    /**
+     * Says that a language has no voice on this phone and offers the screen where the voice engine downloads voices.
+     * Any engine works, also one from F-Droid; only installed voices are used later (see {@link #offline}).
+     */
+    public static void offerDownload(final Activity a, String languageInSentence, final TextToSpeech tts) {
+        Ui.show(Ui.dialog(a).setMessage(a.getString(R.string.voice_missing, languageInSentence))
+                .setPositiveButton(R.string.voice_download, (d, w) -> openDownload(a, tts))
+                .setNegativeButton(R.string.action_cancel, null));
+    }
+
+    /** The voice download screen of the engine; if it has none, the text-to-speech settings, then the settings. */
+    static void openDownload(Activity a, TextToSpeech tts) {
+        Intent download = new Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA);
+        String engine = tts != null ? tts.getDefaultEngine() : null;
+        if (engine != null) download.setPackage(engine);
+        Intent[] screens = {download, new Intent("com.android.settings.TTS_SETTINGS"), // i18n-ok: system action name
+                new Intent(Settings.ACTION_SETTINGS)};
+        for (Intent i : screens) {
+            try {
+                a.startActivity(i);
+                return;
+            } catch (ActivityNotFoundException | SecurityException e) {
+                // try the next screen
+            }
+        }
     }
 }

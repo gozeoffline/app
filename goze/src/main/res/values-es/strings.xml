@@ -119,7 +119,7 @@
     <string name="voice_not_ready">El motor de texto a voz no está listo.</string>
     <string name="voice_not_ready_short">Lectura en voz alta no lista</string>
     <string name="voice_missing">No hay ninguna voz de %1$s instalada en este teléfono. Descárgala en Ajustes → Salida de texto a voz.</string>
-    <string name="voice_missing_short">No hay voz instalada para este idioma</string>
+    <string name="voice_download">Obtener una voz</string>
     <string name="service_busy">Goze está ocupado; inténtalo de nuevo en un momento.</string>
     <string name="web_download_app">Descargar Goze</string>
     <string name="web_title">Goze · desde un teléfono cercano</string>

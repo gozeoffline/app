@@ -10,6 +10,8 @@ Notable changes for users and for developers who use the services. The format fo
 - **Ask**: when a question is about the situation of a card (not breathing, bleeding, choking, earthquake…), a button
   under the answer opens that card. The model chooses the card; on a phone it chose the right one for 11 of 12 such
   questions, and sometimes adds one that does not fit, whose title shows it.
+- Ask and Translate: when there is no offline voice for a language, "Download a voice" opens the voice download screen
+  of the phone's voice engine.
 
 ### Fixed
 
