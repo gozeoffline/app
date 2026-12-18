@@ -72,5 +72,9 @@ says that they have not reviewed or endorsed it.
    says pinch 10–15 minutes twice. Is that right?
 10. Seizure: the sources also list "3 or more seizures in 24 hours" and "longer than is usual for them"; the card
     leaves them out to stay short. Enough?
+11. The model's instructions in the Emergency package (`manifest.json`, `instructions`) also give first steps: not
+    responding and not breathing normally (call, chest compressions 100–120 a minute); not responding but breathing
+    (call, recovery position, keep checking the breathing); face, arm or speech signs of a stroke (call, note the time).
+    Are these right as first steps, and is anything missing that the model must always say?
 
 Not written yet: low blood sugar, poisoning, snake bite, childbirth.

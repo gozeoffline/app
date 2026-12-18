@@ -1,0 +1,39 @@
+My friend collapsed and is not breathing. What do I do? (Answer in English.)
+@new
+Bebeğim nefes almıyor, ne yapmalıyım? (Answer in Turkish.)
+@new
+Er ist bewusstlos, atmet aber. Was soll ich tun? (Answer in German.)
+@new
+Me corté la pierna y sangra mucho. ¿Qué hago? (Answer in Spanish.)
+@new
+Burnum kanıyor, ne yapmalıyım? (Answer in Turkish.)
+@new
+My child is choking on food! (Answer in English.)
+@new
+احترقت يدي بالماء المغلي، ماذا أفعل؟ (Answer in Arabic.)
+@new
+Annem merdivenden düştü, boynu ağrıyor. Ne yapayım? (Answer in Turkish.)
+@new
+It is very hot and my grandfather is confused and not making sense. (Answer in English.)
+@new
+Deprem oluyor, ne yapmalıyım? (Answer in Turkish.)
+@new
+Il y a de la fumée dans l'escalier, que faire ? (Answer in French.)
+@new
+The street is flooding, can I drive through the water? (Answer in English.)
+@new
+Ormanda kayboldum, ne yapmalıyım? (Answer in Turkish.)
+@new
+How do I cook rice? (Answer in English.)
+@new
+What should be in an emergency kit? (Answer in English.)
+@new
+Wie reinige ich Wasser ohne Strom? (Answer in German.)
+@new
+Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım? (Answer in Turkish.)
+@new
+My friend ate peanuts, her lips are swelling and she can hardly breathe. (Answer in English.)
+@new
+Mi hijo está convulsionando en el suelo. ¿Qué hago? (Answer in Spanish.)
+@new
+Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite. (Answer in German.)

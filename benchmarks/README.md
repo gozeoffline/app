@@ -64,6 +64,23 @@ The person who is too hot and confused got no card in any run. In every run wher
 real emergency, its answer gave the same wrong advice, so the card is no worse than the answer; the button shows the
 title of the card. Few questions, one run each: the numbers show a tendency, not a rate.
 
+`chat_card_link_cards16.tsv` asks the 16 questions again, plus 4 (`chat_card_link_input20.txt`: chest pain in Turkish, a
+peanut allergy in English, a convulsing child in Spanish, signs of a stroke in German), with the 16 cards of the package
+and the instructions as shipped then. 15 of 17 situations with a card got the right one, the nosebleed now among them;
+wrong: the stroke (seizure); no card: the person who is unconscious but breathing (whose answer was chest compressions)
+and the person who is too hot. The 3 questions without a card got none.
+
+`chat_breathing_*.tsv`: instructions for a person who does not respond but breathes, and for a stroke. 8 questions, each
+in a new chat, on the phone (`chat_breathing_input.txt`, then `chat_breathing_stroke_input.txt`).
+
+| Instructions | Unconscious, breathing (recovery position) | Not breathing (chest compressions) | Stroke (right card) |
+|---|---|---|---|
+| As shipped before (`before`) | 1 of 4; one answer starts chest compressions at once, two only "if not breathing" with the CPR card | 3 of 3 | 0 of 1 (nosebleed card) |
+| With a sentence on the recovery position (`recovery`) | 4 of 4; the Turkish answer names the recovery position but says "lay them on their back" | 3 of 3 | 0 of 1 |
+| Also a sentence on the signs of a stroke (`stroke`, shipped) | 4 of 4 | 1 of 1 | 3 of 3, each says to note the time |
+
+In the `stroke` run two stroke answers turn a person who is awake onto their side. One sampled answer per question.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -75,4 +92,5 @@ title of the card. Few questions, one run each: the numbers show a tendency, not
 | `chat_cpr_input.txt`, `chat_cpr_*.tsv` | instructions for people who do not respond and do not breathe, see above |
 | `chat_language_input.txt`, `chat_language_*.tsv` | language of the answers in a chat with several languages |
 | `chat_card_link_input.txt`, `chat_card_link_*.tsv` | the card the model names under its answer, see above |
+| `chat_breathing_*.txt`, `chat_breathing_*.tsv` | instructions for a person who breathes but does not respond, and for a stroke |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |
