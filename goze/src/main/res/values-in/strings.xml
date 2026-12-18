@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Mesin suara belum siap.</string>
     <string name="voice_not_ready_short">Pembacaan belum siap</string>
     <string name="voice_missing">Tidak ada suara untuk %1$s yang terpasang di ponsel ini. Unduh di Setelan → Teks ke ucapan.</string>
-    <string name="voice_missing_short">Tidak ada suara untuk bahasa ini</string>
+    <string name="voice_download">Unduh suara</string>
     <string name="service_busy">Goze sedang sibuk; coba lagi sebentar lagi.</string>
     <string name="web_download_app">Unduh Goze</string>
     <string name="web_title">Goze · dari ponsel terdekat</string>

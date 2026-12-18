@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Bộ máy chuyển văn bản thành giọng nói chưa sẵn sàng.</string>
     <string name="voice_not_ready_short">Đọc to chưa sẵn sàng</string>
     <string name="voice_missing">Điện thoại này chưa cài giọng đọc cho %1$s. Hãy tải trong Cài đặt → Chuyển văn bản thành giọng nói.</string>
-    <string name="voice_missing_short">Chưa cài giọng cho ngôn ngữ này</string>
+    <string name="voice_download">Tải giọng đọc</string>
     <string name="service_busy">Goze đang bận; thử lại sau giây lát.</string>
     <string name="web_download_app">Tải Goze</string>
     <string name="web_title">Goze · từ điện thoại gần đây</string>

@@ -119,7 +119,7 @@
     <string name="voice_not_ready">语音合成引擎未就绪。</string>
     <string name="voice_not_ready_short">朗读未就绪</string>
     <string name="voice_missing">这部手机没有安装 %1$s 的语音。请在 设置 → 文字转语音 中下载。</string>
-    <string name="voice_missing_short">未安装此语言的语音</string>
+    <string name="voice_download">下载语音</string>
     <string name="service_busy">Goze 正忙，请稍后再试。</string>
     <string name="web_download_app">下载 Goze</string>
     <string name="web_title">Goze · 来自附近的手机</string>

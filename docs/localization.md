@@ -143,4 +143,9 @@ New names are English. Do not add to this list.
   meaning, 29 without it (Hy-MT3 1.8B Q4_K_M, 2026-12-14, judged by an AI model; `benchmarks/README.md`). Other language
   pairs were not measured. The ready phrases do not go through the model.
 - Reading aloud in Ask uses a voice for the interface language, also if the answer is in another language.
-- Reading aloud and voice typing work only in languages for which the phone has offline voices and recognition.
+- Reading aloud and voice typing work only in languages for which the phone has offline voices and recognition. When a
+  voice is missing, Ask and Translate offer the screen where the phone's voice engine downloads voices. Google's engine
+  offered offline voices for 26 of the 30 languages, not for Kurdish, Persian, Pashto and Amharic (Android 16 emulator,
+  2026-12-18). Another engine, for example eSpeak NG from F-Droid, may add some of them; Goze uses any installed voice
+  that needs no internet. Goze has no voice of its own: the common open voices (Piper) need eSpeak NG, which is
+  GPL-3.0.

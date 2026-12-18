@@ -119,7 +119,7 @@
     <string name="voice_not_ready">د غږ انجن چمتو نه دی.</string>
     <string name="voice_not_ready_short">په لوړ غږ لوستل چمتو نه دي</string>
     <string name="voice_missing">په دې تلیفون کې د %1$s لپاره غږ نه دی نصب. له امستنې ← متن په غږ اړول څخه یې ښکته کړئ.</string>
-    <string name="voice_missing_short">د دې ژبې لپاره غږ نشته</string>
+    <string name="voice_download">غږ ترلاسه کړئ</string>
     <string name="service_busy">Goze بوخت دی؛ لږ وروسته بیا هڅه وکړئ.</string>
     <string name="web_download_app">Goze ښکته کړئ</string>
     <string name="web_title">Goze · له نږدې تلیفون څخه</string>

@@ -119,7 +119,7 @@
     <string name="voice_not_ready">เอนจินเสียงยังไม่พร้อม</string>
     <string name="voice_not_ready_short">การอ่านออกเสียงยังไม่พร้อม</string>
     <string name="voice_missing">โทรศัพท์เครื่องนี้ไม่มีเสียงสำหรับ %1$s ดาวน์โหลดได้ที่ การตั้งค่า → การอ่านออกเสียงข้อความ</string>
-    <string name="voice_missing_short">ไม่มีเสียงสำหรับภาษานี้</string>
+    <string name="voice_download">ดาวน์โหลดเสียง</string>
     <string name="service_busy">Goze ไม่ว่าง ลองใหม่อีกสักครู่</string>
     <string name="web_download_app">ดาวน์โหลด Goze</string>
     <string name="web_title">Goze · จากโทรศัพท์ใกล้เคียง</string>

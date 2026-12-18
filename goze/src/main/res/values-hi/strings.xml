@@ -119,7 +119,7 @@
     <string name="voice_not_ready">आवाज़ इंजन तैयार नहीं है।</string>
     <string name="voice_not_ready_short">पढ़कर सुनाना तैयार नहीं</string>
     <string name="voice_missing">इस फ़ोन पर %1$s के लिए कोई आवाज़ इंस्टॉल नहीं है। सेटिंग्स → टेक्स्ट-टू-स्पीच में जाकर डाउनलोड करें।</string>
-    <string name="voice_missing_short">इस भाषा के लिए कोई आवाज़ इंस्टॉल नहीं</string>
+    <string name="voice_download">आवाज़ डाउनलोड करें</string>
     <string name="service_busy">Goze व्यस्त है; थोड़ी देर में फिर कोशिश करें।</string>
     <string name="web_download_app">Goze डाउनलोड करें</string>
     <string name="web_title">Goze · पास के फ़ोन से</string>

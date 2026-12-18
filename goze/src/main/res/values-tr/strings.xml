@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Sesli okuma motoru hazır değil.</string>
     <string name="voice_not_ready_short">Sesli okuma hazır değil</string>
     <string name="voice_missing">%1$s için telefonda yüklü ses yok. Ayarlar → Metin okuma çıkışı bölümünden bu dilin sesini indirin.</string>
-    <string name="voice_missing_short">Bu dil için yüklü ses yok</string>
+    <string name="voice_download">Ses indir</string>
     <string name="service_busy">Goze meşgul, biraz sonra deneyin.</string>
     <string name="web_download_app">Goze\'yi indir</string>
     <string name="web_title">Goze · yakındaki telefondan</string>

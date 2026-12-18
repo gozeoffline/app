@@ -119,7 +119,7 @@
     <string name="voice_not_ready">Syntezator mowy nie jest gotowy.</string>
     <string name="voice_not_ready_short">Czytanie na głos nie jest gotowe</string>
     <string name="voice_missing">Na tym telefonie nie zainstalowano głosu dla języka %1$s. Pobierz go w Ustawienia → Zamiana tekstu na mowę.</string>
-    <string name="voice_missing_short">Brak głosu dla tego języka</string>
+    <string name="voice_download">Pobierz głos</string>
     <string name="service_busy">Goze jest zajęty; spróbuj ponownie za chwilę.</string>
     <string name="web_download_app">Pobierz Goze</string>
     <string name="web_title">Goze · z telefonu w pobliżu</string>
