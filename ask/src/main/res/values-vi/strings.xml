@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Hỏi Goze</string>
     <string name="ask_voice_typing">Nhập bằng giọng nói</string>
     <string name="ask_stop_listening">Ngừng nghe</string>
-    <string name="ask_no_model">Chưa có mô hình trò chuyện: trang chính Goze → Mô hình và chia sẻ → Nhập.</string>
+    <string name="ask_no_model">Chưa có mô hình trò chuyện: trang chính Goze → Mô hình và chia sẻ → Tải xuống / Nhập.</string>
     <string name="ask_service_stopped">Dịch vụ mô hình đã dừng (có thể do thiếu bộ nhớ). Hãy thử lại.</string>
     <string name="ask_answer_truncated">Câu trả lời bị cắt ở độ dài tối đa.</string>
     <string name="ask_message_too_long">Tin nhắn quá dài. Hãy rút ngắn hoặc thử trong cuộc trò chuyện mới.</string>

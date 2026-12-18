@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze ला विचारा</string>
     <string name="ask_voice_typing">बोलून लिहा</string>
     <string name="ask_stop_listening">ऐकणे थांबवा</string>
-    <string name="ask_no_model">चॅट मॉडेल नाही: Goze मुख्यपृष्ठ → मॉडेल आणि शेअरिंग → आयात करा.</string>
+    <string name="ask_no_model">चॅट मॉडेल नाही: Goze मुख्यपृष्ठ → मॉडेल आणि शेअरिंग → डाउनलोड करा / आयात करा.</string>
     <string name="ask_service_stopped">मॉडेल सेवा थांबली (कदाचित मेमरी कमी असल्याने). पुन्हा प्रयत्न करा.</string>
     <string name="ask_answer_truncated">उत्तर कमाल लांबीवर कापले गेले.</string>
     <string name="ask_message_too_long">संदेश खूप लांब आहे. तो लहान करा किंवा नवीन संभाषणात प्रयत्न करा.</string>

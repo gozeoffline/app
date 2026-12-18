@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze-কে জিজ্ঞাসা করুন</string>
     <string name="ask_voice_typing">বলে লিখুন</string>
     <string name="ask_stop_listening">শোনা বন্ধ করুন</string>
-    <string name="ask_no_model">চ্যাট মডেল নেই: Goze হোম → মডেল ও শেয়ারিং → আমদানি।</string>
+    <string name="ask_no_model">চ্যাট মডেল নেই: Goze হোম → মডেল ও শেয়ারিং → ডাউনলোড করুন / আমদানি।</string>
     <string name="ask_service_stopped">মডেল পরিষেবা বন্ধ হয়ে গেছে (হয়তো মেমরি কম)। আবার চেষ্টা করুন।</string>
     <string name="ask_answer_truncated">উত্তরটি সর্বোচ্চ দৈর্ঘ্যে কেটে গেছে।</string>
     <string name="ask_message_too_long">বার্তাটি খুব লম্বা। ছোট করুন বা নতুন কথোপকথনে চেষ্টা করুন।</string>

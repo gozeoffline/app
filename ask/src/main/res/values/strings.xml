@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Ask Goze</string>
     <string name="ask_voice_typing">Voice typing</string>
     <string name="ask_stop_listening">Stop listening</string>
-    <string name="ask_no_model">No chat model: Goze home → Models and sharing → Import.</string>
+    <string name="ask_no_model">No chat model: Goze home → Models and sharing → Download / Import.</string>
     <string name="ask_service_stopped">The model service stopped (maybe not enough memory). Try again.</string>
     <string name="ask_answer_truncated">The answer was cut off at the length limit.</string>
     <string name="ask_message_too_long">The message is too long. Shorten it or try in a new chat.</string>

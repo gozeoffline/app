@@ -4,7 +4,7 @@
     <string name="ask_input_hint">له Goze وپوښتئ</string>
     <string name="ask_voice_typing">په غږ ولیکئ</string>
     <string name="ask_stop_listening">اورېدل پای ته ورسوئ</string>
-    <string name="ask_no_model">د خبرو ماډل نشته: د Goze کور ← ماډلونه او شریکول ← راوړل.</string>
+    <string name="ask_no_model">د خبرو ماډل نشته: د Goze کور ← ماډلونه او شریکول ← ښکته کړئ / راوړل.</string>
     <string name="ask_service_stopped">د ماډل خدمت ودرېد (کېدای شي د حافظې د کمښت له امله). بیا هڅه وکړئ.</string>
     <string name="ask_answer_truncated">ځواب په اعظمي اوږدوالي کې پرې شو.</string>
     <string name="ask_message_too_long">پیغام ډېر اوږد دی. لنډ یې کړئ یا په نوې خبرو اترو کې هڅه وکړئ.</string>

@@ -1,6 +1,6 @@
 # First-aid and disaster cards
 
-The built-in Ask package (`ask/src/main/assets/packages/emergency`) carries 12 cards. They open without a model and
+The built-in Ask package (`ask/src/main/assets/packages/emergency`) carries 16 cards. They open without a model and
 without internet, from the empty Ask screen.
 
 ## Status
@@ -25,9 +25,13 @@ says that they have not reviewed or endorsed it.
 | Unconscious but breathing (`unconscious-breathing`) | RCUK 2025, St John Ambulance |
 | Severe bleeding (`bleeding`) | RCUK 2025, WHO, OGL |
 | Choking (`choking`) | RCUK 2025, OGL |
+| Chest pain, stroke (`chest-pain-stroke`) | St John Ambulance, OGL |
+| Severe allergic reaction (`anaphylaxis`) | OGL |
+| Seizure (`seizure`) | OGL |
 | Burns (`burns`) | OGL |
 | Broken bones, neck or back injury (`fracture-spine`) | RCUK 2025, WHO, OGL |
 | Too cold, too hot (`cold-heat`) | RCUK 2025, OGL |
+| Nosebleed (`nosebleed`) | St John Ambulance, OGL |
 | Earthquake (`earthquake`) | CDC, USGS, AFAD |
 | Fire, smoke, carbon monoxide (`fire-smoke`) | CDC, OGL |
 | Flood (`flood`) | NWS, CDC, RCUK 2025, OGL |
@@ -38,8 +42,10 @@ says that they have not reviewed or endorsed it.
   aid (https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines). Their text may not be reproduced or
   changed without permission, so it is not.
 - **WHO**: Community First Aid Responder pocket guide.
-- **St John Ambulance**: recovery position (https://www.sja.org.uk/first-aid-advice/recovery-position/).
-- **OGL**: UK public sector information licensed under the Open Government Licence v3.0, adapted, for example
+- **St John Ambulance**: recovery position (https://www.sja.org.uk/first-aid-advice/recovery-position/), heart attack,
+  stroke and nosebleed (https://www.sja.org.uk/first-aid-advice/heart-attack/, .../stroke/, .../nosebleed/).
+- **OGL**: UK public sector information licensed under the Open Government Licence v3.0, adapted: public health
+  service pages on nosebleeds, anaphylaxis, heart attack, stroke and seizures, and for example
   https://www.gov.uk/government/publications/make-your-home-safe-from-fire and
   https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do.
 - **CDC**: US Centers for Disease Control and Prevention, earthquake, flood and carbon monoxide safety pages. Use of
@@ -58,5 +64,13 @@ says that they have not reviewed or endorsed it.
 4. Burns: is the warning against ice, creams and greasy things right and enough?
 5. Crush injury under rubble: there is no card, because no source was found.
 6. Rescue breaths: does the card need a sentence about the fear of infection?
+7. Stroke: the line "give nothing to eat or drink" is in the sources; "and no aspirin" is not. It is there so that the
+   aspirin of the chest-pain part above is not given for a stroke. Keep it?
+8. Severe allergic reaction: the card says "into the outer thigh, as its label shows"; the sources point to the
+   injector's own instructions. Is the outer thigh right for every injector in use?
+9. Nosebleed: one source says 10–15 minutes and then medical help, another three periods of 10 minutes. The card
+   says pinch 10–15 minutes twice. Is that right?
+10. Seizure: the sources also list "3 or more seizures in 24 hours" and "longer than is usual for them"; the card
+    leaves them out to stay short. Enough?
 
-Not written yet: chest pain and stroke, severe allergy, low blood sugar, seizure, poisoning, snake bite, childbirth.
+Not written yet: low blood sugar, poisoning, snake bite, childbirth.

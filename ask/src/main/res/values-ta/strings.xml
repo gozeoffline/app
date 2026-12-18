@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze-இடம் கேள்</string>
     <string name="ask_voice_typing">பேசி எழுது</string>
     <string name="ask_stop_listening">கேட்பதை நிறுத்து</string>
-    <string name="ask_no_model">அரட்டை மாதிரி இல்லை: Goze முகப்பு → மாதிரிகள் மற்றும் பகிர்வு → இறக்குமதி.</string>
+    <string name="ask_no_model">அரட்டை மாதிரி இல்லை: Goze முகப்பு → மாதிரிகள் மற்றும் பகிர்வு → பதிவிறக்கு / இறக்குமதி.</string>
     <string name="ask_service_stopped">மாதிரி சேவை நின்றுவிட்டது (நினைவகம் குறைவாக இருக்கலாம்). மீண்டும் முயலவும்.</string>
     <string name="ask_answer_truncated">பதில் அதிகபட்ச நீளத்தில் வெட்டப்பட்டது.</string>
     <string name="ask_message_too_long">செய்தி மிக நீளமாக உள்ளது. சுருக்கவும் அல்லது புதிய உரையாடலில் முயலவும்.</string>

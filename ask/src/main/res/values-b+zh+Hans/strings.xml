@@ -4,7 +4,7 @@
     <string name="ask_input_hint">向 Goze 提问</string>
     <string name="ask_voice_typing">语音输入</string>
     <string name="ask_stop_listening">结束聆听</string>
-    <string name="ask_no_model">没有对话模型：Goze 首页 → 模型与分享 → 导入。</string>
+    <string name="ask_no_model">没有对话模型：Goze 首页 → 模型与分享 → 下载 / 导入。</string>
     <string name="ask_service_stopped">模型服务已停止（可能是内存不足）。请再试一次。</string>
     <string name="ask_answer_truncated">回答已在最大长度处截断。</string>
     <string name="ask_message_too_long">消息太长。请缩短，或在新对话中尝试。</string>

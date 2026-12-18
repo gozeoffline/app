@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Zapytaj Goze</string>
     <string name="ask_voice_typing">Pisanie głosem</string>
     <string name="ask_stop_listening">Zakończ słuchanie</string>
-    <string name="ask_no_model">Brak modelu czatu: ekran główny Goze → Modele i udostępnianie → Importuj.</string>
+    <string name="ask_no_model">Brak modelu czatu: ekran główny Goze → Modele i udostępnianie → Pobierz / Importuj.</string>
     <string name="ask_service_stopped">Usługa modelu zatrzymała się (może z braku pamięci). Spróbuj ponownie.</string>
     <string name="ask_answer_truncated">Odpowiedź została ucięta na maksymalnej długości.</string>
     <string name="ask_message_too_long">Wiadomość jest za długa. Skróć ją lub spróbuj w nowej rozmowie.</string>

@@ -4,7 +4,7 @@
     <string name="ask_input_hint">Goze ని అడగండి</string>
     <string name="ask_voice_typing">మాట్లాడి రాయండి</string>
     <string name="ask_stop_listening">వినడం ఆపండి</string>
-    <string name="ask_no_model">చాట్ మోడల్ లేదు: Goze హోమ్ → మోడల్‌లు మరియు షేరింగ్ → దిగుమతి.</string>
+    <string name="ask_no_model">చాట్ మోడల్ లేదు: Goze హోమ్ → మోడల్‌లు మరియు షేరింగ్ → డౌన్‌లోడ్ చేయండి / దిగుమతి.</string>
     <string name="ask_service_stopped">మోడల్ సేవ ఆగిపోయింది (మెమరీ తక్కువగా ఉండవచ్చు). మళ్లీ ప్రయత్నించండి.</string>
     <string name="ask_answer_truncated">సమాధానం గరిష్ఠ పొడవు వద్ద కత్తిరించబడింది.</string>
     <string name="ask_message_too_long">సందేశం చాలా పొడవుగా ఉంది. దాన్ని తగ్గించండి లేదా కొత్త సంభాషణలో ప్రయత్నించండి.</string>

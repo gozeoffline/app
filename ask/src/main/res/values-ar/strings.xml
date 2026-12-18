@@ -4,7 +4,7 @@
     <string name="ask_input_hint">اسأل Goze</string>
     <string name="ask_voice_typing">الكتابة بالصوت</string>
     <string name="ask_stop_listening">أوقف الاستماع</string>
-    <string name="ask_no_model">لا يوجد نموذج محادثة: الصفحة الرئيسية لـ Goze ← النماذج والمشاركة ← استيراد.</string>
+    <string name="ask_no_model">لا يوجد نموذج محادثة: الصفحة الرئيسية لـ Goze ← النماذج والمشاركة ← تنزيل / استيراد.</string>
     <string name="ask_service_stopped">توقفت خدمة النموذج (ربما لعدم كفاية الذاكرة). حاول مجددًا.</string>
     <string name="ask_answer_truncated">انقطعت الإجابة عند حد الطول.</string>
     <string name="ask_message_too_long">الرسالة طويلة جدًا. اختصرها أو جرّب في محادثة جديدة.</string>
