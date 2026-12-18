@@ -52,8 +52,8 @@
     <string name="model_for_ask">د Goze پوښتنې لپاره</string>
     <string name="model_state_ready">چمتو</string>
     <string name="model_state_missing">نشته</string>
-    <string name="model_missing_translation">%1$s. نه دی نصب: له نږدې تلیفون څخه یې واخلئ یا له فایل څخه یې راوړئ. تر هغه پورې یو ازمېښتي انجن کار کوي.</string>
-    <string name="model_missing_chat">%1$s. نه دی نصب: له نږدې تلیفون څخه یې واخلئ یا له فایل څخه یې راوړئ. سپارښتنه: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، شاوخوا 2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. نه دی نصب: ښکته یې کړئ، له نږدې تلیفون څخه یې واخلئ یا له فایل څخه یې راوړئ. تر هغه پورې یو ازمېښتي انجن کار کوي.</string>
+    <string name="model_missing_chat">%1$s. نه دی نصب: ښکته یې کړئ، له نږدې تلیفون څخه یې واخلئ یا له فایل څخه یې راوړئ. سپارښتنه: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، شاوخوا 2.8 GB).</string>
     <string name="model_state_reading">%1$s · لوستل کېږي…</string>
     <string name="model_state_not_working">کار نه کوي</string>
     <string name="model_engine_unsupported">انجن په دې وسیله کار نه کوي (یوازې arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">اندازه سمه نه ده</string>
     <string name="receive_checking">کتل کېږي (SHA-256)…</string>
     <string name="receive_not_verified">تایید نشو: فایل د پېژندل شویو رسمي ماډلونو له ډلې نه دی. ړنګ شو، نه کارول کېږي.</string>
+    <string name="download_title">ماډل ښکته کړئ</string>
+    <string name="download_from">%1$s · %2$s · له Hugging Face څخه: %3$s</string>
+    <string name="download_metered">کېدای شي د دې اتصال پیسې د ډیټا د اندازې له مخې واخیستل شي (لکه موبایل ډیټا)، او د فایل اندازه %1$s ده. بیا هم ښکته یې کړو؟</string>
+    <string name="download_no_network">انټرنیټ اتصال نشته. له Wi-Fi سره وصل شئ، بیا یو ځل بیا پر «ښکته کړئ» ټک وکړئ.</string>
     <string name="receive_installed">نصب شو. وکتل شو: په Hugging Face کې له %1$s سره سم دی.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/ثانیه · شاوخوا %2$d دقیقې</string>
     <string name="action_copy">کاپي</string>

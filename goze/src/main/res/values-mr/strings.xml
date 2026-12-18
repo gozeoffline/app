@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze विचारासाठी</string>
     <string name="model_state_ready">तयार</string>
     <string name="model_state_missing">नाही</string>
-    <string name="model_missing_translation">%1$s. इंस्टॉल केलेले नाही: जवळच्या फोनवरून घ्या किंवा फाइलमधून आयात करा. तोपर्यंत चाचणी इंजिन चालते.</string>
-    <string name="model_missing_chat">%1$s. इंस्टॉल केलेले नाही: जवळच्या फोनवरून घ्या किंवा फाइलमधून आयात करा. शिफारस: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. इंस्टॉल केलेले नाही: डाउनलोड करा, जवळच्या फोनवरून घ्या किंवा फाइलमधून आयात करा. तोपर्यंत चाचणी इंजिन चालते.</string>
+    <string name="model_missing_chat">%1$s. इंस्टॉल केलेले नाही: डाउनलोड करा, जवळच्या फोनवरून घ्या किंवा फाइलमधून आयात करा. शिफारस: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
     <string name="model_state_reading">%1$s · वाचत आहे…</string>
     <string name="model_state_not_working">काम करत नाही</string>
     <string name="model_engine_unsupported">या डिव्हाइसवर इंजिन चालत नाही (फक्त arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">आकार जुळत नाही</string>
     <string name="receive_checking">तपासत आहे (SHA-256)…</string>
     <string name="receive_not_verified">पडताळणी झाली नाही: फाइल ज्ञात अधिकृत मॉडेलमध्ये नाही. हटवली, वापरली जाणार नाही.</string>
+    <string name="download_title">मॉडेल डाउनलोड करा</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face वरून: %3$s</string>
+    <string name="download_metered">या कनेक्शनवर डेटाच्या प्रमाणानुसार शुल्क लागू शकते (उदा. मोबाइल डेटा), आणि फाइल %1$s आहे. तरीही डाउनलोड करायचे?</string>
+    <string name="download_no_network">इंटरनेट कनेक्शन नाही. Wi-Fi शी कनेक्ट करा, मग पुन्हा \"डाउनलोड करा\" वर टॅप करा.</string>
     <string name="receive_installed">इंस्टॉल झाले. तपासले: Hugging Face वरील %1$s शी तंतोतंत जुळते.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/से · ~%2$d मिनिटे</string>
     <string name="action_copy">कॉपी करा</string>

@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze అడగండి కోసం</string>
     <string name="model_state_ready">సిద్ధం</string>
     <string name="model_state_missing">లేదు</string>
-    <string name="model_missing_translation">%1$s. ఇన్‌స్టాల్ కాలేదు: దగ్గరలోని ఫోన్ నుండి తీసుకోండి లేదా ఫైల్ నుండి దిగుమతి చేయండి. అప్పటివరకు ఒక పరీక్ష ఇంజిన్ నడుస్తుంది.</string>
-    <string name="model_missing_chat">%1$s. ఇన్‌స్టాల్ కాలేదు: దగ్గరలోని ఫోన్ నుండి తీసుకోండి లేదా ఫైల్ నుండి దిగుమతి చేయండి. సిఫార్సు: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. ఇన్‌స్టాల్ కాలేదు: డౌన్‌లోడ్ చేయండి, దగ్గరలోని ఫోన్ నుండి తీసుకోండి లేదా ఫైల్ నుండి దిగుమతి చేయండి. అప్పటివరకు ఒక పరీక్ష ఇంజిన్ నడుస్తుంది.</string>
+    <string name="model_missing_chat">%1$s. ఇన్‌స్టాల్ కాలేదు: డౌన్‌లోడ్ చేయండి, దగ్గరలోని ఫోన్ నుండి తీసుకోండి లేదా ఫైల్ నుండి దిగుమతి చేయండి. సిఫార్సు: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
     <string name="model_state_reading">%1$s · చదువుతోంది…</string>
     <string name="model_state_not_working">పని చేయడం లేదు</string>
     <string name="model_engine_unsupported">ఈ పరికరంలో ఇంజిన్ నడవదు (arm64 మాత్రమే).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">పరిమాణం సరిపోలడం లేదు</string>
     <string name="receive_checking">తనిఖీ చేస్తోంది (SHA-256)…</string>
     <string name="receive_not_verified">ధృవీకరించబడలేదు: ఫైల్ తెలిసిన అధికారిక మోడల్‌లలో లేదు. తొలగించబడింది, ఉపయోగించబడదు.</string>
+    <string name="download_title">మోడల్‌ను డౌన్‌లోడ్ చేయండి</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face నుండి: %3$s</string>
+    <string name="download_metered">ఈ కనెక్షన్‌కు డేటా మొత్తాన్ని బట్టి ఛార్జీ పడవచ్చు (ఉదా. మొబైల్ డేటా), ఫైల్ పరిమాణం %1$s. అయినా డౌన్‌లోడ్ చేయాలా?</string>
+    <string name="download_no_network">ఇంటర్నెట్ కనెక్షన్ లేదు. Wi-Fiకి కనెక్ట్ చేసి, మళ్లీ \"డౌన్‌లోడ్ చేయండి\" నొక్కండి.</string>
     <string name="receive_installed">ఇన్‌స్టాల్ అయింది. తనిఖీ అయింది: Hugging Face లోని %1$s తో సరిగ్గా సరిపోతుంది.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/సె · ~%2$d నిమి</string>
     <string name="action_copy">కాపీ చేయండి</string>

@@ -10,7 +10,7 @@ Goze, tamamen telefonunuzda çalışan ücretsiz bir çeviri ve acil durum yard�
 
 <b>Geliştiriciler için</b>: başka uygulamalar Goze'nin çeviri ve sohbet servisleri (AIDL) üzerinden cihazdaki modelleri kullanabilir.
 
-<b>Modeller ayrıca indirilir</b> (APK için çok büyükler): çeviri için Hy-MT3 1.8B (yaklaşık 1,35 GB), sohbet için Gemma 4 E2B (yaklaşık 2,84 GB), ikisi de Apache-2.0. Dosyadan içe aktarılabilir ya da yakındaki bir telefondan alınabilir.
+<b>Modeller ayrıca indirilir</b> (APK için çok büyükler): çeviri için Hy-MT3 1.8B (yaklaşık 1,35 GB), sohbet için Gemma 4 E2B (yaklaşık 2,84 GB), ikisi de Apache-2.0. Uygulamanın içinden indirilebilir (Hugging Face'ten, SHA-256 ile denetlenir), dosyadan içe aktarılabilir ya da yakındaki bir telefondan alınabilir.
 
 64 bit ARM telefon gerekir. İki model birlikte yaklaşık 3,4 GB bellek kullanır; belleği az telefonlarda Goze bir seferde tek model yükler.
 

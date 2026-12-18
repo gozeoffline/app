@@ -74,6 +74,7 @@ public class ModelsActivity extends Activity {
     private static final class ModelCard {
         TextView label;
         TextView digest;
+        Button download;
         Button importFrom;
         Button verify;
         Button detailsButton;
@@ -331,6 +332,13 @@ public class ModelsActivity extends Activity {
         add(card, m.digest, Theme.XS);
 
         LinearLayout actions = new LinearLayout(this);
+        m.download = action(actions, getString(R.string.action_download), new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                startActivity(DownloadActivity.intent(ModelsActivity.this,
+                        request == PICK_CHAT_MODEL ? ModelStore.CHAT : ModelStore.TRANSLATION));
+            }
+        });
         m.importFrom = action(actions, getString(R.string.action_import), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -397,6 +405,7 @@ public class ModelsActivity extends Activity {
         boolean present = f.exists();
         Ui.statusChip(m.label, getString(present ? R.string.model_state_ready : R.string.model_state_missing), present);
         m.verify.setVisibility(present ? View.VISIBLE : View.GONE);
+        m.download.setVisibility(present ? View.GONE : View.VISIBLE);
         m.detailsButton.setVisibility(present ? View.VISIBLE : View.GONE);
         if (!present) {
             m.details.setVisibility(View.GONE);

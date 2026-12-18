@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze கேள்-க்காக</string>
     <string name="model_state_ready">தயார்</string>
     <string name="model_state_missing">இல்லை</string>
-    <string name="model_missing_translation">%1$s. நிறுவப்படவில்லை: அருகிலுள்ள தொலைபேசியிலிருந்து பெறவும் அல்லது கோப்பிலிருந்து இறக்குமதி செய்யவும். அதுவரை ஒரு சோதனை இயந்திரம் இயங்கும்.</string>
-    <string name="model_missing_chat">%1$s. நிறுவப்படவில்லை: அருகிலுள்ள தொலைபேசியிலிருந்து பெறவும் அல்லது கோப்பிலிருந்து இறக்குமதி செய்யவும். பரிந்துரை: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. நிறுவப்படவில்லை: பதிவிறக்கவும், அருகிலுள்ள தொலைபேசியிலிருந்து பெறவும் அல்லது கோப்பிலிருந்து இறக்குமதி செய்யவும். அதுவரை ஒரு சோதனை இயந்திரம் இயங்கும்.</string>
+    <string name="model_missing_chat">%1$s. நிறுவப்படவில்லை: பதிவிறக்கவும், அருகிலுள்ள தொலைபேசியிலிருந்து பெறவும் அல்லது கோப்பிலிருந்து இறக்குமதி செய்யவும். பரிந்துரை: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
     <string name="model_state_reading">%1$s · படிக்கிறது…</string>
     <string name="model_state_not_working">இயங்கவில்லை</string>
     <string name="model_engine_unsupported">இந்தச் சாதனத்தில் இயந்திரம் இயங்காது (arm64 மட்டும்).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">அளவு பொருந்தவில்லை</string>
     <string name="receive_checking">சரிபார்க்கிறது (SHA-256)…</string>
     <string name="receive_not_verified">உறுதிப்படுத்தப்படவில்லை: கோப்பு அறியப்பட்ட அதிகாரப்பூர்வ மாதிரிகளில் இல்லை. நீக்கப்பட்டது, பயன்படுத்தப்படாது.</string>
+    <string name="download_title">மாதிரியைப் பதிவிறக்கு</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face இலிருந்து: %3$s</string>
+    <string name="download_metered">இந்த இணைப்பில் தரவின் அளவுக்கு ஏற்ப கட்டணம் விதிக்கப்படலாம் (எ.கா. மொபைல் டேட்டா), கோப்பின் அளவு %1$s. இருந்தாலும் பதிவிறக்கவா?</string>
+    <string name="download_no_network">இணைய இணைப்பு இல்லை. Wi-Fi உடன் இணைத்து, மீண்டும் \"பதிவிறக்கு\" என்பதைத் தட்டவும்.</string>
     <string name="receive_installed">நிறுவப்பட்டது. சரிபார்க்கப்பட்டது: Hugging Face-இல் உள்ள %1$s உடன் முற்றிலும் ஒத்துள்ளது.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/வி · ~%2$d நிமி</string>
     <string name="action_copy">நகலெடு</string>

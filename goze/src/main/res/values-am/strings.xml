@@ -52,8 +52,8 @@
     <string name="model_for_ask">ለGoze ይጠይቁ</string>
     <string name="model_state_ready">ዝግጁ</string>
     <string name="model_state_missing">የለም</string>
-    <string name="model_missing_translation">%1$s። አልተጫነም፦ በአቅራቢያ ካለ ስልክ ይቀበሉ ወይም ከፋይል ያስመጡ። እስከዚያው የሙከራ ሞተሩ ይሠራል።</string>
-    <string name="model_missing_chat">%1$s። አልተጫነም፦ በአቅራቢያ ካለ ስልክ ይቀበሉ ወይም ከፋይል ያስመጡ። የሚመከረው፦ gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)።</string>
+    <string name="model_missing_translation">%1$s። አልተጫነም፦ ያውርዱ፣ በአቅራቢያ ካለ ስልክ ይቀበሉ ወይም ከፋይል ያስመጡ። እስከዚያው የሙከራ ሞተሩ ይሠራል።</string>
+    <string name="model_missing_chat">%1$s። አልተጫነም፦ ያውርዱ፣ በአቅራቢያ ካለ ስልክ ይቀበሉ ወይም ከፋይል ያስመጡ። የሚመከረው፦ gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)።</string>
     <string name="model_state_reading">%1$s · እየተነበበ ነው…</string>
     <string name="model_state_not_working">አልሠራም</string>
     <string name="model_engine_unsupported">ሞተሩ በዚህ መሣሪያ ላይ አይሠራም (arm64 ብቻ)።</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">መጠኑ አይመሳሰልም</string>
     <string name="receive_checking">እየተረጋገጠ ነው (SHA-256)…</string>
     <string name="receive_not_verified">አልተረጋገጠም፦ ፋይሉ ከሚታወቁት ይፋዊ ሞዴሎች ውስጥ የለም። ተሰርዟል፣ ጥቅም ላይ አይውልም።</string>
+    <string name="download_title">ሞዴል ያውርዱ</string>
+    <string name="download_from">%1$s · %2$s · ከHugging Face: %3$s</string>
+    <string name="download_metered">ይህ ግንኙነት በውሂብ መጠን ሊያስከፍል ይችላል (ለምሳሌ የሞባይል ዳታ)፣ ፋይሉም %1$s ነው። ቢሆንም ይውረድ?</string>
+    <string name="download_no_network">የበይነመረብ ግንኙነት የለም። ከWi-Fi ጋር ይገናኙ፣ ከዚያ «አውርድ»ን እንደገና ይንኩ።</string>
     <string name="receive_installed">ተጭኗል። ተረጋግጧል፦ ከHugging Face %1$s ጋር በትክክል ይመሳሰላል።</string>
     <string name="transfer_speed_remaining">%1$.1f MB/ሰ · ~%2$d ደቂቃ</string>
     <string name="action_copy">ቅዳ</string>

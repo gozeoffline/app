@@ -52,8 +52,8 @@
     <string name="model_for_ask">Para Goze Preguntar</string>
     <string name="model_state_ready">Listo</string>
     <string name="model_state_missing">Falta</string>
-    <string name="model_missing_translation">%1$s. No instalado: obtenlo de un teléfono cercano o impórtalo desde un archivo. Mientras tanto funciona un motor de prueba.</string>
-    <string name="model_missing_chat">%1$s. No instalado: obtenlo de un teléfono cercano o impórtalo desde un archivo. Recomendado: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. No instalado: descárgalo, obtenlo de un teléfono cercano o impórtalo desde un archivo. Mientras tanto funciona un motor de prueba.</string>
+    <string name="model_missing_chat">%1$s. No instalado: descárgalo, obtenlo de un teléfono cercano o impórtalo desde un archivo. Recomendado: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · leyendo…</string>
     <string name="model_state_not_working">No funciona</string>
     <string name="model_engine_unsupported">El motor no funciona en este dispositivo (solo arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">el tamaño no coincide</string>
     <string name="receive_checking">Comprobando (SHA-256)…</string>
     <string name="receive_not_verified">No verificado: el archivo no es uno de los modelos oficiales conocidos. Borrado, no se usa.</string>
+    <string name="download_title">Descargar un modelo</string>
+    <string name="download_from">%1$s · %2$s · de Hugging Face: %3$s</string>
+    <string name="download_metered">Esta conexión puede cobrarse según la cantidad de datos (por ejemplo, datos móviles) y el archivo ocupa %1$s. ¿Descargar de todos modos?</string>
+    <string name="download_no_network">No hay conexión a internet. Conéctate a una red Wi-Fi y vuelve a tocar Descargar.</string>
     <string name="receive_installed">Instalado. Verificado: idéntico a %1$s en Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Copiar</string>

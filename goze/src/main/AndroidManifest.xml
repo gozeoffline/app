@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Only for phone-to-phone Wi-Fi sharing; Android asks for this permission on a local network too. -->
+    <!-- Phone-to-phone Wi-Fi sharing (Android asks for this permission on a local network too) and the model download
+         the user starts with Download (DownloadActivity, Hugging Face only). Ask and Translate have no network code. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Lets the Download screen see whether a connection exists and whether it may be charged by data. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <!-- Foreground service with a notification while an answer or a translation is running (ForegroundMode): keeps
          MIUI from freezing it and Android from moving it to slow cores. -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
@@ -70,6 +73,11 @@
         <activity android:name=".LicensesActivity" android:exported="false" android:label="@string/licenses_title" />
         <!-- "Load the models into Goze" on the sharing page: goze://receive?a=http://IP:PORT/CODE/ (only private
              network addresses) -->
+        <!-- Downloads a recommended model from Hugging Face when the user taps Download (ModelDownload). -->
+        <activity
+            android:name=".DownloadActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false" />
         <activity
             android:name=".ReceiveActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"

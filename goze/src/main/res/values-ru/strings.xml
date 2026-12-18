@@ -52,8 +52,8 @@
     <string name="model_for_ask">Для Goze Спросить</string>
     <string name="model_state_ready">Готово</string>
     <string name="model_state_missing">Нет</string>
-    <string name="model_missing_translation">%1$s. Не установлена: получите с телефона рядом или импортируйте из файла. Пока работает тестовый движок.</string>
-    <string name="model_missing_chat">%1$s. Не установлена: получите с телефона рядом или импортируйте из файла. Рекомендуется: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 ГБ).</string>
+    <string name="model_missing_translation">%1$s. Не установлена: скачайте, получите с телефона рядом или импортируйте из файла. Пока работает тестовый движок.</string>
+    <string name="model_missing_chat">%1$s. Не установлена: скачайте, получите с телефона рядом или импортируйте из файла. Рекомендуется: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 ГБ).</string>
     <string name="model_state_reading">%1$s · чтение…</string>
     <string name="model_state_not_working">Не работает</string>
     <string name="model_engine_unsupported">Движок не работает на этом устройстве (только arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">размер не совпадает</string>
     <string name="receive_checking">Проверка (SHA-256)…</string>
     <string name="receive_not_verified">Не проверено: файла нет среди известных официальных моделей. Удалён, не используется.</string>
+    <string name="download_title">Скачать модель</string>
+    <string name="download_from">%1$s · %2$s · с Hugging Face: %3$s</string>
+    <string name="download_metered">За это подключение может взиматься плата за объём данных (например, мобильный интернет), а размер файла — %1$s. Всё равно скачать?</string>
+    <string name="download_no_network">Нет подключения к интернету. Подключитесь к Wi-Fi и снова нажмите «Скачать».</string>
     <string name="receive_installed">Установлено. Проверено: совпадает с %1$s на Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f МБ/с · ~%2$d мин</string>
     <string name="action_copy">Копировать</string>

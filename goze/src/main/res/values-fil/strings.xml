@@ -52,8 +52,8 @@
     <string name="model_for_ask">Para sa Goze Magtanong</string>
     <string name="model_state_ready">Handa</string>
     <string name="model_state_missing">Wala</string>
-    <string name="model_missing_translation">%1$s. Hindi naka-install: kunin mula sa kalapit na telepono o i-import mula sa file. Samantala, test engine ang tumatakbo.</string>
-    <string name="model_missing_chat">%1$s. Hindi naka-install: kunin mula sa kalapit na telepono o i-import mula sa file. Inirerekomenda: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. Hindi naka-install: i-download, kunin mula sa kalapit na telepono o i-import mula sa file. Samantala, test engine ang tumatakbo.</string>
+    <string name="model_missing_chat">%1$s. Hindi naka-install: i-download, kunin mula sa kalapit na telepono o i-import mula sa file. Inirerekomenda: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
     <string name="model_state_reading">%1$s · binabasa…</string>
     <string name="model_state_not_working">Hindi gumagana</string>
     <string name="model_engine_unsupported">Hindi tumatakbo ang engine sa device na ito (arm64 lang).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">hindi tugma ang laki</string>
     <string name="receive_checking">Sinusuri (SHA-256)…</string>
     <string name="receive_not_verified">Hindi napatunayan: wala ang file sa mga kilalang opisyal na model. Binura, hindi gagamitin.</string>
+    <string name="download_title">Mag-download ng model</string>
+    <string name="download_from">%1$s · %2$s · mula sa Hugging Face: %3$s</string>
+    <string name="download_metered">Maaaring singilin ang koneksyong ito ayon sa dami ng data (halimbawa, mobile data), at %1$s ang file. I-download pa rin?</string>
+    <string name="download_no_network">Walang koneksyon sa internet. Kumonekta sa Wi-Fi, saka i-tap muli ang I-download.</string>
     <string name="receive_installed">Na-install. Nasuri: kapareho ng %1$s sa Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Kopyahin</string>

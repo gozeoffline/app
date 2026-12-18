@@ -52,8 +52,8 @@
     <string name="model_for_ask">Pour Goze Demander</string>
     <string name="model_state_ready">Prêt</string>
     <string name="model_state_missing">Absent</string>
-    <string name="model_missing_translation">%1$s. Non installé : récupérez-le depuis un téléphone proche ou importez-le depuis un fichier. En attendant, un moteur de test fonctionne.</string>
-    <string name="model_missing_chat">%1$s. Non installé : récupérez-le depuis un téléphone proche ou importez-le depuis un fichier. Recommandé : gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 Go).</string>
+    <string name="model_missing_translation">%1$s. Non installé : téléchargez-le, récupérez-le depuis un téléphone proche ou importez-le depuis un fichier. En attendant, un moteur de test fonctionne.</string>
+    <string name="model_missing_chat">%1$s. Non installé : téléchargez-le, récupérez-le depuis un téléphone proche ou importez-le depuis un fichier. Recommandé : gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 Go).</string>
     <string name="model_state_reading">%1$s · lecture…</string>
     <string name="model_state_not_working">Ne fonctionne pas</string>
     <string name="model_engine_unsupported">Le moteur ne fonctionne pas sur cet appareil (arm64 uniquement).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">la taille ne correspond pas</string>
     <string name="receive_checking">Vérification (SHA-256)…</string>
     <string name="receive_not_verified">Non vérifié : le fichier ne fait pas partie des modèles officiels connus. Supprimé, non utilisé.</string>
+    <string name="download_title">Télécharger un modèle</string>
+    <string name="download_from">%1$s · %2$s · depuis Hugging Face : %3$s</string>
+    <string name="download_metered">Cette connexion peut être facturée selon la quantité de données (par exemple les données mobiles), et le fichier fait %1$s. Télécharger quand même ?</string>
+    <string name="download_no_network">Pas de connexion Internet. Connectez-vous à un réseau Wi-Fi, puis touchez de nouveau Télécharger.</string>
     <string name="receive_installed">Installé. Vérifié : identique à %1$s sur Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f Mo/s · ~%2$d min</string>
     <string name="action_copy">Copier</string>

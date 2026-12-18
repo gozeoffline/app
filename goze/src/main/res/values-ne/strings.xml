@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze सोध्नुहोस्का लागि</string>
     <string name="model_state_ready">तयार</string>
     <string name="model_state_missing">छैन</string>
-    <string name="model_missing_translation">%1$s। स्थापना गरिएको छैन: नजिकको फोनबाट लिनुहोस् वा फाइलबाट आयात गर्नुहोस्। त्यतिन्जेल परीक्षण इन्जिन चल्छ।</string>
-    <string name="model_missing_chat">%1$s। स्थापना गरिएको छैन: नजिकको फोनबाट लिनुहोस् वा फाइलबाट आयात गर्नुहोस्। सिफारिस: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)।</string>
+    <string name="model_missing_translation">%1$s। स्थापना गरिएको छैन: डाउनलोड गर्नुहोस्, नजिकको फोनबाट लिनुहोस् वा फाइलबाट आयात गर्नुहोस्। त्यतिन्जेल परीक्षण इन्जिन चल्छ।</string>
+    <string name="model_missing_chat">%1$s। स्थापना गरिएको छैन: डाउनलोड गर्नुहोस्, नजिकको फोनबाट लिनुहोस् वा फाइलबाट आयात गर्नुहोस्। सिफारिस: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)।</string>
     <string name="model_state_reading">%1$s · पढ्दैछ…</string>
     <string name="model_state_not_working">चलेन</string>
     <string name="model_engine_unsupported">यो उपकरणमा इन्जिन चल्दैन (arm64 मात्र)।</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">आकार मिलेन</string>
     <string name="receive_checking">जाँच्दैछ (SHA-256)…</string>
     <string name="receive_not_verified">प्रमाणित भएन: फाइल ज्ञात आधिकारिक मोडलहरूमा छैन। मेटाइयो, प्रयोग हुँदैन।</string>
+    <string name="download_title">मोडेल डाउनलोड गर्नुहोस्</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face बाट: %3$s</string>
+    <string name="download_metered">यो जडानमा डेटाको मात्रा अनुसार शुल्क लाग्न सक्छ (जस्तै मोबाइल डेटा), र फाइल %1$s को छ। तैपनि डाउनलोड गर्ने?</string>
+    <string name="download_no_network">इन्टरनेट जडान छैन। Wi-Fi मा जडान गर्नुहोस्, अनि फेरि \"डाउनलोड गर्नुहोस्\" मा ट्याप गर्नुहोस्।</string>
     <string name="receive_installed">स्थापना भयो। जाँच भयो: Hugging Face को %1$s सँग ठ्याक्कै मिल्छ।</string>
     <string name="transfer_speed_remaining">%1$.1f MB/से · ~%2$d मिनेट</string>
     <string name="action_copy">कपी गर्नुहोस्</string>

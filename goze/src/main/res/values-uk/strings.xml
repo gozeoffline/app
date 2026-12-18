@@ -52,8 +52,8 @@
     <string name="model_for_ask">Для Goze Запитати</string>
     <string name="model_state_ready">Готово</string>
     <string name="model_state_missing">Немає</string>
-    <string name="model_missing_translation">%1$s. Не встановлено: отримайте з телефона поруч або імпортуйте з файлу. Поки що працює тестовий рушій.</string>
-    <string name="model_missing_chat">%1$s. Не встановлено: отримайте з телефона поруч або імпортуйте з файлу. Рекомендовано: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 ГБ).</string>
+    <string name="model_missing_translation">%1$s. Не встановлено: завантажте, отримайте з телефона поруч або імпортуйте з файлу. Поки що працює тестовий рушій.</string>
+    <string name="model_missing_chat">%1$s. Не встановлено: завантажте, отримайте з телефона поруч або імпортуйте з файлу. Рекомендовано: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 ГБ).</string>
     <string name="model_state_reading">%1$s · читання…</string>
     <string name="model_state_not_working">Не працює</string>
     <string name="model_engine_unsupported">Рушій не працює на цьому пристрої (лише arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">розмір не збігається</string>
     <string name="receive_checking">Перевірка (SHA-256)…</string>
     <string name="receive_not_verified">Не перевірено: файлу немає серед відомих офіційних моделей. Видалено, не використовується.</string>
+    <string name="download_title">Завантажити модель</string>
+    <string name="download_from">%1$s · %2$s · з Hugging Face: %3$s</string>
+    <string name="download_metered">За це з\'єднання може стягуватися плата за обсяг даних (наприклад, мобільний інтернет), а розмір файлу — %1$s. Усе одно завантажити?</string>
+    <string name="download_no_network">Немає з\'єднання з інтернетом. Підключіться до Wi-Fi і знову натисніть «Завантажити».</string>
     <string name="receive_installed">Встановлено. Перевірено: збігається з %1$s на Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f МБ/с · ~%2$d хв</string>
     <string name="action_copy">Копіювати</string>
