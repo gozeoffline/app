@@ -52,8 +52,8 @@
     <string name="model_for_ask">برای Goze بپرس</string>
     <string name="model_state_ready">آماده</string>
     <string name="model_state_missing">موجود نیست</string>
-    <string name="model_missing_translation">%1$s. نصب نشده: از گوشی نزدیک دریافت کنید یا از فایل وارد کنید. تا آن زمان یک موتور آزمایشی کار می‌کند.</string>
-    <string name="model_missing_chat">%1$s. نصب نشده: از گوشی نزدیک دریافت کنید یا از فایل وارد کنید. پیشنهادی: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، حدود ۲٫۸ گیگابایت).</string>
+    <string name="model_missing_translation">%1$s. نصب نشده: دانلود کنید، از گوشی نزدیک دریافت کنید یا از فایل وارد کنید. تا آن زمان یک موتور آزمایشی کار می‌کند.</string>
+    <string name="model_missing_chat">%1$s. نصب نشده: دانلود کنید، از گوشی نزدیک دریافت کنید یا از فایل وارد کنید. پیشنهادی: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، حدود ۲٫۸ گیگابایت).</string>
     <string name="model_state_reading">%1$s · در حال خواندن…</string>
     <string name="model_state_not_working">کار نمی‌کند</string>
     <string name="model_engine_unsupported">موتور روی این دستگاه کار نمی‌کند (فقط arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">اندازه یکسان نیست</string>
     <string name="receive_checking">در حال بررسی (SHA-256)…</string>
     <string name="receive_not_verified">تأیید نشد: فایل جزو مدل‌های رسمی شناخته‌شده نیست. پاک شد، استفاده نمی‌شود.</string>
+    <string name="download_title">دانلود مدل</string>
+    <string name="download_from">%1$s · %2$s · از Hugging Face: %3$s</string>
+    <string name="download_metered">ممکن است هزینه این اتصال بر اساس حجم داده محاسبه شود (مثلاً داده تلفن همراه) و حجم فایل %1$s است. با این حال دانلود شود؟</string>
+    <string name="download_no_network">اتصال اینترنت وجود ندارد. به Wi-Fi وصل شوید، سپس دوباره روی «دانلود» بزنید.</string>
     <string name="receive_installed">نصب شد. بررسی شد: با %1$s در Hugging Face یکسان است.</string>
     <string name="transfer_speed_remaining">%1$.1f مگابایت/ثانیه · حدود %2$d دقیقه</string>
     <string name="action_copy">کپی</string>

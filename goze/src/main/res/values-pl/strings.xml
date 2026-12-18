@@ -52,8 +52,8 @@
     <string name="model_for_ask">Dla Goze Zapytaj</string>
     <string name="model_state_ready">Gotowy</string>
     <string name="model_state_missing">Brak</string>
-    <string name="model_missing_translation">%1$s. Nie zainstalowano: pobierz z telefonu w pobliżu lub zaimportuj z pliku. Do tego czasu działa silnik testowy.</string>
-    <string name="model_missing_chat">%1$s. Nie zainstalowano: pobierz z telefonu w pobliżu lub zaimportuj z pliku. Zalecany: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. Nie zainstalowano: pobierz z internetu lub z telefonu w pobliżu albo zaimportuj z pliku. Do tego czasu działa silnik testowy.</string>
+    <string name="model_missing_chat">%1$s. Nie zainstalowano: pobierz z internetu lub z telefonu w pobliżu albo zaimportuj z pliku. Zalecany: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · odczyt…</string>
     <string name="model_state_not_working">Nie działa</string>
     <string name="model_engine_unsupported">Silnik nie działa na tym urządzeniu (tylko arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">rozmiar się nie zgadza</string>
     <string name="receive_checking">Sprawdzanie (SHA-256)…</string>
     <string name="receive_not_verified">Niezweryfikowany: pliku nie ma wśród znanych oficjalnych modeli. Usunięto, nie będzie używany.</string>
+    <string name="download_title">Pobierz model</string>
+    <string name="download_from">%1$s · %2$s · z Hugging Face: %3$s</string>
+    <string name="download_metered">To połączenie może być rozliczane według ilości danych (na przykład dane komórkowe), a plik ma %1$s. Pobrać mimo to?</string>
+    <string name="download_no_network">Brak połączenia z internetem. Połącz się z Wi-Fi, a potem ponownie dotknij Pobierz.</string>
     <string name="receive_installed">Zainstalowano. Sprawdzono: identyczny z %1$s w Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Kopiuj</string>

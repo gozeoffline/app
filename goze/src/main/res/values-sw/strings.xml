@@ -52,8 +52,8 @@
     <string name="model_for_ask">Kwa Goze Uliza</string>
     <string name="model_state_ready">Tayari</string>
     <string name="model_state_missing">Haipo</string>
-    <string name="model_missing_translation">%1$s. Haijasakinishwa: pokea kutoka simu iliyo karibu au leta kutoka faili. Kwa sasa injini ya majaribio inafanya kazi.</string>
-    <string name="model_missing_chat">%1$s. Haijasakinishwa: pokea kutoka simu iliyo karibu au leta kutoka faili. Inapendekezwa: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. Haijasakinishwa: pakua, pokea kutoka simu iliyo karibu au leta kutoka faili. Kwa sasa injini ya majaribio inafanya kazi.</string>
+    <string name="model_missing_chat">%1$s. Haijasakinishwa: pakua, pokea kutoka simu iliyo karibu au leta kutoka faili. Inapendekezwa: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB).</string>
     <string name="model_state_reading">%1$s · inasomwa…</string>
     <string name="model_state_not_working">Haifanyi kazi</string>
     <string name="model_engine_unsupported">Injini haifanyi kazi kwenye kifaa hiki (arm64 pekee).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">ukubwa haulingani</string>
     <string name="receive_checking">Inakagua (SHA-256)…</string>
     <string name="receive_not_verified">Haijathibitishwa: faili si mojawapo ya modeli rasmi zinazojulikana. Imefutwa, haitatumika.</string>
+    <string name="download_title">Pakua modeli</string>
+    <string name="download_from">%1$s · %2$s · kutoka Hugging Face: %3$s</string>
+    <string name="download_metered">Muunganisho huu unaweza kutozwa kulingana na kiasi cha data (kwa mfano data ya simu), na faili ni %1$s. Pakua hata hivyo?</string>
+    <string name="download_no_network">Hakuna muunganisho wa intaneti. Unganisha kwenye Wi-Fi, kisha gusa Pakua tena.</string>
     <string name="receive_installed">Imesakinishwa. Imekaguliwa: ni sawa kabisa na %1$s kwenye Hugging Face.</string>
     <string name="transfer_speed_remaining">MB %1$.1f/s · ~dk %2$d</string>
     <string name="action_copy">Nakili</string>

@@ -52,8 +52,8 @@
     <string name="model_for_ask">สำหรับ Goze ถาม</string>
     <string name="model_state_ready">พร้อม</string>
     <string name="model_state_missing">ไม่มี</string>
-    <string name="model_missing_translation">%1$s ยังไม่ได้ติดตั้ง: รับจากโทรศัพท์ใกล้เคียงหรือนำเข้าจากไฟล์ ระหว่างนี้จะใช้เอนจินทดสอบ</string>
-    <string name="model_missing_chat">%1$s ยังไม่ได้ติดตั้ง: รับจากโทรศัพท์ใกล้เคียงหรือนำเข้าจากไฟล์ แนะนำ: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ประมาณ 2.8 GB)</string>
+    <string name="model_missing_translation">%1$s ยังไม่ได้ติดตั้ง: ดาวน์โหลด รับจากโทรศัพท์ใกล้เคียงหรือนำเข้าจากไฟล์ ระหว่างนี้จะใช้เอนจินทดสอบ</string>
+    <string name="model_missing_chat">%1$s ยังไม่ได้ติดตั้ง: ดาวน์โหลด รับจากโทรศัพท์ใกล้เคียงหรือนำเข้าจากไฟล์ แนะนำ: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ประมาณ 2.8 GB)</string>
     <string name="model_state_reading">%1$s · กำลังอ่าน…</string>
     <string name="model_state_not_working">ใช้งานไม่ได้</string>
     <string name="model_engine_unsupported">เอนจินใช้งานบนอุปกรณ์นี้ไม่ได้ (เฉพาะ arm64)</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">ขนาดไม่ตรงกัน</string>
     <string name="receive_checking">กำลังตรวจสอบ (SHA-256)…</string>
     <string name="receive_not_verified">ยืนยันไม่ได้: ไฟล์ไม่อยู่ในโมเดลทางการที่รู้จัก ลบแล้ว ไม่นำมาใช้</string>
+    <string name="download_title">ดาวน์โหลดโมเดล</string>
+    <string name="download_from">%1$s · %2$s · จาก Hugging Face: %3$s</string>
+    <string name="download_metered">การเชื่อมต่อนี้อาจคิดค่าบริการตามปริมาณข้อมูล (เช่น อินเทอร์เน็ตมือถือ) และไฟล์มีขนาด %1$s ยังต้องการดาวน์โหลดหรือไม่</string>
+    <string name="download_no_network">ไม่มีการเชื่อมต่ออินเทอร์เน็ต เชื่อมต่อ Wi-Fi แล้วแตะ \"ดาวน์โหลด\" อีกครั้ง</string>
     <string name="receive_installed">ติดตั้งแล้ว ตรวจสอบแล้ว: ตรงกับ %1$s บน Hugging Face</string>
     <string name="transfer_speed_remaining">%1$.1f MB/วินาที · ประมาณ %2$d นาที</string>
     <string name="action_copy">คัดลอก</string>

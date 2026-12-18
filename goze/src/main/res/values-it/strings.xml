@@ -52,8 +52,8 @@
     <string name="model_for_ask">Per Goze Chiedi</string>
     <string name="model_state_ready">Pronto</string>
     <string name="model_state_missing">Assente</string>
-    <string name="model_missing_translation">%1$s. Non installato: ricevilo da un telefono vicino o importalo da un file. Nel frattempo funziona un motore di prova.</string>
-    <string name="model_missing_chat">%1$s. Non installato: ricevilo da un telefono vicino o importalo da un file. Consigliato: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. Non installato: scaricalo, ricevilo da un telefono vicino o importalo da un file. Nel frattempo funziona un motore di prova.</string>
+    <string name="model_missing_chat">%1$s. Non installato: scaricalo, ricevilo da un telefono vicino o importalo da un file. Consigliato: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · lettura…</string>
     <string name="model_state_not_working">Non funziona</string>
     <string name="model_engine_unsupported">Il motore non funziona su questo dispositivo (solo arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">la dimensione non corrisponde</string>
     <string name="receive_checking">Verifica (SHA-256)…</string>
     <string name="receive_not_verified">Non verificato: il file non è tra i modelli ufficiali noti. Eliminato, non usato.</string>
+    <string name="download_title">Scarica un modello</string>
+    <string name="download_from">%1$s · %2$s · da Hugging Face: %3$s</string>
+    <string name="download_metered">Questa connessione potrebbe essere addebitata in base alla quantità di dati (ad esempio i dati mobili) e il file pesa %1$s. Scaricare comunque?</string>
+    <string name="download_no_network">Nessuna connessione a Internet. Connettiti a una rete Wi-Fi, poi tocca di nuovo Scarica.</string>
     <string name="receive_installed">Installato. Verificato: identico a %1$s su Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Copia</string>

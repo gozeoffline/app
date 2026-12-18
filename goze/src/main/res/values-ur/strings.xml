@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze پوچھیں کے لیے</string>
     <string name="model_state_ready">تیار</string>
     <string name="model_state_missing">موجود نہیں</string>
-    <string name="model_missing_translation">%1$s۔ انسٹال نہیں: قریبی فون سے حاصل کریں یا فائل سے درآمد کریں۔ تب تک ایک آزمائشی انجن چلتا ہے۔</string>
-    <string name="model_missing_chat">%1$s۔ انسٹال نہیں: قریبی فون سے حاصل کریں یا فائل سے درآمد کریں۔ تجویز کردہ: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، تقریباً 2.8 GB)۔</string>
+    <string name="model_missing_translation">%1$s۔ انسٹال نہیں: ڈاؤن لوڈ کریں، قریبی فون سے حاصل کریں یا فائل سے درآمد کریں۔ تب تک ایک آزمائشی انجن چلتا ہے۔</string>
+    <string name="model_missing_chat">%1$s۔ انسٹال نہیں: ڈاؤن لوڈ کریں، قریبی فون سے حاصل کریں یا فائل سے درآمد کریں۔ تجویز کردہ: gemma-4-E2B-it-Q4_0.gguf (Google، Apache-2.0، تقریباً 2.8 GB)۔</string>
     <string name="model_state_reading">%1$s · پڑھا جا رہا ہے…</string>
     <string name="model_state_not_working">کام نہیں کر رہا</string>
     <string name="model_engine_unsupported">انجن اس آلے پر نہیں چلتا (صرف arm64)۔</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">سائز میل نہیں کھاتا</string>
     <string name="receive_checking">جانچ ہو رہی ہے (SHA-256)…</string>
     <string name="receive_not_verified">تصدیق نہیں ہوئی: فائل معلوم سرکاری ماڈلز میں نہیں ہے۔ حذف کر دی گئی، استعمال نہیں ہوگی۔</string>
+    <string name="download_title">ماڈل ڈاؤن لوڈ کریں</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face سے: %3$s</string>
+    <string name="download_metered">اس کنکشن پر ڈیٹا کی مقدار کے حساب سے پیسے لگ سکتے ہیں (مثلاً موبائل ڈیٹا)، اور فائل %1$s کی ہے۔ پھر بھی ڈاؤن لوڈ کریں؟</string>
+    <string name="download_no_network">انٹرنیٹ کنکشن نہیں ہے۔ Wi-Fi سے جڑیں، پھر دوبارہ \"ڈاؤن لوڈ کریں\" پر ٹیپ کریں۔</string>
     <string name="receive_installed">انسٹال ہو گیا۔ جانچ ہو گئی: Hugging Face پر %1$s جیسا ہے۔</string>
     <string name="transfer_speed_remaining">%1$.1f MB/سیکنڈ · تقریباً %2$d منٹ</string>
     <string name="action_copy">کاپی کریں</string>

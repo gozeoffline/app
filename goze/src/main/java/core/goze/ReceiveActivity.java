@@ -59,7 +59,7 @@ import core.goze.theme.Theme;
 public class ReceiveActivity extends Activity {
     private static final int MAX_ATTEMPTS = 8;
     private static final long RESERVE = 300L * 1000 * 1000; // free space that must remain on the disk
-    private static final Set<String> ACTIVE = new HashSet<>(); // two screens must not download the same file
+    static final Set<String> ACTIVE = new HashSet<>(); // two screens must not download the same file (also DownloadActivity)
 
     private final ExecutorService work = Executors.newSingleThreadExecutor();
     private LinearLayout root;

@@ -52,8 +52,8 @@
     <string name="model_for_ask">Cho Goze Hỏi</string>
     <string name="model_state_ready">Sẵn sàng</string>
     <string name="model_state_missing">Chưa có</string>
-    <string name="model_missing_translation">%1$s. Chưa cài: nhận từ điện thoại gần đây hoặc nhập từ tệp. Trong lúc chờ, một bộ máy thử nghiệm sẽ chạy.</string>
-    <string name="model_missing_chat">%1$s. Chưa cài: nhận từ điện thoại gần đây hoặc nhập từ tệp. Khuyên dùng: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. Chưa cài: tải xuống, nhận từ điện thoại gần đây hoặc nhập từ tệp. Trong lúc chờ, một bộ máy thử nghiệm sẽ chạy.</string>
+    <string name="model_missing_chat">%1$s. Chưa cài: tải xuống, nhận từ điện thoại gần đây hoặc nhập từ tệp. Khuyên dùng: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · đang đọc…</string>
     <string name="model_state_not_working">Không hoạt động</string>
     <string name="model_engine_unsupported">Bộ máy không chạy trên thiết bị này (chỉ arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">kích thước không khớp</string>
     <string name="receive_checking">Đang kiểm tra (SHA-256)…</string>
     <string name="receive_not_verified">Không xác minh được: tệp không thuộc các mô hình chính thức đã biết. Đã xóa, không dùng.</string>
+    <string name="download_title">Tải xuống mô hình</string>
+    <string name="download_from">%1$s · %2$s · từ Hugging Face: %3$s</string>
+    <string name="download_metered">Kết nối này có thể bị tính phí theo dung lượng dữ liệu (ví dụ dữ liệu di động), và tệp có dung lượng %1$s. Vẫn tải xuống?</string>
+    <string name="download_no_network">Không có kết nối internet. Hãy kết nối Wi-Fi, rồi chạm lại vào Tải xuống.</string>
     <string name="receive_installed">Đã cài. Đã kiểm tra: giống hệt %1$s trên Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/giây · ~%2$d phút</string>
     <string name="action_copy">Sao chép</string>

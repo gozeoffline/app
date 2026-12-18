@@ -28,15 +28,17 @@ One app; its parts share the same on-device models:
   phrases are built in for all 30 languages and need neither a model nor the microphone; speaking needs the translation
   model and on-device recognition for the language (Android 12+). No translation has been reviewed by a qualified person
   yet, so all are marked as machine translation.
-- **Models and sharing**: import models from a file, check them, and pass the app and its models to a nearby phone
+- **Models and sharing**: download the models, import them from a file, check them, and pass the app and its models to a nearby phone
   without internet (see [Phone to phone](#phone-to-phone)).
 
 **Ask can be wrong.** In a life-threatening situation, call your local emergency number.
 
 ## Privacy
 
-- Ask and Translate contain no network code. The `INTERNET` permission exists only for the local Wi-Fi sharing
-  server.
+- Ask and Translate contain no network code. The `INTERNET` permission is used by the local Wi-Fi sharing server
+  and by **Download** on a model card, which fetches that model file from Hugging Face over HTTPS (a fixed revision;
+  only Hugging Face addresses are followed) and sends nothing else. On a connection that may be charged by data,
+  Goze asks first.
 - No analytics, no crash reporting, no account.
 - Cloud backup and device-to-device transfer of app data are turned off. Deleted chats are overwritten in the
   database (`secure_delete` + `VACUUM`). The keyboard is asked not to learn from what you type in Ask, and the app is
@@ -60,9 +62,10 @@ The models are not inside the APK. Goze uses [llama.cpp](https://github.com/ggml
 | Translate | `Hy-MT3-1.8B-Q4_K_M.gguf` | [tencent/Hy-MT3-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | 1.35 GB | Apache-2.0 |
 | Ask | `gemma-4-E2B-it-Q4_0.gguf` | [ggml-org/gemma-4-E2B-it-GGUF](https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF) | 2.84 GB | Apache-2.0 |
 
-To install: download the file, then in Goze open **Models and sharing → Import** on the model's card. Goze compares
-the file's SHA-256 with the official files it knows and shows the result. Or get both from a phone that already has
-them.
+To install: in Goze open **Models and sharing → Download** on the model's card. The download resumes after a dropped
+connection, and the file is kept only if its SHA-256 is that of the official file. Or download the file yourself and
+use **Import** on the card (Goze compares its SHA-256 with the official files it knows and shows the result), or get
+both from a phone that already has them.
 
 ## Phone to phone
 

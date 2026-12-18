@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze 질문용</string>
     <string name="model_state_ready">준비됨</string>
     <string name="model_state_missing">없음</string>
-    <string name="model_missing_translation">%1$s. 설치되지 않음: 근처 휴대폰에서 받거나 파일에서 가져오세요. 그동안은 테스트 엔진이 작동합니다.</string>
-    <string name="model_missing_chat">%1$s. 설치되지 않음: 근처 휴대폰에서 받거나 파일에서 가져오세요. 권장: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, 약 2.8 GB).</string>
+    <string name="model_missing_translation">%1$s. 설치되지 않음: 다운로드하거나 근처 휴대폰에서 받거나 파일에서 가져오세요. 그동안은 테스트 엔진이 작동합니다.</string>
+    <string name="model_missing_chat">%1$s. 설치되지 않음: 다운로드하거나 근처 휴대폰에서 받거나 파일에서 가져오세요. 권장: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, 약 2.8 GB).</string>
     <string name="model_state_reading">%1$s · 읽는 중…</string>
     <string name="model_state_not_working">작동하지 않음</string>
     <string name="model_engine_unsupported">이 기기에서는 엔진이 작동하지 않습니다(arm64 전용).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">크기가 일치하지 않음</string>
     <string name="receive_checking">확인 중(SHA-256)…</string>
     <string name="receive_not_verified">확인 실패: 알려진 공식 모델이 아닙니다. 삭제했으며 사용하지 않습니다.</string>
+    <string name="download_title">모델 다운로드</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face에서: %3$s</string>
+    <string name="download_metered">이 연결은 데이터 사용량에 따라 요금이 부과될 수 있으며(예: 모바일 데이터), 파일 크기는 %1$s입니다. 그래도 다운로드할까요?</string>
+    <string name="download_no_network">인터넷에 연결되어 있지 않습니다. Wi-Fi에 연결한 다음 \'다운로드\'를 다시 탭하세요.</string>
     <string name="receive_installed">설치됨. 확인됨: Hugging Face의 %1$s와 동일합니다.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/초 · 약 %2$d분</string>
     <string name="action_copy">복사</string>

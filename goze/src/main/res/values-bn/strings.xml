@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze জিজ্ঞাসার জন্য</string>
     <string name="model_state_ready">প্রস্তুত</string>
     <string name="model_state_missing">নেই</string>
-    <string name="model_missing_translation">%1$s। ইনস্টল করা নেই: কাছের ফোন থেকে নিন বা ফাইল থেকে আমদানি করুন। ততক্ষণ একটি পরীক্ষামূলক ইঞ্জিন চলে।</string>
-    <string name="model_missing_chat">%1$s। ইনস্টল করা নেই: কাছের ফোন থেকে নিন বা ফাইল থেকে আমদানি করুন। প্রস্তাবিত: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)।</string>
+    <string name="model_missing_translation">%1$s। ইনস্টল করা নেই: ডাউনলোড করুন, কাছের ফোন থেকে নিন বা ফাইল থেকে আমদানি করুন। ততক্ষণ একটি পরীক্ষামূলক ইঞ্জিন চলে।</string>
+    <string name="model_missing_chat">%1$s। ইনস্টল করা নেই: ডাউনলোড করুন, কাছের ফোন থেকে নিন বা ফাইল থেকে আমদানি করুন। প্রস্তাবিত: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2.8 GB)।</string>
     <string name="model_state_reading">%1$s · পড়া হচ্ছে…</string>
     <string name="model_state_not_working">কাজ করছে না</string>
     <string name="model_engine_unsupported">এই ডিভাইসে ইঞ্জিন চলে না (শুধু arm64)।</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">আকার মেলে না</string>
     <string name="receive_checking">যাচাই হচ্ছে (SHA-256)…</string>
     <string name="receive_not_verified">যাচাই হয়নি: ফাইলটি পরিচিত অফিসিয়াল মডেলগুলোর মধ্যে নেই। মুছে ফেলা হয়েছে, ব্যবহার হবে না।</string>
+    <string name="download_title">মডেল ডাউনলোড করুন</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face থেকে: %3$s</string>
+    <string name="download_metered">এই সংযোগে ডেটার পরিমাণ অনুযায়ী খরচ হতে পারে (যেমন মোবাইল ডেটা), এবং ফাইলটি %1$s। তবুও ডাউনলোড করবেন?</string>
+    <string name="download_no_network">ইন্টারনেট সংযোগ নেই। Wi-Fi-এ সংযুক্ত হন, তারপর আবার \"ডাউনলোড করুন\" ট্যাপ করুন।</string>
     <string name="receive_installed">ইনস্টল হয়েছে। যাচাই হয়েছে: Hugging Face-এর %1$s-এর সঙ্গে হুবহু মেলে।</string>
     <string name="transfer_speed_remaining">%1$.1f MB/সেকেন্ড · ~%2$d মিনিট</string>
     <string name="action_copy">কপি করুন</string>

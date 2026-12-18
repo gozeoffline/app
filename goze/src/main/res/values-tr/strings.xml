@@ -52,8 +52,8 @@
     <string name="model_for_ask">Goze Sor için</string>
     <string name="model_state_ready">Hazır</string>
     <string name="model_state_missing">Yok</string>
-    <string name="model_missing_translation">%1$s. Yüklü değil: yakındaki telefondan alın ya da dosyadan içe aktarın. O zamana kadar deneme motoru çalışır.</string>
-    <string name="model_missing_chat">%1$s. Yüklü değil: yakındaki telefondan alın ya da dosyadan içe aktarın. Önerilen: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. Yüklü değil: indirin, yakındaki telefondan alın ya da dosyadan içe aktarın. O zamana kadar deneme motoru çalışır.</string>
+    <string name="model_missing_chat">%1$s. Yüklü değil: indirin, yakındaki telefondan alın ya da dosyadan içe aktarın. Önerilen: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · okunuyor…</string>
     <string name="model_state_not_working">Çalışmıyor</string>
     <string name="model_engine_unsupported">Motor bu cihazda çalışmıyor (yalnız arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">boyut tutmuyor</string>
     <string name="receive_checking">Denetleniyor (SHA-256)…</string>
     <string name="receive_not_verified">Doğrulanamadı: dosya bilinen resmî modellerden biri değil. Silindi, kullanılmadı.</string>
+    <string name="download_title">Model indir</string>
+    <string name="download_from">%1$s · %2$s · Hugging Face\'ten: %3$s</string>
+    <string name="download_metered">Bu bağlantı veri miktarına göre ücretlendirilebilir (örneğin mobil veri) ve dosya %1$s. Yine de indirilsin mi?</string>
+    <string name="download_no_network">İnternet bağlantısı yok. Wi-Fi\'ye bağlanın, sonra yeniden İndir\'e dokunun.</string>
     <string name="receive_installed">Kuruldu. Doğrulandı: Hugging Face\'teki %1$s ile birebir aynı.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/sn · ~%2$d dk</string>
     <string name="action_copy">Kopyala</string>

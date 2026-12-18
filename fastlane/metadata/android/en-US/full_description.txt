@@ -10,7 +10,7 @@ Goze is a free translation and emergency assistant that runs entirely on your ph
 
 <b>For developers</b>: other apps can use the on-device models through Goze's translation and chat services (AIDL).
 
-<b>Models are downloaded separately</b> (they are too large for the APK): Hy-MT3 1.8B for translation (about 1.35 GB) and Gemma 4 E2B for chat (about 2.84 GB), both Apache-2.0. Import them from a file or get them from a nearby phone.
+<b>Models are downloaded separately</b> (they are too large for the APK): Hy-MT3 1.8B for translation (about 1.35 GB) and Gemma 4 E2B for chat (about 2.84 GB), both Apache-2.0. Download them in the app (from Hugging Face, checked with SHA-256), import them from a file or get them from a nearby phone.
 
 Requires a 64-bit ARM phone. Both models together use about 3.4 GB of RAM; on phones with less memory Goze loads one at a time.
 

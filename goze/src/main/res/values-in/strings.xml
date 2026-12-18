@@ -52,8 +52,8 @@
     <string name="model_for_ask">Untuk Goze Tanya</string>
     <string name="model_state_ready">Siap</string>
     <string name="model_state_missing">Tidak ada</string>
-    <string name="model_missing_translation">%1$s. Belum terpasang: ambil dari ponsel terdekat atau impor dari file. Sementara itu, mesin uji yang berjalan.</string>
-    <string name="model_missing_chat">%1$s. Belum terpasang: ambil dari ponsel terdekat atau impor dari file. Disarankan: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
+    <string name="model_missing_translation">%1$s. Belum terpasang: unduh, ambil dari ponsel terdekat atau impor dari file. Sementara itu, mesin uji yang berjalan.</string>
+    <string name="model_missing_chat">%1$s. Belum terpasang: unduh, ambil dari ponsel terdekat atau impor dari file. Disarankan: gemma-4-E2B-it-Q4_0.gguf (Google, Apache-2.0, ~2,8 GB).</string>
     <string name="model_state_reading">%1$s · membaca…</string>
     <string name="model_state_not_working">Tidak berfungsi</string>
     <string name="model_engine_unsupported">Mesin tidak berjalan di perangkat ini (hanya arm64).</string>
@@ -100,6 +100,10 @@
     <string name="receive_size_mismatch">ukuran tidak cocok</string>
     <string name="receive_checking">Memeriksa (SHA-256)…</string>
     <string name="receive_not_verified">Tidak terverifikasi: file tidak termasuk model resmi yang dikenal. Dihapus, tidak dipakai.</string>
+    <string name="download_title">Unduh model</string>
+    <string name="download_from">%1$s · %2$s · dari Hugging Face: %3$s</string>
+    <string name="download_metered">Koneksi ini mungkin dikenai biaya sesuai jumlah data (misalnya data seluler), dan ukuran file %1$s. Tetap unduh?</string>
+    <string name="download_no_network">Tidak ada koneksi internet. Sambungkan ke Wi-Fi, lalu ketuk Unduh lagi.</string>
     <string name="receive_installed">Terpasang. Terperiksa: sama dengan %1$s di Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/dtk · ~%2$d mnt</string>
     <string name="action_copy">Salin</string>
