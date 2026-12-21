@@ -22,6 +22,8 @@ Notable changes for users and for developers who use the services. The format fo
 
 ### Fixed
 
+- Language: with TalkBack, after a tap on a language its focus jumped to the search field; it now stays on the chosen
+  language.
 - Ask cards: with the largest font a long card title was cut off in the bar at the top; it now continues on more lines.
 - Ask: in a package whose files end their lines the Windows way (CR LF), list items and headings of cards and answers
   were shown as plain text with "-" and "#". Builds made on Windows had this in the four newest cards too; the app's

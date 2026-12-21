@@ -67,6 +67,7 @@
         <!-- Language of the interface; opens by itself on the first run if Goze has none of the phone's languages. -->
         <activity
             android:name=".LanguageActivity"
+            android:configChanges="locale|layoutDirection"
             android:exported="false"
             android:label="@string/language_title"
             android:windowSoftInputMode="adjustResize|stateHidden" />
