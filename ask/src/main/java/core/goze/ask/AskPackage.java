@@ -63,8 +63,22 @@ final class AskPackage {
     /** If "translations" has an entry for the app's language, only these fields are replaced by it. */
     private static final String[] TRANSLATABLE = {"name", "description", "welcome", "suggestions", "cards"};
 
+    /**
+     * A translation that breaks a limit (a card title too long in one language) must not make the package unusable in
+     * that language: then the package's own texts are used.
+     */
+    private static AskPackage of(JSONObject j, boolean builtIn, File directory, String asset, Context c)
+            throws PackageException {
+        JSONObject localized = localize(j, c);
+        if (localized == j) return new AskPackage(j, builtIn, directory, asset, c);
+        try {
+            return new AskPackage(localized, builtIn, directory, asset, c);
+        } catch (PackageException e) {
+            return new AskPackage(j, builtIn, directory, asset, c);
+        }
+    }
+
     private AskPackage(JSONObject j, boolean builtIn, File directory, String asset, Context c) throws PackageException {
-        j = localize(j, c);
         this.builtIn = builtIn;
         this.directory = directory;
         this.asset = asset;
@@ -169,13 +183,13 @@ final class AskPackage {
 
     static AskPackage builtIn(Context c, String asset) throws PackageException, IOException {
         try (InputStream g = c.getAssets().open(asset + "/manifest.json")) {
-            return new AskPackage(json(c, g), true, null, asset, c);
+            return of(json(c, g), true, null, asset, c);
         }
     }
 
     static AskPackage fromDirectory(Context c, File directory) throws PackageException, IOException {
         try (InputStream g = new FileInputStream(new File(directory, "manifest.json"))) {
-            return new AskPackage(json(c, g), false, directory, null, c);
+            return of(json(c, g), false, directory, null, c);
         }
     }
 

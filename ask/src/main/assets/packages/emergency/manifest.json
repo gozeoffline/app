@@ -508,11 +508,11 @@
       ],
       "cards": [
         {
-          "title": "সাড়া দিচ্ছে না, স্বাভাবিকভাবে শ্বাস নিচ্ছে না (প্রাপ্তবয়স্ক)",
+          "title": "সাড়া দিচ্ছে না, স্বাভাবিক শ্বাস নিচ্ছে না (প্রাপ্তবয়স্ক)",
           "file": "cards/bn_cpr-adult.md"
         },
         {
-          "title": "সাড়া দিচ্ছে না, স্বাভাবিকভাবে শ্বাস নিচ্ছে না (শিশু বা নবজাতক)",
+          "title": "সাড়া দিচ্ছে না, স্বাভাবিক শ্বাস নিচ্ছে না (শিশু বা নবজাতক)",
           "file": "cards/bn_cpr-child.md"
         },
         {
@@ -1160,7 +1160,7 @@
           "file": "cards/vi_cpr-adult.md"
         },
         {
-          "title": "Không phản ứng, không thở bình thường (trẻ em hoặc trẻ sơ sinh)",
+          "title": "Không phản ứng, không thở bình thường (trẻ em, trẻ sơ sinh)",
           "file": "cards/vi_cpr-child.md"
         },
         {
@@ -1565,7 +1565,7 @@
           "file": "cards/fil_cpr-adult.md"
         },
         {
-          "title": "Hindi tumutugon, hindi humihinga nang normal (bata o sanggol)",
+          "title": "Hindi tumutugon, hindi humihinga nang normal (bata, sanggol)",
           "file": "cards/fil_cpr-child.md"
         },
         {
@@ -1966,11 +1966,11 @@
       ],
       "cards": [
         {
-          "title": "స్పందించడం లేదు, సాధారణంగా శ్వాస తీసుకోవడం లేదు (పెద్దవారు)",
+          "title": "స్పందించడం లేదు, సాధారణ శ్వాస లేదు (పెద్దవారు)",
           "file": "cards/te_cpr-adult.md"
         },
         {
-          "title": "స్పందించడం లేదు, సాధారణంగా శ్వాస తీసుకోవడం లేదు (పిల్లలు లేదా పసిబిడ్డ)",
+          "title": "స్పందించడం లేదు, సాధారణ శ్వాస లేదు (పిల్లలు లేదా పసిబిడ్డ)",
           "file": "cards/te_cpr-child.md"
         },
         {
@@ -2047,15 +2047,15 @@
       ],
       "cards": [
         {
-          "title": "பதிலளிக்கவில்லை, இயல்பாக மூச்சுவிடவில்லை (பெரியவர்)",
+          "title": "பதில் இல்லை, இயல்பாக மூச்சுவிடவில்லை (பெரியவர்)",
           "file": "cards/ta_cpr-adult.md"
         },
         {
-          "title": "பதிலளிக்கவில்லை, இயல்பாக மூச்சுவிடவில்லை (குழந்தை அல்லது கைக்குழந்தை)",
+          "title": "பதில் இல்லை, இயல்பாக மூச்சுவிடவில்லை (குழந்தை, கைக்குழந்தை)",
           "file": "cards/ta_cpr-child.md"
         },
         {
-          "title": "பதிலளிக்கவில்லை, ஆனால் இயல்பாக மூச்சுவிடுகிறார்",
+          "title": "பதில் இல்லை, ஆனால் இயல்பாக மூச்சுவிடுகிறார்",
           "file": "cards/ta_unconscious-breathing.md"
         },
         {
@@ -2213,7 +2213,7 @@
           "file": "cards/ps_cpr-adult.md"
         },
         {
-          "title": "ځواب نه ورکوي، په عادي ډول ساه نه اخلي (ماشوم یا نوی زېږېدلی)",
+          "title": "ځواب نه ورکوي، په عادي ډول ساه نه اخلي (ماشوم، نوی زېږېدلی)",
           "file": "cards/ps_cpr-child.md"
         },
         {

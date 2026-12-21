@@ -227,9 +227,37 @@ def card_numbers(text):
     return sorted(int(n) for n in re.findall(r"\d+", text))
 
 
+def java_length(text):
+    """String.length() in Java: UTF-16 code units, after trim()."""
+    return len(text.strip().encode("utf-16-le")) // 2
+
+
+def check_limits(package):
+    """The limits of AskPackage for each language of the built-in package. A text over a limit made Ask unusable in that
+    language (0.4: a card title in Tamil, Telugu, Bengali, Vietnamese, Filipino and Pashto)."""
+    found = []
+    blocks = [("en", package)] + list(package.get("translations", {}).items())
+    for t, b in blocks:
+        texts = [("name", b.get("name"), 40), ("description", b.get("description"), 300)]
+        welcome = b.get("welcome") or {}
+        texts += [("welcome.title", welcome.get("title"), 80), ("welcome.text", welcome.get("text"), 500)]
+        suggestions = b.get("suggestions") or []
+        if len(suggestions) > 8:
+            found.append(f"{PACKAGE}: {t}: more than 8 suggestions")
+        texts += [(f"suggestion {i + 1}", x, 200) for i, x in enumerate(suggestions)]
+        cards = b.get("cards") or []
+        if len(cards) > 30:
+            found.append(f"{PACKAGE}: {t}: more than 30 cards")
+        texts += [(f"title of {c.get('file')}", c.get("title"), 60) for c in cards]
+        for field, text, limit in texts:
+            if text is not None and java_length(text) > limit:
+                found.append(f"{PACKAGE}: {t}: {field} has {java_length(text)} characters, at most {limit}")
+    return found
+
+
 def check_cards(root, package):
     """Every card file of the built-in package is there, and each translated card has the numbers of the English one."""
-    found = []
+    found = check_limits(package)
     folder = (root / PACKAGE).parent
     english = package.get("cards", [])
     lists = [("en", english)] + [(t, b.get("cards", [])) for t, b in package.get("translations", {}).items()]
