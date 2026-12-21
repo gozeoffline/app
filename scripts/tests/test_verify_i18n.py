@@ -185,6 +185,19 @@ class Project(unittest.TestCase):
         self.change(vi.DEVICE, line, line.replace("| PASS |", "| FAIL |"))
         self.assertEqual(["rtl: FAIL"], vi.check_device(self.root)[0])
 
+    def test_text_over_a_package_limit(self):
+        package = json.loads((ROOT / vi.PACKAGE).read_text(encoding="utf-8"))
+        self.assertEqual([], vi.check_limits(package))
+        # the Tamil title of 0.4, 69 characters: Ask could not open in Tamil
+        package["translations"]["ta"]["cards"][1]["title"] = "\u0baa" * 69
+        package["translations"]["de"]["suggestions"] = ["x"] * 9
+        found = vi.check_limits(package)
+        self.assertEqual(2, len(found))
+        self.assertIn("ta: title of cards/ta_cpr-child.md has 69 characters, at most 60", found[1])
+        self.assertIn("de: more than 8 suggestions", found[0])
+        # Java counts UTF-16 units: a character outside the BMP counts twice
+        self.assertEqual(2, vi.java_length("\U0001F600"))
+
 
 if __name__ == "__main__":
     unittest.main()

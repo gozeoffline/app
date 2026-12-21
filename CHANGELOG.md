@@ -22,6 +22,9 @@ Notable changes for users and for developers who use the services. The format fo
 
 ### Fixed
 
+- Ask did not open in Bengali, Filipino, Pashto, Tamil, Telugu and Vietnamese: a card title in those languages was
+  longer than a package allows. The titles are shorter now, a translation of a package that breaks a limit falls back to
+  the package's own texts instead of stopping Ask, and the release check measures every text of the built-in package.
 - Get from a nearby phone: after a model was installed its Get button stayed active, and tapping it got the same model
   again. The button now goes away.
 - Get from a nearby phone: the code of a sharing link that opened Goze is already written in the code field (it can be
