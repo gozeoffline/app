@@ -37,7 +37,9 @@ English; German and Portuguese into Spanish, Arabic into French.
 | "The following text is in Spanish. Translate it into English. …" | 0 | 13 | 18 |
 
 The untranslated text was often not a copy: "Se me cortó el dedo" came back as "Me corté el dedo", so comparing the result
-with the input does not find it. Without the source language, and with the older wording of the model page ("Translate
+with the input does not find it. Face to face also asks `LanguageGuess` for the language of the result, with the target language as
+the expected one: in this table it named the source language for 15 of the 21 untranslated results (one of them
+"En yakın hastane nerede" in Turkish) and for none of the 1,129 others. Without the source language, and with the older wording of the model page ("Translate
 the following segment into English, without additional explanation."), no sentence came back untranslated either
 (tried from Spanish, French and German into English, Arabic into French, English into Spanish); "Translate the
 following Turkish text into …" gave 24 wrong of the 150.
