@@ -103,7 +103,8 @@
     <string name="download_title">モデルをダウンロード</string>
     <string name="download_from">%1$s · %2$s · Hugging Face から: %3$s</string>
     <string name="download_metered">この接続はデータ量に応じて料金がかかる場合があります（モバイルデータなど）。ファイルのサイズは %1$s です。それでもダウンロードしますか？</string>
-    <string name="download_no_network">インターネットに接続されていません。Wi-Fi に接続してから、もう一度「ダウンロード」をタップしてください。</string>
+    <string name="download_offline">この電話はインターネットに接続されていません。モデルを持っている近くの電話から受け取れます。</string>
+    <string name="download_try_anyway">それでも試す</string>
     <string name="receive_installed">インストールしました。確認済み: Hugging Face の %1$s と同一です。</string>
     <string name="transfer_speed_remaining">%1$.1f MB/秒 · 残り約 %2$d 分</string>
     <string name="action_copy">コピー</string>

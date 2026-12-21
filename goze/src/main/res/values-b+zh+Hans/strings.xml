@@ -103,7 +103,8 @@
     <string name="download_title">下载模型</string>
     <string name="download_from">%1$s · %2$s · 来自 Hugging Face：%3$s</string>
     <string name="download_metered">此连接可能按流量计费（例如移动数据），文件大小为 %1$s。仍要下载吗？</string>
-    <string name="download_no_network">没有互联网连接。请连接 Wi-Fi，然后再次点按“下载”。</string>
+    <string name="download_offline">此手机未连接互联网。你可以从附近已有该模型的手机获取。</string>
+    <string name="download_try_anyway">仍然尝试</string>
     <string name="receive_installed">已安装。已校验：与 Hugging Face 上的 %1$s 一致。</string>
     <string name="transfer_speed_remaining">%1$.1f MB/秒 · 约 %2$d 分钟</string>
     <string name="action_copy">复制</string>

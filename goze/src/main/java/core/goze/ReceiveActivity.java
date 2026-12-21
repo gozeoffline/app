@@ -70,6 +70,10 @@ public class ReceiveActivity extends Activity {
     private String rootPath;
     private volatile boolean cancelled;
     private int pending;
+    private EditText codeInput;
+    private Button findButton;
+    /** The code of the last sharing link that opened this screen, offered when the code is asked for. */
+    private static String lastCode;
 
     private static final class Row {
         String name;
@@ -77,6 +81,7 @@ public class ReceiveActivity extends Activity {
         long size;
         TextView state;
         Button button;
+        volatile boolean installed;
     }
 
     @Override
@@ -99,7 +104,7 @@ public class ReceiveActivity extends Activity {
         setContentView(screen);
 
         if (getIntent().getData() == null) {
-            askForCode();
+            askForCode(lastCode);
             return;
         }
         if (!parse(getIntent().getData())) {
@@ -138,21 +143,27 @@ public class ReceiveActivity extends Activity {
         host = h;
         port = u.getPort();
         rootPath = path;
+        lastCode = path.substring(1, 7);
         return true;
     }
 
     // ---------------------------------------------------------------- finding by code
 
     /**
-     * Opened without a link (Models and sharing → Get from a nearby phone): asks for the code and searches the network.
+     * Opened without a link (Models and sharing → Get from a nearby phone), or the address of the link is not reached:
+     * asks for the code and searches the network. The code of a sharing link, if known, is already written in the field
+     * and can be changed.
      */
-    private void askForCode() {
+    private void askForCode(String code) {
         info.setText(R.string.receive_code_description);
         final EditText input = Ui.input(this, getString(R.string.receive_code_hint));
         input.setInputType(InputType.TYPE_CLASS_NUMBER);
+        if (code != null) input.setText(code);
         add(input, Theme.L);
         final Button find = Ui.button(this, Ui.Kind.PRIMARY, getString(R.string.receive_find));
         add(find, Theme.S);
+        codeInput = input;
+        findButton = find;
         find.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -171,6 +182,7 @@ public class ReceiveActivity extends Activity {
                             @Override
                             public void run() {
                                 if (found) {
+                                    lastCode = code;
                                     input.setVisibility(View.GONE);
                                     find.setVisibility(View.GONE);
                                 } else {
@@ -274,6 +286,11 @@ public class ReceiveActivity extends Activity {
             ui(new Runnable() {
                 @Override
                 public void run() {
+                    // the sharing phone may have another address now: offer to search for it by the same code
+                    if (codeInput == null) askForCode(rootPath.substring(1, 7));
+                    codeInput.setVisibility(View.VISIBLE);
+                    findButton.setVisibility(View.VISIBLE);
+                    findButton.setEnabled(true);
                     info.setText(getString(R.string.receive_unreachable, host));
                 }
             });
@@ -368,7 +385,9 @@ public class ReceiveActivity extends Activity {
                     ui(new Runnable() {
                         @Override
                         public void run() {
-                            s.button.setEnabled(true);
+                            // a model that was installed is not got a second time by mistake
+                            if (s.installed) s.button.setVisibility(View.GONE);
+                            else s.button.setEnabled(true);
                             if (--pending == 0) {
                                 stopButton.setVisibility(View.GONE);
                                 getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
@@ -439,6 +458,7 @@ public class ReceiveActivity extends Activity {
             }
             File target = new File(getFilesDir(), kind.equals(ModelStore.CHAT) ? ChatService.MODEL : ShareProvider.MODEL);
             if (!part.renameTo(target)) throw new IOException(getString(R.string.model_save_failed));
+            s.installed = true;
             state(s, getString(R.string.receive_installed, ModelStore.knownName(sha)));
         } catch (IOException e) {
             state(s, getString(R.string.model_import_failed, e.getMessage()));

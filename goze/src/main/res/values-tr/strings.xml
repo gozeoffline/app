@@ -103,7 +103,8 @@
     <string name="download_title">Model indir</string>
     <string name="download_from">%1$s · %2$s · Hugging Face\'ten: %3$s</string>
     <string name="download_metered">Bu bağlantı veri miktarına göre ücretlendirilebilir (örneğin mobil veri) ve dosya %1$s. Yine de indirilsin mi?</string>
-    <string name="download_no_network">İnternet bağlantısı yok. Wi-Fi\'ye bağlanın, sonra yeniden İndir\'e dokunun.</string>
+    <string name="download_offline">Bu telefon internete bağlı değil. Modeli, onu taşıyan yakındaki bir telefondan alabilirsiniz.</string>
+    <string name="download_try_anyway">Yine de dene</string>
     <string name="receive_installed">Kuruldu. Doğrulandı: Hugging Face\'teki %1$s ile birebir aynı.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/sn · ~%2$d dk</string>
     <string name="action_copy">Kopyala</string>

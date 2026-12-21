@@ -1,9 +1,12 @@
 package core.goze;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.net.ConnectivityManager;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
@@ -84,13 +87,31 @@ public class DownloadActivity extends Activity {
         add(root, state, Theme.M);
     }
 
-    /** Asks first over a connection that may cost money; with no connection says so. */
+    /**
+     * Without a connection that reaches the internet (for example on the hotspot of an offline sharing phone) offers to
+     * get the model from a nearby phone instead; Android's own check can be wrong, so a network that is up but not
+     * confirmed may still be tried. Asks first over a connection that may cost money.
+     */
     private void begin() {
-        ConnectivityManager c = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
-        if (c == null || c.getActiveNetwork() == null) {
-            state.setText(R.string.download_no_network);
+        final ConnectivityManager c = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+        Network n = c == null ? null : c.getActiveNetwork();
+        NetworkCapabilities k = n == null ? null : c.getNetworkCapabilities(n);
+        boolean up = k != null && k.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET);
+        if (!up || !k.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)) {
+            AlertDialog.Builder d = Ui.dialog(this).setMessage(R.string.download_offline)
+                    .setPositiveButton(R.string.receive_title, (x, w) -> {
+                        startActivity(new Intent(this, ReceiveActivity.class));
+                        finish();
+                    })
+                    .setNegativeButton(R.string.action_cancel, null);
+            if (up) d.setNeutralButton(R.string.download_try_anyway, (x, w) -> askIfMetered(c));
+            Ui.show(d);
             return;
         }
+        askIfMetered(c);
+    }
+
+    private void askIfMetered(ConnectivityManager c) {
         if (c.isActiveNetworkMetered()) {
             Ui.show(Ui.dialog(this).setMessage(getString(R.string.download_metered, size(model.size)))
                     .setPositiveButton(R.string.action_download, (d, w) -> run())

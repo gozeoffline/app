@@ -103,7 +103,8 @@
     <string name="download_title">تنزيل نموذج</string>
     <string name="download_from">%1$s · %2$s · من Hugging Face: %3$s</string>
     <string name="download_metered">قد تُحتسب رسوم هذا الاتصال حسب كمية البيانات (مثل بيانات الجوال)، وحجم الملف %1$s. هل تريد التنزيل على أي حال؟</string>
-    <string name="download_no_network">لا يوجد اتصال بالإنترنت. اتصل بشبكة Wi-Fi، ثم اضغط على «تنزيل» مرة أخرى.</string>
+    <string name="download_offline">هذا الهاتف غير متصل بالإنترنت. يمكنك الحصول على النموذج من هاتف قريب يحتوي عليه.</string>
+    <string name="download_try_anyway">حاول على أي حال</string>
     <string name="receive_installed">تم التثبيت. تم التحقق: مطابق لـ %1$s على Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d دقيقة</string>
     <string name="action_copy">نسخ</string>

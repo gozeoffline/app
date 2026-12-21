@@ -103,7 +103,8 @@
     <string name="download_title">ماڈل ڈاؤن لوڈ کریں</string>
     <string name="download_from">%1$s · %2$s · Hugging Face سے: %3$s</string>
     <string name="download_metered">اس کنکشن پر ڈیٹا کی مقدار کے حساب سے پیسے لگ سکتے ہیں (مثلاً موبائل ڈیٹا)، اور فائل %1$s کی ہے۔ پھر بھی ڈاؤن لوڈ کریں؟</string>
-    <string name="download_no_network">انٹرنیٹ کنکشن نہیں ہے۔ Wi-Fi سے جڑیں، پھر دوبارہ \"ڈاؤن لوڈ کریں\" پر ٹیپ کریں۔</string>
+    <string name="download_offline">یہ فون انٹرنیٹ سے جڑا ہوا نہیں ہے۔ آپ ماڈل کو قریب کے اس فون سے لے سکتے ہیں جس میں یہ پہلے سے موجود ہے۔</string>
+    <string name="download_try_anyway">پھر بھی کوشش کریں</string>
     <string name="receive_installed">انسٹال ہو گیا۔ جانچ ہو گئی: Hugging Face پر %1$s جیسا ہے۔</string>
     <string name="transfer_speed_remaining">%1$.1f MB/سیکنڈ · تقریباً %2$d منٹ</string>
     <string name="action_copy">کاپی کریں</string>

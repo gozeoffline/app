@@ -16,11 +16,16 @@ Notable changes for users and for developers who use the services. The format fo
   nosebleed. Like the others they have not been checked by a first-aid expert, and the card screen says so.
 - Models and sharing: **Download** on a missing model's card downloads the recommended model from Hugging Face. It
   asks first on a connection that may be charged by data, resumes after a dropped connection, and keeps the file only
-  if its SHA-256 is that of the official file. This is the only connection Goze makes outside the local network, and
-  only when you tap Download.
+  if its SHA-256 is that of the official file. Without internet (for example on the hotspot of an offline phone) it
+  offers to get the model from a nearby phone instead. This is the only connection Goze makes outside the local
+  network, and only when you tap Download.
 
 ### Fixed
 
+- Get from a nearby phone: after a model was installed its Get button stayed active, and tapping it got the same model
+  again. The button now goes away.
+- Get from a nearby phone: the code of a sharing link that opened Goze is already written in the code field (it can be
+  changed). When the address of the link cannot be reached, the same code can be used to search for the sharing phone.
 - Translate, Face to face and the text selection menu: Spanish, French or Arabic text was often returned untranslated
   (on a computer 13 of 25 short Spanish sentences into English). The translation model is now told the language of the
   text in a separate sentence; in a measurement of 17 language pairs no sentence came back untranslated, and the

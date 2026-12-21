@@ -103,7 +103,8 @@
     <string name="download_title">Скачать модель</string>
     <string name="download_from">%1$s · %2$s · с Hugging Face: %3$s</string>
     <string name="download_metered">За это подключение может взиматься плата за объём данных (например, мобильный интернет), а размер файла — %1$s. Всё равно скачать?</string>
-    <string name="download_no_network">Нет подключения к интернету. Подключитесь к Wi-Fi и снова нажмите «Скачать».</string>
+    <string name="download_offline">Этот телефон не подключён к интернету. Модель можно получить с телефона поблизости, на котором она уже есть.</string>
+    <string name="download_try_anyway">Всё равно попробовать</string>
     <string name="receive_installed">Установлено. Проверено: совпадает с %1$s на Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f МБ/с · ~%2$d мин</string>
     <string name="action_copy">Копировать</string>

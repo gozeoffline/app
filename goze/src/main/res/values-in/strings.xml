@@ -103,7 +103,8 @@
     <string name="download_title">Unduh model</string>
     <string name="download_from">%1$s · %2$s · dari Hugging Face: %3$s</string>
     <string name="download_metered">Koneksi ini mungkin dikenai biaya sesuai jumlah data (misalnya data seluler), dan ukuran file %1$s. Tetap unduh?</string>
-    <string name="download_no_network">Tidak ada koneksi internet. Sambungkan ke Wi-Fi, lalu ketuk Unduh lagi.</string>
+    <string name="download_offline">Ponsel ini tidak tersambung ke internet. Anda bisa mengambil model dari ponsel terdekat yang sudah memilikinya.</string>
+    <string name="download_try_anyway">Tetap coba</string>
     <string name="receive_installed">Terpasang. Terperiksa: sama dengan %1$s di Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/dtk · ~%2$d mnt</string>
     <string name="action_copy">Salin</string>

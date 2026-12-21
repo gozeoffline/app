@@ -103,7 +103,8 @@
     <string name="download_title">Pakua modeli</string>
     <string name="download_from">%1$s · %2$s · kutoka Hugging Face: %3$s</string>
     <string name="download_metered">Muunganisho huu unaweza kutozwa kulingana na kiasi cha data (kwa mfano data ya simu), na faili ni %1$s. Pakua hata hivyo?</string>
-    <string name="download_no_network">Hakuna muunganisho wa intaneti. Unganisha kwenye Wi-Fi, kisha gusa Pakua tena.</string>
+    <string name="download_offline">Simu hii haijaunganishwa kwenye intaneti. Unaweza kupata modeli kutoka kwa simu iliyo karibu ambayo tayari inayo.</string>
+    <string name="download_try_anyway">Jaribu hata hivyo</string>
     <string name="receive_installed">Imesakinishwa. Imekaguliwa: ni sawa kabisa na %1$s kwenye Hugging Face.</string>
     <string name="transfer_speed_remaining">MB %1$.1f/s · ~dk %2$d</string>
     <string name="action_copy">Nakili</string>

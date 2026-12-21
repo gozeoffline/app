@@ -103,7 +103,8 @@
     <string name="download_title">Mag-download ng model</string>
     <string name="download_from">%1$s · %2$s · mula sa Hugging Face: %3$s</string>
     <string name="download_metered">Maaaring singilin ang koneksyong ito ayon sa dami ng data (halimbawa, mobile data), at %1$s ang file. I-download pa rin?</string>
-    <string name="download_no_network">Walang koneksyon sa internet. Kumonekta sa Wi-Fi, saka i-tap muli ang I-download.</string>
+    <string name="download_offline">Hindi nakakonekta sa internet ang teleponong ito. Makukuha mo ang model mula sa kalapit na teleponong mayroon na nito.</string>
+    <string name="download_try_anyway">Subukan pa rin</string>
     <string name="receive_installed">Na-install. Nasuri: kapareho ng %1$s sa Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Kopyahin</string>

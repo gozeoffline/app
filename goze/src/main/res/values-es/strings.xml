@@ -103,7 +103,8 @@
     <string name="download_title">Descargar un modelo</string>
     <string name="download_from">%1$s · %2$s · de Hugging Face: %3$s</string>
     <string name="download_metered">Esta conexión puede cobrarse según la cantidad de datos (por ejemplo, datos móviles) y el archivo ocupa %1$s. ¿Descargar de todos modos?</string>
-    <string name="download_no_network">No hay conexión a internet. Conéctate a una red Wi-Fi y vuelve a tocar Descargar.</string>
+    <string name="download_offline">Este teléfono no está conectado a internet. Puedes obtener el modelo de un teléfono cercano que ya lo tenga.</string>
+    <string name="download_try_anyway">Intentar de todos modos</string>
     <string name="receive_installed">Instalado. Verificado: idéntico a %1$s en Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Copiar</string>

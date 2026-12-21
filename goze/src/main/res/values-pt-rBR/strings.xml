@@ -103,7 +103,8 @@
     <string name="download_title">Baixar um modelo</string>
     <string name="download_from">%1$s · %2$s · do Hugging Face: %3$s</string>
     <string name="download_metered">Esta conexão pode ser cobrada pela quantidade de dados (por exemplo, dados móveis), e o arquivo tem %1$s. Baixar mesmo assim?</string>
-    <string name="download_no_network">Sem conexão com a internet. Conecte-se a uma rede Wi-Fi e toque em Baixar de novo.</string>
+    <string name="download_offline">Este celular não está conectado à internet. Você pode pegar o modelo de um celular próximo que já o tenha.</string>
+    <string name="download_try_anyway">Tentar mesmo assim</string>
     <string name="receive_installed">Instalado. Verificado: idêntico a %1$s no Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d min</string>
     <string name="action_copy">Copiar</string>

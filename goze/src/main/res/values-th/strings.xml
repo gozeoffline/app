@@ -103,7 +103,8 @@
     <string name="download_title">ดาวน์โหลดโมเดล</string>
     <string name="download_from">%1$s · %2$s · จาก Hugging Face: %3$s</string>
     <string name="download_metered">การเชื่อมต่อนี้อาจคิดค่าบริการตามปริมาณข้อมูล (เช่น อินเทอร์เน็ตมือถือ) และไฟล์มีขนาด %1$s ยังต้องการดาวน์โหลดหรือไม่</string>
-    <string name="download_no_network">ไม่มีการเชื่อมต่ออินเทอร์เน็ต เชื่อมต่อ Wi-Fi แล้วแตะ \"ดาวน์โหลด\" อีกครั้ง</string>
+    <string name="download_offline">โทรศัพท์เครื่องนี้ไม่ได้เชื่อมต่ออินเทอร์เน็ต คุณรับโมเดลจากโทรศัพท์ใกล้เคียงที่มีโมเดลอยู่แล้วได้</string>
+    <string name="download_try_anyway">ลองดูอยู่ดี</string>
     <string name="receive_installed">ติดตั้งแล้ว ตรวจสอบแล้ว: ตรงกับ %1$s บน Hugging Face</string>
     <string name="transfer_speed_remaining">%1$.1f MB/วินาที · ประมาณ %2$d นาที</string>
     <string name="action_copy">คัดลอก</string>

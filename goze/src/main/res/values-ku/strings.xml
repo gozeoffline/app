@@ -103,7 +103,8 @@
     <string name="download_title">Modelekê dakêşe</string>
     <string name="download_from">%1$s · %2$s · ji Hugging Face: %3$s</string>
     <string name="download_metered">Dibe ku ev girêdan li gorî mîqdara daneyan bê hesabkirin (wek daneyên mobîl), û pel %1$s e. Dîsa jî dakêşe?</string>
-    <string name="download_no_network">Girêdana înternetê tune. Bi Wi-Fi ve girêbide, paşê dîsa li Dakêşe bitikîne.</string>
+    <string name="download_offline">Ev telefon bi înternetê ve ne girêdayî ye. Hûn dikarin modelê ji telefoneke nêzîk a ku jixwe heye bistînin.</string>
+    <string name="download_try_anyway">Dîsa jî biceribîne</string>
     <string name="receive_installed">Hat sazkirin. Hat kontrolkirin: tam wek %1$s li ser Hugging Face e.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/s · ~%2$d deq</string>
     <string name="action_copy">Kopî bike</string>
