@@ -7,7 +7,7 @@ what you type never leaves it, and it keeps working without internet or mobile n
 
 *Göze* is Turkish for a spring, the place where water comes out of the ground: the source.
 
-> Status: early (0.4). Tested on one phone so far (Helio G99, 12 GB RAM, Android 16). Expect rough edges.
+> Status: early (0.5). Tested on one phone so far (Helio G99, 12 GB RAM, Android 16). Expect rough edges.
 
 ## What it does
 

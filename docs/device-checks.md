@@ -27,6 +27,40 @@ is fixed and the check repeated. Do not copy the results of an earlier version.
 | `screen-reader` | TalkBack: order, names, selected state; the focus stays on the chosen language. |
 | `formats` | Dates, numbers and percentages as written in the language, also in the PDF. |
 
+## Version 0.5
+
+Where: **A16** is an Android 16 emulator (API 36, 1080 × 2400, Google Play image, airplane mode), **A7** an Android 7.0
+emulator (API 24, 720 × 1280, Google APIs image). The A7 image cannot run arm64 code, so its package was the same debug
+build without the native libraries. No physical phone was used for this table.
+
+Builds: most A16 rows were done with debug builds of the 0.5 candidate on 2026-12-21, before the fixes for Ask in six
+languages (#36), the model card buttons (#37), long card titles (#38) and the TalkBack focus (#39). The rows those fixes
+touch were repeated after them: `font-scale` after #37 and #38; Ask opened in all 30 languages after #36; the language
+screen (`screen-reader`, `explicit-choice`, `rtl`, `first-run-unsupported`) and every A7 row with the build of #39 and
+version 0.5.
+
+| Check | What was done | Result | Where | Date |
+|---|---|---|---|---|
+| `first-run-supported` | Fresh installation with `es-MX`: Spanish, no question | PASS | A16 | 2026-12-21 |
+| `first-run-unsupported` | Fresh installation with `fi-FI` and `zh-TW`: question, English selected; "back" gives English | PASS | A16, A7 | 2026-12-21 |
+| `first-run-no-language` | Fresh installation with the locale list `und`: question, English selected | PASS | A16 | 2026-12-21 |
+| `ordered-list` | `fi-FI, de-DE`: German, no question | PASS | A16, A7 | 2026-12-21 |
+| `explicit-choice` | A16: Arabic from the Ask settings, Japanese from the home screen, then Hindi, Chinese, Turkish; A7: Arabic. Screens behind the language screen changed; kept after a restart and after a change of the phone's language | PASS | A16, A7 | 2026-12-21 |
+| `system-default` | A16: French under `fr-FR`, then Urdu after changing the phone to `ur-PK`; A7: German under `fi-FI, de-DE`, English after German was removed. No new question | PASS | A16, A7 | 2026-12-21 |
+| `region-and-script` | `LanguageCheckActivity`: 26 locales, none wrong; `zh-TW` asks instead of giving Simplified Chinese | PASS | A16, A7 | 2026-12-21 |
+| `android-12-or-older` | The rows marked A7; an old saved `tl` opens in Filipino; the language screen keeps the chosen language when the phone's list changes while it is open | PASS | A7 | 2026-12-21 |
+| `offline` | Every check on A16 was made in airplane mode; Face to face between Arabic and Urdu without a model, both directions | PASS | A16 | 2026-12-21 |
+| `upgrade` | Over the 0.4 debug build: chat, answer length, target language, model files, package, saved phrases and language (`pt-BR`) kept; 9 files with the same MD5 | PASS | A16 | 2026-12-21 |
+| `rtl` | Urdu: home, Ask, cards, a card, Models and sharing; Urdu to Chinese six times; English to Arabic on the language screen; Face to face between Arabic and Urdu; Arabic PDF | PASS | A16 | 2026-12-21 |
+| `font-scale` | 200 % in German: home, Translate, Emergency talk, Face to face, Ask, a card, language screen, Models and sharing. Found and fixed: Details squeezed into single letters (#37), card title cut off (#38). Left: "Notfall-Verständigung" breaks inside the word without a hyphen; the language list of Emergency talk is shortened with "…" | PASS | A16 | 2026-12-21 |
+| `native-names` | Names on the language screen compared with the registry in English, Turkish, Japanese, Arabic, Kurdish and Chinese: 30 of 30, same order | PASS | A16 | 2026-12-21 |
+| `screen-reader` | TalkBack on the normal and the first-run language screen: order, names, selected state. Found and fixed: after a choice the focus went to the search field (#39); it now stays on the chosen language | PASS | A16 | 2026-12-21 |
+| `formats` | PDF in Portuguese (Brazil) and Arabic; sharing page for 11 `Accept-Language` headers (`zh-TW` alone gives English, `pt-PT` gives Portuguese (Brazil)) | PASS | A16 | 2026-12-21 |
+
+Not covered: the release build (only debug builds were tried), TalkBack on Android 7–12, Android 8–15, a Tamil PDF,
+real models (A16 is x86_64 and runs none; the changes to the prompt and the cards were measured on a phone), and two real
+phones sharing models.
+
 ## Version 0.4
 
 Where: **A16** is an Android 16 emulator (API 36, 720 × 1600, Google image), **A7** an Android 7.0 emulator (API 24). The

@@ -1,0 +1,5 @@
+• Sor: 30 dilde 16 ilk yardım kartı (yeni 4'ü: göğüs ağrısı ve inme, ağır alerji, nöbet, burun kanaması); uzman henüz denetlemedi. Cevabın altındaki düğme uyan kartı açar.
+• Eksik modeli Hugging Face'ten indirme ya da internetsiz, yakındaki telefondan alma.
+• Çevrimdışı ses yoksa "Ses indir".
+• Çevir ve Yüz yüze'de çevrilmeden dönen sonuçlar azaldı.
+• Sor, Bengalce, Filipince, Peştuca, Tamilce, Teluguca ve Vietnamcada yeniden açılıyor.
