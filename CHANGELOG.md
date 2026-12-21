@@ -22,6 +22,8 @@ Notable changes for users and for developers who use the services. The format fo
 
 ### Fixed
 
+- Models and sharing: with the largest font the last button of a model card (Details) was squeezed into a column of
+  single letters. The buttons now continue on a second line.
 - Ask did not open in Bengali, Filipino, Pashto, Tamil, Telugu and Vietnamese: a card title in those languages was
   longer than a package allows. The titles are shorter now, a translation of a package that breaks a limit falls back to
   the package's own texts instead of stopping Ask, and the release check measures every text of the built-in package.

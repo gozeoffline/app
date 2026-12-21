@@ -19,6 +19,7 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 
 import core.goze.theme.Ui;
+import core.goze.theme.WrapRow;
 import core.goze.theme.Theme;
 
 import java.io.File;
@@ -331,7 +332,8 @@ public class ModelsActivity extends Activity {
         m.digest = secondary(Theme.Style.BODY_S, "");
         add(card, m.digest, Theme.XS);
 
-        LinearLayout actions = new LinearLayout(this);
+        // wraps with a large font instead of squeezing the last button (WrapRow)
+        WrapRow actions = new WrapRow(this, Ui.dp(this, Theme.S), Ui.dp(this, Theme.S));
         m.download = action(actions, getString(R.string.action_download), new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -385,13 +387,11 @@ public class ModelsActivity extends Activity {
         return m;
     }
 
-    private Button action(LinearLayout line, String name, View.OnClickListener d) {
+    private Button action(WrapRow line, String name, View.OnClickListener d) {
         Button b = Ui.button(this, Ui.Kind.CHIP, name);
         b.setOnClickListener(d);
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT);
-        if (line.getChildCount() > 0) p.setMarginStart(Ui.dp(this, Theme.S));
-        line.addView(b, p);
+        line.addView(b, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT));
         return b;
     }
 
