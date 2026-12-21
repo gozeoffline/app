@@ -1,0 +1,5 @@
+• Ask: 16 first-aid cards in 30 languages (4 new: chest pain and stroke, severe allergy, seizure, nosebleed), not yet checked by an expert; a button under an answer opens the card that fits.
+• Download a missing model from Hugging Face, or get it from a nearby phone without internet.
+• "Download a voice" when no offline voice is installed.
+• Fewer untranslated results in Translate and Face to face.
+• Ask opens again in Bengali, Filipino, Pashto, Tamil, Telugu and Vietnamese.

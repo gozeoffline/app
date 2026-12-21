@@ -5,6 +5,8 @@ Notable changes for users and for developers who use the services. The format fo
 
 ## [Unreleased]
 
+## [0.5] - 2026-12-21
+
 ### Added
 
 - **Ask**: when a question is about the situation of a card (not breathing, bleeding, choking, earthquake…), a button
