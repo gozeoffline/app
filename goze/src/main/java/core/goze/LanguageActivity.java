@@ -21,6 +21,8 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 
 import core.goze.theme.AppLanguage;
@@ -56,6 +58,9 @@ public class LanguageActivity extends Activity {
     private ScrollView scroll;
     private LinearLayout list;
     private View selectedRow;
+    /** The rows of the list and the search text they were made for. */
+    private final List<LinearLayout> rows = new ArrayList<>();
+    private String filledFor;
     private Button confirm;
 
     public static Intent firstRun(Context c) {
@@ -74,9 +79,40 @@ public class LanguageActivity extends Activity {
 
         screen = new LinearLayout(this);
         screen.setOrientation(LinearLayout.VERTICAL);
+        addHead();
+
+        list = new LinearLayout(this);
+        list.setOrientation(LinearLayout.VERTICAL);
+        list.setPadding(dp(Theme.L), dp(Theme.S), dp(Theme.L), dp(Theme.XL));
+        scroll = new ScrollView(this);
+        scroll.addView(list);
+        screen.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+
+        if (firstRun) {
+            confirm = Ui.button(this, Ui.Kind.PRIMARY, "");
+            confirm.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    confirm(picked);
+                }
+            });
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            p.setMargins(dp(Theme.L), dp(Theme.M), dp(Theme.L), dp(Theme.L));
+            screen.addView(Ui.divider(this));
+            screen.addView(confirm, p);
+        }
+        Ui.applyInsets(screen);
+        setContentView(screen);
+        draw();
+        showSelected();
+    }
+
+    /** The top bar and the search field (with the explanation on the first run), at the top of the screen. */
+    private void addHead() {
         top = new Ui.TopBar(this, getString(R.string.language_title));
         top.leadingIcon("language");
-        screen.addView(top.view);
+        screen.addView(top.view, 0);
 
         LinearLayout head = new LinearLayout(this);
         head.setOrientation(LinearLayout.VERTICAL);
@@ -106,33 +142,25 @@ public class LanguageActivity extends Activity {
         });
         head.addView(search, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT));
-        screen.addView(head);
+        screen.addView(head, 1);
+    }
 
-        list = new LinearLayout(this);
-        list.setOrientation(LinearLayout.VERTICAL);
-        list.setPadding(dp(Theme.L), dp(Theme.S), dp(Theme.L), dp(Theme.XL));
-        scroll = new ScrollView(this);
-        scroll.addView(list);
-        screen.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-
-        if (firstRun) {
-            confirm = Ui.button(this, Ui.Kind.PRIMARY, "");
-            confirm.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    confirm(picked);
-                }
-            });
-            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                    ViewGroup.LayoutParams.WRAP_CONTENT);
-            p.setMargins(dp(Theme.L), dp(Theme.M), dp(Theme.L), dp(Theme.L));
-            screen.addView(Ui.divider(this));
-            screen.addView(confirm, p);
-        }
-        Ui.applyInsets(screen);
-        setContentView(screen);
+    /**
+     * A new language (manifest: configChanges) is shown in the same views: when the window or the tapped row was built
+     * again, TalkBack moved its focus from the tapped language to the search field. Only the head is new, for the
+     * direction and the letters of the new language; the rows stay and get their new texts.
+     */
+    @Override
+    public void onConfigurationChanged(Configuration changed) {
+        super.onConfigurationChanged(changed);
+        AppLanguage.apply(this); // Android 7–12: the phone's language changed, the language chosen in Goze stays
+        String wanted = search.getText().toString();
+        screen.removeView(top.view);
+        screen.removeView((View) search.getParent());
+        search = null;
+        addHead();
+        search.setText(wanted);
         draw();
-        showSelected();
     }
 
     /** Once the list is laid out: the selected row is on the screen, and keeps the focus if it was just tapped. */
@@ -180,39 +208,59 @@ public class LanguageActivity extends Activity {
     }
 
     private void fill() {
-        if (list == null) return; // the search text is restored before the list exists
-        list.removeAllViews();
-        selectedRow = null;
+        if (list == null || search == null) return; // the search text is restored before the list exists
         Context c = texts();
         Locale in = c.getResources().getConfiguration().getLocales().get(0);
         String wanted = search.getText().toString();
         AppLocale current = firstRun ? picked : AppLanguage.chosen(this);
+        // the same rows with new texts if only the language changed: a row that is replaced loses the screen reader
+        boolean again = !wanted.equals(filledFor) || rows.isEmpty();
+        if (again) {
+            list.removeAllViews();
+            rows.clear();
+        }
+        filledFor = wanted;
+        selectedRow = null;
+        int at = 0;
         if (!firstRun && wanted.trim().isEmpty()) {
             AppLocale system = AppLanguage.systemMatch(this);
-            row(null, c.getString(R.string.language_system_default),
+            row(at++, null, c.getString(R.string.language_system_default),
                     (system == null ? AppLocale.ENGLISH : system).autonym, current == null);
-            View line = Ui.divider(this);
-            ((LinearLayout.LayoutParams) line.getLayoutParams()).setMargins(0, dp(Theme.S), 0, dp(Theme.L));
-            list.addView(line);
+            if (again) {
+                View line = Ui.divider(this);
+                ((LinearLayout.LayoutParams) line.getLayoutParams()).setMargins(0, dp(Theme.S), 0, dp(Theme.L));
+                list.addView(line);
+            }
         }
-        boolean found = false;
         for (AppLocale l : AppLocale.ALL) {
             String name = AppLanguage.name(l, in);
             if (!l.isFoundBy(wanted, name)) continue;
-            found = true;
-            row(l, l.autonym, name, l == current);
+            row(at++, l, l.autonym, name, l == current);
         }
-        if (!found) {
+        while (rows.size() > at) list.removeView(rows.remove(rows.size() - 1)); // the search finds other names now
+        if (at == 0) {
+            list.removeAllViews();
             TextView none = Ui.label(this, Theme.Style.BODY_S, c.getString(R.string.language_no_match));
             none.setTextColor(Ui.t().textMuted);
             list.addView(none);
         }
     }
 
-    /** A language, or the phone's language if l is null. */
-    private void row(final AppLocale l, String name, String detail, boolean selected) {
-        LinearLayout card = new LinearLayout(this);
-        card.setOrientation(LinearLayout.VERTICAL);
+    /** A language, or the phone's language if l is null, as row number at: a new row, or the one already there. */
+    private void row(int at, final AppLocale l, String name, String detail, boolean selected) {
+        LinearLayout card;
+        if (at < rows.size()) {
+            card = rows.get(at);
+            card.removeAllViews();
+        } else {
+            card = new LinearLayout(this);
+            card.setOrientation(LinearLayout.VERTICAL);
+            LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT);
+            p.bottomMargin = dp(Theme.S);
+            list.addView(card, p);
+            rows.add(card);
+        }
         Ui.choiceCard(card, selected);
         TextView first = Ui.choiceName(this, name, selected);
         TextView second = Ui.label(this, Theme.Style.CAPTION, detail);
@@ -236,10 +284,6 @@ public class LanguageActivity extends Activity {
                 pick(l);
             }
         });
-        LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
-                ViewGroup.LayoutParams.WRAP_CONTENT);
-        p.bottomMargin = dp(Theme.S);
-        list.addView(card, p);
         if (selected) selectedRow = card;
     }
 
