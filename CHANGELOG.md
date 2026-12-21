@@ -22,6 +22,10 @@ Notable changes for users and for developers who use the services. The format fo
 
 ### Fixed
 
+- Ask cards: with the largest font a long card title was cut off in the bar at the top; it now continues on more lines.
+- Ask: in a package whose files end their lines the Windows way (CR LF), list items and headings of cards and answers
+  were shown as plain text with "-" and "#". Builds made on Windows had this in the four newest cards too; the app's
+  text files are now packed with the same line ends on every computer.
 - Models and sharing: with the largest font the last button of a model card (Details) was squeezed into a column of
   single letters. The buttons now continue on a second line.
 - Ask did not open in Bengali, Filipino, Pashto, Tamil, Telugu and Vietnamese: a card title in those languages was

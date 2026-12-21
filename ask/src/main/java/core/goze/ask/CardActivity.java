@@ -29,7 +29,11 @@ public class CardActivity extends Activity {
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.addView(new Ui.TopBar(this, card != null ? card.title : getString(R.string.card_title)).view);
+        Ui.TopBar bar = new Ui.TopBar(this, card != null ? card.title : getString(R.string.card_title));
+        // the title of a card is said only here: with a large font it continues on more lines instead of being cut
+        bar.title.setSingleLine(false);
+        bar.title.setMaxLines(4);
+        root.addView(bar.view);
         LinearLayout content = new LinearLayout(this);
         content.setOrientation(LinearLayout.VERTICAL);
         content.setPadding(dp(Theme.L), dp(Theme.L), dp(Theme.L), dp(Theme.XL));
