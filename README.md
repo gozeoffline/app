@@ -1,6 +1,6 @@
 # Goze
 
-*Offline AI for Everyone.* · [gozeoffline.org](https://gozeoffline.org)
+*Offline AI for Everyone.*
 
 **Offline translation and emergency assistant for Android.** Free, no ads, no account. Everything runs on the phone:
 what you type never leaves it, and it keeps working without internet or mobile network.

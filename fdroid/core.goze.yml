@@ -1,14 +1,13 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml without these comment lines; the rest is in
 # the form `fdroid rewritemeta` writes and passes `fdroid lint` (fdroidserver 2.4.6, 2026-12-17).
-# Before submitting: keep WebSite only if gozeoffline.org is live; add fdroid/srclibs/llama.cpp.yml to fdroiddata as
-# srclibs/llama.cpp.yml (fdroiddata had none on 2026-12-17). llama.cpp is built from source at the commit pinned in
-# goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT); goze/build.gradle asks for the SDK's CMake 3.22.1.
+# Before submitting: add fdroid/srclibs/llama.cpp.yml to fdroiddata as srclibs/llama.cpp.yml (fdroiddata had none on
+# 2026-12-17). llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT);
+# goze/build.gradle asks for the SDK's CMake 3.22.1.
 Categories:
   - AI Chat
   - Translation & Dictionary
 License: Apache-2.0
 AuthorName: The Goze authors
-WebSite: https://gozeoffline.org
 SourceCode: https://github.com/gozeoffline/app
 IssueTracker: https://github.com/gozeoffline/app/issues
 
