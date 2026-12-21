@@ -103,7 +103,8 @@
     <string name="download_title">మోడల్‌ను డౌన్‌లోడ్ చేయండి</string>
     <string name="download_from">%1$s · %2$s · Hugging Face నుండి: %3$s</string>
     <string name="download_metered">ఈ కనెక్షన్‌కు డేటా మొత్తాన్ని బట్టి ఛార్జీ పడవచ్చు (ఉదా. మొబైల్ డేటా), ఫైల్ పరిమాణం %1$s. అయినా డౌన్‌లోడ్ చేయాలా?</string>
-    <string name="download_no_network">ఇంటర్నెట్ కనెక్షన్ లేదు. Wi-Fiకి కనెక్ట్ చేసి, మళ్లీ \"డౌన్‌లోడ్ చేయండి\" నొక్కండి.</string>
+    <string name="download_offline">ఈ ఫోన్ ఇంటర్నెట్‌కు కనెక్ట్ కాలేదు. మోడల్ ఇప్పటికే ఉన్న సమీపంలోని ఫోన్ నుండి మీరు దాన్ని పొందవచ్చు.</string>
+    <string name="download_try_anyway">అయినా ప్రయత్నించండి</string>
     <string name="receive_installed">ఇన్‌స్టాల్ అయింది. తనిఖీ అయింది: Hugging Face లోని %1$s తో సరిగ్గా సరిపోతుంది.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/సె · ~%2$d నిమి</string>
     <string name="action_copy">కాపీ చేయండి</string>

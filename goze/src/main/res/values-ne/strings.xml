@@ -103,7 +103,8 @@
     <string name="download_title">मोडेल डाउनलोड गर्नुहोस्</string>
     <string name="download_from">%1$s · %2$s · Hugging Face बाट: %3$s</string>
     <string name="download_metered">यो जडानमा डेटाको मात्रा अनुसार शुल्क लाग्न सक्छ (जस्तै मोबाइल डेटा), र फाइल %1$s को छ। तैपनि डाउनलोड गर्ने?</string>
-    <string name="download_no_network">इन्टरनेट जडान छैन। Wi-Fi मा जडान गर्नुहोस्, अनि फेरि \"डाउनलोड गर्नुहोस्\" मा ट्याप गर्नुहोस्।</string>
+    <string name="download_offline">यो फोन इन्टरनेटमा जडान छैन। मोडल भएको नजिकैको फोनबाट तपाईं यसलाई लिन सक्नुहुन्छ।</string>
+    <string name="download_try_anyway">जे भए पनि प्रयास गर्नुहोस्</string>
     <string name="receive_installed">स्थापना भयो। जाँच भयो: Hugging Face को %1$s सँग ठ्याक्कै मिल्छ।</string>
     <string name="transfer_speed_remaining">%1$.1f MB/से · ~%2$d मिनेट</string>
     <string name="action_copy">कपी गर्नुहोस्</string>

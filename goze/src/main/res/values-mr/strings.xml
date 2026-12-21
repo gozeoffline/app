@@ -103,7 +103,8 @@
     <string name="download_title">मॉडेल डाउनलोड करा</string>
     <string name="download_from">%1$s · %2$s · Hugging Face वरून: %3$s</string>
     <string name="download_metered">या कनेक्शनवर डेटाच्या प्रमाणानुसार शुल्क लागू शकते (उदा. मोबाइल डेटा), आणि फाइल %1$s आहे. तरीही डाउनलोड करायचे?</string>
-    <string name="download_no_network">इंटरनेट कनेक्शन नाही. Wi-Fi शी कनेक्ट करा, मग पुन्हा \"डाउनलोड करा\" वर टॅप करा.</string>
+    <string name="download_offline">हा फोन इंटरनेटशी कनेक्ट केलेला नाही. ज्या जवळच्या फोनमध्ये मॉडेल आधीच आहे, त्याच्याकडून तुम्ही ते घेऊ शकता.</string>
+    <string name="download_try_anyway">तरीही प्रयत्न करा</string>
     <string name="receive_installed">इंस्टॉल झाले. तपासले: Hugging Face वरील %1$s शी तंतोतंत जुळते.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/से · ~%2$d मिनिटे</string>
     <string name="action_copy">कॉपी करा</string>

@@ -103,7 +103,8 @@
     <string name="download_title">Tải xuống mô hình</string>
     <string name="download_from">%1$s · %2$s · từ Hugging Face: %3$s</string>
     <string name="download_metered">Kết nối này có thể bị tính phí theo dung lượng dữ liệu (ví dụ dữ liệu di động), và tệp có dung lượng %1$s. Vẫn tải xuống?</string>
-    <string name="download_no_network">Không có kết nối internet. Hãy kết nối Wi-Fi, rồi chạm lại vào Tải xuống.</string>
+    <string name="download_offline">Điện thoại này không kết nối internet. Bạn có thể lấy mô hình từ một điện thoại gần đó đã có sẵn mô hình.</string>
+    <string name="download_try_anyway">Vẫn thử</string>
     <string name="receive_installed">Đã cài. Đã kiểm tra: giống hệt %1$s trên Hugging Face.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/giây · ~%2$d phút</string>
     <string name="action_copy">Sao chép</string>

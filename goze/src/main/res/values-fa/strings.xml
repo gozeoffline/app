@@ -103,7 +103,8 @@
     <string name="download_title">دانلود مدل</string>
     <string name="download_from">%1$s · %2$s · از Hugging Face: %3$s</string>
     <string name="download_metered">ممکن است هزینه این اتصال بر اساس حجم داده محاسبه شود (مثلاً داده تلفن همراه) و حجم فایل %1$s است. با این حال دانلود شود؟</string>
-    <string name="download_no_network">اتصال اینترنت وجود ندارد. به Wi-Fi وصل شوید، سپس دوباره روی «دانلود» بزنید.</string>
+    <string name="download_offline">این گوشی به اینترنت وصل نیست. می‌توانید مدل را از گوشی نزدیکی که آن را دارد بگیرید.</string>
+    <string name="download_try_anyway">به هر حال امتحان کن</string>
     <string name="receive_installed">نصب شد. بررسی شد: با %1$s در Hugging Face یکسان است.</string>
     <string name="transfer_speed_remaining">%1$.1f مگابایت/ثانیه · حدود %2$d دقیقه</string>
     <string name="action_copy">کپی</string>

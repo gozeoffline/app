@@ -103,7 +103,8 @@
     <string name="download_title">মডেল ডাউনলোড করুন</string>
     <string name="download_from">%1$s · %2$s · Hugging Face থেকে: %3$s</string>
     <string name="download_metered">এই সংযোগে ডেটার পরিমাণ অনুযায়ী খরচ হতে পারে (যেমন মোবাইল ডেটা), এবং ফাইলটি %1$s। তবুও ডাউনলোড করবেন?</string>
-    <string name="download_no_network">ইন্টারনেট সংযোগ নেই। Wi-Fi-এ সংযুক্ত হন, তারপর আবার \"ডাউনলোড করুন\" ট্যাপ করুন।</string>
+    <string name="download_offline">এই ফোনটি ইন্টারনেটে সংযুক্ত নয়। মডেলটি যে কাছের ফোনে আছে, সেখান থেকে আপনি এটি নিতে পারেন।</string>
+    <string name="download_try_anyway">তবুও চেষ্টা করুন</string>
     <string name="receive_installed">ইনস্টল হয়েছে। যাচাই হয়েছে: Hugging Face-এর %1$s-এর সঙ্গে হুবহু মেলে।</string>
     <string name="transfer_speed_remaining">%1$.1f MB/সেকেন্ড · ~%2$d মিনিট</string>
     <string name="action_copy">কপি করুন</string>

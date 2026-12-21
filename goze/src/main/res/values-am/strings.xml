@@ -103,7 +103,8 @@
     <string name="download_title">ሞዴል ያውርዱ</string>
     <string name="download_from">%1$s · %2$s · ከHugging Face: %3$s</string>
     <string name="download_metered">ይህ ግንኙነት በውሂብ መጠን ሊያስከፍል ይችላል (ለምሳሌ የሞባይል ዳታ)፣ ፋይሉም %1$s ነው። ቢሆንም ይውረድ?</string>
-    <string name="download_no_network">የበይነመረብ ግንኙነት የለም። ከWi-Fi ጋር ይገናኙ፣ ከዚያ «አውርድ»ን እንደገና ይንኩ።</string>
+    <string name="download_offline">ይህ ስልክ ከበይነመረብ ጋር አልተገናኘም። ሞዴሉን ካለው በአቅራቢያ ካለ ስልክ ማግኘት ይችላሉ።</string>
+    <string name="download_try_anyway">ቢሆንም ሞክር</string>
     <string name="receive_installed">ተጭኗል። ተረጋግጧል፦ ከHugging Face %1$s ጋር በትክክል ይመሳሰላል።</string>
     <string name="transfer_speed_remaining">%1$.1f MB/ሰ · ~%2$d ደቂቃ</string>
     <string name="action_copy">ቅዳ</string>

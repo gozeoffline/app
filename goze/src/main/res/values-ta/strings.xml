@@ -103,7 +103,8 @@
     <string name="download_title">மாதிரியைப் பதிவிறக்கு</string>
     <string name="download_from">%1$s · %2$s · Hugging Face இலிருந்து: %3$s</string>
     <string name="download_metered">இந்த இணைப்பில் தரவின் அளவுக்கு ஏற்ப கட்டணம் விதிக்கப்படலாம் (எ.கா. மொபைல் டேட்டா), கோப்பின் அளவு %1$s. இருந்தாலும் பதிவிறக்கவா?</string>
-    <string name="download_no_network">இணைய இணைப்பு இல்லை. Wi-Fi உடன் இணைத்து, மீண்டும் \"பதிவிறக்கு\" என்பதைத் தட்டவும்.</string>
+    <string name="download_offline">இந்த ஃபோன் இணையத்துடன் இணைக்கப்படவில்லை. மாதிரி ஏற்கெனவே உள்ள அருகிலுள்ள ஃபோனிலிருந்து அதைப் பெறலாம்.</string>
+    <string name="download_try_anyway">இருந்தாலும் முயல்க</string>
     <string name="receive_installed">நிறுவப்பட்டது. சரிபார்க்கப்பட்டது: Hugging Face-இல் உள்ள %1$s உடன் முற்றிலும் ஒத்துள்ளது.</string>
     <string name="transfer_speed_remaining">%1$.1f MB/வி · ~%2$d நிமி</string>
     <string name="action_copy">நகலெடு</string>
