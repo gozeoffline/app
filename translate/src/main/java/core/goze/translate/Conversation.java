@@ -253,6 +253,17 @@ final class Conversation {
         return false;
     }
 
+    /**
+     * The same for a request, and also when the model wrote the sentence again in its own language ("Se me cortó el
+     * dedo" came back as "Me corté el dedo"): the result is recognized as the source language. The target language
+     * gets the small advantage of the expected one, so a translation is not taken for its source when in doubt.
+     */
+    static boolean isUntranslated(Request r, String result) {
+        if (isUntranslated(r.text, result)) return true;
+        if (r.source == null || r.source.tag.equals(r.target.tag)) return false;
+        return r.source.tag.equals(LanguageGuess.of(result, r.target.tag));
+    }
+
     private static String[] words(String s) {
         return s.replaceAll("[\\p{Punct}\\p{Po}]+", " ").trim().split("\\s+");
     }

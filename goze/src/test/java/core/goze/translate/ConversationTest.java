@@ -216,4 +216,20 @@ public class ConversationTest {
         assertFalse(Conversation.isUntranslated("Ahmet Yılmaz", "Ahmet Yılmaz"));
         assertFalse(Conversation.isUntranslated("...", "..."));
     }
+
+    /** Measured on a computer: these came back in the source language, reworded (benchmarks/README.md). */
+    @Test
+    public void aSentenceWrittenAgainInItsOwnLanguageIsNotATranslation() {
+        Request es = new Request(1, "Se me cortó el dedo", AppLocale.byTag("es"), AppLocale.ENGLISH);
+        assertTrue(Conversation.isUntranslated(es, "Me corté el dedo."));
+        assertFalse(Conversation.isUntranslated(es, "My finger was cut off."));
+        Request ar = new Request(1, "زوجتي حامل وبدأ المخاض", AppLocale.byTag("ar"), AppLocale.byTag("fr"));
+        assertTrue(Conversation.isUntranslated(ar, "زوجتي حاملة وقد بدأت الولادة."));
+        assertFalse(Conversation.isUntranslated(ar, "Ma femme est enceinte et les contractions ont commencé."));
+        Request tr = new Request(1, "En yakın hastane nerede", AppLocale.byTag("tr"), AppLocale.ENGLISH);
+        assertTrue(Conversation.isUntranslated(tr, "En yakın hastane nerede?"));
+        assertFalse(Conversation.isUntranslated(tr, "Where is the nearest hospital?"));
+        // a name or a word that is the same in both languages is not judged
+        assertFalse(Conversation.isUntranslated(tr, "Hospital"));
+    }
 }
