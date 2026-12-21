@@ -57,7 +57,8 @@ final class Markdown {
     /** With a given theme (for example the light theme for PDF). */
     static CharSequence format(Context c, CharSequence text, Theme tm) {
         StyledText s = new StyledText();
-        String[] lines = text.toString().split("\n", -1);
+        // a package written on Windows ends its lines with \r\n: "- item\r" would not be a list item
+        String[] lines = text.toString().replace("\r\n", "\n").split("\n", -1);
         boolean code = false;
         for (int i = 0; i < lines.length; i++) {
             String line = lines[i];
