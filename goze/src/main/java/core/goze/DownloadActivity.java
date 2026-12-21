@@ -146,9 +146,15 @@ public class DownloadActivity extends Activity {
     };
 
     private void finished(final String text) {
+        finished(text, false);
+    }
+
+    /** After an installation the button goes away: tapped again it would download the same model once more. */
+    private void finished(final String text, final boolean installed) {
         ui(() -> {
             running = false;
             start.setText(R.string.action_download);
+            if (installed) start.setVisibility(View.GONE);
             getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
             state.setText(text);
         });
@@ -202,7 +208,7 @@ public class DownloadActivity extends Activity {
             File target = new File(getFilesDir(), model.kind.equals(ModelStore.CHAT) ? ChatService.MODEL
                     : ShareProvider.MODEL);
             if (!part.renameTo(target)) throw new IOException(getString(R.string.model_save_failed));
-            finished(getString(R.string.receive_installed, model.name));
+            finished(getString(R.string.receive_installed, model.name), true);
         } catch (IOException e) {
             finished(getString(R.string.model_import_failed, e.getMessage()));
         } catch (InterruptedException e) {
