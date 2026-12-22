@@ -1,5 +1,7 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml without these comment lines; the rest is in
-# the form `fdroid rewritemeta` writes and passes `fdroid lint` (fdroidserver 2.4.6, 2026-12-17).
+# the form `fdroid rewritemeta` writes and passes `fdroid lint` (fdroidserver master 08c94c9, 2026-12-22). `fdroid build
+# --on-server --test` built v0.5 from it in the fdroidserver buildserver image the way fdroiddata CI runs it (2026-12-22).
+# $$llama.cpp$$ is replaced only in commands, not in gradleprops: prebuild writes it to gradle.properties.
 # Before submitting: add fdroid/srclibs/llama.cpp.yml to fdroiddata as srclibs/llama.cpp.yml (fdroiddata had none on
 # 2026-12-17). llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT);
 # goze/build.gradle asks for the SDK's CMake 3.22.1.
@@ -25,10 +27,10 @@ Builds:
       - yes
     srclibs:
       - llama.cpp@0a59041a37667478c8dd35f5b37ed264455372ef
-    prebuild: sdkmanager 'cmake;3.22.1'
+    prebuild:
+      - sdkmanager 'cmake;3.22.1'
+      - echo "goze.llamaSrc=$$llama.cpp$$" > ../gradle.properties
     ndk: 27.0.12077973
-    gradleprops:
-      - goze.llamaSrc=$$llama.cpp$$
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
