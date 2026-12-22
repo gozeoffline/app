@@ -87,6 +87,13 @@ class Content(unittest.TestCase):
         self.assertTrue(vr.binary_findings("x.bin", b"\0\1\2"))
         self.assertEqual([], vr.binary_findings("x.txt", b"text"))
 
+    def test_submodule_matches_pinned_commit(self):
+        pin = "0a59041a37667478c8dd35f5b37ed264455372ef"
+        self.assertEqual(vr.submodule_findings(pin, f"160000 {pin} 0\tthird_party/llama.cpp\n"), [])
+        other = "1" * 40
+        self.assertIn("CMakeLists.txt pins", vr.submodule_findings(pin, f"160000 {other} 0\tthird_party/llama.cpp\n")[0])
+        self.assertIn("missing", vr.submodule_findings(pin, "")[0])
+
     def test_unpinned_action(self):
         self.assertTrue(vr.action_findings("a.yml", "  - uses: actions/checkout@v4"))
         self.assertEqual([], vr.action_findings("a.yml", "  - uses: actions/checkout@" + "a" * 40 + " # v4"))

@@ -26,6 +26,14 @@ FetchContent_Declare(llama URL https://github.com/ggml-org/llama.cpp/archive/${L
     URL_HASH SHA256=${LLAMA_SHA256}
     INACTIVITY_TIMEOUT 60) # do not wait forever for a stalled download; CMake retries
 
+# The git submodule third_party/llama.cpp is the same commit (scripts/verify-release.py checks it). When it is checked
+# out (git submodule update --init), the build uses it and needs no network; otherwise CMake downloads the archive.
+set(LLAMA_SUBMODULE ${CMAKE_CURRENT_SOURCE_DIR}/../../../../third_party/llama.cpp)
+if(NOT FETCHCONTENT_SOURCE_DIR_LLAMA AND EXISTS ${LLAMA_SUBMODULE}/CMakeLists.txt)
+    get_filename_component(LLAMA_SUBMODULE ${LLAMA_SUBMODULE} ABSOLUTE)
+    set(FETCHCONTENT_SOURCE_DIR_LLAMA ${LLAMA_SUBMODULE})
+endif()
+
 # Keep folder names of the build computer out of __FILE__ and debug records (the APK is shared).
 set(LLAMA_PATHS ${FETCHCONTENT_BASE_DIR}/llama-src ${CMAKE_BINARY_DIR}/_deps/llama-src)
 if(FETCHCONTENT_SOURCE_DIR_LLAMA)

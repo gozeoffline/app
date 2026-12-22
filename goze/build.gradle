@@ -1,9 +1,9 @@
 plugins { id 'com.android.application' }
 
-// Build without internet (F-Droid): llama.cpp from a local folder, at the same commit as LLAMA_COMMIT in
-// CMakeLists.txt.
+// Build without internet (F-Droid): `git submodule update --init` checks out llama.cpp in third_party/llama.cpp at
+// the commit of LLAMA_COMMIT in CMakeLists.txt, and CMake uses it. Another local folder at the same commit:
 // ./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp
-// Without it CMake downloads the source from GitHub.
+// Without either CMake downloads the source from GitHub.
 def llamaSrc = project.findProperty('goze.llamaSrc')
 def cmakeArgs = ['-DCMAKE_BUILD_TYPE=Release', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON']
 if (llamaSrc) cmakeArgs += ["-DFETCHCONTENT_SOURCE_DIR_LLAMA=${file(llamaSrc).absolutePath.replace('\\', '/')}"]
