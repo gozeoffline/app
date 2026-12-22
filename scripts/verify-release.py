@@ -384,10 +384,21 @@ def action_findings(name, text):
     return found
 
 
+def submodule_findings(commit, index):
+    """index: `git ls-files -s third_party/llama.cpp`; the submodule has to be LLAMA_COMMIT."""
+    m = re.match(r"160000 ([0-9a-f]{40}) ", index)
+    if not m:
+        return ["third_party/llama.cpp: the llama.cpp submodule is missing"]
+    if m.group(1) != commit:
+        return [f"third_party/llama.cpp: submodule is {m.group(1)[:12]}, CMakeLists.txt pins {(commit or '?')[:12]}"]
+    return []
+
+
 def pin_findings():
     found = []
     if None in llama_pin():
         found.append("CMakeLists.txt: llama.cpp has to be pinned by commit and SHA-256")
+    found += submodule_findings(llama_pin()[0], git("ls-files", "-s", "third_party/llama.cpp"))
     if not re.search(r"(?m)^distributionSha256Sum=[0-9a-f]{64}\s*$", read("gradle/wrapper/gradle-wrapper.properties")):
         found.append("gradle-wrapper.properties: distributionSha256Sum is missing")
     for f in ("buildscript-gradle.lockfile", "goze/gradle.lockfile"):

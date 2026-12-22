@@ -118,11 +118,15 @@ Needs JDK 17, Android SDK 35, the NDK and CMake 3.22.1 (Android Studio's SDK Man
 ```
 
 llama.cpp is pinned to one commit (`LLAMA_COMMIT` in [goze/src/main/cpp/CMakeLists.txt](goze/src/main/cpp/CMakeLists.txt)).
-By default CMake downloads that commit's source. To build without network, check out the same commit and pass it:
+The same commit is the git submodule `third_party/llama.cpp`. To build without network, check it out once; CMake then
+uses it:
 
 ```sh
-./gradlew :goze:assembleRelease -Pgoze.llamaSrc=/path/to/llama.cpp
+git submodule update --init third_party/llama.cpp
 ```
+
+If the submodule is not checked out, CMake downloads that commit's source and checks its SHA-256. Another local copy
+of the same commit can be given with `-Pgoze.llamaSrc=/path/to/llama.cpp`.
 
 ggml is built for every ARM CPU level and the best one is picked at runtime, so the same APK runs on old phones
 without dot-product instructions and uses them where they exist. Don't add a fixed `-march`.
