@@ -48,7 +48,13 @@ add_compile_options(-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=goze)
 # NDK's --build-id=sha1 on the link line, so it wins.
 add_link_options(-Wl,--build-id=none)
 
+# Reproducible build: ggml writes `git rev-parse --short HEAD` of its source folder into libggml-base.so. That is the
+# submodule commit when the submodule is checked out, the Goze commit when the archive was unpacked inside this
+# repository, and nothing elsewhere. With GIT_DIR pointing nowhere git fails the same way everywhere ("unknown");
+# the llama.cpp commit is LLAMA_COMMIT above.
+set(ENV{GIT_DIR} ${CMAKE_BINARY_DIR}/no-git)
 FetchContent_MakeAvailable(llama)
+unset(ENV{GIT_DIR})
 
 add_library(goze SHARED goze_jni.cpp)
 target_link_libraries(goze PRIVATE llama)
