@@ -43,6 +43,10 @@ foreach(path ${LLAMA_PATHS})
     add_compile_options(-ffile-prefix-map=${path}=llama.cpp)
 endforeach()
 add_compile_options(-ffile-prefix-map=${CMAKE_CURRENT_SOURCE_DIR}=goze)
+# Reproducible build: the linker computes the GNU build-id from the unstripped library, whose debug records hold the
+# build and NDK folders, so two computers gave the same stripped libraries with different build-ids. Comes after the
+# NDK's --build-id=sha1 on the link line, so it wins.
+add_link_options(-Wl,--build-id=none)
 
 FetchContent_MakeAvailable(llama)
 
