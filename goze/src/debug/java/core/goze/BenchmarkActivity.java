@@ -22,7 +22,7 @@ import java.util.Locale;
  * <pre>adb shell am start -n core.goze/.BenchmarkActivity --es label NAME --ez greedy true --ei context 2048</pre>
  *
  * Input: files/benchmark_input.txt, each line "TargetLanguage<TAB>text[<TAB>SourceLanguage]". Output: files/benchmark_LABEL.tsv;
- * files/benchmark_LABEL.done is created at the end.
+ * files/benchmark_LABEL.done is created at the end. Optional: --es model FILE and --es input FILE (under files/).
  */
 public class BenchmarkActivity extends Activity {
     @Override
@@ -47,7 +47,8 @@ public class BenchmarkActivity extends Activity {
                         ? measureChat(directory, label, context, threads, getIntent().getIntExtra("batch", 0),
                                 getIntent().getIntExtra("max", 1024), getIntent().getStringExtra("system"),
                                 getIntent().getStringExtra("model"), getIntent().getStringExtra("input"))
-                        : measure(directory, label, greedy, context, threads);
+                        : measure(directory, label, greedy, context, threads, getIntent().getStringExtra("model"),
+                                getIntent().getStringExtra("input"));
                 runOnUiThread(new Runnable() {
                     @Override
                     public void run() {
@@ -58,12 +59,15 @@ public class BenchmarkActivity extends Activity {
         }, "goze-benchmark").start();
     }
 
-    private static String measure(File directory, String label, boolean greedy, int context, int threads) {
+    /** model: a file under files/ (default: the translation model); input: default benchmark_input.txt. */
+    private static String measure(File directory, String label, boolean greedy, int context, int threads,
+                                  String modelName, String input) {
         File outputFile = new File(directory, "benchmark_" + label + ".tsv");
-        LlamaEngine engine = new LlamaEngine(new File(directory, ShareProvider.MODEL), context, threads);
+        LlamaEngine engine = new LlamaEngine(new File(directory, modelName != null ? modelName : ShareProvider.MODEL),
+                context, threads);
         try (PrintWriter output = new PrintWriter(new OutputStreamWriter(
                 new FileOutputStream(outputFile), "UTF-8"))) {
-            List<String[]> lines = readInput(new File(directory, "benchmark_input.txt"));
+            List<String[]> lines = readInput(new File(directory, input != null ? input : "benchmark_input.txt"));
 
             long t0 = SystemClock.elapsedRealtime();
             engine.loadIfNeeded();

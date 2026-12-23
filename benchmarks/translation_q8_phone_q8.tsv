@@ -1,0 +1,75 @@
+#	label=q8	greedy=true	context=4096	threads=0	load_ms=4757	pss_kb_loaded=2017881	cpu=CPU / CPU
+no	language	first_part_ms	total_ms	parts	parts_per_s	input	translation
+1	English	2095	3297	8	6.7	Sol bacağımı hissetmiyorum	I don't feel my left leg.
+2	English	1342	2059	5	7.0	İnsülinimi kaybettim	I lost my insulin.
+3	English	1376	2936	11	7.1	Adınız ne, kaç yaşındasınız	What's your name, and how old are you?
+4	English	1009	1858	6	7.1	Çocuklarım okulda kaldı	My children stayed at school.
+5	German	1005	2299	9	7.0	Penisiline alerjim var	Ich habe eine Penicillin-Allergie
+6	German	1154	2723	11	7.0	Kıpırdamayın, yardım geliyor	Bewegt euch nicht, Hilfe kommt
+7	German	1063	2198	8	7.0	Bu su içilir mi	Wird dieses Wasser getrunken?
+8	Arabic	1094	2955	13	7.0	Eşim hamile, sancısı başladı	زوجتي حامل، بدأت آلامها.
+9	Arabic	909	2060	8	7.0	Nereniz ağrıyor	أين تؤلمك؟
+10	Arabic	897	2327	10	7.0	En yakın hastane nerede	أين أقرب مستشفى؟
+11	Turkish	950	1956	7	7.0	My daughter has a fever	Kızım ateşli.
+12	Turkish	984	2439	10	6.9	We are stuck in the lift	Asansörde takılı kaldık.
+13	Turkish	972	2433	10	6.8	My phone battery is dead	Telefonumun bataryası bitti.
+14	Turkish	1063	2356	9	7.0	Aus meinem Ohr kommt Blut	Kulakımdan kan akıyor
+15	Turkish	1007	2735	12	6.9	Im dritten Stock sind zwei Personen	Üçüncü katta iki kişi var.
+16	Turkish	1066	2685	11	6.8	Mein Pass liegt unter den Trümmern	Pasaportum enkazın altında.
+17	Turkish	1062	2661	11	6.9	لا أستطيع تحريك رقبتي	Boynumu hareket ettiremiyorum.
+18	Turkish	1009	2472	10	6.8	عضّ كلب يدي	Köpek elimi ısırdı.
+19	Turkish	1023	1762	5	6.8	اضغط على الجرح	Yaraya basın
+20	Spanish	937	2095	8	6.9	My shoulder is dislocated	Mi hombro se desprendió
+21	Spanish	939	2144	8	6.6	The smoke is choking me	El humo me está ahogando
+22	Spanish	1297	2921	11	6.8	When did you last eat	¿Cuándo comiste por última vez?
+23	French	1028	2184	8	6.9	My finger was cut off	Mon doigt a été coupé.
+24	French	1413	4248	19	6.7	My knee is swollen and I can't stand on it	Mon genou est enflé et je ne peux pas y tenir debout.
+25	French	909	1563	4	6.1	Squeeze my hand	Serre ma main
+26	Arabic	1602	3502	12	6.3	I can't feel my left leg	لا أشعر بساقي اليسرى
+27	Arabic	1404	3001	11	6.9	I lost my insulin	فقدت الإنسولين الخاص بي
+28	Arabic	1029	2623	11	6.9	What is your name and how old are you	ما اسمك وكم عمرك؟
+29	Arabic	1017	3042	14	6.9	My children are still at school	أطفالي لا يزالون في المدرسة.
+30	Chinese	1164	1813	3	4.6	I am allergic to penicillin	我对青霉素过敏
+31	Chinese	4739	5821	7	6.5	Don't move, help is coming	别动，救援马上就到
+32	Chinese	1036	2074	7	6.7	Is this water safe to drink	这水可以安全饮用吗？
+33	Russian	1025	3236	15	6.8	My wife is pregnant and her labour has started	Моя жена беременна, и роды начались.
+34	Russian	876	1613	5	6.8	Where does it hurt	Где болит?
+35	Russian	963	2737	12	6.8	Where is the nearest hospital	Где ближайшая больница?
+36	Hindi	928	3172	15	6.7	My daughter has a fever	मेरी बेटी को बुखार है
+37	Hindi	1012	3377	16	6.8	We are stuck in the lift	हम लिफ्ट में फँस गए हैं
+38	Hindi	1014	4117	21	6.8	My phone battery is dead	मेरा फोन बैटरी खत्म हो गई है
+39	English	973	2003	7	6.8	Me sale sangre del oído	Blood comes out of my ear.
+40	English	1045	2445	9	6.4	Hay dos personas en el tercer piso	There are two people on the third floor.
+41	English	1076	2245	8	6.8	Mi pasaporte está bajo los escombros	My passport is under the rubble.
+42	English	1090	2123	7	6.8	Je ne peux pas bouger le cou	I can't move my neck.
+43	English	1061	1946	6	6.8	Un chien m'a mordu la main	A dog bit my hand.
+44	English	925	1525	4	6.7	Appuyez sur la plaie	Press on the wound
+45	English	937	1678	5	6.7	我的肩膀脱臼了	My shoulder dislocated.
+46	English	933	2116	8	6.8	我被烟呛得喘不过气	I can't breathe from the smoke.
+47	English	983	1876	6	6.7	你上次吃东西是什么时候	When were you last eating?
+48	English	971	1711	5	6.8	Мне отрезало палец	I lost my finger.
+49	English	1200	3122	13	6.8	У меня распухло колено, не могу наступить на ногу	My knee has swollen; I can't step on my foot.
+50	English	992	1728	5	6.8	Сожмите мою руку	Give me a hug.
+51	English	1053	2218	8	6.9	لا أشعر بساقي اليسرى	I don't feel my left leg.
+52	English	996	1589	4	6.7	فقدت الأنسولين الخاص بي	I lost my insulin
+53	English	1028	2516	10	6.7	ما اسمك وكم عمرك	What is your name and how old are you?
+54	English	1080	2097	7	6.9	أطفالي ما زالوا في المدرسة	My children are still at school.
+55	English	956	1701	5	6.7	Ich bin allergisch gegen Penicillin	I am allergic to penicillin
+56	English	1157	2187	7	6.8	Bewegen Sie sich nicht, Hilfe kommt	Do not move, help is coming
+57	English	964	1859	6	6.7	Kann man dieses Wasser trinken	Can I drink this water?
+58	Spanish	1166	4139	20	6.7	Meine Frau ist schwanger, die Wehen haben begonnen	Mi esposa está embarazada, han comenzado los dolores de parto.
+59	Spanish	1028	2193	8	6.9	Wo tut es Ihnen weh	¿Dónde te duele?
+60	Spanish	993	2327	9	6.7	Wo ist das nächste Krankenhaus	¿Dónde está el siguiente hospital?
+61	French	1040	2518	10	6.8	ابنتي مصابة بالحمى	Ma fille a de la fièvre.
+62	French	1084	3015	13	6.7	نحن عالقون في المصعد	Nous sommes coincés dans l'ascenseur.
+63	French	1011	3093	14	6.7	نفدت بطارية هاتفي	La batterie de mon téléphone est épuisée.
+64	English	1027	2193	8	6.9	Está saindo sangue do meu ouvido	Blood is coming out of my ear.
+65	English	1120	2322	8	6.7	Tem duas pessoas no terceiro andar	There are two people on the third floor
+66	English	1228	2274	7	6.7	Meu passaporte ficou debaixo dos escombros	My passport was under the debris.
+67	English	1040	2092	7	6.7	Non riesco a muovere il collo	I can't move my neck.
+68	English	1125	2012	6	6.8	Un cane mi ha morso la mano	A dog bit my hand.
+69	English	941	1537	4	6.7	Prema sulla ferita	Press on the wound
+70	Spanish	1236	2148	6	6.6	Desloquei o ombro	Moví el hombro
+71	Spanish	1097	2558	10	6.8	Estou sufocando com a fumaça	Me estoy ahogando con el humo
+72	Spanish	1064	2717	11	6.7	Quando você comeu pela última vez	¿Cuándo comiste por última vez?
+#	pss_kb_max=2290699
