@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">چمتو دی، له انټرنېټ پرته کار کوي.</string>
-    <string name="translate_no_model">د ژباړې ماډل نشته: د Goze کور ← ماډلونه او شریکول ← راوړل.</string>
+    <string name="translate_no_model">د ژباړې ماډل نشته: د Goze کور ← ماډلونه او شریکول ← ښکته کړئ / راوړل.</string>
     <string name="translate_text_too_long">متن ډېر اوږد دی؛ ټوټې یې کړئ.</string>
     <string name="translate_failed">ونه ژباړل شو (تېروتنه %1$d).</string>
     <string name="translate_finished">بشپړ شو: %1$.1f ثانیې (لومړۍ برخه %2$.1f ثانیې)</string>

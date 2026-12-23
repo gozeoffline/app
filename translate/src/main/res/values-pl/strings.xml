@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Gotowy, działa bez internetu.</string>
-    <string name="translate_no_model">Brak modelu tłumaczenia: ekran główny Goze → Modele i udostępnianie → Importuj.</string>
+    <string name="translate_no_model">Brak modelu tłumaczenia: ekran główny Goze → Modele i udostępnianie → Pobierz / Importuj.</string>
     <string name="translate_text_too_long">Tekst jest za długi; spróbuj go podzielić.</string>
     <string name="translate_failed">Nie udało się przetłumaczyć (błąd %1$d).</string>
     <string name="translate_finished">Gotowe: %1$.1f s (pierwsza część %2$.1f s)</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">தயார், இணையம் இல்லாமல் இயங்கும்.</string>
-    <string name="translate_no_model">மொழிபெயர்ப்பு மாதிரி இல்லை: Goze முகப்பு → மாதிரிகள் மற்றும் பகிர்வு → இறக்குமதி.</string>
+    <string name="translate_no_model">மொழிபெயர்ப்பு மாதிரி இல்லை: Goze முகப்பு → மாதிரிகள் மற்றும் பகிர்வு → பதிவிறக்கு / இறக்குமதி.</string>
     <string name="translate_text_too_long">உரை மிக நீளமாக உள்ளது; பகுதிகளாகப் பிரித்து முயலவும்.</string>
     <string name="translate_failed">மொழிபெயர்க்க முடியவில்லை (பிழை %1$d).</string>
     <string name="translate_finished">முடிந்தது: %1$.1f வி (முதல் பகுதி %2$.1f வி)</string>

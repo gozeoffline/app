@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">準備完了。インターネットなしで使えます。</string>
-    <string name="translate_no_model">翻訳モデルがありません: Goze ホーム → モデルと共有 → 取り込む。</string>
+    <string name="translate_no_model">翻訳モデルがありません: Goze ホーム → モデルと共有 → ダウンロード / 取り込む。</string>
     <string name="translate_text_too_long">文章が長すぎます。分けてみてください。</string>
     <string name="translate_failed">翻訳できません（エラー %1$d）。</string>
     <string name="translate_finished">完了: %1$.1f 秒（最初の部分 %2$.1f 秒）</string>

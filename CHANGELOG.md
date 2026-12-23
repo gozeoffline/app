@@ -12,6 +12,10 @@ Notable changes for users and for developers who use the services. The format fo
   about a tenth slower on a phone. Download offers it, and Goze no longer knows the Q4_K_M file: import or receiving it
   from another phone shows it as unknown.
 
+### Fixed
+
+- Translate without a model now points to Download as well as Import, as Ask already did.
+
 ## [0.5] - 2026-12-21
 
 ### Added

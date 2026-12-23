@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">প্রস্তুত, ইন্টারনেট ছাড়াই চলে।</string>
-    <string name="translate_no_model">অনুবাদ মডেল নেই: Goze হোম → মডেল ও শেয়ারিং → আমদানি।</string>
+    <string name="translate_no_model">অনুবাদ মডেল নেই: Goze হোম → মডেল ও শেয়ারিং → ডাউনলোড করুন / আমদানি।</string>
     <string name="translate_text_too_long">লেখাটি খুব লম্বা; ভাগ করে চেষ্টা করুন।</string>
     <string name="translate_failed">অনুবাদ করা যায়নি (ত্রুটি %1$d)।</string>
     <string name="translate_finished">সম্পন্ন: %1$.1f সেকেন্ড (প্রথম অংশ %2$.1f সেকেন্ড)</string>

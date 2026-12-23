@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">พร้อมแล้ว ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต</string>
-    <string name="translate_no_model">ไม่มีโมเดลแปลภาษา: หน้าหลัก Goze → โมเดลและการแชร์ → นำเข้า</string>
+    <string name="translate_no_model">ไม่มีโมเดลแปลภาษา: หน้าหลัก Goze → โมเดลและการแชร์ → ดาวน์โหลด / นำเข้า</string>
     <string name="translate_text_too_long">ข้อความยาวเกินไป ลองแบ่งเป็นส่วน ๆ</string>
     <string name="translate_failed">แปลไม่ได้ (ข้อผิดพลาด %1$d)</string>
     <string name="translate_finished">เสร็จสิ้น: %1$.1f วินาที (ส่วนแรก %2$.1f วินาที)</string>

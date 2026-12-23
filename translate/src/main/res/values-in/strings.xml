@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Siap, berfungsi tanpa internet.</string>
-    <string name="translate_no_model">Tidak ada model terjemahan: beranda Goze → Model dan berbagi → Impor.</string>
+    <string name="translate_no_model">Tidak ada model terjemahan: beranda Goze → Model dan berbagi → Unduh / Impor.</string>
     <string name="translate_text_too_long">Teks terlalu panjang; coba pecah menjadi beberapa bagian.</string>
     <string name="translate_failed">Tidak dapat menerjemahkan (kesalahan %1$d).</string>
     <string name="translate_finished">Selesai: %1$.1f dtk (bagian pertama %2$.1f dtk)</string>

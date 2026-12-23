@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Готово, працює без інтернету.</string>
-    <string name="translate_no_model">Немає моделі перекладу: головний екран Goze → Моделі та передавання → Імпорт.</string>
+    <string name="translate_no_model">Немає моделі перекладу: головний екран Goze → Моделі та передавання → Завантажити / Імпорт.</string>
     <string name="translate_text_too_long">Текст задовгий; спробуйте його розділити.</string>
     <string name="translate_failed">Не вдалося перекласти (помилка %1$d).</string>
     <string name="translate_finished">Готово: %1$.1f с (перша частина %2$.1f с)</string>

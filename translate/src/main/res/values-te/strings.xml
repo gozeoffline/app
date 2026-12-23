@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">సిద్ధంగా ఉంది, ఇంటర్నెట్ లేకుండా పని చేస్తుంది.</string>
-    <string name="translate_no_model">అనువాద మోడల్ లేదు: Goze హోమ్ → మోడల్‌లు మరియు షేరింగ్ → దిగుమతి.</string>
+    <string name="translate_no_model">అనువాద మోడల్ లేదు: Goze హోమ్ → మోడల్‌లు మరియు షేరింగ్ → డౌన్‌లోడ్ చేయండి / దిగుమతి.</string>
     <string name="translate_text_too_long">వచనం చాలా పొడవుగా ఉంది; భాగాలుగా విభజించి ప్రయత్నించండి.</string>
     <string name="translate_failed">అనువదించలేకపోయింది (లోపం %1$d).</string>
     <string name="translate_finished">పూర్తయింది: %1$.1f సె (మొదటి భాగం %2$.1f సె)</string>

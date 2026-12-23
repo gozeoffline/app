@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">준비됨. 인터넷 없이 작동합니다.</string>
-    <string name="translate_no_model">번역 모델이 없습니다: Goze 홈 → 모델 및 공유 → 가져오기.</string>
+    <string name="translate_no_model">번역 모델이 없습니다: Goze 홈 → 모델 및 공유 → 다운로드 / 가져오기.</string>
     <string name="translate_text_too_long">글이 너무 깁니다. 나누어 보세요.</string>
     <string name="translate_failed">번역할 수 없습니다(오류 %1$d).</string>
     <string name="translate_finished">완료: %1$.1f초 (첫 부분 %2$.1f초)</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Tayari, inafanya kazi bila intaneti.</string>
-    <string name="translate_no_model">Hakuna modeli ya tafsiri: mwanzo wa Goze → Modeli na kushiriki → Leta.</string>
+    <string name="translate_no_model">Hakuna modeli ya tafsiri: mwanzo wa Goze → Modeli na kushiriki → Pakua / Leta.</string>
     <string name="translate_text_too_long">Maandishi ni marefu mno; jaribu kuyagawanya.</string>
     <string name="translate_failed">Imeshindwa kutafsiri (hitilafu %1$d).</string>
     <string name="translate_finished">Imekamilika: sek %1$.1f (sehemu ya kwanza sek %2$.1f)</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">तयार छ, इन्टरनेटबिना चल्छ।</string>
-    <string name="translate_no_model">अनुवाद मोडल छैन: Goze गृहपृष्ठ → मोडल र सेयरिङ → आयात।</string>
+    <string name="translate_no_model">अनुवाद मोडल छैन: Goze गृहपृष्ठ → मोडल र सेयरिङ → डाउनलोड गर्नुहोस् / आयात।</string>
     <string name="translate_text_too_long">पाठ धेरै लामो छ; टुक्र्याएर प्रयास गर्नुहोस्।</string>
     <string name="translate_failed">अनुवाद गर्न सकिएन (त्रुटि %1$d)।</string>
     <string name="translate_finished">सकियो: %1$.1f से (पहिलो भाग %2$.1f से)</string>

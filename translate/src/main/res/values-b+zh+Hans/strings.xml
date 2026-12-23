@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">已就绪，无需网络即可使用。</string>
-    <string name="translate_no_model">没有翻译模型：Goze 首页 → 模型与分享 → 导入。</string>
+    <string name="translate_no_model">没有翻译模型：Goze 首页 → 模型与分享 → 下载 / 导入。</string>
     <string name="translate_text_too_long">文字太长；请尝试分段。</string>
     <string name="translate_failed">无法翻译（错误 %1$d）。</string>
     <string name="translate_finished">完成：%1$.1f 秒（第一部分 %2$.1f 秒）</string>

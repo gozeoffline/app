@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Hazır, çevrimdışı çalışır.</string>
-    <string name="translate_no_model">Çeviri modeli yok: Goze ana ekranı → Modeller ve paylaşım → İçe aktar.</string>
+    <string name="translate_no_model">Çeviri modeli yok: Goze ana ekranı → Modeller ve paylaşım → İndir / İçe aktar.</string>
     <string name="translate_text_too_long">Metin çok uzun, bölerek deneyin.</string>
     <string name="translate_failed">Çevrilemedi (hata %1$d).</string>
     <string name="translate_finished">Tamamlandı: %1$.1f sn (ilk parça %2$.1f sn)</string>

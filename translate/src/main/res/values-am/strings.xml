@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">ዝግጁ ነው፣ ያለ ኢንተርኔት ይሠራል።</string>
-    <string name="translate_no_model">የትርጉም ሞዴል የለም፦ የGoze ዋና ገጽ → ሞዴሎች እና ማጋራት → አስመጣ።</string>
+    <string name="translate_no_model">የትርጉም ሞዴል የለም፦ የGoze ዋና ገጽ → ሞዴሎች እና ማጋራት → አውርድ / አስመጣ።</string>
     <string name="translate_text_too_long">ጽሑፉ በጣም ረጅም ነው፤ ከፋፍለው ይሞክሩ።</string>
     <string name="translate_failed">መተርጎም አልተቻለም (ስህተት %1$d)።</string>
     <string name="translate_finished">ተጠናቋል፦ %1$.1f ሰ (የመጀመሪያው ክፍል %2$.1f ሰ)</string>

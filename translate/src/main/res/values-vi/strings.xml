@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Sẵn sàng, hoạt động không cần internet.</string>
-    <string name="translate_no_model">Chưa có mô hình dịch: trang chính Goze → Mô hình và chia sẻ → Nhập.</string>
+    <string name="translate_no_model">Chưa có mô hình dịch: trang chính Goze → Mô hình và chia sẻ → Tải xuống / Nhập.</string>
     <string name="translate_text_too_long">Văn bản quá dài; hãy thử chia nhỏ.</string>
     <string name="translate_failed">Không dịch được (lỗi %1$d).</string>
     <string name="translate_finished">Hoàn tất: %1$.1f giây (phần đầu %2$.1f giây)</string>
