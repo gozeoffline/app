@@ -49,8 +49,8 @@ One app; its parts share the same on-device models:
 ## Requirements
 
 - Android 7.0 (API 24) or newer, 64-bit ARM (`arm64-v8a`).
-- Storage: about 1.4 GB for the translation model, 2.9 GB for the chat model.
-- Memory: both models loaded take about 3.4 GB. On phones with less than 7 GB of RAM Goze keeps only one model
+- Storage: about 2 GB for the translation model, 2.9 GB for the chat model.
+- Memory: both models loaded take about 4 GB. On phones with less than 7 GB of RAM Goze keeps only one model
   loaded at a time and swaps when you switch between Ask and Translate.
 
 ## Models
@@ -59,7 +59,7 @@ The models are not inside the APK. Goze uses [llama.cpp](https://github.com/ggml
 
 | Used by | File | Source | Size | License |
 |---|---|---|---|---|
-| Translate | `Hy-MT3-1.8B-Q4_K_M.gguf` | [tencent/Hy-MT3-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | 1.35 GB | Apache-2.0 |
+| Translate | `Hy-MT3-1.8B-Q8_0.gguf` | [tencent/Hy-MT3-1.8B-GGUF](https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF) | 1.91 GB | Apache-2.0 |
 | Ask | `gemma-4-E2B-it-Q4_0.gguf` | [ggml-org/gemma-4-E2B-it-GGUF](https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF) | 2.84 GB | Apache-2.0 |
 
 To install: in Goze open **Models and sharing → Download** on the model's card. The download resumes after a dropped

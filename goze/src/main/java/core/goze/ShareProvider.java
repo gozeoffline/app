@@ -44,7 +44,7 @@ public class ShareProvider extends ContentProvider {
         return name.equals(modelName(c)) ? "chat-" + name : name;
     }
 
-    /** Name shown when sharing: the one the model was published under (for example Hy-MT3-1.8B-Q4_K_M.gguf). */
+    /** Name shown when sharing: the one the model was published under (for example Hy-MT3-1.8B-Q8_0.gguf). */
     static String modelName(Context c) {
         ModelInfo b = ModelInfo.read(new File(c.getFilesDir(), MODEL));
         return b == null ? MODEL : b.originalName();

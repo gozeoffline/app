@@ -29,9 +29,9 @@ final class ModelDownload {
     }
 
     private static final ModelDownload[] ALL = {
-            new ModelDownload(ModelStore.TRANSLATION, "Hy-MT3-1.8B-Q4_K_M.gguf", "tencent/Hy-MT3-1.8B-GGUF",
-                    "02969629feae5b30a9c084179517a5de188f8862", 1348432160L,
-                    "bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942"),
+            new ModelDownload(ModelStore.TRANSLATION, "Hy-MT3-1.8B-Q8_0.gguf", "tencent/Hy-MT3-1.8B-GGUF",
+                    "02969629feae5b30a9c084179517a5de188f8862", 1908528448L,
+                    "03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8"),
             new ModelDownload(ModelStore.CHAT, "gemma-4-E2B-it-Q4_0.gguf", "ggml-org/gemma-4-E2B-it-GGUF",
                     "2a8538c2e2d4687953a86c422c7c623cfd022880", 2841481184L,
                     "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52"),

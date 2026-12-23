@@ -37,10 +37,12 @@ public class ModelStoreTest {
     @Test
     public void aModelOfTheOtherKindIsRecognized() {
         String chat = "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52";
-        String translation = "bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942";
+        String translation = "03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8";
         assertTrue(ModelStore.isOtherKind(translation, ModelStore.CHAT));
         assertTrue(ModelStore.isOtherKind(chat, ModelStore.TRANSLATION));
         assertFalse(ModelStore.isOtherKind(chat, ModelStore.CHAT));
         assertFalse("an unknown file may be of any kind", ModelStore.isOtherKind("00", ModelStore.CHAT));
+        assertEquals("Q4_K_M is no longer offered", null,
+                ModelStore.knownKind("bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942"));
     }
 }
