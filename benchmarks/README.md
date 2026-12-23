@@ -48,6 +48,30 @@ On the phone with the new prompt (`translation_source_language_phone.tsv`: Spani
 French, 75 sentences), 59 results were the same as on the computer, the others differed in punctuation or a word; none
 came back untranslated.
 
+`translation_q8.tsv` (computer, same setup, 2026-12-23) translates the 575 sentences of
+`translation_source_language.tsv` again with the app's prompt, once with the model file Goze uses and once with the
+model's official Q8_0 file (`tencent/Hy-MT3-1.8B-GGUF`, 1.91 GB instead of 1.35 GB), and twice with the usual file and a
+note on the setting. Same judge and the same measure as above, not blind; a wrong result here is a wrong meaning or no
+translation:
+
+| Model file and prompt | Wrong, of 575 | With Turkish, of 150 |
+|---|---|---|
+| Q4_K_M, the app's prompt (as shipped; the same 575 results as before) | 31 | 18 |
+| Q4_K_M, "It is said face to face in an emergency." added | 36 | 19 |
+| Q4_K_M, the model page's "[Background Information]" form, describing an emergency | 35 | 20 |
+| Q8_0, the app's prompt | 25 | 15 |
+
+With a note on the setting the model invents more: a knee becomes an ankle, a finger a foot. Q8_0 fixed 7 results of
+Q4_K_M ("Omzum çıktı" now becomes "My shoulder popped out") and broke 1; 24 wrong results are the same in both.
+
+On the phone, 72 of the sentences (every eighth row; `translation_q8_phone_q4.tsv`, `translation_q8_phone_q8.tsv`, one
+after the other, screen on):
+
+| File | Load | Memory loaded / highest | First part (median) | Sentence (median / mean) | Parts per second | Same as the computer | Wrong |
+|---|---|---|---|---|---|---|---|
+| Q4_K_M | 6.6 s | 1.55 / 1.76 GB | 0.99 s | 2.05 / 2.10 s | 8.2 | 59 of 72 | 3 |
+| Q8_0 | 4.8 s | 2.02 / 2.29 GB | 1.03 s | 2.29 / 2.46 s | 6.8 | 68 of 72 | 1 |
+
 `chat_cpr_*.tsv` compare the instructions of the built-in Emergency package before and after a sentence about people who
 do not respond and do not breathe normally (Gemma 4 E2B on the phone, short answers, one sampled answer per question,
 each question in a new chat). Questions in Turkish, English, Spanish, German and Arabic; the first 11 were asked in all
@@ -109,6 +133,7 @@ In the `stroke` run two stroke answers turn a person who is awake onto their sid
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
 | `translation_prompt.tsv` | format of the prompt and source language, see above |
 | `translation_source_language*.tsv` | how the prompt names the source language, see above |
+| `translation_q8*.tsv` | the Q8_0 model file and a note on the setting, see above |
 | `chat_input.txt`, `chat_input_tr.txt` | questions used for the chat models |
 | `chat_Q*.tsv`, `chat_S1.tsv`, `chat_G2*.tsv`, `chat_B2_memory.tsv` | chat models compared (Qwen3.5 2B, Gemma 4) and memory use |
 | `chat_H_*.tsv` | threads for generation and for reading the prompt (`H_generation_prompt`) |

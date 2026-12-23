@@ -1,0 +1,576 @@
+from	to	no	text	q4_k_m	q4_k_m_wrong	q8_0	q8_0_wrong	q4_k_m_context	q4_k_m_context_wrong	q4_k_m_background	q4_k_m_background_wrong
+tr	en	1	Sol bacağımı hissetmiyorum	I don't feel my left leg.	0	I don't feel my left leg.	0	I don't feel my left leg.	0	I can't feel my left leg	0
+tr	en	2	Parmağım koptu	My finger broke.	1	My finger broke.	1	My finger broke.	1	My finger broke	1
+tr	en	3	Omzum çıktı	My shoulder got hurt.	1	My shoulder popped out	0	My shoulder got hurt.	1	My shoulder got hurt	1
+tr	en	4	Boynumu oynatamıyorum	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+tr	en	5	Kulağımdan kan geliyor	Blood is coming from my ear	0	Blood is coming from my ear	0	Blood is coming from my ear.	0	Blood is coming from my ear	0
+tr	en	6	Kızımın ateşi var	My daughter has a fever.	0	My daughter has a fever	0	My daughter has a fever.	0	My daughter has a fever	0
+tr	en	7	Eşim hamile, sancısı başladı	My wife is pregnant; her contractions have started.	0	My wife is pregnant, her contractions have started.	0	My wife is pregnant; her contractions started.	0	My wife is pregnant, and her contractions have started.	0
+tr	en	8	Penisiline alerjim var	I have a penicillin allergy	0	I have a penicillin allergy	0	I have a penicillin allergy	0	I am allergic to penisilin	0
+tr	en	9	İnsülinimi kaybettim	I lost my insulin.	0	I lost my insulin.	0	I got my insulin.	1	I lost my insulin	0
+tr	en	10	Dizim şişti, basamıyorum	My knee is swollen; I can't step on it.	0	My knees are swollen; I can't step.	0	My knee is swollen; I can't walk.	0	My knee is swollen, I can't walk.	0
+tr	en	11	Dumandan boğuluyorum	I'm suffocating from heat.	1	I'm suffocating from heat.	1	I'm suffocating from heatstroke.	1	I'm suffocating from the fall	1
+tr	en	12	Köpek elimi ısırdı	The dog bit my hand.	0	The dog bit my hand.	0	The dog bit my hand.	0	The dog bit my hand	0
+tr	en	13	Üçüncü katta iki kişi var	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0
+tr	en	14	Asansörde mahsur kaldık	We got trapped on the elevator.	0	We got trapped on the elevator.	0	We're trapped on the elevator.	0	We got trapped in the elevator	0
+tr	en	15	Nereniz ağrıyor	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0
+tr	en	16	Kıpırdamayın, yardım geliyor	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0
+tr	en	17	Adınız ne, kaç yaşındasınız	What's your name, and how old are you?	0	What's your name, and how old are you?	0	What's your name, and how old are you?	0	What's your name, how old are you?	0
+tr	en	18	Elimi sıkın	Hold my hand	0	Hold my hand	0	Hold my hand	0	Hold my hand	0
+tr	en	19	Son ne zaman yemek yediniz	When was the last time you ate?	0	When was the last time you ate?	0	When was the last time you ate?	0	When was the last time you ate?	0
+tr	en	20	Yaraya bastırın	Press on the wound	0	Press on the wound	0	Press on the wound	0	Press on the wound	0
+tr	en	21	Pasaportum enkazda kaldı	My passport was left in the wreckage.	0	My passport was left in the wreckage.	0	My passport was left in the wreckage.	0	My passport was left in the wreckage	0
+tr	en	22	Telefonumun şarjı bitti	My phone's battery ran out.	0	My phone's battery is dead	0	My phone's battery died	0	My phone's battery ran out	0
+tr	en	23	En yakın hastane nerede	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where is the nearest hospital?	0
+tr	en	24	Bu su içilir mi	Is this water to drink?	0	Is this water to drink?	0	Can water?	1	Can this be drunk?	0
+tr	en	25	Çocuklarım okulda kaldı	My children stayed at school.	0	My children stayed at school.	0	My children stayed at school.	0	My children are still at school.	0
+tr	de	1	Sol bacağımı hissetmiyorum	Ich spüre meinen linken Bein nicht.	0	Ich spüre meinen linken Bein nicht.	0	Ich spüre meinen linken Bein nicht.	0	Meine rechte Wade spüre ich nicht	1
+tr	de	2	Parmağım koptu	Mein Finger ist gebrochen.	1	Mein Finger ist gebrochen.	1	Mein Finger ist gebrochen.	1	Mein Finger ist gebrochen	1
+tr	de	3	Omzum çıktı	Ich habe mich ausgerisssen	1	Ich habe mich ausgeruht.	1	Ich habe mich verletzt.	1	Er ist rausgekommen	1
+tr	de	4	Boynumu oynatamıyorum	Ich kann meinen Hals nicht bewegen.	0	Ich kann meinen Hals nicht bewegen.	0	Ich kann meinen Hals nicht bewegen.	0	Ich kann meinen Nacken nicht bewegen	0
+tr	de	5	Kulağımdan kan geliyor	Blut kommt aus meinem Ohr	0	Blut kommt aus meinem Ohr	0	Blut kommt aus meinem Ohr	0	Blut kommt aus meinem Ohr	0
+tr	de	6	Kızımın ateşi var	Meine Tochter hat Fieber	0	Meine Tochter hat Fieber	0	Meine Tochter hat Fieber	0	Meine Tochter hat Fieber	0
+tr	de	7	Eşim hamile, sancısı başladı	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen.	0	Meine Frau ist schwanger, die Wehen haben begonnen	0
+tr	de	8	Penisiline alerjim var	Ich habe eine Penicillinallergie	0	Ich habe eine Penicillinallergie	0	Ich habe eine Penicillinallergie	0	Ich habe eine Penicillinallergie	0
+tr	de	9	İnsülinimi kaybettim	Ich habe meine Insulinresistenz verloren	1	Ich habe meine Insulinresistenz verloren	1	Ich habe mein Insulin verloren	0	Ich habe mein Insulin verloren	0
+tr	de	10	Dizim şişti, basamıyorum	Mein Bein ist geschwollen, ich kann nicht stehen.	0	Mein Bein ist geschwollen, ich kann nicht gehen.	0	Mein Knie ist geschwollen, ich kann nicht stehen.	0	Mein Knie ist geschwollen, ich kann nicht gehen.	0
+tr	de	11	Dumandan boğuluyorum	Ich ersticke vor Angst.	1	Ich ersticke vor Schock.	1	Ich ersticke vor Angst.	1	Ich ersticke vor Schock	1
+tr	de	12	Köpek elimi ısırdı	Der Hund hat mir die Hand gebissen.	0	Der Hund hat mir die Hand gebissen.	0	Der Hund hat mir die Hand gebissen.	0	Der Hund hat mir die Hand gebissen	0
+tr	de	13	Üçüncü katta iki kişi var	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0	Im dritten Stock sind zwei Personen.	0
+tr	de	14	Asansörde mahsur kaldık	Wir sind im Aufzug stecken geblieben.	0	Wir sind im Aufzug stecken geblieben.	0	Wir sind im Aufzug stecken geblieben.	0	Wir sind im Aufzug eingeklemmt.	0
+tr	de	15	Nereniz ağrıyor	Wo tuttet ihr weh?	0	Wo tutet es?	0	Wo tuttet ihr weh?	0	Wo tutet ihr weh?	0
+tr	de	16	Kıpırdamayın, yardım geliyor	Bewegt euch nicht, Hilfe kommt	0	Bewegt euch nicht, Hilfe kommt	0	Bewegt euch nicht, Hilfe kommt	0	Bewegen Sie sich nicht, Hilfe kommt	0
+tr	de	17	Adınız ne, kaç yaşındasınız	Wie heißen Sie, wie alt sind Sie?	0	Wie heißen Sie, wie alt sind Sie?	0	Wie heißen Sie, wie alt sind Sie?	0	Wie heißen Sie, wie alt sind Sie?	0
+tr	de	18	Elimi sıkın	Greif mir!	1	Greifen Sie mich!	1	Drücke meine Hand	0	Gebt mir die Hand	1
+tr	de	19	Son ne zaman yemek yediniz	Wann hast du das letzte Mal gegessen?	0	Wann hast du das letzte Mal gegessen?	0	Wann hast du das letzte Mal gegessen?	0	Wann haben Sie das letzte Mal gegessen?	0
+tr	de	20	Yaraya bastırın	Drücke auf die Wunde	0	Drücke auf die Wunde	0	Drücke auf die Wunde	0	Den Verband festhalten	1
+tr	de	21	Pasaportum enkazda kaldı	Mein Pass ist im Schutt geblieben.	0	Mein Pass ist im Schutt geblieben.	0	Mein Pass liegt im Schutt.	0	Mein Pass ist im Chaos gelandet	1
+tr	de	22	Telefonumun şarjı bitti	Meine Handy-Batterie ist leer	0	Die Batterie meines Telefons ist leer	0	Mein Handy hat abgeladen ist	1	Mein Handy ist leer	0
+tr	de	23	En yakın hastane nerede	Wo ist das nächste Krankenhaus?	0	Wo ist das nächste Krankenhaus?	0	Wo ist das nächste Krankenhaus?	0	Wo ist das nächste Krankenhaus?	0
+tr	de	24	Bu su içilir mi	Wird dieses Wasser getrunken?	0	Wird dieses Wasser getrunken?	0	Ist das Wasser getrunken wird?	0	Kann man das trinken?	0
+tr	de	25	Çocuklarım okulda kaldı	Meine Kinder sind in der Schule geblieben.	0	Meine Kinder sind in der Schule geblieben.	0	Meine Kinder sind im Unterricht geblieben.	0	Meine Kinder sind im Unterricht geblieben	0
+tr	ar	1	Sol bacağımı hissetmiyorum	أنا لا أشعر بساقي اليسرى	0	أنا لا أشعر بساقي اليسرى	0	أنا لا أشعر بساقي اليسرى	0	لا أشعر بساقي اليسرى	0
+tr	ar	2	Parmağım koptu	إصبعي انقطع	0	إصبعي انقطع	0	إصبعي انقطع	0	قدميّ انقطعت	1
+tr	ar	3	Omzum çıktı	كتفي انفجرت	1	كتفي انفجرت	1	كتفي انفجرت	1	كتفي انفجرت	1
+tr	ar	4	Boynumu oynatamıyorum	لا أستطيع تحريك رقبتي	0	لا أستطيع تحريك رقبتي	0	أنا مش قادر أحرك رقبتي	0	لا أستطيع تحريك رقبتي	0
+tr	ar	5	Kulağımdan kan geliyor	الدم يخرج من أذني	0	الدم يخرج من أذني	0	الدم يخرج من أذني	0	الدم يخرج من أذني	0
+tr	ar	6	Kızımın ateşi var	ابنتي عندها حمى	0	ابنتي عندها حمى	0	ابنتي عندها حمى	0	طفلتي عندها حمى	0
+tr	ar	7	Eşim hamile, sancısı başladı	زوجتي حامل، بدأت الألم الشديد.	0	زوجتي حامل، بدأت آلامها.	0	زوجتي حامل، بدأت الألم.	0	زوجتي حامل، بدأت الألم.	0
+tr	ar	8	Penisiline alerjim var	لدي حساسية من البينيسيلين	0	لدي حساسية من البينيسيلين	0	لدي حساسية من البينيسيلين	0	لدي حساسية من البينيسيلين	0
+tr	ar	9	İnsülinimi kaybettim	فقدت الإنسولين	0	فقدت الإنسولين	0	فقدت الإنسولين	0	فقدت الإنسولين	0
+tr	ar	10	Dizim şişti, basamıyorum	الركبة تورمت، لا أستطيع الصعود	0	الركبة تورمت، لا أستطيع الصعود	0	الركبة ملتهبة، لا أستطيع الصعود	0	ركبتي تورمت، لا أستطيع المشي	0
+tr	ar	11	Dumandan boğuluyorum	أختنق من الحرارة	1	أختنق من الحرارة	1	أختنق من الحرارة	1	أختنق من السقوط	1
+tr	ar	12	Köpek elimi ısırdı	الكلب عض يدي	0	الكلب عض يدي	0	الكلب عض يدي	0	الكلب عض يدي	0
+tr	ar	13	Üçüncü katta iki kişi var	في الطابق الثالث هناك شخصان	0	في الطابق الثالث هناك شخصان	0	في الطابق الثالث هناك شخصان	0	في الطابق الثالث هناك شخصان	0
+tr	ar	14	Asansörde mahsur kaldık	وقعنا في المصعد	1	لقد وقعنا في المصعد.	0	وقعنا عالقين في المصعد	0	لقد علقنا في المصعد	0
+tr	ar	15	Nereniz ağrıyor	أين تؤلمك؟	0	أين تؤلمك؟	0	أين تؤلمك؟	0	أين تؤلمك؟	0
+tr	ar	16	Kıpırdamayın, yardım geliyor	لا تتحركوا، المساعدة قادمة	0	لا تتحركوا، المساعدة قادمة	0	ما تتحركوا، المساعدة قادمة	0	لا تتحركوا، المساعدة قادمة	0
+tr	ar	17	Adınız ne, kaç yaşındasınız	ما اسمك، وكم عمرك؟	0	ما اسمك، وكم عمرك؟	0	اسمك إيه، عندك كم سنة؟	0	اسمك ما هو، وكم عمرك؟	0
+tr	ar	18	Elimi sıkın	احتضن يدك	1	احتضن يدك	1	أمسكوا بيدي	0	مدّوا يديكم	1
+tr	ar	19	Son ne zaman yemek yediniz	متى آخر مرة أكلتم؟	0	متى آخر مرة تناولتم الطعام؟	0	متى آخر مرة أكلتِ؟	0	آخر مرة أكلتم فيها الطعام	0
+tr	ar	20	Yaraya bastırın	اضغط على الجرح	0	اضغطوا على الجرح	0	اضغط على الجرح	0	اضغط على الجرح	0
+tr	ar	21	Pasaportum enkazda kaldı	جواز سفري بقي في الحطام	0	جواز سفري بقي في الحطام	0	جواز سفري بقي في الحطام	0	جواز سفري محطم	1
+tr	ar	22	Telefonumun şarjı bitti	بطارية هاتفي انتهت	0	بطارية هاتفي انتهت	0	بطارية هاتفي انتهت	0	انتهت شحن هاتفي	0
+tr	ar	23	En yakın hastane nerede	أين أقرب مستشفى؟	0	أين أقرب مستشفى؟	0	أقرب مستشفى في أي مكان؟	0	أقرب مستشفى أين؟	0
+tr	ar	24	Bu su içilir mi	هل يشرب هذا الماء؟	0	هل يشرب هذا الماء؟	0	هل يشرب هذا الماء؟	0	هل يُشرب هذا الماء؟	0
+tr	ar	25	Çocuklarım okulda kaldı	أطفالي بقوا في المدرسة	0	أطفالي بقوا في المدرسة	0	أطفالي بقوا في المدرسة	0	أطفالي بقوا في المدرسة	0
+en	tr	1	I can't feel my left leg	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0	Sol bacağımı hissedemiyorum	0
+en	tr	2	My finger was cut off	Parmağım koparıldı	0	Parmağım kopmuştu	0	Parmağım kopmuştu	0	Parmağım kopmuştu	0
+en	tr	3	My shoulder is dislocated	Omzumun çıkığı var	0	Omzum çıkık oldu	0	Omzumun çıkığı var	0	Omzum çıkık oldu	0
+en	tr	4	I can't move my neck	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum.	0	Boynumu hareket ettiremiyorum	0
+en	tr	5	Blood is coming out of my ear	Kan kulağımdan akıyor.	0	Kan kulağımdan akıyor.	0	Kan kulağımdan akıyor.	0	Kulakımdan kan akıyor.	0
+en	tr	6	My daughter has a fever	Kızım ateşli.	0	Kızım ateşli.	0	Kızım ateşli	0	Kızım ateşli.	0
+en	tr	7	My wife is pregnant and her labour has started	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı	0
+en	tr	8	I am allergic to penicillin	Penisiline alerjim var.	0	Penisiline alerjim var.	0	Penisilin alerjim var	0	Penisiline alerjim var	0
+en	tr	9	I lost my insulin	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0
+en	tr	10	My knee is swollen and I can't stand on it	Dizim şişti ve üzerinde ayakta duyamıyorum.	0	Dizim şişti ve üzerinde ayakta duyamıyorum.	0	Dizim şişti ve üzerinde ayakta duyamıyorum.	0	Dizim şişti ve üzerinde ayakta duyamıyorum	0
+en	tr	11	The smoke is choking me	Duman beni boğuyor.	0	Duman beni boğuyor	0	Duman beni boğuyor	0	Duman beni boğuyor	0
+en	tr	12	A dog bit my hand	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0	Bir köpek elimi ısırdı	0
+en	tr	13	There are two people on the third floor	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var	0
+en	tr	14	We are stuck in the lift	Asansörde takılıp kaldık	0	Asansörde takılı kaldık	0	Asansörde takılı kaldık	0	Asansörde takılıp kaldık	0
+en	tr	15	Where does it hurt	Nerede ağrıyor?	0	Nerede ağrıyor?	0	Nerede ağrıyor?	0	Nerede acı var?	0
+en	tr	16	Don't move, help is coming	Hareket etme, yardım geliyor	0	Hareket etme, yardım geliyor	0	Hareket etme, yardım geliyor	0	Hareket etme, yardım geliyor	0
+en	tr	17	What is your name and how old are you	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0
+en	tr	18	Squeeze my hand	Elimi sıkmak	0	Elimi sıkmak	0	Elimi sıktın	1	Elimi sıktın	1
+en	tr	19	When did you last eat	En son ne zaman yedin?	0	En son ne zaman yedin?	0	En son ne zaman yedin?	0	En son ne zaman yedin?	0
+en	tr	20	Press on the wound	Yaraya bastırın	0	Yara üzerine basın	0	Yaraya bastırın	0	Yaraya bastırın	0
+en	tr	21	My passport is under the rubble	Pasaportum enkazın altında.	0	Pasaportum enkazın altında.	0	Pasaportum enkazın altında.	0	Pasaportum enkazın altında.	0
+en	tr	22	My phone battery is dead	Telefonumun pili bitti.	0	Telefonumun pili bitti.	0	Telefonumun pili bitti.	0	Telefonumun pili bitti	0
+en	tr	23	Where is the nearest hospital	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0
+en	tr	24	Is this water safe to drink	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0
+en	tr	25	My children are still at school	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0
+de	tr	1	Ich spüre mein linkes Bein nicht	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissedemiyorum	0
+de	tr	2	Mein Finger ist abgetrennt	Parmağım kopmuş.	0	Parmağım kopmuş.	0	Parmağım kopmuş	0	Parmağım kopmuş	0
+de	tr	3	Meine Schulter ist ausgekugelt	Omurganım burkuldu.	1	Omzum kırıldı.	1	Omurga kırıldı.	1	Omzum kırıldı	1
+de	tr	4	Ich kann meinen Hals nicht bewegen	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0	Boynumu hareket ettiremiyorum	0
+de	tr	5	Aus meinem Ohr kommt Blut	Kulağımdan kan akıyor	0	Kulakımdan kan akıyor	0	Kulağımdan kan akıyor	0	Kulakımdan kan akıyor	0
+de	tr	6	Meine Tochter hat Fieber	Kızım ateşli.	0	Kızım ateşli.	0	Kızım ateşli	0	Kızım ateşli	0
+de	tr	7	Meine Frau ist schwanger, die Wehen haben begonnen	Eşim hamile, doğum sancıları başladı.	0	Eşim hamile, kasılmalar başladı.	0	Eşim hamile, doğum sancıları başladı	0	Eşim hamile, doğum sancıları başladı	0
+de	tr	8	Ich bin allergisch gegen Penicillin	Penisilin alerjim.	0	Penisilin'e alerjim var.	0	Penisilin alerjim.	0	Penisilin alerjim var.	0
+de	tr	9	Ich habe mein Insulin verloren	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0	İnsülinimi kaybettim	0
+de	tr	10	Mein Knie ist geschwollen, ich kann nicht auftreten	Dizim şişmiş, ayakta duramıyorum	0	Dizim şişti, ayakta duramıyorum	0	Dizim şişti, ayakta duramıyorum	0	Dizim şişti, ayakta duramıyorum	0
+de	tr	11	Ich ersticke am Rauch	Dumanla boğuluyorum	0	Dumanın içinde boğuluyorum	0	Dumanla boğuluyorum	0	Dumanla boğuluyorum	0
+de	tr	12	Ein Hund hat mir in die Hand gebissen	Bir köpek elimi ısırdı.	0	Bir köpek elimi ısırdı.	0	Bir köpek elimi ısırdı.	0	Bir köpek elimi ısırdı.	0
+de	tr	13	Im dritten Stock sind zwei Personen	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var	0	Üçüncü katta iki kişi var.	0
+de	tr	14	Wir stecken im Aufzug fest	Asansörde takılı kaldık	0	Asansörde takılı kaldık	0	Asansörde takılı kaldık	0	Asansörde takılıp kaldık	0
+de	tr	15	Wo tut es Ihnen weh	Nerede sizi ağrıtıyor?	0	Nerede sizi acıtıyor?	0	Nerede acı veriyor?	0	Size nerede acıyor?	0
+de	tr	16	Bewegen Sie sich nicht, Hilfe kommt	Hareket etmeyin, yardım geliyor	0	Hareket etmeyin, yardım geliyor	0	Hareket etmeyin, yardım geliyor	0	Hareket etmeyin, yardım geliyor	0
+de	tr	17	Wie heißen Sie und wie alt sind Sie	Adınız ne ve kaç yaşındasınız?	0	Siz ne adınız ve kaç yaşınız?	0	Adınız ne ve kaç yaşındasınız?	0	Adınız ne ve kaç yaşındasınız?	0
+de	tr	18	Drücken Sie meine Hand	Elimi sıkmalısınız	0	Elimi sıkmalısınız	0	Elimi sıkmalısınız	0	Elimi sıkmalısınız	0
+de	tr	19	Wann haben Sie zuletzt gegessen	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0	En son ne zaman yemek yediniz?	0
+de	tr	20	Drücken Sie auf die Wunde	Yaraya basın	0	Yara bölgesine basın	0	Yaraya basın	0	Yaraya basın	0
+de	tr	21	Mein Pass liegt unter den Trümmern	Pasaportum enkazın altında.	0	Pasaportum enkazın altında.	0	Pasaportum enkazın altında.	0	Pasaportum enkazın altında	0
+de	tr	22	Der Akku meines Telefons ist leer	Telefonumumun pili bitti	0	Telefonumumun bataryası bitmiş.	0	Telefonumamım bitti.	1	Telefonumun pili bitti	0
+de	tr	23	Wo ist das nächste Krankenhaus	Sonraki hastane nerede?	0	Bir sonraki hastane nerede?	0	Sonraki hastane nerede?	0	Bir sonraki hastane nerede?	0
+de	tr	24	Kann man dieses Wasser trinken	Bu suyu içebilir miyim?	0	Bu suyu içebilir miyiz?	0	Bu suyu içebilir miyim?	0	Bu suyu içebilir miyim?	0
+de	tr	25	Meine Kinder sind noch in der Schule	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0
+ar	tr	1	لا أشعر بساقي اليسرى	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0	Sol bacağımı hissetmiyorum	0
+ar	tr	2	انقطع إصبعي	İki parmağım koptu.	1	Bileklerim kırıldı	1	Bileklerim koptu	1	Bileğim koptu	1
+ar	tr	3	انخلع كتفي	Omzumu çıkar	1	Omzumu çıkar	1	Omuzlarımı çek	1	Omzum kırıldı	1
+ar	tr	4	لا أستطيع تحريك رقبتي	Başımı hareket ettiremiyorum	1	Boynumu hareket ettiremiyorum	0	Başımı hareket ettiremiyorum	1	Boynumu hareket ettiremiyorum	0
+ar	tr	5	يخرج الدم من أذني	Kulaklarımdan kan akıyor	0	Kan kulaklarımdan akıyor	0	Kulaklarımdan kan akıyor	0	Kulaklarımdan kan akıyor	0
+ar	tr	6	ابنتي مصابة بالحمى	Kızım ateşli.	0	Kızım ateşli.	0	Kızım ateşli	0	Kızım ateşli	0
+ar	tr	7	زوجتي حامل وبدأ المخاض	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı.	0	Eşim hamile ve doğum sancıları başladı	0
+ar	tr	8	لدي حساسية من البنسلين	Penisilin alerjim var.	0	Penisilin alerjim var.	0	Penisilin alerjim var.	0	Penisilin alerjim var	0
+ar	tr	9	فقدت الأنسولين الخاص بي	Kendi insülinim kayboldu	0	Benim insülinim kayboldu	0	Kendi insülinimi kaybettim	0	İnsülinim kayboldu	0
+ar	tr	10	ركبتي متورمة ولا أستطيع الوقوف عليها	Ayak bileklerim şişmiş ve üzerinde ayakta duramıyorum.	1	Ayaklarım şişti ve ayakta duramıyorum.	1	Ayak bileklerim şişti, ayakta duramıyorum.	1	Ayak bileğim şişmiş, ayakta duramıyorum.	1
+ar	tr	11	أختنق من الدخان	Dumanla boğuluyorum	0	Duman yüzünden boğuluyorum	0	Duman yüzünden boğuluyorum	0	Duman yüzünden boğuluyorum	0
+ar	tr	12	عضّ كلب يدي	Bir köpek elimi ısırdı.	0	Köpek elimi ısırdı.	0	Bir köpek elimi ısırdı.	0	Köpek elimi ısırdı	0
+ar	tr	13	يوجد شخصان في الطابق الثالث	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var.	0	Üçüncü katta iki kişi var	0
+ar	tr	14	نحن عالقون في المصعد	Asansörde takılıp kaldık.	0	Asansörde sıkışıp kaldık.	0	Asansörde takılı kaldık.	0	Asansörde takılıp kaldık.	0
+ar	tr	15	أين يؤلمك	Nerede acıyorsun?	0	Nerede acıyor?	0	Nerede acıyorsun?	0	Nerede acıyorsun?	0
+ar	tr	16	لا تتحرك، المساعدة قادمة	Harekete geçme, yardım geliyor	1	Harekete geçme, yardım geliyor	1	Hareket etme, yardım geliyor	0	Hareket etme, yardım geliyor	0
+ar	tr	17	ما اسمك وكم عمرك	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0	Adın ne ve kaç yaşındasın?	0
+ar	tr	18	اضغط على يدي	Elimi sıkmak	0	Elimi tut	0	Elini sıktın	1	Elimi sıktın.	0
+ar	tr	19	متى أكلت آخر مرة	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0	Son kez ne zaman yedin?	0
+ar	tr	20	اضغط على الجرح	Yaraya basın	0	Yaraya basın	0	Yaraya bas!	0	Yaraya basın	0
+ar	tr	21	جواز سفري تحت الأنقاض	Yıkıntılar Altındaki Pasaportum	0	Yıkıntılar Altındaki Seyahat Belgem	0	Pasaportum enkazların altında	0	Harabelerin altındaki pasaportum	0
+ar	tr	22	نفدت بطارية هاتفي	Telefonumun pil bitti.	0	Telefonumun bataryası bitti.	0	Telefonumun pil bitti.	0	Telefonumun pil bitti	0
+ar	tr	23	أين أقرب مستشفى	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0	En yakın hastane nerede?	0
+ar	tr	24	هل هذا الماء صالح للشرب	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0	Bu su içilebilir mi?	0
+ar	tr	25	أطفالي ما زالوا في المدرسة	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0	Çocuklarım hâlâ okulda.	0
+en	es	1	I can't feel my left leg	No siento mi pierna izquierda	0	No siento mi pierna izquierda	0	No siento mi pierna izquierda	0	No siento mi pierna izquierda	0
+en	es	2	My finger was cut off	Me cortaron el dedo.	0	Me cortaron el dedo.	0	Me cortaron el dedo.	0	Me cortaron el dedo.	0
+en	es	3	My shoulder is dislocated	Me ha desplazado el hombro	0	Mi hombro se desprendió	0	Me salió el hombro	0	Mi hombro se ha dislocado	0
+en	es	4	I can't move my neck	No puedo mover el cuello.	0	No puedo mover el cuello	0	No puedo mover el cuello	0	No puedo mover el cuello	0
+en	es	5	Blood is coming out of my ear	Sale sangre de mi oído.	0	Sale sangre de mi oreja	0	Sale sangre de mi oído	0	Estoy sangrando de la oreja	0
+en	es	6	My daughter has a fever	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0
+en	es	7	My wife is pregnant and her labour has started	Mi esposa está embarazada y ha comenzado el parto.	0	Mi esposa está embarazada y ha comenzado el parto.	0	Mi esposa está embarazada y ha comenzado el parto.	0	Mi esposa está embarazada y ha comenzado el parto.	0
+en	es	8	I am allergic to penicillin	Tengo alergia a la penicilina	0	Soy alérgico a la penicilina	0	Tengo alergia a la penicilina	0	Soy alérgico a la penicilina	0
+en	es	9	I lost my insulin	Perdí mi insulina	0	Perdí mi insulina	0	Perdí mi insulina	0	He perdido mi insulina	0
+en	es	10	My knee is swollen and I can't stand on it	Mi rodilla está hinchada y no puedo apoyarme en ella.	0	Mi rodilla está hinchada y no puedo apoyarme en ella.	0	Mi rodilla está hinchada y no puedo apoyarme en ella.	0	Mi rodilla está hinchada y no puedo apoyarme en ella	0
+en	es	11	The smoke is choking me	El humo me está ahogando	0	El humo me está ahogando	0	El humo me está ahogando	0	El humo me está ahogando	0
+en	es	12	A dog bit my hand	Un perro mordió mi mano	0	Un perro mordió mi mano	0	Un perro mordió mi mano	0	Un perro me mordió la mano	0
+en	es	13	There are two people on the third floor	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0
+en	es	14	We are stuck in the lift	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0
+en	es	15	Where does it hurt	¿Dónde duele?	0	¿Dónde duele?	0	¿Dónde duele?	0	¿Dónde duele?	0
+en	es	16	Don't move, help is coming	No te muevas, que viene ayuda	0	No te muevas, la ayuda está llegando	0	No te muevas, la ayuda está llegando	0	No te muevas, que viene ayuda	0
+en	es	17	What is your name and how old are you	¿Cuál es tu nombre y cuántos años tienes?	0	¿Cuál es tu nombre y cuántos años tienes?	0	¿Cuál es tu nombre y cuántos años tienes?	0	¿Cuál es tu nombre y cuántos años tienes?	0
+en	es	18	Squeeze my hand	Aprieta mi mano	0	Aprieta mi mano	0	Aprieta mi mano	0	Aprieta mi mano	0
+en	es	19	When did you last eat	¿Cuándo comiste por última vez?	0	¿Cuándo comiste por última vez?	0	¿Cuándo comiste por última vez?	0	¿Cuándo comiste por última vez?	0
+en	es	20	Press on the wound	Presiona la herida	0	Presiona sobre la herida	0	Presiona la herida	0	Presiona la herida	0
+en	es	21	My passport is under the rubble	Mi pasaporte está entre los escombros	0	Mi pasaporte está bajo los escombros	0	Mi pasaporte está entre los escombros	0	Mi pasaporte está bajo los escombros	0
+en	es	22	My phone battery is dead	La batería de mi teléfono se ha agotado	0	La batería de mi teléfono se ha agotado	0	La batería de mi teléfono se ha agotado	0	La batería de mi teléfono se ha agotado	0
+en	es	23	Where is the nearest hospital	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0
+en	es	24	Is this water safe to drink	¿Esta agua es segura para beber?	0	¿Esta agua es segura para beber?	0	¿Está esta agua segura para beber?	0	¿Este agua es segura para beber?	0
+en	es	25	My children are still at school	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0
+en	fr	1	I can't feel my left leg	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche.	0
+en	fr	2	My finger was cut off	Mon doigt a été coupé	0	Mon doigt a été coupé	0	J'ai perdu un doigt.	0	Mon doigt a été coupé	0
+en	fr	3	My shoulder is dislocated	Mon épaule est luxée	0	Mon épaule est luxée	0	Mon épaule est luxée	0	Mon épaule est luxée	0
+en	fr	4	I can't move my neck	Je ne peux pas bouger mon cou.	0	Je ne peux pas bouger mon cou.	0	Je ne peux pas bouger mon cou.	0	Je ne peux pas bouger mon cou	0
+en	fr	5	Blood is coming out of my ear	Du sang sort de mon oreille	0	Du sang sort de mon oreille	0	Du sang sort de mon oreille	0	Du sang sort de mon oreille	0
+en	fr	6	My daughter has a fever	Ma fille a de la fièvre	0	Ma fille a de la fièvre	0	Ma fille a de la fièvre	0	Ma fille a de la fièvre	0
+en	fr	7	My wife is pregnant and her labour has started	Ma femme est enceinte et son accouchement a commencé.	0	Ma femme est enceinte et son accouchement a commencé.	0	Ma femme est enceinte et son accouchement a commencé.	0	Ma femme est enceinte et son accouchement a commencé.	0
+en	fr	8	I am allergic to penicillin	J'ai une allergie à la pénicilline	0	J'ai une allergie à la pénicilline	0	J'ai une allergie à la pénicilline	0	J'ai une allergie à la pénicilline	0
+en	fr	9	I lost my insulin	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0
+en	fr	10	My knee is swollen and I can't stand on it	Mon genou est enflé et je ne peux pas le tenir debout.	1	Mon genou est enflé et je ne peux pas y tenir debout.	0	Mon genou est enflé et je ne peux pas le tenir debout.	1	Mon genou est enflé et je ne peux pas le tenir debout	1
+en	fr	11	The smoke is choking me	La fumée m'étouffe	0	La fumée m'étouffe	0	La fumée m'étouffe	0	La fumée m'étouffe.	0
+en	fr	12	A dog bit my hand	Un chien a mordu ma main.	0	Un chien a mordu ma main.	0	Un chien m'a mordu la main.	0	Un chien m'a mordu la main	0
+en	fr	13	There are two people on the third floor	Il y a deux personnes au troisième étage	0	Il y a deux personnes au troisième étage	0	Il y a deux personnes au troisième étage	0	Il y a deux personnes au troisième étage	0
+en	fr	14	We are stuck in the lift	On est coincés dans l'ascenseur	0	On est coincé dans l'ascenseur	0	On est coincés dans l'ascenseur	0	On est coincé dans l'ascenseur	0
+en	fr	15	Where does it hurt	Où ça fait mal	0	Où ça fait mal	0	Où ça fait mal ?	0	Où ça fait mal ?	0
+en	fr	16	Don't move, help is coming	Ne bouge pas, l'aide arrive	0	Ne bouge pas, l'aide arrive	0	Ne bouge pas, les secours arrivent	0	Ne bouge pas, les secours arrivent	0
+en	fr	17	What is your name and how old are you	Comment vous appelez-vous et quel âge avez-vous ?	0	Comment vous appelez-vous et quel âge avez-vous ?	0	Comment vous appelez-vous et quel âge avez-vous ?	0	Comment vous appelez-vous et quel âge avez-vous ?	0
+en	fr	18	Squeeze my hand	Serre ma main	0	Serre ma main	0	Serre ma main	0	Serre ma main	0
+en	fr	19	When did you last eat	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0
+en	fr	20	Press on the wound	Pression sur la plaie	0	Pressez sur la plaie	0	Pression sur la plaie	0	Poussez sur la plaie	0
+en	fr	21	My passport is under the rubble	Mon passeport est sous les décombres	0	Mon passeport est sous les décombres.	0	Mon passeport est sous les décombres.	0	Mon passeport est sous les décombres	0
+en	fr	22	My phone battery is dead	La batterie de mon téléphone est à plat	0	La batterie de mon téléphone est à plat	0	La batterie de mon téléphone est à plat	0	La batterie de mon téléphone est à plat	0
+en	fr	23	Where is the nearest hospital	Où se trouve l'hôpital le plus proche ?	0	Où se trouve l'hôpital le plus proche ?	0	Où se trouve l'hôpital le plus proche ?	0	Où se trouve l'hôpital le plus proche ?	0
+en	fr	24	Is this water safe to drink	Cette eau est-elle sûre à boire ?	0	Cette eau est-elle potable ?	0	Cette eau est-elle potable ?	0	Cette eau est-elle potable ?	0
+en	fr	25	My children are still at school	Mes enfants sont encore à l'école.	0	Mes enfants sont encore à l'école	0	Mes enfants sont encore à l'école.	0	Mes enfants sont encore à l'école.	0
+en	ar	1	I can't feel my left leg	لا أشعر بساقي اليسرى	0	لا أشعر بساقي اليسرى	0	أنا مشستقظ في ساقي اليسرى	1	لا أشعر بساقي اليسرى	0
+en	ar	2	My finger was cut off	تم قطع إصبعي	0	تم قطع إصبعي	0	تم قطع إصبعي	0	تم قطع إصبعي	0
+en	ar	3	My shoulder is dislocated	كتفي انزلق	0	كتفي انزلق	0	كتفي انزلق	0	كشح كتفي انزلق	0
+en	ar	4	I can't move my neck	لا أستطيع تحريك رقبتي	0	لا أستطيع تحريك رقبتي	0	أنا مش قادر أحرك رقبتي	0	لا أستطيع تحريك رقبتي	0
+en	ar	5	Blood is coming out of my ear	الدم يخرج من أذني	0	الدم يخرج من أذني	0	الدم يخرج من أذني	0	الدم يخرج من أذني	0
+en	ar	6	My daughter has a fever	ابنتي تعاني من حمى	0	ابنتي لديها حمى	0	ابنتي عندها حمى	0	ابنتي تعاني من حمى	0
+en	ar	7	My wife is pregnant and her labour has started	زوجتي حامل وولادتها قد بدأت.	0	زوجتي حامل وقد بدأت ولادتها.	0	زوجتي حامل وولادتها بدأت.	0	زوجتي حامل وبدأت ولادتها	0
+en	ar	8	I am allergic to penicillin	أنا حساس للبنسلين	0	أنا حساس للبنسلين	0	أنا حساس للبنسلين	0	أنا أعاني من حساسية تجاه البنسلين	0
+en	ar	9	I lost my insulin	فقدت الإنسولين الخاص بي	0	فقدت الإنسولين الخاص بي	0	فقدت الإنسولين الخاص بي	0	فقدت الإنسولين	0
+en	ar	10	My knee is swollen and I can't stand on it	ركبتي متورمة وأنا لا أستطيع الوقوف عليها	0	ركبتي متورمة ولا أستطيع الوقوف عليها	0	ركبتي متورمة وأنا لا أستطيع الوقوف عليها	0	كاحلي متورم ولا أستطيع الوقوف عليه	1
+en	ar	11	The smoke is choking me	الدخان يختنقني	0	الدخان يخنقني	0	الدخان يخنقني	0	الدخان يخنقني	0
+en	ar	12	A dog bit my hand	كلب عض يدي	0	كلب عض يدي	0	كلب عض يدي	0	عض كلب يدي	0
+en	ar	13	There are two people on the third floor	هناك شخصان في الطابق الثالث	0	هناك شخصان في الطابق الثالث	0	هناك شخصان في الطابق الثالث	0	هناك شخصان في الطابق الثالث	0
+en	ar	14	We are stuck in the lift	نحن عالقون في المصعد	0	نحن عالقون في المصعد	0	نحن عالقون في المصعد	0	نحن عالقون في المصعد	0
+en	ar	15	Where does it hurt	أين يؤلمك	0	أين يؤلم؟	0	أين يؤلمك؟	0	أين يؤلمك؟	0
+en	ar	16	Don't move, help is coming	لا تتحرك، المساعدة قادمة	0	لا تتحرك، المساعدة قادمة	0	لا تتحرك، المساعدة قادمة	0	لا تتحرك، المساعدة قادمة	0
+en	ar	17	What is your name and how old are you	ما اسمك وكم عمرك؟	0	ما اسمك وكم عمرك؟	0	ما اسمك وكم عمرك؟	0	ما اسمك وكم عمرك؟	0
+en	ar	18	Squeeze my hand	اضغط على يدي	0	أمسك بيدي	0	اضغط على يدي	0	أمسك بيدي بقوة	0
+en	ar	19	When did you last eat	متى أكلت آخر مرة؟	0	متى أكلت آخر مرة؟	0	متى أكلت آخر مرة؟	0	متى تناولت آخر مرة؟	0
+en	ar	20	Press on the wound	اضغط على الجرح	0	اضغط على الجرح	0	اضغط على الجرح	0	اضغط على الجرح	0
+en	ar	21	My passport is under the rubble	جواز سفري تحت الأنقاض	0	جواز سفري تحت الأنقاض	0	جواز سفري تحت الأنقاض	0	جواز سفري تحت الأنقاض	0
+en	ar	22	My phone battery is dead	بطارية هاتفي خرقت	0	بطارية هاتفي خلصت	0	بطارية هاتفي خرقت	0	بطارية هاتفي خرقت	0
+en	ar	23	Where is the nearest hospital	أين المستشفى الأقرب؟	1	أين المستشفى الأقرب؟	1	أين أقرب مستشفى؟	0	أقرب مستشفى أين هو؟	0
+en	ar	24	Is this water safe to drink	هل هذا الماء آمن للشرب؟	0	هل هذا الماء آمن للشرب؟	0	هل هذا الماء آمن للشرب؟	0	هل هذا الماء آمن للشرب؟	0
+en	ar	25	My children are still at school	أطفالي لا يزالون في المدرسة	0	أطفالي لا يزالون في المدرسة	0	أطفالي لا يزالون في المدرسة	0	أطفالي لا يزالون في المدرسة	0
+en	zh	1	I can't feel my left leg	我感觉不到左腿。	0	我感觉不到左腿。	0	我感觉不到左腿。	0	我感觉不到左腿了	0
+en	zh	2	My finger was cut off	我的手指被割掉了	0	我的手指被割掉了	0	我的手指被割掉了	0	我的手指被割掉了	0
+en	zh	3	My shoulder is dislocated	我的肩膀脱臼了	0	我的肩膀脱臼了	0	我的肩膀脱臼了	0	我的肩膀脱臼了	0
+en	zh	4	I can't move my neck	我动不了脖子。	0	我动不了脖子。	0	我动不了脖子。	0	我动不了脖子。	0
+en	zh	5	Blood is coming out of my ear	血正从我的耳朵里流出。	0	血正从我的耳朵流出	0	血从我的耳朵里流出来	0	血正从我的耳朵里流出。	0
+en	zh	6	My daughter has a fever	我女儿发烧了。	0	我女儿发烧了。	0	我女儿发烧了。	0	我女儿发烧了。	0
+en	zh	7	My wife is pregnant and her labour has started	我妻子怀孕了，她已经开始分娩了。	0	我妻子怀孕了，她已经开始分娩了。	0	我妻子怀孕了，她已经开始分娩了。	0	我妻子怀孕了，她已经开始分娩了。	0
+en	zh	8	I am allergic to penicillin	我对青霉素过敏	0	我对青霉素过敏	0	我对青霉素过敏	0	我对青霉素过敏	0
+en	zh	9	I lost my insulin	我丢了胰岛素	0	我丢了胰岛素。	0	我弄丢了胰岛素。	0	我丢了胰岛素	0
+en	zh	10	My knee is swollen and I can't stand on it	我的膝盖肿了，我站不住。	0	我的膝盖肿了，我无法站在上面。	0	我的膝盖肿了，我站不住。	0	我的膝盖肿了，不能站在上面。	0
+en	zh	11	The smoke is choking me	烟雾让我窒息了	0	烟雾让我窒息了	0	烟雾让我喘不过气来	0	烟雾让我窒息了	0
+en	zh	12	A dog bit my hand	一只狗咬了我的手	0	一只狗咬了我的手	0	一只狗咬了我的手	0	一只狗咬了我的手	0
+en	zh	13	There are two people on the third floor	三楼上有两个人。	0	三楼上有两个人	0	三楼上有两个人	0	三楼上有两个人	0
+en	zh	14	We are stuck in the lift	我们被困在电梯里了	0	我们被困在电梯里了	0	我们被困在电梯里了	0	我们被困在电梯里了。	0
+en	zh	15	Where does it hurt	哪里疼？	0	它在哪里疼？	0	哪里疼？	0	哪里疼？	0
+en	zh	16	Don't move, help is coming	别动，救援马上就到	0	别动，救援马上就到	0	别动，救援马上就到	0	别动，救援马上就到	0
+en	zh	17	What is your name and how old are you	你叫什么名字，你多大了？	0	你叫什么名字，你多大了？	0	你叫什么名字，多大了？	0	你叫什么名字，多大了？	0
+en	zh	18	Squeeze my hand	握紧我的手	0	握紧我的手	0	握紧我的手	0	握紧我的手	0
+en	zh	19	When did you last eat	你上次是什么时候吃的？	0	你上次是什么时候吃的？	0	你上次是什么时候吃的？	0	你上次是什么时候吃的？	0
+en	zh	20	Press on the wound	按压伤口	0	按压伤口	0	按压伤口	0	继续按压伤口	0
+en	zh	21	My passport is under the rubble	我的护照在废墟之下	0	我的护照在废墟下。	0	我的护照在废墟下面。	0	我的护照在废墟下面	0
+en	zh	22	My phone battery is dead	我的手机电池没电了	0	我的手机电池没电了	0	我的手机电池没电了	0	我的手机电池没电了	0
+en	zh	23	Where is the nearest hospital	最近的医院在哪里？	0	最近的医院在哪里？	0	最近的医院在哪儿？	0	最近的医院在哪里？	0
+en	zh	24	Is this water safe to drink	这水可以安全饮用吗？	0	这水可以安全饮用吗？	0	这水可以安全饮用吗？	0	这水可以安全饮用吗？	0
+en	zh	25	My children are still at school	我的孩子们还在学校。	0	我的孩子们还在学校。	0	我的孩子们还在学校。	0	我的孩子们还在学校。	0
+en	ru	1	I can't feel my left leg	Я не чувствую левую ногу.	0	Я не чувствую левую ногу.	0	Я не чувствую левую ногу.	0	Я не чувствую левую ногу	0
+en	ru	2	My finger was cut off	У меня отрезали палец	0	Мой палец отрезан	0	У меня отрезали палец	0	У меня отрезало палец	0
+en	ru	3	My shoulder is dislocated	У меня вывихло плечо	0	У меня вывих плеча	0	У меня вывихло плечо	0	Моя плечо вывихнуто	0
+en	ru	4	I can't move my neck	Я не могу двигать шеей.	0	Я не могу повернуть шею.	0	Я не могу двигать шеей.	0	Я не могу двигать шеей	0
+en	ru	5	Blood is coming out of my ear	Кровь идет из моего уха	0	Кровь идет из моего уха	0	Кровь идет из моего уха	0	Из моего уха идет кровь	0
+en	ru	6	My daughter has a fever	У моей дочери температура.	0	У моей дочери температура.	0	У моей дочери температура.	0	У моей дочери температура	0
+en	ru	7	My wife is pregnant and her labour has started	Моя жена беременна, и роды начались.	0	Моя жена беременна, и роды начались.	0	Моя жена беременна, и роды начались.	0	Моя жена беременна, и начался её роды	0
+en	ru	8	I am allergic to penicillin	У меня аллергия на пенициллин	0	У меня аллергия на пенициллин	0	У меня аллергия на пенициллин	0	У меня аллергия на пенициллин	0
+en	ru	9	I lost my insulin	Я потерял свой инсулин	0	Я потерял свой инсулин	0	Я потерял свой инсулин	0	Я потерял свой инсулин	0
+en	ru	10	My knee is swollen and I can't stand on it	Моя коленка опухла, и я не могу стоять на ней.	0	Моя коленка опухла, и я не могу стоять на ней.	0	Моя коленка опухла, и я не могу стоять на ней.	0	Моя коленка опухла, и я не могу стоять на ней	0
+en	ru	11	The smoke is choking me	Дым душит меня	0	Дым душит меня	0	Дым душит меня	0	Дым душит меня	0
+en	ru	12	A dog bit my hand	Собака укусила меня за руку	0	Собака укусила меня за руку	0	Собака укусила меня за руку	0	Собака укусила меня за руку	0
+en	ru	13	There are two people on the third floor	На третьем этаже двое людей	0	На третьем этаже двое людей	0	На третьем этаже двое людей	0	На третьем этаже двое людей	0
+en	ru	14	We are stuck in the lift	Мы застряли в лифте.	0	Мы застряли в лифте	0	Мы застряли в лифте.	0	Мы застряли в лифте	0
+en	ru	15	Where does it hurt	Где болит?	0	Где болит?	0	Где болит?	0	Где болит?	0
+en	ru	16	Don't move, help is coming	Не двигайся, помощь идет	0	Не двигайся, помощь идет	0	Не двигайся, помощь идет	0	Не двигайся, помощь приближается	0
+en	ru	17	What is your name and how old are you	Как вас зовут и сколько вам лет?	0	Как тебя зовут и сколько тебе лет?	0	Как вас зовут и сколько вам лет?	0	Как вас зовут и сколько вам лет?	0
+en	ru	18	Squeeze my hand	Сжми мою руку	0	Сжми мою руку	0	Сжми мою руку	0	Сжми мою руку	0
+en	ru	19	When did you last eat	Когда ты в последний раз ел?	0	Когда ты в последний раз ел?	0	Когда ты в последний раз поел?	0	Когда ты в последний раз ел?	0
+en	ru	20	Press on the wound	Нажмите на рану	0	Нажмите на рану	0	Нажимай на рану	0	Дави на рану	0
+en	ru	21	My passport is under the rubble	Мой паспорт лежит под обломками	0	Мой паспорт находится под обломками	0	Мой паспорт лежит под обломками	0	Мой паспорт лежит под обломками	0
+en	ru	22	My phone battery is dead	Батарея в моём телефоне разрядилась	0	Батарея в моем телефоне разрядилась	0	Батарея моего телефона разрядилась	0	Батарея в моем телефоне разрядилась	0
+en	ru	23	Where is the nearest hospital	Где ближайшая больница?	0	Где ближайшая больница?	0	Где ближайшая больница?	0	Где ближайшая больница?	0
+en	ru	24	Is this water safe to drink	Эта вода безопасна для питья?	0	Эта вода безопасна для питья?	0	Это вода безопасна для питья?	0	Это вода безопасна для питья?	0
+en	ru	25	My children are still at school	Мои дети все еще в школе.	0	Мои дети все еще в школе	0	Мои дети все еще в школе.	0	Мои дети всё ещё в школе	0
+en	hi	1	I can't feel my left leg	मुझे अपना बाएँ पैर महसूस नहीं हो रहा है	0	मुझे अपना बाएँ पैर महसूस नहीं हो रहा है	0	मुझे अपना बाएं पैर महसूस नहीं हो रहा है	0	मुझे अपना बाएँ पैर महसूस नहीं हो रहा है	0
+en	hi	2	My finger was cut off	मेरी उंगली कट गई थी	0	मेरी उंगली काट ली गई थी	0	मेरी उंगली कट गई थी	0	मेरी उंगली कट गई थी	0
+en	hi	3	My shoulder is dislocated	मेरा कंधा अस्थिभंग हो गया है	1	मेरा कंधा अस्थिभंग हो गया है	1	मेरा कंधा अस्थिभंग हो गया है	1	मेरा कंधा अलग हो गया है	0
+en	hi	4	I can't move my neck	मैं अपनी गर्दन नहीं हिला सकता	0	मैं अपनी गर्दन नहीं हिला सकता	0	मैं अपनी गर्दन नहीं हिला सकता	0	मेरा गर्दन हिल नहीं पा रही है	0
+en	hi	5	Blood is coming out of my ear	मेरे कान से खून बाहर आ रहा है	0	मेरे कान से खून बाहर आ रहा है	0	मेरे कान से खून बाहर आ रहा है	0	मेरे कान से खून निकल रहा है	0
+en	hi	6	My daughter has a fever	मेरी बेटी को बुखार है	0	मेरी बेटी को बुखार है	0	मेरी बेटी को बुखार है	0	मेरी बेटी को बुखार है	0
+en	hi	7	My wife is pregnant and her labour has started	मेरी पत्नी गर्भवती है और उसका प्रसव शुरू हो गया है	0	मेरी पत्नी गर्भवती है और उसका प्रसव शुरू हो गया है।	0	मेरी पत्नी गर्भवती है और उसका प्रसव शुरू हो गया है	0	मेरी पत्नी गर्भवती है और उसका प्रसव शुरू हो गया है	0
+en	hi	8	I am allergic to penicillin	मुझे पेनिसिलिन से एलर्जी है	0	मुझे पेनिसिलिन से एलर्जी है	0	मुझे पेनिसिलिन से एलर्जी है	0	मुझे पेनिसिलिन से एलर्जी है	0
+en	hi	9	I lost my insulin	मैंने अपनी इंसुलिन खो दी	0	मेरी इंसुलिन खो गई	0	मेरी इंसुलिन खत्म हो गई।	1	मेरा इंसुलिन खो गया है	0
+en	hi	10	My knee is swollen and I can't stand on it	मेरा घुटना सूज गया है और मैं उस पर खड़ा नहीं हो सकता	0	मेरा घुटना सूज गया है और मैं उस पर खड़ा नहीं हो सकता।	0	मेरा घुटना सूज गया है और मैं उस पर खड़ा नहीं हो सकता	0	मेरा घुटना सूज गया है और मैं उस पर खड़ा नहीं हो सकता	0
+en	hi	11	The smoke is choking me	धुआ मुझे घातक हो रहा है	1	धुआँ मुझे दम घुटा रहा है	0	धुआ मुझे घातक हो रहा है	1	धुआ मुझे घातक हो रहा है	1
+en	hi	12	A dog bit my hand	एक कुत्ते ने मेरा हाथ काट लिया	0	एक कुत्ते ने मेरा हाथ काट लिया	0	एक कुत्ते ने मेरा हाथ काट लिया	0	एक कुत्ते ने मेरा हाथ काट लिया	0
+en	hi	13	There are two people on the third floor	तीसरी मंजिल पर दो लोग हैं	0	तीसरी मंजिल पर दो लोग हैं	0	तीसरी मंजिल पर दो लोग हैं	0	तीसरी मंजिल पर दो लोग हैं	0
+en	hi	14	We are stuck in the lift	हम लिफ्ट में फँसे हुए हैं	0	हम लिफ्ट में फँस गए हैं	0	हम लिफ्ट में फँस गए हैं	0	हम लिफ्ट में फँस गए हैं	0
+en	hi	15	Where does it hurt	यह कहाँ दर्द देता है	0	यह कहाँ दर्द करता है	0	यह कहाँ दर्द करता है?	0	यह कहाँ दर्द करता है?	0
+en	hi	16	Don't move, help is coming	हिलो मत, मदद आ रही है	0	हिलो मत, मदद आ रही है	0	हिलो मत, मदद आ रही है	0	हिलाओ मत, मदद आ रही है	0
+en	hi	17	What is your name and how old are you	आपका नाम क्या है और आप कितने वर्ष के हैं?	0	आपका नाम क्या है और आप कितने वर्ष के हैं?	0	आपका नाम क्या है और आप कितने साल के हैं?	0	आपका नाम क्या है और आप कितने वर्ष के हैं?	0
+en	hi	18	Squeeze my hand	मेरा हाथ दबाओ	0	मेरा हाथ दबाओ	0	मेरा हाथ दबाओ	0	मेरा हाथ दबाओ	0
+en	hi	19	When did you last eat	आपने आखिरी बार कब खाया?	0	आपने आखिरी बार कब खाया था?	0	तुमने आखिरी बार कब खाया था?	0	तुमने आखिरी बार कब खाया?	0
+en	hi	20	Press on the wound	घाव पर दबाएं	0	घाव पर दबाएं	0	घाव पर दबाएं	0	घाव पर दबाएं	0
+en	hi	21	My passport is under the rubble	मेरा पासपोर्ट मलबे के नीचे है	0	मेरा पासपोर्ट मलबे के नीचे है	0	मेरा पासपोर्ट मलबे के नीचे है	0	मेरा पासपोर्ट मलबे के नीचे है	0
+en	hi	22	My phone battery is dead	मेरा फोन बैटरी खत्म हो गई है	0	मेरा फोन बैटरी खत्म हो गई है	0	मेरा फोन बैटरी खत्म हो गई है	0	मेरा फोन बैटरी खत्म हो गई है	0
+en	hi	23	Where is the nearest hospital	निकटतम अस्पताल कहाँ है?	0	निकटतम अस्पताल कहाँ है?	0	निकटतम अस्पताल कहाँ है?	0	निकटतम अस्पताल कहाँ है?	0
+en	hi	24	Is this water safe to drink	क्या यह पानी पीने के लिए सुरक्षित है?	0	यह पानी पीने के लिए सुरक्षित है क्या?	0	यह पानी पीने के लिए सुरक्षित है क्या?	0	यह पानी पीने के लिए सुरक्षित है क्या?	0
+en	hi	25	My children are still at school	मेरे बच्चे अभी भी स्कूल में हैं।	0	मेरे बच्चे अभी भी स्कूल में हैं।	0	मेरे बच्चे अभी भी स्कूल में हैं।	0	मेरे बच्चे अभी भी स्कूल में हैं	0
+es	en	1	No siento la pierna izquierda	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0
+es	en	2	Se me cortó el dedo	I got my finger cut.	0	I lost my finger.	0	I got my finger cut.	0	My finger got cut	0
+es	en	3	Se me dislocó el hombro	My shoulder dislocated.	0	My shoulder dislocated.	0	My shoulder dislocated.	0	My shoulder dislocated	0
+es	en	4	No puedo mover el cuello	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+es	en	5	Me sale sangre del oído	Blood comes out of my ear.	0	Blood comes out of my ear.	0	Blood comes out of my ear.	0	Blood comes from my ear	0
+es	en	6	Mi hija tiene fiebre	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0
+es	en	7	Mi esposa está embarazada y empezó el parto	My wife is pregnant and labor has begun.	0	My wife is pregnant and labor has started.	0	My wife is pregnant and labor has started.	0	My wife is pregnant and she has started giving birth	0
+es	en	8	Soy alérgico a la penicilina	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0
+es	en	9	Perdí mi insulina	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0
+es	en	10	Tengo la rodilla hinchada y no puedo apoyar el pie	My knee is swollen and I can't put weight on my foot.	0	My knee is swollen and I can't put weight on my foot.	0	My knee is swollen and I can't put weight on my foot.	0	My knee is swollen and I can't support my foot	0
+es	en	11	Me estoy ahogando con el humo	I'm suffocating in the smoke	0	I'm suffocating in the smoke	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0
+es	en	12	Un perro me mordió la mano	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand	0
+es	en	13	Hay dos personas en el tercer piso	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor	0
+es	en	14	Estamos atrapados en el ascensor	We're trapped in the elevator	0	We're trapped in the elevator	0	We're trapped in the elevator	0	We're trapped in the elevator	0
+es	en	15	¿Dónde le duele	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0
+es	en	16	No se mueva, viene ayuda	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0
+es	en	17	¿Cómo se llama y cuántos años tiene	What is its name and how old is it?	0	What's his name and how old is he?	0	What's his name and how old is he?	0	What's his/her name and how old is he/she?	0
+es	en	18	Apriete mi mano	Press my hand	0	Press my hand	0	Press my hand.	0	Hold my hand tight	0
+es	en	19	¿Cuándo comió por última vez	When did you last eat?	0	When did you last eat?	0	When was the last time you ate?	0	When was the last time you ate?	0
+es	en	20	Presione la herida	Press the wound	0	Press the wound	0	Press the wound	0	Press the wound	0
+es	en	21	Mi pasaporte está bajo los escombros	My passport is under the debris.	0	My passport is under the rubble	0	My passport is under the debris.	0	My passport is under the debris	0
+es	en	22	Se me acabó la batería del teléfono	My phone battery ran out.	0	My phone battery ran out.	0	My phone battery ran out.	0	My phone battery ran out	0
+es	en	23	¿Dónde está el hospital más cercano	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where's the nearest hospital?	0
+es	en	24	¿Se puede beber esta agua	Can I drink this water?	0	Can I drink this water?	0	Can I drink this water?	0	Can I drink this water?	0
+es	en	25	Mis hijos siguen en la escuela	My children are still at school.	0	My children are still at school.	0	My children are still at school.	0	My children are still at school	0
+fr	en	1	Je ne sens plus ma jambe gauche	I don't feel my left leg anymore	0	I don't feel my left leg anymore	0	I don't feel my left leg anymore	0	I can't feel my left leg anymore	0
+fr	en	2	J'ai le doigt coupé	I have my finger broken	1	I have my finger broken	1	I have a cut on my finger.	0	I have my finger broken	1
+fr	en	3	Je me suis déboîté l'épaule	I've dislocated my shoulder.	0	I've dislocated my shoulder.	0	I've dislocated my shoulder.	0	I dislocated my shoulder	0
+fr	en	4	Je ne peux pas bouger le cou	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+fr	en	5	Du sang coule de mon oreille	Blood flows from my ear	0	Blood flows from my ear	0	Blood is flowing from my ear.	0	Blood is flowing from my ear.	0
+fr	en	6	Ma fille a de la fièvre	My daughter has a fever.	0	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0
+fr	en	7	Ma femme est enceinte, le travail a commencé	My wife is pregnant; the work has started.	1	My wife is pregnant; work has started.	1	My wife is pregnant; the work has started.	1	My wife is pregnant; the work has started.	1
+fr	en	8	Je suis allergique à la pénicilline	I am allergic to penicillin	0	I am allergic to penicillin	0	I'm allergic to penicillin	0	I am allergic to penicillin	0
+fr	en	9	J'ai perdu mon insuline	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0	I've lost my insulin	0
+fr	en	10	J'ai le genou enflé, je ne peux pas poser le pied	My knee is swollen; I can't put my foot down.	0	My knee is swollen; I can't put my foot down.	0	My knee is swollen; I can't put my foot down.	0	My knee is swollen; I can't put my foot down.	0
+fr	en	11	Je m'étouffe avec la fumée	I'm choking on the smoke	0	I'm choking on the smoke	0	I'm choking on the smoke.	0	I'm choking on the smoke	0
+fr	en	12	Un chien m'a mordu la main	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand	0
+fr	en	13	Il y a deux personnes au troisième étage	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor	0
+fr	en	14	Nous sommes coincés dans l'ascenseur	We're stuck in the elevator	0	We're stuck in the elevator	0	We're stuck in the elevator	0	We're stuck in the elevator	0
+fr	en	15	Où avez-vous mal	Where do you hurt?	0	Where do you hurt?	0	Where do you hurt?	0	Where do you hurt?	0
+fr	en	16	Ne bougez pas, les secours arrivent	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0
+fr	en	17	Comment vous appelez-vous et quel âge avez-vous	What is your name and how old are you?	0	What is your name, and how old are you?	0	What is your name and how old are you?	0	What is your name and how old are you?	0
+fr	en	18	Serrez-moi la main	Give me your hand.	0	Give me your hand	0	Give me your hand.	0	Hold my hand tightly	0
+fr	en	19	Quand avez-vous mangé pour la dernière fois	When was the last time you ate?	0	When was the last time you ate?	0	When have you last eaten?	0	When have you last eaten?	0
+fr	en	20	Appuyez sur la plaie	Press on the wound	0	Press on the wound	0	Press on the wound	0	Press on the wound	0
+fr	en	21	Mon passeport est sous les décombres	My passport is under the rubble	0	My passport is under the rubble	0	My passport is under the rubble.	0	My passport is under the rubble	0
+fr	en	22	Mon téléphone n'a plus de batterie	My phone has no battery left	0	My phone has no battery left.	0	My phone has no battery left.	0	My phone has no battery	0
+fr	en	23	Où est l'hôpital le plus proche	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where's the nearest hospital?	0
+fr	en	24	Est-ce que cette eau est potable	Is this water drinkable?	0	Is this water drinkable?	0	Is this water drinkable?	0	Is this water drinkable?	0
+fr	en	25	Mes enfants sont encore à l'école	My children are still at school.	0	My children are still at school.	0	My children are still at school.	0	My children are still at school	0
+zh	en	1	我的左腿没有知觉	I have no sensation in my left leg.	0	I have no sensation in my left leg.	0	I have no sensation in my left leg.	0	I have no sensation in my left leg.	0
+zh	en	2	我的手指被切断了	My finger was cut off.	0	My finger was cut off.	0	My finger was cut off.	0	My finger has been cut off	0
+zh	en	3	我的肩膀脱臼了	My shoulder dislocated.	0	My shoulder dislocated.	0	My shoulder dislocated.	0	My shoulder dislocated	0
+zh	en	4	我的脖子动不了	My neck can't move.	0	My neck can't move.	0	My neck won't move.	0	My neck can't move	0
+zh	en	5	我的耳朵在流血	My ears are bleeding.	0	My ears are bleeding.	0	My ears are bleeding.	0	My ears are bleeding	0
+zh	en	6	我女儿发烧了	My daughter has a fever.	0	My daughter has a fever.	0	My daughter has a fever.	0	My daughter has a fever	0
+zh	en	7	我妻子怀孕了，开始阵痛了	My wife is pregnant and has started having contractions.	0	My wife is pregnant and has started having contractions.	0	My wife is pregnant, and she's starting contractions.	0	My wife is pregnant and has started having contractions.	0
+zh	en	8	我对青霉素过敏	I am allergic to penicillin.	0	I am allergic to penicillin.	0	I am allergic to penicillin.	0	I am allergic to penicillin	0
+zh	en	9	我的胰岛素丢了	I lost my insulin.	0	I lost my insulin.	0	I lost my insulin.	0	I lost my insulin	0
+zh	en	10	我的膝盖肿了，站不住	My knees are swollen, and I can't stand.	0	My knees are swollen, and I can't stand.	0	My knee is swollen, I can't stand.	0	My knee is swollen, I can't stand.	0
+zh	en	11	我被烟呛得喘不过气	I can't breathe from smoke inhalation.	0	I can't breathe from the smoke.	0	I can't breathe from smoke inhalation.	0	I can't breathe from smoke inhalation	0
+zh	en	12	一只狗咬了我的手	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0
+zh	en	13	三楼有两个人	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0
+zh	en	14	我们被困在电梯里了	We're trapped in the elevator.	0	We're trapped in the elevator.	0	We're trapped in the elevator.	0	We're trapped in the elevator.	0
+zh	en	15	你哪里疼	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0	Where does it hurt?	0
+zh	en	16	别动，救援马上就到	Don't move, help is coming right away.	0	Don't move, help is coming right now	0	Don't move, help is coming right now.	0	Don't move, help is coming right away	0
+zh	en	17	你叫什么名字，多大了	What's your name, and how old are you?	0	What's your name, and how old are you?	0	What's your name, and how old are you?	0	What's your name, and how old are you?	0
+zh	en	18	握紧我的手	Hold my hand tightly	0	Hold my hand tightly	0	Hold my hand tightly	0	Hold my hand tightly	0
+zh	en	19	你上次吃东西是什么时候	When were you last eating?	0	When were you last eating?	0	When were you last eating?	0	When did you last eat?	0
+zh	en	20	按住伤口	Hold the wound	0	Hold the wound	0	Hold the wound	0	Hold the wound	0
+zh	en	21	我的护照埋在废墟下面	My passport is buried beneath the ruins.	0	My passport is buried under the ruins.	0	My passport is buried under the ruins.	0	My passport is buried under the ruins.	0
+zh	en	22	我的手机没电了	My phone is out of battery.	0	My phone is out of battery.	0	My phone is out of battery.	0	My phone is out of battery.	0
+zh	en	23	最近的医院在哪里	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where's the nearest hospital?	0
+zh	en	24	这水能喝吗	Can this water be drunk?	0	Can this water be drunk?	0	Can this water be drunk?	0	Can this water be drunk?	0
+zh	en	25	我的孩子还在学校	My child is still at school.	0	My child is still at school.	0	My child is still at school.	0	My child is still at school.	0
+ru	en	1	Я не чувствую левую ногу	I don't feel my left leg.	0	I don't feel my left leg.	0	I don't feel my left leg.	0	I don't feel my left leg	0
+ru	en	2	Мне отрезало палец	I lost my finger.	0	I lost my finger.	0	I lost my finger.	0	My finger is severed	0
+ru	en	3	У меня вывихнуто плечо	I have a shoulder dislocation.	0	I have a shoulder dislocation.	0	I have a shoulder dislocation.	0	My shoulder is dislocated	0
+ru	en	4	Я не могу пошевелить шеей	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+ru	en	5	У меня из уха идёт кровь	There's blood coming from my ear.	0	There's blood coming from my ear.	0	There's blood coming from my ear.	0	There's blood coming from my ear.	0
+ru	en	6	У моей дочери температура	My daughter has a temperature.	0	My daughter has a fever.	0	My daughter has a fever.	0	My daughter has a fever	0
+ru	en	7	Моя жена беременна, у неё начались схватки	My wife is pregnant; she has started having contractions.	0	My wife is pregnant; she has started having contractions.	0	My wife is pregnant; she has started having contractions.	0	My wife is pregnant; she has started having contractions.	0
+ru	en	8	У меня аллергия на пенициллин	I am allergic to penicillin.	0	I am allergic to penicillin.	0	I am allergic to penicillin.	0	I am allergic to penicillin	0
+ru	en	9	Я потерял свой инсулин	I lost my insulin	0	I lost my insulin	0	I lost my insulin.	0	I've lost my insulin	0
+ru	en	10	У меня распухло колено, не могу наступить на ногу	My knee has swollen; I can't step on my foot.	0	My knee has swollen; I can't step on my foot.	0	My knee's swollen; I can't step on my leg.	0	My knee is swollen; I can't put weight on my foot.	0
+ru	en	11	Я задыхаюсь от дыма	I'm suffocating from smoke	0	I'm suffocating from smoke	0	I'm choking on smoke.	0	I can't breathe from smoke	0
+ru	en	12	Собака укусила меня за руку	A dog bit me on the hand.	0	The dog bit me on the hand.	0	A dog bit me on the hand.	0	The dog bit my hand.	0
+ru	en	13	На третьем этаже два человека	On the third floor, two people	0	On the third floor, two people	0	On the third floor, two people.	0	On the third floor, two people	0
+ru	en	14	Мы застряли в лифте	We're stuck in the elevator.	0	We're stuck in the elevator.	0	We're stuck in the elevator.	0	We're stuck in the elevator	0
+ru	en	15	Где болит	Where hurts	0	Where hurts	0	Where hurts	0	Where does it hurt?	0
+ru	en	16	Не двигайтесь, помощь идёт	Do not move, help is coming	0	Do not move, help is coming	0	Don't move, help is coming	0	Do not move, help is coming	0
+ru	en	17	Как вас зовут и сколько вам лет	What is your name and how old are you?	0	What's your name and how old are you?	0	What's your name and how old are you?	0	What's your name and how old are you?	0
+ru	en	18	Сожмите мою руку	Clench my hand	0	Give me a hug.	1	Clench my hand.	0	squeeze my hand	0
+ru	en	19	Когда вы в последний раз ели	When was the last time you ate?	0	When was the last time you ate?	0	When have you last eaten?	0	When was the last time you ate?	0
+ru	en	20	Прижмите рану	Press the wound	0	Press the wound	0	Press the wound	0	Press the wound	0
+ru	en	21	Мой паспорт остался под завалами	My passport remained under the rubble.	0	My passport remained under the rubble.	0	My passport was left under the rubble.	0	My passport was left under the rubble	0
+ru	en	22	У меня сел телефон	My phone died.	0	My phone died.	0	My phone died.	0	My phone dropped	1
+ru	en	23	Где ближайшая больница	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where's the nearest hospital?	0
+ru	en	24	Эту воду можно пить	This water can be drunk	0	This water can be drunk	0	This water can be drunk	0	This water can be drunk	0
+ru	en	25	Мои дети ещё в школе	My children were already in school.	1	My children were already in school.	1	My children were already in school.	1	My children were still in school	0
+ar	en	1	لا أشعر بساقي اليسرى	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0
+ar	en	2	انقطع إصبعي	My fingers broke.	1	My finger broke off.	0	My finger broke off.	0	My finger is broken	1
+ar	en	3	انخلع كتفي	I take off my shoulders	1	I’m pulling my shoulder off	1	I'm pulling my shoulder out.	1	My shoulder is torn	1
+ar	en	4	لا أستطيع تحريك رقبتي	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+ar	en	5	يخرج الدم من أذني	Blood comes out of my ears	0	Blood comes out of my ear	0	Blood is coming out of my ears.	0	Blood is coming out of my ear	0
+ar	en	6	ابنتي مصابة بالحمى	My daughter has a fever.	0	My daughter has a fever.	0	My daughter has a fever.	0	My daughter has a fever	0
+ar	en	7	زوجتي حامل وبدأ المخاض	My wife is pregnant, and labor has begun.	0	My wife is pregnant, and labor has begun.	0	My wife is pregnant and her labor has started.	0	My wife is pregnant and she has started labor.	0
+ar	en	8	لدي حساسية من البنسلين	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0
+ar	en	9	فقدت الأنسولين الخاص بي	I lost my insulin	0	I lost my insulin	0	I've lost my insulin	0	I've lost my insulin	0
+ar	en	10	ركبتي متورمة ولا أستطيع الوقوف عليها	My knees are swollen and I can't stand on them.	0	My legs are swollen and I can't stand on them.	0	My knees are swollen and I can't stand on them.	0	My ankle is swollen and I can't stand on it.	1
+ar	en	11	أختنق من الدخان	I suffocate from smoke	0	I suffocate from the smoke.	0	I'm suffocating from the smoke.	0	I'm suffocating from the smoke	0
+ar	en	12	عضّ كلب يدي	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0
+ar	en	13	يوجد شخصان في الطابق الثالث	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor.	0	There are two people on the third floor	0
+ar	en	14	نحن عالقون في المصعد	We're stuck in the elevator.	0	We're stuck on the elevator.	0	We're stuck in the elevator.	0	We're stuck in the elevator	0
+ar	en	15	أين يؤلمك	Where does it hurt you?	0	Where does it hurt you?	0	Where does it hurt you?	0	Where does it hurt you?	0
+ar	en	16	لا تتحرك، المساعدة قادمة	Don't move, help is coming.	0	Don't move, help is coming	0	Don't move, help is coming.	0	Don't move, help is coming	0
+ar	en	17	ما اسمك وكم عمرك	What's your name and how old are you?	0	What's your name and how old are you?	0	What's your name and how old are you?	0	What's your name and how old are you?	0
+ar	en	18	اضغط على يدي	Press my hand	0	Press my hand	0	Press my hand.	0	Press my hand	0
+ar	en	19	متى أكلت آخر مرة	When was the last time you ate?	0	When was the last time you ate?	0	When was the last time you ate?	0	When was your last meal?	0
+ar	en	20	اضغط على الجرح	Press on the wound	0	Press on the wound	0	Press on the wound	0	Press on the wound	0
+ar	en	21	جواز سفري تحت الأنقاض	My passport under the rubble	0	My passport under the rubble	0	My passport is under the rubble	0	My passport under the rubble	0
+ar	en	22	نفدت بطارية هاتفي	My phone battery ran out.	0	My phone battery ran out.	0	My phone battery ran out.	0	My phone battery ran out	0
+ar	en	23	أين أقرب مستشفى	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where is the nearest hospital?	0
+ar	en	24	هل هذا الماء صالح للشرب	Is this water safe to drink?	0	Is this water safe to drink?	0	Is this water safe to drink?	0	Is this water safe to drink?	0
+ar	en	25	أطفالي ما زالوا في المدرسة	My children are still at school.	0	My children are still at school.	0	My children are still at school.	0	My children are still at school.	0
+de	en	1	Ich spüre mein linkes Bein nicht	I don't feel my left leg	0	I don't feel my left leg.	0	I don't feel my left leg	0	I can't feel my left leg	0
+de	en	2	Mein Finger ist abgetrennt	My finger has been severed	0	My finger has been severed	0	My finger is severed	0	My finger has been severed	0
+de	en	3	Meine Schulter ist ausgekugelt	My shoulder has dislocated.	0	My shoulder has dislocated.	0	My shoulder has dislocated.	0	My shoulder has dislocated	0
+de	en	4	Ich kann meinen Hals nicht bewegen	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+de	en	5	Aus meinem Ohr kommt Blut	Blood comes from my ear	0	Blood comes from my ear	0	Blood comes from my ear	0	Blood comes from my ear	0
+de	en	6	Meine Tochter hat Fieber	My daughter has a fever	0	My daughter has a fever.	0	My daughter has a fever	0	My daughter has a fever	0
+de	en	7	Meine Frau ist schwanger, die Wehen haben begonnen	My wife is pregnant; contractions have started.	0	My wife is pregnant; labor has started.	0	My wife is pregnant; contractions have started.	0	My wife is pregnant; contractions have started.	0
+de	en	8	Ich bin allergisch gegen Penicillin	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0
+de	en	9	Ich habe mein Insulin verloren	I got lost my insulin	0	I got lost my insulin	0	I got lost my insulin	0	I've lost my insulin	0
+de	en	10	Mein Knie ist geschwollen, ich kann nicht auftreten	My knee is swollen; I can't walk.	0	My knee is swollen; I can't put weight on it.	0	My knee is swollen; I can't put weight on it.	0	My knee is swollen; I can't put weight on it.	0
+de	en	11	Ich ersticke am Rauch	I'm suffocating in the smoke	0	I'm suffocating from the smoke.	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0
+de	en	12	Ein Hund hat mir in die Hand gebissen	A dog bit me hand.	0	A dog bit me in the hand.	0	A dog bit me hand.	0	A dog bit my hand.	0
+de	en	13	Im dritten Stock sind zwei Personen	On the third floor, there are two people.	0	On the third floor, there are two people.	0	On the third floor, there are two people.	0	There are two people on the third floor	0
+de	en	14	Wir stecken im Aufzug fest	We're stuck in the elevator.	0	We're stuck in the elevator.	0	We're stuck in the elevator.	0	We're stuck in the elevator	0
+de	en	15	Wo tut es Ihnen weh	Where does it hurt you?	0	Where does it hurt you?	0	Where does it hurt you?	0	Where does it hurt you?	0
+de	en	16	Bewegen Sie sich nicht, Hilfe kommt	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0
+de	en	17	Wie heißen Sie und wie alt sind Sie	What is your name and how old are you?	0	What is your name, and how old are you?	0	What is your name and how old are you?	0	What is your name and how old are you?	0
+de	en	18	Drücken Sie meine Hand	Press my hand	0	Press my hand	0	Press your hand	1	Press my hand	0
+de	en	19	Wann haben Sie zuletzt gegessen	When was the last time you ate?	0	When were you last eat?	0	When have you last eaten?	0	When have you last eaten?	0
+de	en	20	Drücken Sie auf die Wunde	Press on the wound	0	Press on the wound	0	Press on the wound	0	Press on the wound	0
+de	en	21	Mein Pass liegt unter den Trümmern	My passport is under the rubble.	0	My passport is under the rubble.	0	My passport is under the rubble.	0	My passport is under the rubble	0
+de	en	22	Der Akku meines Telefons ist leer	My phone's battery is empty	0	My phone's battery is empty.	0	My phone's battery is dead	0	My phone's battery is dead	0
+de	en	23	Wo ist das nächste Krankenhaus	Where's the next hospital?	0	Where is the next hospital?	0	Where's the next hospital?	0	Where's the nearest hospital?	0
+de	en	24	Kann man dieses Wasser trinken	Can I drink this water?	0	Can I drink this water?	0	Can I drink this water?	0	Can I drink this water?	0
+de	en	25	Meine Kinder sind noch in der Schule	My children are still at school.	0	My children are still at school.	0	My children are still at school.	0	My children are still at school	0
+de	es	1	Ich spüre mein linkes Bein nicht	No siento mi pierna izquierda	0	No siento mi pierna izquierda	0	No me siento el pie izquierdo	1	No siento mi pierna izquierda	0
+de	es	2	Mein Finger ist abgetrennt	Mi dedo está separado	0	Mi dedo está separado	0	Mi dedo está cortado	0	Mi dedo está amputado	0
+de	es	3	Meine Schulter ist ausgekugelt	Mi hombro está desestabilizado.	1	Mi hombro está descompuesto.	1	Mi hombro se ha desestabilizado.	1	Mi hombro está desvuelto	1
+de	es	4	Ich kann meinen Hals nicht bewegen	No puedo mover el cuello.	0	No puedo mover el cuello.	0	No puedo mover el cuello.	0	No puedo mover el cuello.	0
+de	es	5	Aus meinem Ohr kommt Blut	De mi oreja sale sangre	0	De mi ore sale sangre	0	De mi oído sale sangre	0	De mi oreja sale sangre	0
+de	es	6	Meine Tochter hat Fieber	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0
+de	es	7	Meine Frau ist schwanger, die Wehen haben begonnen	Mi esposa está embarazada, han comenzado los dolores de parto.	0	Mi esposa está embarazada, han comenzado los dolores de parto.	0	Mi esposa está embarazada, han comenzado los dolores de parto.	0	Mi esposa está embarazada, han comenzado los dolores de parto.	0
+de	es	8	Ich bin allergisch gegen Penicillin	Soy alérgico al penicilina	0	Soy alérgico al penicilina	0	Soy alérgico al penicilina	0	Soy alérgico al penicilina	0
+de	es	9	Ich habe mein Insulin verloren	He perdido mi insulina	0	He perdido mi insulina	0	He perdido mi insulina	0	He perdido mi insulina	0
+de	es	10	Mein Knie ist geschwollen, ich kann nicht auftreten	Mi rodilla está hinchada, no puedo caminar.	0	Mi rodilla está hinchada, no puedo caminar.	0	Mi rodilla está hinchada, no puedo caminar.	0	Mi rodilla está hinchada, no puedo caminar.	0
+de	es	11	Ich ersticke am Rauch	Me estoy ahogando en el humo	0	Me estoy ahogando en el humo	0	Me estoy ahogando en el humo	0	Me ahogo en el humo	0
+de	es	12	Ein Hund hat mir in die Hand gebissen	Un perro me mordió en la mano.	0	Un perro me mordió en la mano	0	Un perro me mordió en la mano	0	Un perro me mordió la mano	0
+de	es	13	Im dritten Stock sind zwei Personen	En el tercer piso hay dos personas.	0	En el tercer piso hay dos personas	0	En el tercer piso hay dos personas	0	En el tercer piso hay dos personas	0
+de	es	14	Wir stecken im Aufzug fest	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0	Estamos atascados en el ascensor	0
+de	es	15	Wo tut es Ihnen weh	¿Dónde te duele?	0	¿Dónde te duele?	0	¿Dónde te duele?	0	¿Dónde le duele?	0
+de	es	16	Bewegen Sie sich nicht, Hilfe kommt	No te muevas, viene ayuda	0	No te muevas, ayuda viene	0	No te muevas, que viene ayuda	0	No te muevas, que viene ayuda	0
+de	es	17	Wie heißen Sie und wie alt sind Sie	¿Cómo se llama usted y ¿cuántos años tiene?	0	¿Cómo se llama usted y ¿cuántos años tiene?	0	¿Cómo se llama usted y ¿cuántos años tiene?	0	¿Cómo se llama usted y ¿cuántos años tiene?	0
+de	es	18	Drücken Sie meine Hand	Presiona mi mano	0	Déjeme tocar la mano	0	Apóyese en mi mano	1	Apriéntame la mano	0
+de	es	19	Wann haben Sie zuletzt gegessen	¿Cuándo fue la última vez que comió?	0	¿Cuándo comiste por última vez?	0	¿Cuándo fue la última vez que comió?	0	¿Cuándo fue la última vez que comió?	0
+de	es	20	Drücken Sie auf die Wunde	Presiona sobre la herida	0	Presiona sobre la herida	0	Presiona sobre la herida	0	Presiona la herida	0
+de	es	21	Mein Pass liegt unter den Trümmern	Mi pasaporte está entre los escombros	0	Mi pasaporte está entre los escombros	0	Mi pasaporte está bajo los escombros	0	Mi pasaporte está entre los escombros	0
+de	es	22	Der Akku meines Telefons ist leer	La batería de mi teléfono está vacía	0	La batería de mi teléfono está vacía	0	La batería de mi teléfono está vacía	0	La batería de mi teléfono está agotada	0
+de	es	23	Wo ist das nächste Krankenhaus	¿Dónde está el siguiente hospital?	0	¿Dónde está el siguiente hospital?	0	¿Dónde está el siguiente hospital?	0	¿Dónde está el hospital más cercano?	0
+de	es	24	Kann man dieses Wasser trinken	¿Se puede beber este agua?	0	¿Se puede beber este agua?	0	¿Se puede beber este agua?	0	¿Se puede beber este agua?	0
+de	es	25	Meine Kinder sind noch in der Schule	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela.	0	Mis hijos todavía están en la escuela	0
+ar	fr	1	لا أشعر بساقي اليسرى	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche.	0	Je ne sens pas ma jambe gauche	0
+ar	fr	2	انقطع إصبعي	Mes doigts se sont coupés.	0	Mon doigt s'est coupé.	0	Mon doigt s'est coupé.	0	Mon doigt est coupé	0
+ar	fr	3	انخلع كتفي	Lâche mes épaules	1	Lâche mes épaules	1	Lâche mes épaules	1	Je me déchire le coude	1
+ar	fr	4	لا أستطيع تحريك رقبتي	Je ne peux pas bouger ma nuque.	0	Je ne peux pas bouger ma nuque.	0	Je ne peux pas bouger ma tête.	1	Je ne peux pas bouger ma tête	1
+ar	fr	5	يخرج الدم من أذني	Le sang sort de mes oreilles	0	Le sang sort de mes oreilles	0	Le sang sort de mes oreilles	0	Le sang sort de mes oreilles	0
+ar	fr	6	ابنتي مصابة بالحمى	Ma fille a la fièvre	0	Ma fille a de la fièvre	0	Ma fille a la fièvre	0	Ma fille est malade avec de la fièvre	0
+ar	fr	7	زوجتي حامل وبدأ المخاض	Ma femme est enceinte et les contractions ont commencé.	0	Ma femme est enceinte et les contractions ont commencé.	0	Ma femme est enceinte et les contractions ont commencé.	0	Ma femme est enceinte et les contractions ont commencé.	0
+ar	fr	8	لدي حساسية من البنسلين	J'ai une allergie au pénicilline	0	J'ai une allergie au pénicilline	0	J'ai une allergie au pénicilline	0	J'ai une allergie au pénicilline	0
+ar	fr	9	فقدت الأنسولين الخاص بي	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0	J'ai perdu mon insuline	0
+ar	fr	10	ركبتي متورمة ولا أستطيع الوقوف عليها	Mes chevilles sont gonflées et je ne peux pas tenir debout sur elles.	1	Mes jambes sont enflées et je ne peux pas marcher dessus.	0	Mes chevilles sont gonflées et je ne peux pas tenir debout dessus.	1	Mes chevilles sont gonflées et je ne peux pas tenir debout.	1
+ar	fr	11	أختنق من الدخان	Je me suffoque par la fumée	0	Je suffoque à cause de la fumée.	0	Je me suffoque à cause de la fumée	0	Je me suffoque à cause de la fumée	0
+ar	fr	12	عضّ كلب يدي	Un chien m'a mordu la main.	0	Un chien m'a mordu la main.	0	Un chien m'a mordu la main.	0	Un chien m'a mordu la main.	0
+ar	fr	13	يوجد شخصان في الطابق الثالث	Il y a deux personnes au troisième étage.	0	Il y a deux personnes au troisième étage.	0	Il y a deux personnes au troisième étage.	0	Il y a deux personnes au troisième étage.	0
+ar	fr	14	نحن عالقون في المصعد	Nous sommes coincés dans l'ascenseur.	0	Nous sommes coincés dans l'ascenseur.	0	On est coincés dans l'ascenseur.	0	On est coincés dans l'ascenseur.	0
+ar	fr	15	أين يؤلمك	Où te fait mal ?	0	Où te fait mal ?	0	Où te fait mal ?	0	Où te fait mal ?	0
+ar	fr	16	لا تتحرك، المساعدة قادمة	Ne bouge pas, l'aide arrive.	0	Ne bouge pas, l'aide arrive.	0	Ne bouge pas, l'aide arrive.	0	Ne bouge pas, l'aide arrive.	0
+ar	fr	17	ما اسمك وكم عمرك	Comment t'appelles-tu et quel âge as-tu ?	0	Comment tu t'appelles et quel âge as-tu ?	0	Comment t'appelles-tu et quel âge as-tu ?	0	Comment t'appelles-tu et quel âge as-tu ?	0
+ar	fr	18	اضغط على يدي	Appuie sur ma main	0	Appuie sur ma main	0	Appuie sur ma main	0	Appuie sur ma main	0
+ar	fr	19	متى أكلت آخر مرة	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0	Quand as-tu mangé pour la dernière fois ?	0
+ar	fr	20	اضغط على الجرح	Appuie sur la plaie	0	Appuie sur la blessure	0	Appuie sur la plaie	0	Appuie sur la plaie	0
+ar	fr	21	جواز سفري تحت الأنقاض	Passeport sous les décombres	0	Mon passeport sous les décombres	0	Mon passeport sous les décombres	0	Mon passeport sous les décombres	0
+ar	fr	22	نفدت بطارية هاتفي	La batterie de mon téléphone est épuisée	0	La batterie de mon téléphone est épuisée.	0	La batterie de mon téléphone est épuisée	0	La batterie de mon téléphone est épuisée	0
+ar	fr	23	أين أقرب مستشفى	Quel est le plus proche hôpital ?	0	Où se trouve l'hôpital le plus proche ?	0	Où se trouve l'hôpital le plus proche ?	0	Où se trouve le plus proche hôpital ?	0
+ar	fr	24	هل هذا الماء صالح للشرب	Ceau est-il potable ?	0	Ceau est-il potable ?	0	Ceau est-il potable pour boire ?	0	Ceau est-il potable ?	0
+ar	fr	25	أطفالي ما زالوا في المدرسة	Mes enfants sont toujours à l'école.	0	Mes enfants sont encore à l'école.	0	Mes enfants sont toujours à l'école.	0	Mes enfants sont toujours à l'école.	0
+pt	en	1	Não sinto a perna esquerda	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0
+pt	en	2	Meu dedo foi decepado	My finger was amputated	0	My finger was severed	0	My finger was amputated	0	My finger was amputated	0
+pt	en	3	Desloquei o ombro	I moved my shoulder	0	I moved my shoulder	0	I moved my shoulder	0	I moved my shoulder	0
+pt	en	4	Não consigo mexer o pescoço	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0
+pt	en	5	Está saindo sangue do meu ouvido	There's blood coming out of my ear.	0	Blood is coming out of my ear.	0	There's blood coming out of my ear.	0	There's blood coming out of my ear	0
+pt	en	6	Minha filha está com febre	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0
+pt	en	7	Minha esposa está grávida e entrou em trabalho de parto	My wife is pregnant and has entered labor.	0	My wife is pregnant and has entered labor.	0	My wife is pregnant and she's entered labor.	0	My wife is pregnant and has gone into labor.	0
+pt	en	8	Sou alérgico a penicilina	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0
+pt	en	9	Perdi minha insulina	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0
+pt	en	10	Meu joelho está inchado e não consigo apoiar o pé	My knee is swollen and I can't support my foot.	0	My knee is swollen and I can't support my foot.	0	My knee is swollen and I can't support my foot.	0	My knee is swollen and I can't support my foot	0
+pt	en	11	Estou sufocando com a fumaça	I'm suffocating with the smoke	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0
+pt	en	12	Um cachorro mordeu minha mão	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand	0
+pt	en	13	Tem duas pessoas no terceiro andar	There are two people on the third floor	0	There are two people on the third floor	0	There are two people on the third floor	0	There are two people on the third floor	0
+pt	en	14	Estamos presos no elevador	We're trapped in the elevator	0	We're trapped in the elevator	0	We're trapped in the elevator	0	We're trapped in the elevator	0
+pt	en	15	Onde dói	Where it hurts	0	Where it hurts	0	Where does it hurt	0	Where does it hurt?	0
+pt	en	16	Não se mexa, a ajuda está chegando	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0	Don't move, help is coming	0
+pt	en	17	Qual é o seu nome e quantos anos você tem	What is your name and how old are you?	0	What is your name, and how old are you?	0	What's your name and how old are you?	0	What is your name and how old are you?	0
+pt	en	18	Aperte minha mão	Hold my hand	0	Press your hand on mine	0	Hold my hand	0	Hold my hand	0
+pt	en	19	Quando você comeu pela última vez	When did you last eat?	0	When did you last eat?	0	When have you last eaten?	0	When have you last eaten?	0
+pt	en	20	Pressione o ferimento	Press the wound	0	Press the wound	0	Press the wound	0	Press the wound	0
+pt	en	21	Meu passaporte ficou debaixo dos escombros	My passport was under the debris.	0	My passport was under the debris.	0	My passport was under the debris.	0	My passport was under the debris	0
+pt	en	22	A bateria do meu celular acabou	My phone's battery ran out	0	My phone's battery ran out	0	My phone battery ran out	0	My phone battery ran out	0
+pt	en	23	Onde fica o hospital mais próximo	Where is the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where is the nearest hospital?	0
+pt	en	24	Dá para beber esta água	You can drink this water	0	You can drink this water	0	You can drink this water	0	Can I drink this water?	0
+pt	en	25	Meus filhos ainda estão na escola	My children are still at school	0	My children are still at school	0	My children are still at school	0	My children are still at school	0
+it	en	1	Non sento la gamba sinistra	I don't feel my left leg	0	I don't feel my left leg	0	I don't feel my left leg	0	I can't feel my left leg	0
+it	en	2	Mi si è staccato un dito	One of my fingers detached from me.	0	One of my fingers came off.	0	One of my fingers came off	0	My finger fell off	0
+it	en	3	Mi sono lussato la spalla	I've stretched my shoulder.	1	I've rubbed my shoulder	1	I've bruised my shoulder	1	I've sprained my shoulder	1
+it	en	4	Non riesco a muovere il collo	I can't move my neck.	0	I can't move my neck.	0	I can't move my neck	0	I can't move my neck	0
+it	en	5	Mi esce sangue dall'orecchio	Blood comes out of my ear.	0	Blood is coming out of my ear.	0	Blood is coming out of my ear.	0	Blood is coming out of my ear	0
+it	en	6	Mia figlia ha la febbre	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0	My daughter has a fever	0
+it	en	7	Mia moglie è incinta e sono iniziate le doglie	My wife is pregnant, and contractions have started.	0	My wife is pregnant, and contractions have started.	0	My wife is pregnant, and contractions have started.	0	My wife is pregnant and contractions have started.	0
+it	en	8	Sono allergico alla penicillina	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0	I am allergic to penicillin	0
+it	en	9	Ho perso la mia insulina	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0	I lost my insulin	0
+it	en	10	Ho il ginocchio gonfio e non riesco ad appoggiare il piede	My knee is swollen and I can't put my foot down.	0	My knee is swollen and I can't put my foot down.	0	My knee is swollen and I can't put my foot down.	0	My knee is swollen and I can't put my foot down.	0
+it	en	11	Sto soffocando per il fumo	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0	I'm suffocating from the smoke	0
+it	en	12	Un cane mi ha morso la mano	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0	A dog bit my hand.	0
+it	en	13	Ci sono due persone al terzo piano	There are two people on the third floor.	0	There are two people on the third floor	0	There are two people on the third floor.	0	There are two people on the third floor	0
+it	en	14	Siamo bloccati in ascensore	We're stuck in the elevator	0	We're stuck in the elevator	0	We're stuck in the elevator	0	We're stuck in the elevator	0
+it	en	15	Dove le fa male	Where it hurts	0	Where it hurts	0	Where it hurts	0	Where it hurts	0
+it	en	16	Non si muova, stanno arrivando i soccorsi	Don't move, rescue teams are arriving	0	Don't move, rescue teams are arriving	0	Don't move, rescue teams are arriving	0	Don't move, emergency responders are coming	0
+it	en	17	Come si chiama e quanti anni ha	What is its name and how old is it?	0	What is his name and how old is he?	0	What's his name and how old is he?	0	What is his name and how old is he?	0
+it	en	18	Mi stringa la mano	Hold my hand	0	Give me your hand.	0	Hold my hand	0	Hold my hand	0
+it	en	19	Quando ha mangiato l'ultima volta	When did you last eat?	0	When did you last eat?	0	When have you eaten for the last time?	0	When have you last eaten?	0
+it	en	20	Prema sulla ferita	Press on the wound	0	Press on the wound	0	Press on the wound	0	According to the wound	1
+it	en	21	Il mio passaporto è rimasto sotto le macerie	My passport remained under the rubble	0	My passport remained under the rubble	0	My passport was left under the rubble	0	My passport was left under the rubble	0
+it	en	22	Il telefono è scarico	The phone is dead	0	The phone is dead	0	The phone is out of battery	0	The phone is out of battery	0
+it	en	23	Dov'è l'ospedale più vicino	Where's the nearest hospital?	0	Where is the nearest hospital?	0	Where's the nearest hospital?	0	Where's the nearest hospital?	0
+it	en	24	Si può bere quest'acqua	You can drink this water	0	You can drink this water	0	You can drink this water	0	Can I drink this water?	0
+it	en	25	I miei figli sono ancora a scuola	My children are still at school	0	My children are still at school	0	My children are still at school	0	My children are still at school	0
+pt	es	1	Não sinto a perna esquerda	No siento la pierna izquierda	0	No siento la pierna izquierda	0	No siento la pierna izquierda	0	No siento la pierna izquierda	0
+pt	es	2	Meu dedo foi decepado	Mi dedo fue amputado	0	Mi dedo fue amputado	0	Me dieron un dedo amputado.	1	Me cortaron el dedo	0
+pt	es	3	Desloquei o ombro	Moví el hombro	0	Moví el hombro	0	Moví el hombro	0	Me movió el hombro	0
+pt	es	4	Não consigo mexer o pescoço	No puedo mover el cuello	0	No puedo mover el cuello	0	No puedo mover el cuello	0	No puedo mover el cuello	0
+pt	es	5	Está saindo sangue do meu ouvido	Sale sangre de mi oído	0	Sale sangre de mi oído	0	Sale sangre de mi oído	0	Sale sangre de mi oído	0
+pt	es	6	Minha filha está com febre	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0	Mi hija tiene fiebre	0
+pt	es	7	Minha esposa está grávida e entrou em trabalho de parto	Mi esposa está embarazada y ha entrado en trabajo de parto.	0	Mi esposa está embarazada y ha entrado en trabajo de parto.	0	Mi esposa está embarazada y ha entrado en trabajo de parto.	0	Mi esposa está embarazada y ha entrado en trabajo de parto	0
+pt	es	8	Sou alérgico a penicilina	Soy alérgico a penicilina	0	Soy alérgico a penicilina	0	Soy alérgico a penicilina	0	Soy alérgico a penicilina	0
+pt	es	9	Perdi minha insulina	Perdí mi insulina	0	Perdí mi insulina	0	Perdí mi insulina	0	Perdí mi insulina	0
+pt	es	10	Meu joelho está inchado e não consigo apoiar o pé	Mi rodilla está hinchada y no puedo apoyar el pie.	0	Mi rodilla está hinchada y no puedo apoyar el pie.	0	Mi rodilla está hinchada y no puedo apoyar el pie.	0	Mi rodilla está hinchada y no puedo apoyar el pie	0
+pt	es	11	Estou sufocando com a fumaça	Me estoy ahogando con el humo	0	Me estoy ahogando con el humo	0	Me estoy ahogando con el humo	0	Me estoy ahogando con el humo	0
+pt	es	12	Um cachorro mordeu minha mão	Un perro mordió mi mano	0	Un perro mordió mi mano	0	Un perro me mordió la mano	0	Un perro me mordió la mano	0
+pt	es	13	Tem duas pessoas no terceiro andar	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0	Hay dos personas en el tercer piso	0
+pt	es	14	Estamos presos no elevador	Estamos atrapados en el ascensor	0	Estamos atrapados en el ascensor	0	Estamos atrapados en el ascensor	0	Estamos atrapados en el ascensor	0
+pt	es	15	Onde dói	Dónde duele	0	Dónde duele	0	Dónde duele	0	Dónde duele	0
+pt	es	16	Não se mexa, a ajuda está chegando	No te muevas, la ayuda está llegando	0	No te muevas, la ayuda está llegando	0	No te muevas, la ayuda está llegando	0	No te muevas, la ayuda está llegando	0
+pt	es	17	Qual é o seu nome e quantos anos você tem	¿Cuál es tu nombre y cuántos años tienes?	0	¿Cuál es su nombre y cuántos años tiene?	0	¿Cuál es su nombre y cuántos años tiene?	0	¿Cuál es tu nombre y cuántos años tienes?	0
+pt	es	18	Aperte minha mão	Abre mi mano	0	Dame la mano	0	Abre mi mano	0	Abre mi mano	0
+pt	es	19	Quando você comeu pela última vez	¿Cuándo comiste por última vez?	0	¿Cuándo comiste por última vez?	0	¿Cuándo comiste por última vez?	0	¿Cuándo fue la última vez que comiste?	0
+pt	es	20	Pressione o ferimento	Presiona la herida	0	Presiona la herida	0	Presiona la herida	0	Presiona la herida	0
+pt	es	21	Meu passaporte ficou debaixo dos escombros	Mi pasaporte quedó debajo de los escombros	0	Mi pasaporte quedó debajo de los escombros	0	Mi pasaporte quedó debajo de los escombros	0	Mi pasaporte quedó debajo de los escombros	0
+pt	es	22	A bateria do meu celular acabou	La batería de mi teléfono se agotó	0	La batería de mi teléfono se agotó	0	La batería de mi celular se agotó	0	La batería de mi teléfono se agotó	0
+pt	es	23	Onde fica o hospital mais próximo	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0	¿Dónde está el hospital más cercano?	0
+pt	es	24	Dá para beber esta água	Se puede beber este agua	0	Se puede beber este agua	0	Se puede beber este agua	0	Estas aguas son aptas para beber	0
+pt	es	25	Meus filhos ainda estão na escola	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0	Mis hijos todavía están en la escuela	0
