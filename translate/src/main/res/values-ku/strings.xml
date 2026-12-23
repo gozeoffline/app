@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Amade ye, bê înternet dixebite.</string>
-    <string name="translate_no_model">Modela wergerê tune: destpêka Goze → Model û parvekirin → Îthal bike.</string>
+    <string name="translate_no_model">Modela wergerê tune: destpêka Goze → Model û parvekirin → Dakêşe / Îthal bike.</string>
     <string name="translate_text_too_long">Nivîs pir dirêj e; parçe bike û biceribîne.</string>
     <string name="translate_failed">Nehat wergerandin (çewtî %1$d).</string>
     <string name="translate_finished">Qediya: %1$.1f ç (beşa yekem %2$.1f ç)</string>

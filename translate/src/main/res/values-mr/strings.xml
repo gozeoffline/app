@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">तयार आहे, इंटरनेटशिवाय चालते.</string>
-    <string name="translate_no_model">भाषांतर मॉडेल नाही: Goze मुख्यपृष्ठ → मॉडेल आणि शेअरिंग → आयात करा.</string>
+    <string name="translate_no_model">भाषांतर मॉडेल नाही: Goze मुख्यपृष्ठ → मॉडेल आणि शेअरिंग → डाउनलोड करा / आयात करा.</string>
     <string name="translate_text_too_long">मजकूर खूप लांब आहे; त्याचे भाग करून पाहा.</string>
     <string name="translate_failed">भाषांतर करता आले नाही (त्रुटी %1$d).</string>
     <string name="translate_finished">पूर्ण: %1$.1f से (पहिला भाग %2$.1f से)</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Handa na, gumagana kahit walang internet.</string>
-    <string name="translate_no_model">Walang model sa pagsasalin: home ng Goze → Mga model at pagbabahagi → I-import.</string>
+    <string name="translate_no_model">Walang model sa pagsasalin: home ng Goze → Mga model at pagbabahagi → I-download / I-import.</string>
     <string name="translate_text_too_long">Masyadong mahaba ang teksto; subukang hatiin ito.</string>
     <string name="translate_failed">Hindi maisalin (error %1$d).</string>
     <string name="translate_finished">Tapos na: %1$.1f s (unang bahagi %2$.1f s)</string>

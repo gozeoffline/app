@@ -102,7 +102,7 @@ Android 16 phone, one message in each direction between Turkish and German.
 Whether a translation is right is not judged here; see
 [localization.md](localization.md#reviews).
 
-## Android 8–14 (2026-12-23)
+## Android 8–15 (2026-12-23, 15 on 2026-12-24)
 
 Not part of a version table: a smoke test of `main` at e0ad09e (debug build) on Google APIs x86_64 emulators,
 1080×2400, English, on-screen navigation bar. Images without ARM translation (8.0, 9, 13) got the APK without native
@@ -117,13 +117,15 @@ model ran.
 | 12 (API 31) | PASS, with native libraries |
 | 13 (API 33) | PASS |
 | 14 (API 34) | PASS, with native libraries |
+| 15 (API 35) | PASS, with native libraries; `main` at 1af0086 plus the change of this row |
 
 On each: home, Models and sharing, language screen, licenses, receive, download, Ask (chat, history, settings),
 Translate and Emergency talk opened without a crash; text shared to Translate landed in its input; the text selection
 menu translated; Face to face with stand-in speech and translator showed the German side turned 180°; the Wi-Fi sharing
 page answered with the right code and gave 404 for a wrong one; `LanguageCheckActivity` had 0 of 26 wrong; the
 navigation bar keys were visible; no crash, ANR, foreground service or security error in the logs. On 13 and 14 the
-home screen asked for the notification permission.
+home screen asked for the notification permission. On 15 (apps targeting API 35 are drawn edge to edge) no content
+was under the status or navigation bar, and Translate without a model read the same in English, Turkish and Arabic.
 
 Not covered: real models, speech, TalkBack, right-to-left, large fonts and language changes on these versions (done on
-Android 7.0 and 16, see the version tables above), Android 15, and phones from other makers.
+Android 7.0 and 16, see the version tables above), and phones from other makers.

@@ -46,7 +46,7 @@ public class MemoryCheckActivity extends Activity {
         text = new TextView(this);
         setContentView(text);
         log("STEP started single_model=" + MemoryPolicy.singleModel(this));
-        startForegroundService(new Intent(this, ChatService.class));
+        foreground(ChatService.class);
         chatBound = bindService(new Intent(this, ChatService.class), chatConnection, Context.BIND_AUTO_CREATE);
     }
 
@@ -108,9 +108,18 @@ public class MemoryCheckActivity extends Activity {
         }
     };
 
+    /** Refused when this screen is not in front (for example on a locked phone): measured anyway, logged. */
+    private void foreground(Class<?> service) {
+        try {
+            startForegroundService(new Intent(this, service));
+        } catch (RuntimeException e) {
+            log("STEP foreground_refused " + service.getSimpleName());
+        }
+    }
+
     private void startTranslation() {
         log("STEP translation_starts");
-        startForegroundService(new Intent(this, TranslationService.class));
+        foreground(TranslationService.class);
         translationBound = bindService(new Intent(this, TranslationService.class), translationConnection,
                 Context.BIND_AUTO_CREATE);
     }

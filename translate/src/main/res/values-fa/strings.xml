@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">آماده است، بدون اینترنت کار می‌کند.</string>
-    <string name="translate_no_model">مدل ترجمه نیست: صفحهٔ اصلی Goze ← مدل‌ها و اشتراک‌گذاری ← وارد کردن.</string>
+    <string name="translate_no_model">مدل ترجمه نیست: صفحهٔ اصلی Goze ← مدل‌ها و اشتراک‌گذاری ← دانلود / وارد کردن.</string>
     <string name="translate_text_too_long">متن خیلی طولانی است؛ آن را تقسیم کنید.</string>
     <string name="translate_failed">ترجمه نشد (خطای %1$d).</string>
     <string name="translate_finished">تمام شد: %1$.1f ثانیه (بخش اول %2$.1f ثانیه)</string>

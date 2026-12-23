@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">جاهز، يعمل دون إنترنت.</string>
-    <string name="translate_no_model">لا يوجد نموذج ترجمة: الصفحة الرئيسية لـ Goze ← النماذج والمشاركة ← استيراد.</string>
+    <string name="translate_no_model">لا يوجد نموذج ترجمة: الصفحة الرئيسية لـ Goze ← النماذج والمشاركة ← تنزيل / استيراد.</string>
     <string name="translate_text_too_long">النص طويل جدًا؛ جرّب تقسيمه.</string>
     <string name="translate_failed">تعذّرت الترجمة (خطأ %1$d).</string>
     <string name="translate_finished">اكتمل: %1$.1f ث (الجزء الأول %2$.1f ث)</string>

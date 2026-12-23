@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="translate_ready">Bereit, funktioniert ohne Internet.</string>
-    <string name="translate_no_model">Kein Übersetzungsmodell: Goze-Startseite → Modelle und Teilen → Importieren.</string>
+    <string name="translate_no_model">Kein Übersetzungsmodell: Goze-Startseite → Modelle und Teilen → Herunterladen / Importieren.</string>
     <string name="translate_text_too_long">Der Text ist zu lang; teilen Sie ihn auf.</string>
     <string name="translate_failed">Übersetzung nicht möglich (Fehler %1$d).</string>
     <string name="translate_finished">Fertig: %1$.1f s (erster Teil %2$.1f s)</string>
