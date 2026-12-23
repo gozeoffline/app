@@ -110,7 +110,9 @@ request runs at a time; others wait in line. Goze's own Translate screen is a wo
 
 ## Building
 
-Needs JDK 17, Android SDK 35, the NDK and CMake 3.22.1 (Android Studio's SDK Manager installs them).
+Needs JDK 17 or newer, Android SDK 35, the NDK and CMake 3.22.1 (Android Studio's SDK Manager installs them).
+Release APKs are built on Linux with JDK 21, as on F-Droid's build server: the NDK on another system and another JDK
+give different bytes.
 
 ```sh
 ./gradlew :goze:assembleDebug        # goze/build/outputs/apk/debug/goze-debug.apk
