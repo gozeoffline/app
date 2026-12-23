@@ -10,7 +10,7 @@ import android.os.Build;
 import java.io.File;
 
 /**
- * Two models in memory together (translation about 1.5 GB + chat about 1.75 GB PSS) make the system kill the app on
+ * Two models in memory together (translation about 2.0–2.3 GB + chat about 1.75 GB PSS) make the system kill the app on
  * phones with little RAM. Phones with less than 7 GiB in total (6 GB and below) follow a one-model rule: before a
  * service loads its model it tells the other one, which releases its model at once if idle, or after its current work.
  * A released model is loaded again when needed (about 4–5 s). With 8 GB or more both models stay loaded (no waiting

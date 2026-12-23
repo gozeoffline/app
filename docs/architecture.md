@@ -21,7 +21,7 @@ touch each other's requests.
 
 ## Memory
 
-Both models loaded take about 3.4 GB. On phones with less than 7 GiB of RAM, or marked as low-RAM by Android,
+Both models loaded take about 4 GB. On phones with less than 7 GiB of RAM, or marked as low-RAM by Android,
 `MemoryPolicy` allows one loaded model: before a service loads its model it tells the other one, over a broadcast only
 Goze can send, to release its own. Loading again takes 4-5 seconds.
 

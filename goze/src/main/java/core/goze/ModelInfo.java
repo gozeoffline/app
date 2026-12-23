@@ -76,7 +76,7 @@ final class ModelInfo {
         }
     }
 
-    /** File name as published, for example "Hy-MT3-1.8B-Q4_K_M.gguf". */
+    /** File name as published, for example "Hy-MT3-1.8B-Q8_0.gguf". */
     String originalName() {
         StringBuilder s;
         if (get("base").isEmpty() && !get("name").isEmpty()) {

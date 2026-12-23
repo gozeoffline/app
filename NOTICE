@@ -26,7 +26,7 @@ This product includes third-party software:
 Models. The app does not contain models; they are imported or shared between phones as separate files, each
 under its own license:
 
-- Tencent Hy-MT3 1.8B (translation), GGUF Q4_K_M
+- Tencent Hy-MT3 1.8B (translation), GGUF Q8_0
   Apache License 2.0.
   Tencent is pleased to support the community by making Tencent Hy-MT3 available.
   Copyright (C) 2026 Tencent. All rights reserved.

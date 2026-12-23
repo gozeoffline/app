@@ -19,8 +19,8 @@ final class ModelStore {
 
     /** SHA-256 of the files on Hugging Face (9 December 2026): digest, name, repository, kind. */
     private static final String[][] KNOWN = {
-            {"bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942", "Hy-MT3-1.8B-Q4_K_M.gguf",
-                    "tencent/Hy-MT3-1.8B-GGUF", TRANSLATION},
+            // Translation. Q8_0, not Q4_K_M: 25 instead of 31 wrong of 575 test sentences, 0.47 GB more memory
+            // (benchmarks/translation_q8.tsv, 23 December 2026).
             {"03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8", "Hy-MT3-1.8B-Q8_0.gguf",
                     "tencent/Hy-MT3-1.8B-GGUF", TRANSLATION},
             // Chat (Goze Ask). Recommended: Gemma 4 E2B (10 of 11 answers were right in a Turkish test, 9 December

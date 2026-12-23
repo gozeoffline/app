@@ -34,11 +34,11 @@ public class ModelDownloadTest {
 
     @Test
     public void rangeMustContinueTheFile() {
-        assertTrue(ModelDownload.continues("bytes 1000-1009/1348432160", 1000, 1348432160L));
+        assertTrue(ModelDownload.continues("bytes 1000-1009/1908528448", 1000, 1908528448L));
         assertTrue(ModelDownload.continues(" bytes 0-99/100 ", 0, 100));
         assertFalse(ModelDownload.continues(null, 0, 100));
-        assertFalse(ModelDownload.continues("bytes 10000-10009/1348432160", 1000, 1348432160L));
-        assertFalse(ModelDownload.continues("bytes 1000-1009/999", 1000, 1348432160L));
-        assertFalse(ModelDownload.continues("bytes */1348432160", 1000, 1348432160L));
+        assertFalse(ModelDownload.continues("bytes 10000-10009/1908528448", 1000, 1908528448L));
+        assertFalse(ModelDownload.continues("bytes 1000-1009/999", 1000, 1908528448L));
+        assertFalse(ModelDownload.continues("bytes */1908528448", 1000, 1908528448L));
     }
 }

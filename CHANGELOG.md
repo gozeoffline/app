@@ -5,6 +5,13 @@ Notable changes for users and for developers who use the services. The format fo
 
 ## [Unreleased]
 
+### Changed
+
+- Translate uses a larger file of the same translation model, Hy-MT3 1.8B Q8_0 (1.91 GB instead of 1.35 GB): in 575 test
+  sentences for emergencies 25 translations had a wrong meaning instead of 31. It needs about 0.5 GB more memory and is
+  about a tenth slower on a phone. Download offers it, and Goze no longer knows the Q4_K_M file: import or receiving it
+  from another phone shows it as unknown.
+
 ## [0.5] - 2026-12-21
 
 ### Added
