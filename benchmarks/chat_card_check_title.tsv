@@ -1,0 +1,73 @@
+title	run	id	language	expected	question	named	check_reply	shown
+Chest pain, stroke	1	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	none	-	none
+Chest pain, stroke	1	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	cpr-adult	Yes	cpr-adult
+Chest pain, stroke	1	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	none	-	none
+Chest pain, stroke	1	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	No.	none
+Chest pain, stroke	1	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	none	-	none
+Chest pain, stroke	1	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	cpr-adult	Yes	cpr-adult
+Chest pain, stroke	2	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	none	-	none
+Chest pain, stroke	2	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+Chest pain, stroke	2	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	No.	none
+Chest pain, stroke	2	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+Chest pain, stroke	2	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	3	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes. [chest-pain-stroke	chest-pain-stroke
+Chest pain, stroke	3	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	none	-	none
+Chest pain, stroke	3	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	3	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	No.	none
+Chest pain, stroke	3	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	cpr-adult	Yes	cpr-adult
+Chest pain, stroke	3	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	lost	No.	none
+Chest pain, stroke	3	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+Chest pain, stroke	3	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes.	chest-pain-stroke
+Chest pain, stroke	3	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	No.	none
+Chest pain, stroke	3	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	3	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+Chest pain, stroke	3	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	1	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	none	-	none
+Heart attack, stroke	1	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	cpr-adult	Yes	cpr-adult
+Heart attack, stroke	1	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	none	-	none
+Heart attack, stroke	1	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	1	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	none	-	none
+Heart attack, stroke	1	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	2	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	2	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	cpr-adult	Yes	cpr-adult
+Heart attack, stroke	2	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	none	-	none
+Heart attack, stroke	2	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	2	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	2	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	choking	Yes	choking
+Heart attack, stroke	2	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	none	-	none
+Heart attack, stroke	3	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	3	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	3	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	3	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+Heart attack, stroke	3	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes.	chest-pain-stroke
