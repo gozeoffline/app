@@ -184,6 +184,40 @@ short of breath often got the adult CPR card. The 68 questions with the new titl
 `chat_card_check_computer.tsv`): right card shown 70 times of 82 (68 before), a card where none fits 0 times of 54
 (2), a wrong card 3 times (1).
 
+The Turkish question with the signs of a stroke had got no card because of two things. The model ended its answer
+with "[card: stroke]", which is not the name of a card, so a whole part of the name of exactly one card now counts as
+that card ("stroke" for `chest-pain-stroke`; "cpr" fits two cards and counts as none). Of the 52 card lines that name
+no card in all the answers saved for these measurements, this reads 6, all "stroke", all the right card. And after
+those answers the check said no to "Kalp krizi, inme" 0 times of 25 (also with "felç", the everyday word, in the
+title), but to "Heart attack, stroke" 14 times of 25, so the check now names the card by its English title. The saved
+answers of the computer runs above, with the title of the time, checked again three times each (seeds 5000+k,
+6000+k and 7000+k, k the place of the answer; `chat_card_check_english.tsv`), before and after these two changes:
+
+| Questions | Check | Right card | Wrong card | Missed | Card where none fits |
+|---|---|---|---|---|---|
+| 100 Turkish ones the check was chosen with | before | 176 | 22 | 36 | 11 of 66 |
+| | after | 180 | 26 | 28 | 13 of 66 |
+| 68 in 6 languages, two runs | before | 209 | 9 | 28 | 0 of 162 |
+| | after | 208 | 7 | 31 | 0 of 162 |
+| 12 heart attack and stroke ones, three runs | before | 83 | 8 | 17 | |
+| | after | 90 | 8 | 10 | |
+
+The first of the three checks gives the counts of the sections above exactly. The Turkish stroke question got the
+card 5 times of 9 instead of never, another Turkish one with the signs of a stroke 3 of 3 instead of 0, the French one
+2 more times; a German one 1 of 3 instead of 3. In Turkish the English title also lets a few more wrong cards through
+(a stroke question with the card for choking, a gas smell after an earthquake with the card for fire and smoke) and
+a few more cards where none fits (a lost passport with "Lost").
+
+On the phone with both changes (debug build, cards with their English titles, phone locked; the questions of
+`chat_card_check_input_*.txt`, then the 12 heart attack and stroke questions; `chat_card_check_english_phone.tsv`): of
+the 62 questions, those with a card got the right one 31 times of 35, a wrong one 3 times, none once; those without got
+a card 0 times of 27 (the check dropped all 7 such cards). In the phone run above it was 31 of 35 and 2 of 27. Of the
+12 heart attack and stroke questions, 9 got the right card, the Turkish stroke question among them: its answer ended
+"[card: stroke]" and the check said yes to "Heart attack, stroke". The French stroke question ended with a sentence
+instead of a name and got none, and the father who holds his chest got the adult CPR card again, after an answer that
+tells to press on his chest. The check after the Arabic answer, which named the right card, did not run: clearing the
+recent apps closed the app.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -200,4 +234,5 @@ short of breath often got the adult CPR card. The 68 questions with the new titl
 | `chat_breathing_*.txt`, `chat_breathing_*.tsv` | instructions for a person who breathes but does not respond, and for a stroke |
 | `chat_card_check_computer.tsv`, `chat_card_check_input_*.txt`, `chat_card_check.tsv` | Ask asks the model back before it shows a card, see above |
 | `chat_card_check_title.tsv` | the card "Chest pain, stroke" renamed "Heart attack, stroke", see above |
+| `chat_card_check_english.tsv`, `chat_card_check_english_phone.tsv` | a card named by a part of its name, and the check with the English title, see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

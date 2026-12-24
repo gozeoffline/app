@@ -59,10 +59,51 @@ public class CardLinkTest {
     }
 
     @Test
-    public void theCheckNamesTheCardByItsTitle() {
-        String q = CardLink.checkQuestion(burns);
-        assertTrue(q, q.contains("Yanık"));
+    public void aWholePartOfTheNameOfOneCardCounts() {
+        AskPackage.Card stroke = new AskPackage.Card("Kalp krizi, inme", "cards/tr_chest-pain-stroke.md");
+        AskPackage.Card adult = new AskPackage.Card("Yetişkinde kalp masajı", "cards/tr_cpr-adult.md");
+        AskPackage.Card child = new AskPackage.Card("Çocukta kalp masajı", "cards/tr_cpr-child.md");
+        AskPackage.Card smoke = new AskPackage.Card("Yangın, duman", "cards/tr_fire-smoke.md");
+        AskPackage.Card fire = new AskPackage.Card("Yangın", "cards/tr_fire.md");
+        List<AskPackage.Card> list = Arrays.asList(stroke, adult, child, smoke, fire);
+        assertSame(stroke, CardLink.card("Hemen arayın.\n\n[card: stroke]", list, "tr"));
+        assertSame(stroke, CardLink.card("Hemen arayın.\n[card: chest-pain]", list, "tr"));
+        assertSame(stroke, CardLink.card("Hemen arayın.\n[card: tr_stroke]", list, "tr"));
+        assertSame(adult, CardLink.card("Bastırın.\n[card: adult]", list, "tr"));
+        assertSame(fire, CardLink.card("Çıkın.\n[card: fire]", list, "tr")); // the whole name of one card wins
+        assertSame(smoke, CardLink.card("Çıkın.\n[card: smoke]", list, "tr"));
+        assertNull(CardLink.card("Bastırın.\n[card: cpr]", list, "tr")); // part of two names
+        assertNull(CardLink.card("Hemen arayın.\n[card: troke]", list, "tr")); // not a whole part
+        assertNull(CardLink.card("Hemen arayın.\n[card: pain-str]", list, "tr"));
+        assertNull(CardLink.card("Hemen arayın.\n[card: none]", list, "tr"));
+        assertNull(CardLink.card("Hemen arayın.\n[card: -]", list, "tr"));
+        assertEquals("Hemen arayın.", CardLink.text("Hemen arayın. [stroke]", list, "tr"));
+    }
+
+    @Test
+    public void theCheckNamesTheCardByItsEnglishTitle() {
+        AskPackage.Card stroke = new AskPackage.Card("Kalp krizi, inme", "cards/tr_chest-pain-stroke.md",
+                "Heart attack, stroke");
+        String q = CardLink.checkQuestion(stroke);
+        assertTrue(q, q.contains("\"Heart attack, stroke\""));
+        assertTrue(q, !q.contains("inme"));
         assertTrue(q, q.contains("yes or no, in English"));
+        q = CardLink.checkQuestion(burns); // no English title: its own
+        assertTrue(q, q.contains("Yanık"));
+    }
+
+    @Test
+    public void englishTitlesComeFromTheTopLevelCardOfTheSameName() {
+        AskPackage.Card own = new AskPackage.Card("Yalnız Türkçe", "cards/tr_extra.md");
+        List<AskPackage.Card> topLevel = Arrays.asList(new AskPackage.Card("Choking", "cards/choking.md"),
+                new AskPackage.Card("Burns", "cards/burns.md"));
+        List<AskPackage.Card> out = CardLink.withEnglishTitles(Arrays.asList(burns, own, choking), topLevel, "tr");
+        assertEquals(3, out.size());
+        assertEquals("Yanık", out.get(0).title);
+        assertEquals("cards/tr_burns.md", out.get(0).file);
+        assertEquals("Burns", out.get(0).englishTitle);
+        assertEquals("Yalnız Türkçe", out.get(1).englishTitle); // no top-level card of that name
+        assertEquals("Choking", out.get(2).englishTitle);
     }
 
     @Test

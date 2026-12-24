@@ -46,10 +46,21 @@ final class AskPackage {
 
     static final class Card {
         final String title, file;
+        /**
+         * The title of the top-level card of the same name, which packages/README.md asks to be in English: the
+         * question Ask asks the model in English names the card by it ({@link CardLink#checkQuestion}). The title
+         * itself when the package shows its top-level texts or has no such card.
+         */
+        final String englishTitle;
 
         Card(String title, String file) {
+            this(title, file, title);
+        }
+
+        Card(String title, String file, String englishTitle) {
             this.title = title;
             this.file = file;
+            this.englishTitle = englishTitle;
         }
     }
 
@@ -70,15 +81,17 @@ final class AskPackage {
     private static AskPackage of(JSONObject j, boolean builtIn, File directory, String asset, Context c)
             throws PackageException {
         JSONObject localized = localize(j, c);
-        if (localized == j) return new AskPackage(j, builtIn, directory, asset, c);
+        if (localized == j) return new AskPackage(j, j, builtIn, directory, asset, c);
         try {
-            return new AskPackage(localized, builtIn, directory, asset, c);
+            return new AskPackage(localized, j, builtIn, directory, asset, c);
         } catch (PackageException e) {
-            return new AskPackage(j, builtIn, directory, asset, c);
+            return new AskPackage(j, j, builtIn, directory, asset, c);
         }
     }
 
-    private AskPackage(JSONObject j, boolean builtIn, File directory, String asset, Context c) throws PackageException {
+    /** j: the texts shown (translated or top-level); topLevel: the top-level texts, for the cards' English titles. */
+    private AskPackage(JSONObject j, JSONObject topLevel, boolean builtIn, File directory, String asset, Context c)
+            throws PackageException {
         this.builtIn = builtIn;
         this.directory = directory;
         this.asset = asset;
@@ -145,7 +158,23 @@ final class AskPackage {
                 ka.add(card);
             }
         }
+        if (j != topLevel) ka = CardLink.withEnglishTitles(ka, topLevelCards(topLevel), AppLanguage.active(c).tag);
         cards = Collections.unmodifiableList(ka);
+    }
+
+    /** The top-level cards, for their English titles; one that breaks a rule is left out. */
+    private static List<Card> topLevelCards(JSONObject j) {
+        List<Card> cards = new ArrayList<>();
+        JSONArray a = j.optJSONArray("cards");
+        for (int i = 0; a != null && i < a.length() && i < 30; i++) {
+            JSONObject k = a.optJSONObject(i);
+            String title = k == null ? "" : k.optString("title", "").trim();
+            String file = k == null ? "" : k.optString("file", "");
+            if (!title.isEmpty() && title.length() <= 60 && CARD_FILE.matcher(file).matches()) {
+                cards.add(new Card(title, file));
+            }
+        }
+        return cards;
     }
 
     private static String text(Context c, JSONObject j, String fields, int max,

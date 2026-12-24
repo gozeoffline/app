@@ -128,7 +128,8 @@ public class BenchmarkActivity extends Activity {
      * model: a file under files/ (default: the chat model); input: the file with the questions (default:
      * chat_input.txt); batch: threads for prompt processing (0: same as generation); max: token limit of an answer;
      * system: file with the instructions. An "@check" line asks the card check of Ask after the last answer, as Ask
-     * does (cards: file under files/ with "cards/tr_burns.md&lt;TAB&gt;Yanık" lines; tag: their language); the row is
+     * does (cards: file under files/ with "cards/tr_burns.md&lt;TAB&gt;Yanık&lt;TAB&gt;Burns" lines, the English title
+     * optional; tag: their language); the row is
      * "cN" after turn N, its answer column "card =&gt; yes|no | reply".
      */
     private static String measureChat(File directory, String label, int context, int threads, int batchThreads, int max,
