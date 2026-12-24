@@ -8,6 +8,8 @@ import java.util.Locale;
  * user's situation is that of a card, the model ends its answer with a line like "[card: choking]". The app hides that
  * line and shows a button that opens the card, so the sourced text is one tap away even if the answer is wrong.
  * Measured on a phone with Gemma 4 E2B (benchmarks/chat_card_link_*.tsv): the right card for 10 to 11 of 12 emergencies.
+ * The model also names cards that do not fit (a lost wallet: "lost"), so the app asks it back before showing the
+ * button ({@link #checkQuestion}).
  * The answer comes from the model, so it is read from the end in one pass, without regular expressions.
  */
 final class CardLink {
@@ -37,6 +39,35 @@ final class CardLink {
                 .append(" line exactly like [card: ").append(name(cards.get(cards.size() / 2), languageTag))
                 .append("], with the name of that card. If no card clearly fits, for example for a general question,")
                 .append(" do not add the line.").toString();
+    }
+
+    /**
+     * The question asked in the same chat after an answer that named a card: the model checks its own choice, and the
+     * button is shown only if it says yes. Asked in English; any reply but an English "yes" drops the card, so a reply
+     * that is not understood costs a card and never shows a wrong one. On a computer, 68 questions in 6 languages, two
+     * runs (benchmarks/chat_card_check_computer.tsv): a card where none fits 2 times of 54 instead of 12, the right
+     * card 68 times of 82 instead of 70.
+     */
+    static String checkQuestion(AskPackage.Card card) {
+        return "Would the card \"" + card.title + "\" help in the situation in my question?"
+                + " Answer only yes or no, in English.";
+    }
+
+    /**
+     * Reads the reply to {@link #checkQuestion} while it is being written: true when its first word is "yes", false
+     * when it is another word, null while that word may still grow. complete: the reply has ended.
+     */
+    static Boolean confirmed(String reply, boolean complete) {
+        int n = reply.length();
+        int start = 0;
+        while (start < n && !Character.isLetter(reply.charAt(start))) start++;
+        if (start >= MAX) return false; // no word at the start
+        int end = start;
+        while (end < n && end - start < 4 && Character.isLetter(reply.charAt(end))) end++;
+        int length = end - start;
+        if (length == 4) return false; // longer than "yes"
+        if (end == n && !complete) return null;
+        return length == 3 && reply.regionMatches(true, start, "yes", 0, 3);
     }
 
     /** The card the answer names, or null. Only a card of the list counts. */

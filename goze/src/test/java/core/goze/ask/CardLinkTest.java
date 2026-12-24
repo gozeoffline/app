@@ -58,6 +58,41 @@ public class CardLinkTest {
         assertEquals("Bkz. kaynak [1]", CardLink.text("Bkz. kaynak [1]", cards, "tr")); // not a card: stays
     }
 
+    @Test
+    public void theCheckNamesTheCardByItsTitle() {
+        String q = CardLink.checkQuestion(burns);
+        assertTrue(q, q.contains("Yanık"));
+        assertTrue(q, q.contains("yes or no, in English"));
+    }
+
+    @Test
+    public void onlyAnEnglishYesKeepsTheCard() {
+        assertEquals(Boolean.TRUE, CardLink.confirmed("Yes", true));
+        assertEquals(Boolean.TRUE, CardLink.confirmed("Yes.", false));
+        assertEquals(Boolean.TRUE, CardLink.confirmed("**yes**", false));
+        assertEquals(Boolean.TRUE, CardLink.confirmed(" YES, it is", false));
+        assertEquals(Boolean.TRUE, CardLink.confirmed("Yes\n[card: burns]", false));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("No", true));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("No. [card: none]", false));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("Evet", false)); // not English: no card
+        assertEquals(Boolean.FALSE, CardLink.confirmed("نعم", true));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("Yesterday", false));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("Ye", true));
+        assertEquals(Boolean.FALSE, CardLink.confirmed("", true));
+        StringBuilder dashes = new StringBuilder();
+        for (int i = 0; i < 100; i++) dashes.append('-');
+        assertEquals(Boolean.FALSE, CardLink.confirmed(dashes + "yes", false));
+    }
+
+    @Test
+    public void theCheckWaitsForAWholeWord() {
+        assertNull(CardLink.confirmed("", false));
+        assertNull(CardLink.confirmed("**", false));
+        assertNull(CardLink.confirmed("Ye", false));
+        assertNull(CardLink.confirmed("Yes", false)); // may still become "Yesterday"
+        assertNull(CardLink.confirmed("No", false));
+    }
+
     @Test(timeout = 2000)
     public void longRunsOfBlanksStayFast() {
         StringBuilder b = new StringBuilder("[");
