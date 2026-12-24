@@ -15,6 +15,8 @@ Notable changes for users and for developers who use the services. The format fo
   situation, and shows the button only if it says yes. In tests with 68 questions in 6 languages, questions that need
   no card got one 2 times in 54 instead of 12 (a recipe, a slow computer or a rental contract often got "Lost"); the
   right card came for 68 of 82 emergencies instead of 70. The button appears a moment after the answer.
+- Ask: the first-aid card "Chest pain, stroke" is now called "Heart attack, stroke", in all 30 languages; its text has
+  not changed.
 
 ### Fixed
 

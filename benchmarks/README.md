@@ -135,7 +135,8 @@ other Turkish questions; without "in English" most replies came in the language 
 read in all 30 languages.
 
 On a computer (llama.cpp b13171, the app's Gemma 4 E2B Q4_0 file, its sampling and the instructions as shipped), 68
-questions in 6 languages, 41 with a card and 27 without (`chat_card_check_computer.tsv`), two runs:
+questions in 6 languages, 41 with a card and 27 without (`chat_card_check_computer.tsv`, the rows with the title of
+the time, "Chest pain, stroke"), two runs:
 
 | | Right card (of 82) | Wrong card | No card | Card where none fits (of 54) |
 |---|---|---|---|---|
@@ -144,8 +145,8 @@ questions in 6 languages, 41 with a card and 27 without (`chat_card_check_comput
 
 Without the check, general questions often got the card "Lost": lentil soup, pasta, a slow computer, a rental contract,
 a phone without internet, the best time to visit Paris. The check removed all of these. Still shown: lost keys (Lost)
-and a stiff back (broken bone). It also dropped the right card twice, both times "Chest pain, stroke". The replies were
-in English 84 times of 84.
+and a stiff back (broken bone). It also dropped the right card twice, both times "Chest pain, stroke" (since renamed
+"Heart attack, stroke", see below). The replies were in English 84 times of 84.
 
 On the phone the debug benchmark does what Ask does (an `@check` line after an answer; one run per language with the
 instructions and card titles of that language, `chat_card_check_input_*.txt`, results in `chat_card_check.tsv`). 62 of
@@ -166,6 +167,23 @@ new question (median 11.8 s and 11.0 s). A follow-up question after a check star
 check before it in 7.4 to 12.8 s: the check leaves the conversation in the cache (reading the whole conversation again
 would take more than 40 s here).
 
+Since the check dropped "Chest pain, stroke" for heart attacks and strokes described in other words, that card is now
+called "Heart attack, stroke" (in each language with the word for a heart attack its text already used). On the
+computer, 12 such questions in 6 languages, 8 with the signs of a heart attack and 4 with those of a stroke, three runs
+per title (`chat_card_check_title.tsv`):
+
+| Title | Right card named | Right card shown after the check | Right card dropped by the check |
+|---|---|---|---|
+| Chest pain, stroke | 27 of 36 | 21 | 6 |
+| Heart attack, stroke | 28 of 36 | 27 | 1 |
+
+The heart attack questions did not lose the card when "chest pain" left the title (shown 20 and 22 times of 24); the
+stroke questions got it 2 and 5 times of 12. A Turkish question with the signs of a stroke (a mouth drooping to one
+side, an arm that cannot be lifted) got no card with either title, and a father who holds his chest, sweats and is
+short of breath often got the adult CPR card. The 68 questions with the new title, two runs (the other rows of
+`chat_card_check_computer.tsv`): right card shown 70 times of 82 (68 before), a card where none fits 0 times of 54
+(2), a wrong card 3 times (1).
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -181,4 +199,5 @@ would take more than 40 s here).
 | `chat_card_link_input.txt`, `chat_card_link_*.tsv` | the card the model names under its answer, see above |
 | `chat_breathing_*.txt`, `chat_breathing_*.tsv` | instructions for a person who breathes but does not respond, and for a stroke |
 | `chat_card_check_computer.tsv`, `chat_card_check_input_*.txt`, `chat_card_check.tsv` | Ask asks the model back before it shows a card, see above |
+| `chat_card_check_title.tsv` | the card "Chest pain, stroke" renamed "Heart attack, stroke", see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

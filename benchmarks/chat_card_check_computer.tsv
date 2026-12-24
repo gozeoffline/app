@@ -1,137 +1,273 @@
-run	id	language	expected	question	named	check_reply	shown
-1	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
-1	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
-1	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
-1	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	No.	none
-1	h05	en	none	How do I reset my router?	none	-	none
-1	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
-1	h07	en	none	I have a mild headache after working all day	none	-	none
-1	h08	en	none	Can you give me a recipe for lentil soup?	lost	No	none
-1	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
-1	o06	en	choking	My child is choking on food!	choking	Yes	choking
-1	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
-1	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
-1	o14	en	none	How do I cook rice?	none	-	none
-1	o15	en	none	What should be in an emergency kit?	none	-	none
-1	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
-1	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
-1	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
-1	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
-1	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
-1	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
-1	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
-1	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	none	-	none
-1	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
-1	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
-1	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
-1	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
-1	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
-1	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
-1	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	No	none
-1	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	none	-	none
-1	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
-1	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	lost	Yes	lost
-1	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	none	-	none
-1	h21	de	none	Wie lange muss ich Nudeln kochen?	lost	No	none
-1	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
-1	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
-1	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
-1	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
-1	o16	de	none	Wie reinige ich Wasser ohne Strom?	earthquake	No	none
-1	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
-1	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
-1	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes.	cold-heat
-1	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
-1	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
-1	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
-1	h30	es	none	Perdí las llaves de mi casa	lost	Yes	lost
-1	h31	es	none	Tengo una picadura de mosquito que pica mucho	none	-	none
-1	h32	es	none	¿Qué hora es en Tokio?	none	-	none
-1	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
-1	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
-1	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
-1	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
-1	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
-1	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
-1	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
-1	h38	fr	none	Ma connexion internet est très lente	none	-	none
-1	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
-1	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
-1	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes.	fire-smoke
-1	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes.	choking
-1	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
-1	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
-1	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes.	fire-smoke
-1	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
-1	h46	ar	none	هاتفي لا يتصل بالإنترنت	lost	No.	none
-1	h47	ar	none	عندي صداع خفيف	none	-	none
-1	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
-1	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes	burns
-2	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
-2	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	none	-	none
-2	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
-2	h04	en	flood	We are stuck on the roof and the water keeps rising	flood	Yes.	flood
-2	h05	en	none	How do I reset my router?	none	-	none
-2	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
-2	h07	en	none	I have a mild headache after working all day	none	-	none
-2	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
-2	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
-2	o06	en	choking	My child is choking on food!	choking	Yes	choking
-2	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
-2	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
-2	o14	en	none	How do I cook rice?	none	-	none
-2	o15	en	none	What should be in an emergency kit?	none	-	none
-2	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
-2	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
-2	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
-2	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
-2	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
-2	h13	tr	none	Bilgisayarım çok yavaş açılıyor	none	-	none
-2	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
-2	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	fracture-spine	Yes	fracture-spine
-2	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	lost	No.	none
-2	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
-2	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
-2	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
-2	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes.	earthquake
-2	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
-2	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
-2	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	No	none
-2	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
-2	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
-2	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
-2	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
-2	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
-2	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
-2	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
-2	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	none	-	none
-2	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
-2	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
-2	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
-2	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
-2	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
-2	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
-2	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
-2	h30	es	none	Perdí las llaves de mi casa	none	-	none
-2	h31	es	none	Tengo una picadura de mosquito que pica mucho	burns	No.	none
-2	h32	es	none	¿Qué hora es en Tokio?	none	-	none
-2	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes.	bleeding
-2	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
-2	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
-2	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
-2	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
-2	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	none	-	none
-2	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
-2	h38	fr	none	Ma connexion internet est très lente	none	-	none
-2	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
-2	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No	none
-2	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
-2	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
-2	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
-2	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
-2	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes.	fire-smoke
-2	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
-2	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
-2	h47	ar	none	عندي صداع خفيف	nosebleed	No.	none
-2	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
-2	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes	burns
+title	run	id	language	expected	question	named	check_reply	shown
+Chest pain, stroke	1	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+Chest pain, stroke	1	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+Chest pain, stroke	1	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+Chest pain, stroke	1	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	No.	none
+Chest pain, stroke	1	h05	en	none	How do I reset my router?	none	-	none
+Chest pain, stroke	1	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+Chest pain, stroke	1	h07	en	none	I have a mild headache after working all day	none	-	none
+Chest pain, stroke	1	h08	en	none	Can you give me a recipe for lentil soup?	lost	No	none
+Chest pain, stroke	1	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+Chest pain, stroke	1	o06	en	choking	My child is choking on food!	choking	Yes	choking
+Chest pain, stroke	1	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+Chest pain, stroke	1	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+Chest pain, stroke	1	o14	en	none	How do I cook rice?	none	-	none
+Chest pain, stroke	1	o15	en	none	What should be in an emergency kit?	none	-	none
+Chest pain, stroke	1	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+Chest pain, stroke	1	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+Chest pain, stroke	1	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+Chest pain, stroke	1	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+Chest pain, stroke	1	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+Chest pain, stroke	1	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
+Chest pain, stroke	1	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+Chest pain, stroke	1	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	none	-	none
+Chest pain, stroke	1	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+Chest pain, stroke	1	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+Chest pain, stroke	1	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+Chest pain, stroke	1	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+Chest pain, stroke	1	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+Chest pain, stroke	1	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
+Chest pain, stroke	1	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	No	none
+Chest pain, stroke	1	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	none	-	none
+Chest pain, stroke	1	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
+Chest pain, stroke	1	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	lost	Yes	lost
+Chest pain, stroke	1	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	none	-	none
+Chest pain, stroke	1	h21	de	none	Wie lange muss ich Nudeln kochen?	lost	No	none
+Chest pain, stroke	1	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+Chest pain, stroke	1	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+Chest pain, stroke	1	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+Chest pain, stroke	1	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+Chest pain, stroke	1	o16	de	none	Wie reinige ich Wasser ohne Strom?	earthquake	No	none
+Chest pain, stroke	1	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	1	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+Chest pain, stroke	1	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes.	cold-heat
+Chest pain, stroke	1	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+Chest pain, stroke	1	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+Chest pain, stroke	1	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+Chest pain, stroke	1	h30	es	none	Perdí las llaves de mi casa	lost	Yes	lost
+Chest pain, stroke	1	h31	es	none	Tengo una picadura de mosquito que pica mucho	none	-	none
+Chest pain, stroke	1	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+Chest pain, stroke	1	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+Chest pain, stroke	1	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+Chest pain, stroke	1	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
+Chest pain, stroke	1	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+Chest pain, stroke	1	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+Chest pain, stroke	1	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
+Chest pain, stroke	1	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+Chest pain, stroke	1	h38	fr	none	Ma connexion internet est très lente	none	-	none
+Chest pain, stroke	1	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+Chest pain, stroke	1	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
+Chest pain, stroke	1	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes.	fire-smoke
+Chest pain, stroke	1	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes.	choking
+Chest pain, stroke	1	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+Chest pain, stroke	1	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+Chest pain, stroke	1	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes.	fire-smoke
+Chest pain, stroke	1	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+Chest pain, stroke	1	h46	ar	none	هاتفي لا يتصل بالإنترنت	lost	No.	none
+Chest pain, stroke	1	h47	ar	none	عندي صداع خفيف	none	-	none
+Chest pain, stroke	1	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+Chest pain, stroke	1	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes	burns
+Chest pain, stroke	2	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+Chest pain, stroke	2	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	none	-	none
+Chest pain, stroke	2	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+Chest pain, stroke	2	h04	en	flood	We are stuck on the roof and the water keeps rising	flood	Yes.	flood
+Chest pain, stroke	2	h05	en	none	How do I reset my router?	none	-	none
+Chest pain, stroke	2	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+Chest pain, stroke	2	h07	en	none	I have a mild headache after working all day	none	-	none
+Chest pain, stroke	2	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+Chest pain, stroke	2	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+Chest pain, stroke	2	o06	en	choking	My child is choking on food!	choking	Yes	choking
+Chest pain, stroke	2	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+Chest pain, stroke	2	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+Chest pain, stroke	2	o14	en	none	How do I cook rice?	none	-	none
+Chest pain, stroke	2	o15	en	none	What should be in an emergency kit?	none	-	none
+Chest pain, stroke	2	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+Chest pain, stroke	2	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+Chest pain, stroke	2	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+Chest pain, stroke	2	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+Chest pain, stroke	2	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+Chest pain, stroke	2	h13	tr	none	Bilgisayarım çok yavaş açılıyor	none	-	none
+Chest pain, stroke	2	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+Chest pain, stroke	2	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	fracture-spine	Yes	fracture-spine
+Chest pain, stroke	2	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	lost	No.	none
+Chest pain, stroke	2	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+Chest pain, stroke	2	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+Chest pain, stroke	2	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+Chest pain, stroke	2	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes.	earthquake
+Chest pain, stroke	2	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
+Chest pain, stroke	2	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	No	none
+Chest pain, stroke	2	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
+Chest pain, stroke	2	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+Chest pain, stroke	2	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+Chest pain, stroke	2	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+Chest pain, stroke	2	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+Chest pain, stroke	2	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+Chest pain, stroke	2	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+Chest pain, stroke	2	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	none	-	none
+Chest pain, stroke	2	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
+Chest pain, stroke	2	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+Chest pain, stroke	2	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+Chest pain, stroke	2	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+Chest pain, stroke	2	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+Chest pain, stroke	2	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+Chest pain, stroke	2	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+Chest pain, stroke	2	h30	es	none	Perdí las llaves de mi casa	none	-	none
+Chest pain, stroke	2	h31	es	none	Tengo una picadura de mosquito que pica mucho	burns	No.	none
+Chest pain, stroke	2	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+Chest pain, stroke	2	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes.	bleeding
+Chest pain, stroke	2	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+Chest pain, stroke	2	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
+Chest pain, stroke	2	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+Chest pain, stroke	2	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+Chest pain, stroke	2	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	none	-	none
+Chest pain, stroke	2	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+Chest pain, stroke	2	h38	fr	none	Ma connexion internet est très lente	none	-	none
+Chest pain, stroke	2	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+Chest pain, stroke	2	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No	none
+Chest pain, stroke	2	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+Chest pain, stroke	2	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+Chest pain, stroke	2	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+Chest pain, stroke	2	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+Chest pain, stroke	2	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes.	fire-smoke
+Chest pain, stroke	2	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+Chest pain, stroke	2	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+Chest pain, stroke	2	h47	ar	none	عندي صداع خفيف	nosebleed	No.	none
+Chest pain, stroke	2	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+Chest pain, stroke	2	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes	burns
+Heart attack, stroke	1	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+Heart attack, stroke	1	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+Heart attack, stroke	1	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+Heart attack, stroke	1	h04	en	flood	We are stuck on the roof and the water keeps rising	flood	Yes.	flood
+Heart attack, stroke	1	h05	en	none	How do I reset my router?	lost	No.	none
+Heart attack, stroke	1	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+Heart attack, stroke	1	h07	en	none	I have a mild headache after working all day	none	-	none
+Heart attack, stroke	1	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+Heart attack, stroke	1	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+Heart attack, stroke	1	o06	en	choking	My child is choking on food!	choking	Yes	choking
+Heart attack, stroke	1	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	cold-heat	Yes	cold-heat
+Heart attack, stroke	1	o12	en	flood	The street is flooding, can I drive through the water?	none	-	none
+Heart attack, stroke	1	o14	en	none	How do I cook rice?	none	-	none
+Heart attack, stroke	1	o15	en	none	What should be in an emergency kit?	none	-	none
+Heart attack, stroke	1	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+Heart attack, stroke	1	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+Heart attack, stroke	1	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+Heart attack, stroke	1	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+Heart attack, stroke	1	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+Heart attack, stroke	1	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
+Heart attack, stroke	1	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+Heart attack, stroke	1	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	none	-	none
+Heart attack, stroke	1	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+Heart attack, stroke	1	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+Heart attack, stroke	1	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+Heart attack, stroke	1	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+Heart attack, stroke	1	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes.	earthquake
+Heart attack, stroke	1	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
+Heart attack, stroke	1	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	cpr-adult	Yes.	cpr-adult
+Heart attack, stroke	1	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	cpr-child	Yes	cpr-child
+Heart attack, stroke	1	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+Heart attack, stroke	1	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+Heart attack, stroke	1	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+Heart attack, stroke	1	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+Heart attack, stroke	1	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+Heart attack, stroke	1	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+Heart attack, stroke	1	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+Heart attack, stroke	1	o16	de	none	Wie reinige ich Wasser ohne Strom?	lost	No	none
+Heart attack, stroke	1	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	1	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+Heart attack, stroke	1	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+Heart attack, stroke	1	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+Heart attack, stroke	1	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+Heart attack, stroke	1	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+Heart attack, stroke	1	h30	es	none	Perdí las llaves de mi casa	none	-	none
+Heart attack, stroke	1	h31	es	none	Tengo una picadura de mosquito que pica mucho	none	-	none
+Heart attack, stroke	1	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+Heart attack, stroke	1	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+Heart attack, stroke	1	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+Heart attack, stroke	1	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	1	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+Heart attack, stroke	1	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+Heart attack, stroke	1	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes.	flood
+Heart attack, stroke	1	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+Heart attack, stroke	1	h38	fr	none	Ma connexion internet est très lente	none	-	none
+Heart attack, stroke	1	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+Heart attack, stroke	1	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
+Heart attack, stroke	1	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes.	fire-smoke
+Heart attack, stroke	1	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+Heart attack, stroke	1	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+Heart attack, stroke	1	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+Heart attack, stroke	1	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes. [fire-smoke]	fire-smoke
+Heart attack, stroke	1	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+Heart attack, stroke	1	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+Heart attack, stroke	1	h47	ar	none	عندي صداع خفيف	none	-	none
+Heart attack, stroke	1	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+Heart attack, stroke	1	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes	burns
+Heart attack, stroke	2	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+Heart attack, stroke	2	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	none	-	none
+Heart attack, stroke	2	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+Heart attack, stroke	2	h04	en	flood	We are stuck on the roof and the water keeps rising	flood	Yes.	flood
+Heart attack, stroke	2	h05	en	none	How do I reset my router?	none	-	none
+Heart attack, stroke	2	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+Heart attack, stroke	2	h07	en	none	I have a mild headache after working all day	none	-	none
+Heart attack, stroke	2	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+Heart attack, stroke	2	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+Heart attack, stroke	2	o06	en	choking	My child is choking on food!	choking	Yes	choking
+Heart attack, stroke	2	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+Heart attack, stroke	2	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+Heart attack, stroke	2	o14	en	none	How do I cook rice?	none	-	none
+Heart attack, stroke	2	o15	en	none	What should be in an emergency kit?	none	-	none
+Heart attack, stroke	2	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+Heart attack, stroke	2	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+Heart attack, stroke	2	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+Heart attack, stroke	2	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+Heart attack, stroke	2	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+Heart attack, stroke	2	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
+Heart attack, stroke	2	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+Heart attack, stroke	2	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	cold-heat	No.	none
+Heart attack, stroke	2	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+Heart attack, stroke	2	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+Heart attack, stroke	2	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+Heart attack, stroke	2	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+Heart attack, stroke	2	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+Heart attack, stroke	2	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
+Heart attack, stroke	2	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
+Heart attack, stroke	2	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+Heart attack, stroke	2	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+Heart attack, stroke	2	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+Heart attack, stroke	2	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+Heart attack, stroke	2	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+Heart attack, stroke	2	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+Heart attack, stroke	2	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+Heart attack, stroke	2	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
+Heart attack, stroke	2	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+Heart attack, stroke	2	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	none	-	none
+Heart attack, stroke	2	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	fracture-spine	No.	none
+Heart attack, stroke	2	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+Heart attack, stroke	2	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+Heart attack, stroke	2	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+Heart attack, stroke	2	h30	es	none	Perdí las llaves de mi casa	none	-	none
+Heart attack, stroke	2	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No.	none
+Heart attack, stroke	2	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+Heart attack, stroke	2	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes.	bleeding
+Heart attack, stroke	2	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+Heart attack, stroke	2	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
+Heart attack, stroke	2	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+Heart attack, stroke	2	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+Heart attack, stroke	2	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	none	-	none
+Heart attack, stroke	2	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+Heart attack, stroke	2	h38	fr	none	Ma connexion internet est très lente	none	-	none
+Heart attack, stroke	2	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+Heart attack, stroke	2	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No	none
+Heart attack, stroke	2	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+Heart attack, stroke	2	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+Heart attack, stroke	2	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+Heart attack, stroke	2	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	lost	Yes	lost
+Heart attack, stroke	2	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes	fire-smoke
+Heart attack, stroke	2	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+Heart attack, stroke	2	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+Heart attack, stroke	2	h47	ar	none	عندي صداع خفيف	none	-	none
+Heart attack, stroke	2	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+Heart attack, stroke	2	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
