@@ -25,7 +25,7 @@ says that they have not reviewed or endorsed it.
 | Unconscious but breathing (`unconscious-breathing`) | RCUK 2025, St John Ambulance |
 | Severe bleeding (`bleeding`) | RCUK 2025, WHO, OGL |
 | Choking (`choking`) | RCUK 2025, OGL |
-| Chest pain, stroke (`chest-pain-stroke`) | St John Ambulance, OGL |
+| Heart attack, stroke (`chest-pain-stroke`) | St John Ambulance, OGL |
 | Severe allergic reaction (`anaphylaxis`) | OGL |
 | Seizure (`seizure`) | OGL |
 | Burns (`burns`) | OGL |

@@ -42,7 +42,7 @@
       "file": "cards/choking.md"
     },
     {
-      "title": "Chest pain, stroke",
+      "title": "Heart attack, stroke",
       "file": "cards/chest-pain-stroke.md"
     },
     {
@@ -123,7 +123,7 @@
           "file": "cards/zh-Hans_choking.md"
         },
         {
-          "title": "胸痛、中风",
+          "title": "心脏病发作、中风",
           "file": "cards/zh-Hans_chest-pain-stroke.md"
         },
         {
@@ -204,7 +204,7 @@
           "file": "cards/hi_choking.md"
         },
         {
-          "title": "सीने में दर्द, स्ट्रोक",
+          "title": "दिल का दौरा, स्ट्रोक",
           "file": "cards/hi_chest-pain-stroke.md"
         },
         {
@@ -285,7 +285,7 @@
           "file": "cards/es_choking.md"
         },
         {
-          "title": "Dolor en el pecho, ictus",
+          "title": "Infarto, ictus",
           "file": "cards/es_chest-pain-stroke.md"
         },
         {
@@ -366,7 +366,7 @@
           "file": "cards/ar_choking.md"
         },
         {
-          "title": "ألم في الصدر، سكتة دماغية",
+          "title": "نوبة قلبية، سكتة دماغية",
           "file": "cards/ar_chest-pain-stroke.md"
         },
         {
@@ -447,7 +447,7 @@
           "file": "cards/fr_choking.md"
         },
         {
-          "title": "Douleur thoracique, AVC",
+          "title": "Crise cardiaque, AVC",
           "file": "cards/fr_chest-pain-stroke.md"
         },
         {
@@ -528,7 +528,7 @@
           "file": "cards/bn_choking.md"
         },
         {
-          "title": "বুকে ব্যথা, স্ট্রোক",
+          "title": "হার্ট অ্যাটাক, স্ট্রোক",
           "file": "cards/bn_chest-pain-stroke.md"
         },
         {
@@ -609,7 +609,7 @@
           "file": "cards/pt-BR_choking.md"
         },
         {
-          "title": "Dor no peito, AVC",
+          "title": "Infarto, AVC",
           "file": "cards/pt-BR_chest-pain-stroke.md"
         },
         {
@@ -690,7 +690,7 @@
           "file": "cards/ru_choking.md"
         },
         {
-          "title": "Боль в груди, инсульт",
+          "title": "Инфаркт, инсульт",
           "file": "cards/ru_chest-pain-stroke.md"
         },
         {
@@ -771,7 +771,7 @@
           "file": "cards/id_choking.md"
         },
         {
-          "title": "Nyeri dada, stroke",
+          "title": "Serangan jantung, stroke",
           "file": "cards/id_chest-pain-stroke.md"
         },
         {
@@ -852,7 +852,7 @@
           "file": "cards/ur_choking.md"
         },
         {
-          "title": "سینے میں درد، فالج",
+          "title": "دل کا دورہ، فالج",
           "file": "cards/ur_chest-pain-stroke.md"
         },
         {
@@ -933,7 +933,7 @@
           "file": "cards/de_choking.md"
         },
         {
-          "title": "Brustschmerz, Schlaganfall",
+          "title": "Herzinfarkt, Schlaganfall",
           "file": "cards/de_chest-pain-stroke.md"
         },
         {
@@ -1014,7 +1014,7 @@
           "file": "cards/ja_choking.md"
         },
         {
-          "title": "胸の痛み、脳卒中",
+          "title": "心臓発作、脳卒中",
           "file": "cards/ja_chest-pain-stroke.md"
         },
         {
@@ -1095,7 +1095,7 @@
           "file": "cards/tr_choking.md"
         },
         {
-          "title": "Göğüs ağrısı, inme",
+          "title": "Kalp krizi, inme",
           "file": "cards/tr_chest-pain-stroke.md"
         },
         {
@@ -1176,7 +1176,7 @@
           "file": "cards/vi_choking.md"
         },
         {
-          "title": "Đau ngực, đột quỵ",
+          "title": "Cơn đau tim, đột quỵ",
           "file": "cards/vi_chest-pain-stroke.md"
         },
         {
@@ -1257,7 +1257,7 @@
           "file": "cards/ko_choking.md"
         },
         {
-          "title": "가슴 통증, 뇌졸중",
+          "title": "심장마비, 뇌졸중",
           "file": "cards/ko_chest-pain-stroke.md"
         },
         {
@@ -1338,7 +1338,7 @@
           "file": "cards/fa_choking.md"
         },
         {
-          "title": "درد قفسهٔ سینه، سکتهٔ مغزی",
+          "title": "حملهٔ قلبی، سکتهٔ مغزی",
           "file": "cards/fa_chest-pain-stroke.md"
         },
         {
@@ -1419,7 +1419,7 @@
           "file": "cards/it_choking.md"
         },
         {
-          "title": "Dolore al petto, ictus",
+          "title": "Infarto, ictus",
           "file": "cards/it_chest-pain-stroke.md"
         },
         {
@@ -1500,7 +1500,7 @@
           "file": "cards/th_choking.md"
         },
         {
-          "title": "เจ็บหน้าอก โรคหลอดเลือดสมอง",
+          "title": "หัวใจวาย โรคหลอดเลือดสมอง",
           "file": "cards/th_chest-pain-stroke.md"
         },
         {
@@ -1581,7 +1581,7 @@
           "file": "cards/fil_choking.md"
         },
         {
-          "title": "Pananakit ng dibdib, stroke",
+          "title": "Atake sa puso, stroke",
           "file": "cards/fil_chest-pain-stroke.md"
         },
         {
@@ -1662,7 +1662,7 @@
           "file": "cards/sw_choking.md"
         },
         {
-          "title": "Maumivu ya kifua, kiharusi",
+          "title": "Shambulio la moyo, kiharusi",
           "file": "cards/sw_chest-pain-stroke.md"
         },
         {
@@ -1743,7 +1743,7 @@
           "file": "cards/uk_choking.md"
         },
         {
-          "title": "Біль у грудях, інсульт",
+          "title": "Інфаркт, інсульт",
           "file": "cards/uk_chest-pain-stroke.md"
         },
         {
@@ -1824,7 +1824,7 @@
           "file": "cards/pl_choking.md"
         },
         {
-          "title": "Ból w klatce piersiowej, udar",
+          "title": "Zawał serca, udar",
           "file": "cards/pl_chest-pain-stroke.md"
         },
         {
@@ -1905,7 +1905,7 @@
           "file": "cards/mr_choking.md"
         },
         {
-          "title": "छातीत दुखणे, स्ट्रोक",
+          "title": "हृदयविकाराचा झटका, स्ट्रोक",
           "file": "cards/mr_chest-pain-stroke.md"
         },
         {
@@ -1986,7 +1986,7 @@
           "file": "cards/te_choking.md"
         },
         {
-          "title": "ఛాతీ నొప్పి, స్ట్రోక్",
+          "title": "గుండెపోటు, స్ట్రోక్",
           "file": "cards/te_chest-pain-stroke.md"
         },
         {
@@ -2067,7 +2067,7 @@
           "file": "cards/ta_choking.md"
         },
         {
-          "title": "நெஞ்சு வலி, பக்கவாதம்",
+          "title": "மாரடைப்பு, பக்கவாதம்",
           "file": "cards/ta_chest-pain-stroke.md"
         },
         {
@@ -2148,7 +2148,7 @@
           "file": "cards/ku_choking.md"
         },
         {
-          "title": "Êşa sîngê, felc",
+          "title": "Krîza dil, felc",
           "file": "cards/ku_chest-pain-stroke.md"
         },
         {
@@ -2229,7 +2229,7 @@
           "file": "cards/ps_choking.md"
         },
         {
-          "title": "د سینې درد، سټروک",
+          "title": "د زړه حمله، سټروک",
           "file": "cards/ps_chest-pain-stroke.md"
         },
         {
@@ -2310,7 +2310,7 @@
           "file": "cards/ne_choking.md"
         },
         {
-          "title": "छाती दुखाइ, स्ट्रोक",
+          "title": "मुटुको आक्रमण, स्ट्रोक",
           "file": "cards/ne_chest-pain-stroke.md"
         },
         {
@@ -2391,7 +2391,7 @@
           "file": "cards/am_choking.md"
         },
         {
-          "title": "የደረት ሕመም፣ ስትሮክ",
+          "title": "የልብ ድካም፣ ስትሮክ",
           "file": "cards/am_chest-pain-stroke.md"
         },
         {
