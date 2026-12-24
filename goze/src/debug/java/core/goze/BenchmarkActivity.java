@@ -46,7 +46,8 @@ public class BenchmarkActivity extends Activity {
                 final String result = getIntent().getBooleanExtra("chat", false)
                         ? measureChat(directory, label, context, threads, getIntent().getIntExtra("batch", 0),
                                 getIntent().getIntExtra("max", 1024), getIntent().getStringExtra("system"),
-                                getIntent().getStringExtra("model"), getIntent().getStringExtra("input"))
+                                getIntent().getStringExtra("model"), getIntent().getStringExtra("input"),
+                                getIntent().getStringExtra("cards"), getIntent().getStringExtra("tag"))
                         : measure(directory, label, greedy, context, threads, getIntent().getStringExtra("model"),
                                 getIntent().getStringExtra("input"));
                 runOnUiThread(new Runnable() {
@@ -124,17 +125,14 @@ public class BenchmarkActivity extends Activity {
     /**
      * Benchmark of the chat (Goze Ask): each line of files/chat_input.txt is a question in the same conversation; an
      * "@again" line regenerates the last answer. If the cache works, the first part stays fast in later turns.
-     */
-    /**
      * model: a file under files/ (default: the chat model); input: the file with the questions (default:
-     * chat_input.txt).
-     */
-    /**
-     * batch: threads for prompt processing (0: same as generation); max: token limit of an answer; system: file with
-     * the instructions.
+     * chat_input.txt); batch: threads for prompt processing (0: same as generation); max: token limit of an answer;
+     * system: file with the instructions. An "@check" line asks the card check of Ask after the last answer, as Ask
+     * does (cards: file under files/ with "cards/tr_burns.md&lt;TAB&gt;Yanık" lines; tag: their language); the row is
+     * "cN" after turn N, its answer column "card =&gt; yes|no | reply".
      */
     private static String measureChat(File directory, String label, int context, int threads, int batchThreads, int max,
-                                    String systemFile, String modelName, String input) {
+                                    String systemFile, String modelName, String input, String cardsFile, String tag) {
         File outputFile = new File(directory, "benchmark_" + label + ".tsv");
         LlamaEngine engine = new LlamaEngine(new File(directory, modelName != null ? modelName : ChatService.MODEL),
                 context, threads, batchThreads);
@@ -154,12 +152,18 @@ public class BenchmarkActivity extends Activity {
             content.add(systemFile != null ? readText(new File(directory, systemFile))
                     : "You are Goze Ask, a helpful assistant that runs fully offline on the user's phone."
                     + " Always answer in the language of the user's last message. Be clear and concise.");
+            core.goze.ask.BenchmarkCards cards = cardsFile == null ? null
+                    : new core.goze.ask.BenchmarkCards(new File(directory, cardsFile), tag == null ? "en" : tag);
             String line;
             int kind = 0;
             long maxPss = 0;
             while ((line = r.readLine()) != null) {
                 line = line.trim();
                 if (line.isEmpty() || line.startsWith("#")) continue;
+                if (line.equals("@check")) {
+                    if (cards != null && roles.size() > 1) check(engine, cards, roles, content, max, kind, output);
+                    continue;
+                }
                 // The warm-up of Ask: process the instructions with an empty question and stop at the first part
                 if (line.equals("@warmup")) {
                     long b0 = SystemClock.elapsedRealtime();
@@ -237,6 +241,53 @@ public class BenchmarkActivity extends Activity {
             }
         }
         return "Benchmark done: " + outputFile.getName();
+    }
+
+    /**
+     * The card check of Ask (ChatActivity.check): if the last answer names a card, one more user turn asks whether it
+     * fits; generation stops at the first word of the reply. The turn is then removed and the answer kept as Ask saves
+     * it, so the next question shows what the check leaves in the cache.
+     */
+    private static void check(LlamaEngine engine, core.goze.ask.BenchmarkCards cards, List<String> roles,
+                              List<String> content, int max, int turn, PrintWriter output) {
+        String answer = content.get(content.size() - 1);
+        String question = cards.checkQuestion(answer);
+        if (question == null) {
+            output.printf(Locale.ROOT, "c%d	-1	0	0	0.0	false	-	none%n", turn);
+            output.flush();
+            return;
+        }
+        roles.add("user");
+        content.add(question);
+        final StringBuilder reply = new StringBuilder();
+        final Boolean[] yes = {null};
+        final long[] first = {0};
+        final int[] parts = {0};
+        long start = SystemClock.elapsedRealtime();
+        try {
+            engine.chat(roles.toArray(new String[0]), content.toArray(new String[0]), max,
+                    new TranslationEngine.Output() {
+                        @Override
+                        public boolean part(String p) {
+                            if (!p.isEmpty() && first[0] == 0) first[0] = SystemClock.elapsedRealtime();
+                            if (first[0] != 0) parts[0]++;
+                            reply.append(p);
+                            yes[0] = core.goze.ask.BenchmarkCards.confirmed(reply.toString(), false);
+                            return yes[0] == null;
+                        }
+                    });
+        } catch (RuntimeException e) {
+            reply.append(" ERROR: ").append(e.getMessage());
+        }
+        if (yes[0] == null) yes[0] = core.goze.ask.BenchmarkCards.confirmed(reply.toString(), true);
+        long last = SystemClock.elapsedRealtime();
+        roles.remove(roles.size() - 1);
+        content.remove(content.size() - 1);
+        content.set(content.size() - 1, cards.saved(answer, yes[0]));
+        output.printf(Locale.ROOT, "c%d	%d	%d	%d	0.0	false	%s	%s => %s | %s%n", turn,
+                first[0] == 0 ? -1 : first[0] - start, last - start, parts[0], single(question),
+                cards.cardName(answer), yes[0] ? "yes" : "no", single(reply.toString()));
+        output.flush();
     }
 
     private static List<String[]> readInput(File file) throws Exception {

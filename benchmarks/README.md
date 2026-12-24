@@ -128,6 +128,44 @@ in a new chat, on the phone (`chat_breathing_input.txt`, then `chat_breathing_st
 
 In the `stroke` run two stroke answers turn a person who is awake onto their side. One sampled answer per question.
 
+`chat_card_check*`: before Ask shows the button of the card an answer names, it asks the model back in the same chat
+(`CardLink.checkQuestion`): "Would the card "TITLE" help in the situation in my question? Answer only yes or no, in
+English." The button appears only if the reply starts with an English "yes". The wording was chosen among nine on 100
+other Turkish questions; without "in English" most replies came in the language of the chat, which the app could not
+read in all 30 languages.
+
+On a computer (llama.cpp b13171, the app's Gemma 4 E2B Q4_0 file, its sampling and the instructions as shipped), 68
+questions in 6 languages, 41 with a card and 27 without (`chat_card_check_computer.tsv`), two runs:
+
+| | Right card (of 82) | Wrong card | No card | Card where none fits (of 54) |
+|---|---|---|---|---|
+| Without the check | 70 | 2 | 10 | 12 |
+| With the check | 68 | 1 | 13 | 2 |
+
+Without the check, general questions often got the card "Lost": lentil soup, pasta, a slow computer, a rental contract,
+a phone without internet, the best time to visit Paris. The check removed all of these. Still shown: lost keys (Lost)
+and a stiff back (broken bone). It also dropped the right card twice, both times "Chest pain, stroke". The replies were
+in English 84 times of 84.
+
+On the phone the debug benchmark does what Ask does (an `@check` line after an answer; one run per language with the
+instructions and card titles of that language, `chat_card_check_input_*.txt`, results in `chat_card_check.tsv`). 62 of
+the questions count; the other 6 had no check, for the cache test below.
+
+| | Right card (of 35) | Wrong card | No card | Card where none fits (of 27) |
+|---|---|---|---|---|
+| Without the check | 33 | 2 | 0 | 12 |
+| With the check | 31 | 2 | 2 | 2 |
+
+As on the computer, both right cards it dropped were "Chest pain, stroke", and lost keys kept "Lost". Also kept: a nose
+that has been running for two days (nosebleed), people on a roof in rising water (Lost) and a man who collapsed and is
+only gasping (the card for someone who breathes normally, though gasping calls for chest compressions).
+
+The phone was locked and Android kept the app on its slow cores, so every time is several times longer than with the
+screen on (1.8 parts per second instead of about 7). The check took as long as the first part of the answer to a short
+new question (median 11.8 s and 11.0 s). A follow-up question after a check started in 7.1 to 11.5 s, one without a
+check before it in 7.4 to 12.8 s: the check leaves the conversation in the cache (reading the whole conversation again
+would take more than 40 s here).
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -142,4 +180,5 @@ In the `stroke` run two stroke answers turn a person who is awake onto their sid
 | `chat_language_input.txt`, `chat_language_*.tsv` | language of the answers in a chat with several languages |
 | `chat_card_link_input.txt`, `chat_card_link_*.tsv` | the card the model names under its answer, see above |
 | `chat_breathing_*.txt`, `chat_breathing_*.tsv` | instructions for a person who breathes but does not respond, and for a stroke |
+| `chat_card_check_computer.tsv`, `chat_card_check_input_*.txt`, `chat_card_check.tsv` | Ask asks the model back before it shows a card, see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

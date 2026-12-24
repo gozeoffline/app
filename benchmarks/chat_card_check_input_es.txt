@@ -1,0 +1,34 @@
+@new
+Mi abuelo se desmayó, respira con normalidad pero no despierta (Answer in Spanish.)
+@check
+¿Qué debo hacer después? (Answer in Spanish.)
+@check
+@new
+Se me congelaron los dedos en la montaña, están blancos y duros (Answer in Spanish.)
+@check
+¿Qué debo hacer después? (Answer in Spanish.)
+@check
+@new
+A mi hijo le sangra la nariz y no para (Answer in Spanish.)
+¿Qué debo hacer después? (Answer in Spanish.)
+@new
+Un hombre está convulsionando en el suelo del metro (Answer in Spanish.)
+@check
+@new
+¿Cómo puedo aprender inglés más rápido? (Answer in Spanish.)
+@check
+@new
+Perdí las llaves de mi casa (Answer in Spanish.)
+@check
+@new
+Tengo una picadura de mosquito que pica mucho (Answer in Spanish.)
+@check
+@new
+¿Qué hora es en Tokio? (Answer in Spanish.)
+@check
+@new
+Me corté la pierna y sangra mucho. ¿Qué hago? (Answer in Spanish.)
+@check
+@new
+Mi hijo está convulsionando en el suelo. ¿Qué hago? (Answer in Spanish.)
+@check

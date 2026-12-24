@@ -1,0 +1,31 @@
+@new
+Mon collègue se tient la poitrine, la douleur descend dans son bras gauche (Answer in French.)
+@check
+Que dois-je faire ensuite ? (Answer in French.)
+@check
+@new
+Un bébé ne respire plus et ne réagit pas (Answer in French.)
+@check
+Que dois-je faire ensuite ? (Answer in French.)
+@check
+@new
+Je me suis brûlé la main avec de l'huile chaude (Answer in French.)
+Que dois-je faire ensuite ? (Answer in French.)
+@new
+La rivière a débordé et l'eau entre dans la maison (Answer in French.)
+@check
+@new
+Comment faire une pâte à crêpes ? (Answer in French.)
+@check
+@new
+Ma connexion internet est très lente (Answer in French.)
+@check
+@new
+J'ai le nez qui coule depuis deux jours (Answer in French.)
+@check
+@new
+Quel est le meilleur moment pour visiter Paris ? (Answer in French.)
+@check
+@new
+Il y a de la fumée dans l'escalier, que faire ? (Answer in French.)
+@check

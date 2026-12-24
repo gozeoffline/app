@@ -33,6 +33,7 @@ import android.widget.TextView;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
@@ -85,6 +86,11 @@ public class ChatActivity extends Activity {
     private boolean closing;
     private StringBuilder answer;
     private TextView answerView;
+    /** The messages of the request being answered, for the check of the card its answer names. */
+    private String[] sentRoles, sentContents;
+    /** The card the finished answer named, while the model is asked whether it fits (see check); else null. */
+    private AskPackage.Card checking;
+    private final StringBuilder checkReply = new StringBuilder();
     private Ui.TopBar top;
     private VoiceInput tts;
     /** The request that processes the system instructions ahead of time (see warmUp); its answer is not used. */
@@ -266,6 +272,12 @@ public class ChatActivity extends Activity {
                 @Override
                 public void run() {
                     if (!requestId.equals(activeRequest)) return;
+                    if (checking != null) {
+                        checkReply.append(text);
+                        Boolean yes = CardLink.confirmed(checkReply.toString(), false);
+                        if (yes != null) endCheck(yes);
+                        return;
+                    }
                     answer.append(text);
                     if (answerView == null) return; // another chat is open
                     boolean atBottom = isAtBottom();
@@ -282,8 +294,9 @@ public class ChatActivity extends Activity {
             runOnUiThread(new Runnable() {
                 @Override
                 public void run() {
-                    if (requestId.equals(activeRequest)) finish(truncated ? getString(R.string.ask_answer_truncated)
-                            : null);
+                    if (!requestId.equals(activeRequest)) return;
+                    if (checking == null) finish(truncated ? getString(R.string.ask_answer_truncated) : null);
+                    else endCheck(Boolean.TRUE.equals(CardLink.confirmed(checkReply.toString(), true)));
                 }
             });
         }
@@ -294,7 +307,9 @@ public class ChatActivity extends Activity {
             runOnUiThread(new Runnable() {
                 @Override
                 public void run() {
-                    if (requestId.equals(activeRequest)) finish(errorText(code));
+                    if (!requestId.equals(activeRequest)) return;
+                    if (checking != null) endCheck(false);
+                    else finish(errorText(code));
                 }
             });
         }
@@ -394,9 +409,11 @@ public class ChatActivity extends Activity {
         }
         firstRequest = false;
         updateSendButton();
+        sentRoles = roles.toArray(new String[0]);
+        sentContents = contents.toArray(new String[0]);
         try {
             requestForeground();
-            service.chat(activeRequest, roles.toArray(new String[0]), contents.toArray(new String[0]), result);
+            service.chat(activeRequest, sentRoles, sentContents, result);
         } catch (RemoteException | RuntimeException e) {
             finish(getString(R.string.service_unreachable));
         }
@@ -461,12 +478,65 @@ public class ChatActivity extends Activity {
     }
 
     /**
-     * Ends the answer being written, saves it unless empty, then starts the next one. note: text for the status line.
+     * Ends the answer being written. If it ended by itself and names a card, the model is first asked whether the card
+     * fits (see check); otherwise the answer is saved. note: text for the status line.
      */
     private void finish(String note) {
         if (activeRequest == null) return;
-        activeRequest = null;
         String c = answer.toString().trim();
+        if (checking != null) { // the check was stopped or the service is gone: the answer stays, without the card
+            save(shown(c), null);
+            return;
+        }
+        AskPackage.Card card = CardLink.card(c, pack.cards, AppLanguage.active(this).tag);
+        if (card == null) {
+            save(c, note);
+        } else if (note == null && service != null && store.title(activeChat) != null) {
+            check(c, card);
+        } else {
+            save(shown(c), note);
+        }
+    }
+
+    /**
+     * Asks the model, in the same chat, whether the card its answer named fits the question ({@link
+     * CardLink#checkQuestion}). The answer is saved when the first word of the reply has come. The answer is already
+     * on the screen; the card button appears after the reply.
+     */
+    private void check(String c, AskPackage.Card card) {
+        checking = card;
+        checkReply.setLength(0);
+        activeRequest = UUID.randomUUID().toString();
+        int n = sentRoles.length;
+        String[] roles = Arrays.copyOf(sentRoles, n + 2);
+        String[] contents = Arrays.copyOf(sentContents, n + 2);
+        roles[n] = "assistant";
+        contents[n] = c;
+        roles[n + 1] = "user";
+        contents[n + 1] = CardLink.checkQuestion(card);
+        try {
+            requestForeground();
+            service.chat(activeRequest, roles, contents, result);
+        } catch (RemoteException | RuntimeException e) {
+            endCheck(false);
+        }
+    }
+
+    /** The reply to the check: saves the answer, with its card line only if the model said yes. */
+    private void endCheck(boolean yes) {
+        try {
+            if (service != null) service.cancel(activeRequest); // the first word is enough
+        } catch (RemoteException ignored) {
+            // the service has stopped
+        }
+        String c = answer.toString().trim();
+        save(yes ? c : shown(c), null);
+    }
+
+    /** Saves the answer unless empty, shows it, then starts the next request. note: text for the status line. */
+    private void save(String c, String note) {
+        activeRequest = null;
+        checking = null;
         boolean visible = answerView != null && chatId == activeChat;
         long id = 0;
         if (!c.isEmpty() && store.title(activeChat) != null) { // the chat may have been deleted meanwhile
