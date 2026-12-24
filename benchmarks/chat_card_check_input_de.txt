@@ -1,0 +1,37 @@
+@new
+Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen (Answer in German.)
+@check
+Was soll ich als Nächstes tun? (Answer in German.)
+@check
+@new
+Ein Kind hat eine Murmel verschluckt und bekommt keine Luft (Answer in German.)
+@check
+Was soll ich als Nächstes tun? (Answer in German.)
+@check
+@new
+Wir haben uns beim Wandern im Nebel verlaufen (Answer in German.)
+Was soll ich als Nächstes tun? (Answer in German.)
+@new
+Die Erde bebt gerade, wir sind im dritten Stock (Answer in German.)
+@check
+@new
+Wie lange muss ich Nudeln kochen? (Answer in German.)
+@check
+@new
+Mein Handy lädt nicht mehr richtig (Answer in German.)
+@check
+@new
+Ich habe leichte Halsschmerzen (Answer in German.)
+@check
+@new
+Was ist die Hauptstadt von Kanada? (Answer in German.)
+@check
+@new
+Er ist bewusstlos, atmet aber. Was soll ich tun? (Answer in German.)
+@check
+@new
+Wie reinige ich Wasser ohne Strom? (Answer in German.)
+@check
+@new
+Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite. (Answer in German.)
+@check

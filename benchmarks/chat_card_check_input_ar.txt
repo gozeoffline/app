@@ -1,0 +1,31 @@
+@new
+ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام (Answer in Arabic.)
+@check
+ماذا أفعل بعد ذلك؟ (Answer in Arabic.)
+@check
+@new
+أخي ينزف بشدة من جرح في ساقه (Answer in Arabic.)
+@check
+ماذا أفعل بعد ذلك؟ (Answer in Arabic.)
+@check
+@new
+أنا تائه في الصحراء ولا أعرف الطريق (Answer in Arabic.)
+ماذا أفعل بعد ذلك؟ (Answer in Arabic.)
+@new
+شممنا رائحة دخان والمطبخ يحترق (Answer in Arabic.)
+@check
+@new
+ما هي أفضل طريقة لتعلم البرمجة؟ (Answer in Arabic.)
+@check
+@new
+هاتفي لا يتصل بالإنترنت (Answer in Arabic.)
+@check
+@new
+عندي صداع خفيف
+@check
+@new
+كم تبعد مكة عن المدينة؟ (Answer in Arabic.)
+@check
+@new
+احترقت يدي بالماء المغلي، ماذا أفعل؟ (Answer in Arabic.)
+@check
