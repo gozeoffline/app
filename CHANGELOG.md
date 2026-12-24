@@ -21,6 +21,11 @@ Notable changes for users and for developers who use the services. The format fo
 ### Fixed
 
 - Translate without a model now points to Download as well as Import, as Ask already did.
+- Ask showed no card when the model shortened the name of a card (it wrote "stroke" for "Heart attack, stroke"): a
+  whole part of the name of one card now counts. The question Goze asks the model before it shows a card now names the
+  card by its English title, which the model understood better than some translations. In tests, a Turkish question
+  with the signs of a stroke got the card 5 times in 9 instead of never; in Turkish a few more wrong cards and cards
+  where none fits came through (13 times in 66 instead of 11), in 6 languages as rarely as before.
 
 ## [0.5] - 2026-12-21
 

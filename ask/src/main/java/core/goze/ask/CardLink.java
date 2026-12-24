@@ -1,5 +1,6 @@
 package core.goze.ask;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
@@ -9,7 +10,9 @@ import java.util.Locale;
  * line and shows a button that opens the card, so the sourced text is one tap away even if the answer is wrong.
  * Measured on a phone with Gemma 4 E2B (benchmarks/chat_card_link_*.tsv): the right card for 10 to 11 of 12 emergencies.
  * The model also names cards that do not fit (a lost wallet: "lost"), so the app asks it back before showing the
- * button ({@link #checkQuestion}).
+ * button ({@link #checkQuestion}). It sometimes shortens a name ("stroke" for chest-pain-stroke): a whole part of the
+ * name of one card counts as that card. Of 52 card lines naming no card in the measurements, that reads 6, all "stroke",
+ * all the right card.
  * The answer comes from the model, so it is read from the end in one pass, without regular expressions.
  */
 final class CardLink {
@@ -21,7 +24,11 @@ final class CardLink {
 
     /** The name the model sees for a card: its file name, without the folder, ".md" and the language ("tr_"). */
     static String name(AskPackage.Card card, String languageTag) {
-        String n = card.file.startsWith("cards/") ? card.file.substring(6) : card.file;
+        return name(card.file, languageTag);
+    }
+
+    static String name(String file, String languageTag) {
+        String n = file.startsWith("cards/") ? file.substring(6) : file;
         if (n.endsWith(".md")) n = n.substring(0, n.length() - 3);
         String prefix = languageTag + "_";
         return n.startsWith(prefix) && n.length() > prefix.length() ? n.substring(prefix.length()) : n;
@@ -46,11 +53,34 @@ final class CardLink {
      * button is shown only if it says yes. Asked in English; any reply but an English "yes" drops the card, so a reply
      * that is not understood costs a card and never shows a wrong one. On a computer, 68 questions in 6 languages, two
      * runs (benchmarks/chat_card_check_computer.tsv): a card where none fits 2 times of 54 instead of 12, the right
-     * card 68 times of 82 instead of 70.
+     * card 68 times of 82 instead of 70. The card is named by its English title, which the model understands better
+     * than some translations: after a Turkish question with the signs of a stroke it said yes to "Kalp krizi, inme"
+     * 0 times of 25 and to "Heart attack, stroke" 14 times (benchmarks/chat_card_check_english.tsv).
      */
     static String checkQuestion(AskPackage.Card card) {
-        return "Would the card \"" + card.title + "\" help in the situation in my question?"
+        return "Would the card \"" + card.englishTitle + "\" help in the situation in my question?"
                 + " Answer only yes or no, in English.";
+    }
+
+    /**
+     * The cards, each with the title of the top-level card of the same name as its English title ({@link
+     * AskPackage.Card#englishTitle}); a card without such a top-level card keeps its own title.
+     */
+    static List<AskPackage.Card> withEnglishTitles(List<AskPackage.Card> cards, List<AskPackage.Card> topLevel,
+            String languageTag) {
+        List<AskPackage.Card> out = new ArrayList<>(cards.size());
+        for (AskPackage.Card c : cards) {
+            String english = c.title;
+            String n = name(c, languageTag);
+            for (AskPackage.Card t : topLevel) {
+                if (name(t, languageTag).equals(n)) {
+                    english = t.title;
+                    break;
+                }
+            }
+            out.add(new AskPackage.Card(c.title, c.file, english));
+        }
+        return out;
     }
 
     /**
@@ -137,10 +167,17 @@ final class CardLink {
         }
         String own = languageTag.toLowerCase(Locale.ROOT) + "_";
         if (wanted.startsWith(own)) wanted = wanted.substring(own.length());
+        AskPackage.Card part = null;
+        int parts = 0;
         for (AskPackage.Card c : cards) {
-            if (name(c, languageTag).toLowerCase(Locale.ROOT).equals(wanted)) return c;
+            String n = name(c, languageTag).toLowerCase(Locale.ROOT);
+            if (n.equals(wanted)) return c;
+            if (("-" + n + "-").contains("-" + wanted + "-")) {
+                part = c;
+                parts++;
+            }
         }
-        return null;
+        return parts == 1 ? part : null; // "stroke": chest-pain-stroke; "cpr" fits two cards: none
     }
 
     private static int trimmedEnd(String s, int end) {

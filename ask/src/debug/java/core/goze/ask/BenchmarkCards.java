@@ -16,7 +16,10 @@ public final class BenchmarkCards {
     private final List<AskPackage.Card> cards = new ArrayList<>();
     private final String languageTag;
 
-    /** file: one card a line, "cards/tr_burns.md&lt;TAB&gt;Yanık", in the language languageTag. */
+    /**
+     * file: one card a line, "cards/tr_burns.md&lt;TAB&gt;Yanık&lt;TAB&gt;Burns", in the language languageTag; the
+     * third column, the English title the check uses, may be left out (then the title is used).
+     */
     public BenchmarkCards(File file, String languageTag) throws IOException {
         this.languageTag = languageTag;
         try (BufferedReader r = new BufferedReader(new InputStreamReader(new FileInputStream(file), "UTF-8"))) {
@@ -24,6 +27,7 @@ public final class BenchmarkCards {
             while ((line = r.readLine()) != null) {
                 String[] columns = line.split("\t");
                 if (columns.length == 2) cards.add(new AskPackage.Card(columns[1], columns[0]));
+                if (columns.length == 3) cards.add(new AskPackage.Card(columns[1], columns[0], columns[2]));
             }
         }
     }
