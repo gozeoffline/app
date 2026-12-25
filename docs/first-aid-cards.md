@@ -74,7 +74,13 @@ says that they have not reviewed or endorsed it.
     leaves them out to stay short. Enough?
 11. The model's instructions in the Emergency package (`manifest.json`, `instructions`) also give first steps: not
     responding and not breathing normally (call, chest compressions 100–120 a minute); not responding but breathing
-    (call, recovery position, keep checking the breathing); face, arm or speech signs of a stroke (call, note the time).
-    Are these right as first steps, and is anything missing that the model must always say?
+    (call, recovery position, keep checking the breathing); face, arm or speech signs of a stroke (call, note the
+    time); awake with pain, pressure or tightness in the chest (call, let them sit and rest, do not press on their
+    chest; a user who feels it: call now and sit down). Are these right as first steps, and is anything missing that
+    the model must always say? A longer text on chest pain (where the pain spreads, sweating, half sitting, someone to
+    stay with the user, not driving) harmed the stroke answers more than this one in our tests, so the model is not
+    told these.
+12. Suspected heart attack: the card says one 300 mg aspirin, chewed, for an adult who is not allergic; the model's
+    instructions do not mention aspirin, so that the model does not offer it for a stroke too. Should they?
 
 Not written yet: low blood sugar, poisoning, snake bite, childbirth.

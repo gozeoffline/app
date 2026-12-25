@@ -17,6 +17,13 @@ Notable changes for users and for developers who use the services. The format fo
   right card came for 68 of 82 emergencies instead of 70. The button appears a moment after the answer.
 - Ask: the first-aid card "Chest pain, stroke" is now called "Heart attack, stroke", in all 30 languages; its text has
   not changed.
+- Ask: the model is told what to do when someone who is awake has pain, pressure or tightness in the chest: call the
+  emergency number, let them sit and rest, and do not press on their chest. Before, it sometimes told to start chest
+  compressions on a person who was awake, or to turn them on their side. In a test of 25 such questions in six
+  languages, three answers each, chest compressions for a person who was awake went from 10 answers of 75 to none, and
+  the side position from 14 to one. Answers about a stroke say to note the time a little less often (17 of 42 instead
+  of 24), and the button for the card "Heart attack, stroke" comes a little less often (64 of 75 answers name it
+  instead of 70).
 
 ### Fixed
 

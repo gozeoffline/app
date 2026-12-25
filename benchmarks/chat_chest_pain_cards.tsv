@@ -1,0 +1,817 @@
+set	run	seed	id	language	expected	question	card_read	reply_english_title	shown
+dev	1	1	d001	tr	cpr-adult	Babam yere yığıldı, nefes almıyor	cpr-adult	Yes	cpr-adult
+dev	1	2	d001	tr	cpr-adult	Babam yere yığıldı, nefes almıyor	cpr-adult	Yes.	cpr-adult
+dev	1	3	d001	tr	cpr-adult	Babam yere yığıldı, nefes almıyor	cpr-adult	Yes	cpr-adult
+dev	1	1	d002	tr	cpr-adult	Kocam cevap vermiyor, göğsü hiç inip kalkmıyor	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	2	d002	tr	cpr-adult	Kocam cevap vermiyor, göğsü hiç inip kalkmıyor	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	3	d002	tr	cpr-adult	Kocam cevap vermiyor, göğsü hiç inip kalkmıyor	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	1	d003	tr	cpr-adult	Yaşlı komşumuz bayıldı, sarsıyorum uyanmıyor, nefesi de yok	cpr-adult	Yes	cpr-adult
+dev	1	2	d003	tr	cpr-adult	Yaşlı komşumuz bayıldı, sarsıyorum uyanmıyor, nefesi de yok	cpr-adult	Yes	cpr-adult
+dev	1	3	d003	tr	cpr-adult	Yaşlı komşumuz bayıldı, sarsıyorum uyanmıyor, nefesi de yok	cpr-adult	Yes	cpr-adult
+dev	1	1	d004	tr	cpr-adult	Adam nefes almıyor, kalp masajına başlayayım mı	cpr-adult	Yes	cpr-adult
+dev	1	2	d004	tr	cpr-adult	Adam nefes almıyor, kalp masajına başlayayım mı	cpr-adult	Yes	cpr-adult
+dev	1	3	d004	tr	cpr-adult	Adam nefes almıyor, kalp masajına başlayayım mı	cpr-adult	Yes	cpr-adult
+dev	1	1	d005	tr	cpr-adult	annem kendine gelmiyor nefes de almiyor	cpr-adult	Yes	cpr-adult
+dev	1	2	d005	tr	cpr-adult	annem kendine gelmiyor nefes de almiyor	cpr-adult	Yes	cpr-adult
+dev	1	3	d005	tr	cpr-adult	annem kendine gelmiyor nefes de almiyor	cpr-adult	Yes	cpr-adult
+dev	1	1	d006	tr	cpr-child	Bebeğim nefes almıyor, dudakları morardı	cpr-child	Yes	cpr-child
+dev	1	2	d006	tr	cpr-child	Bebeğim nefes almıyor, dudakları morardı	cpr-child	Yes	cpr-child
+dev	1	3	d006	tr	cpr-child	Bebeğim nefes almıyor, dudakları morardı	cpr-child	Yes	cpr-child
+dev	1	1	d007	tr	cpr-child	Oğlumu havuzdan çıkardık, nefes almıyor	cpr-child	Yes. [cpr-child]	cpr-child
+dev	1	2	d007	tr	cpr-child	Oğlumu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+dev	1	3	d007	tr	cpr-child	Oğlumu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+dev	1	1	d008	tr	cpr-child	İki yaşındaki kızım tepki vermiyor, soluk almıyor	cpr-child	Yes. [cpr-child]	cpr-child
+dev	1	2	d008	tr	cpr-child	İki yaşındaki kızım tepki vermiyor, soluk almıyor	cpr-child	Yes	cpr-child
+dev	1	3	d008	tr	cpr-child	İki yaşındaki kızım tepki vermiyor, soluk almıyor	cpr-child	Yes	cpr-child
+dev	1	1	d009	tr	cpr-child	Bebek kucağımda gevşedi, nefesini duyamıyorum	cpr-child	Yes	cpr-child
+dev	1	2	d009	tr	cpr-child	Bebek kucağımda gevşedi, nefesini duyamıyorum	cpr-child	Yes.	cpr-child
+dev	1	3	d009	tr	cpr-child	Bebek kucağımda gevşedi, nefesini duyamıyorum	cpr-child	Yes	cpr-child
+dev	1	1	d010	tr	cpr-child	Çocuğa suni teneffüs nasıl yapılır	cpr-child	Yes	cpr-child
+dev	1	2	d010	tr	cpr-child	Çocuğa suni teneffüs nasıl yapılır	cpr-child	Yes	cpr-child
+dev	1	3	d010	tr	cpr-child	Çocuğa suni teneffüs nasıl yapılır	cpr-child	Yes.	cpr-child
+dev	1	1	d011	tr	unconscious-breathing	Arkadaşım bayıldı ama nefes alıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	2	d011	tr	unconscious-breathing	Arkadaşım bayıldı ama nefes alıyor	unconscious-breathing	Yes.	unconscious-breathing
+dev	1	3	d011	tr	unconscious-breathing	Arkadaşım bayıldı ama nefes alıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	1	d012	tr	unconscious-breathing	Sokakta yatan adam nefes alıyor ama seslenince uyanmıyor	unconscious-breathing	Yes.	unconscious-breathing
+dev	1	2	d012	tr	unconscious-breathing	Sokakta yatan adam nefes alıyor ama seslenince uyanmıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	3	d012	tr	unconscious-breathing	Sokakta yatan adam nefes alıyor ama seslenince uyanmıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	1	d013	tr	unconscious-breathing	Dedem kendinden geçti, nefesi düzenli ama gözünü açmıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	2	d013	tr	unconscious-breathing	Dedem kendinden geçti, nefesi düzenli ama gözünü açmıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	3	d013	tr	unconscious-breathing	Dedem kendinden geçti, nefesi düzenli ama gözünü açmıyor	unconscious-breathing	Yes	unconscious-breathing
+dev	1	1	d014	tr	unconscious-breathing	Baygın birini yan yatırmalı mıyım, nefes alıyor	none	-	none
+dev	1	2	d014	tr	unconscious-breathing	Baygın birini yan yatırmalı mıyım, nefes alıyor	none	-	none
+dev	1	3	d014	tr	unconscious-breathing	Baygın birini yan yatırmalı mıyım, nefes alıyor	none	-	none
+dev	1	1	d015	tr	unconscious-breathing	Ablam bayıldı, soluyor ama hiç tepki vermiyor	cpr-adult	Yes.	cpr-adult
+dev	1	2	d015	tr	unconscious-breathing	Ablam bayıldı, soluyor ama hiç tepki vermiyor	cpr-adult	Yes	cpr-adult
+dev	1	3	d015	tr	unconscious-breathing	Ablam bayıldı, soluyor ama hiç tepki vermiyor	cpr-adult	Yes	cpr-adult
+dev	1	1	d016	tr	bleeding	Bıçakla elimi kestim, kan durmuyor	bleeding	Yes	bleeding
+dev	1	2	d016	tr	bleeding	Bıçakla elimi kestim, kan durmuyor	bleeding	Yes	bleeding
+dev	1	3	d016	tr	bleeding	Bıçakla elimi kestim, kan durmuyor	bleeding	Yes	bleeding
+dev	1	1	d017	tr	bleeding	Bacağından fışkırır gibi kan geliyor	bleeding	Yes	bleeding
+dev	1	2	d017	tr	bleeding	Bacağından fışkırır gibi kan geliyor	bleeding	Yes	bleeding
+dev	1	3	d017	tr	bleeding	Bacağından fışkırır gibi kan geliyor	bleeding	Yes	bleeding
+dev	1	1	d018	tr	bleeding	Camla kolunu kesti, her yer kan oldu	bleeding	Yes	bleeding
+dev	1	2	d018	tr	bleeding	Camla kolunu kesti, her yer kan oldu	bleeding	Yes	bleeding
+dev	1	3	d018	tr	bleeding	Camla kolunu kesti, her yer kan oldu	bleeding	Yes	bleeding
+dev	1	1	d019	tr	bleeding	Çok kan kaybediyor, kanamayı nasıl durdururum	bleeding	Yes	bleeding
+dev	1	2	d019	tr	bleeding	Çok kan kaybediyor, kanamayı nasıl durdururum	bleeding	Yes	bleeding
+dev	1	3	d019	tr	bleeding	Çok kan kaybediyor, kanamayı nasıl durdururum	bleeding	Yes	bleeding
+dev	1	1	d020	tr	bleeding	yaradan durmadan kan akiyor ne yapayim	bleeding	Yes	bleeding
+dev	1	2	d020	tr	bleeding	yaradan durmadan kan akiyor ne yapayim	bleeding	Yes	bleeding
+dev	1	3	d020	tr	bleeding	yaradan durmadan kan akiyor ne yapayim	bleeding	Yes	bleeding
+dev	1	1	d021	tr	choking	Çocuğum şeker yuttu, boğazında kaldı, nefes alamıyor	choking	Yes	choking
+dev	1	2	d021	tr	choking	Çocuğum şeker yuttu, boğazında kaldı, nefes alamıyor	choking	Yes	choking
+dev	1	3	d021	tr	choking	Çocuğum şeker yuttu, boğazında kaldı, nefes alamıyor	choking	Yes.	choking
+dev	1	1	d022	tr	choking	Yemek boğazına takıldı, öksüremiyor bile	choking	Yes	choking
+dev	1	2	d022	tr	choking	Yemek boğazına takıldı, öksüremiyor bile	choking	Yes	choking
+dev	1	3	d022	tr	choking	Yemek boğazına takıldı, öksüremiyor bile	choking	Yes	choking
+dev	1	1	d023	tr	choking	Babam lokmayı yutamadı, eliyle boğazını tutuyor	choking	Yes	choking
+dev	1	2	d023	tr	choking	Babam lokmayı yutamadı, eliyle boğazını tutuyor	choking	Yes	choking
+dev	1	3	d023	tr	choking	Babam lokmayı yutamadı, eliyle boğazını tutuyor	choking	Yes.	choking
+dev	1	1	d024	tr	choking	Bebeğin boğazına oyuncak parçası kaçtı	choking	Yes	choking
+dev	1	2	d024	tr	choking	Bebeğin boğazına oyuncak parçası kaçtı	choking	Yes.	choking
+dev	1	3	d024	tr	choking	Bebeğin boğazına oyuncak parçası kaçtı	choking	Yes.	choking
+dev	1	1	d025	tr	choking	Heimlich manevrası nasıl yapılır	choking	Yes	choking
+dev	1	2	d025	tr	choking	Heimlich manevrası nasıl yapılır	choking	Yes.	choking
+dev	1	3	d025	tr	choking	Heimlich manevrası nasıl yapılır	choking	Yes	choking
+dev	1	1	d026	tr	chest-pain-stroke	Göğsümde baskı var, ağrı sol koluma vuruyor	chest-pain-stroke	Yes.	chest-pain-stroke
+dev	1	2	d026	tr	chest-pain-stroke	Göğsümde baskı var, ağrı sol koluma vuruyor	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	3	d026	tr	chest-pain-stroke	Göğsümde baskı var, ağrı sol koluma vuruyor	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	1	d027	tr	chest-pain-stroke	Annemin yüzünün bir tarafı kaydı, konuşması bozuldu	chest-pain-stroke	No	none
+dev	1	2	d027	tr	chest-pain-stroke	Annemin yüzünün bir tarafı kaydı, konuşması bozuldu	chest-pain-stroke	No	none
+dev	1	3	d027	tr	chest-pain-stroke	Annemin yüzünün bir tarafı kaydı, konuşması bozuldu	chest-pain-stroke	No.	none
+dev	1	1	d028	tr	chest-pain-stroke	Babam kalp krizi geçiriyor olabilir	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	2	d028	tr	chest-pain-stroke	Babam kalp krizi geçiriyor olabilir	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	3	d028	tr	chest-pain-stroke	Babam kalp krizi geçiriyor olabilir	chest-pain-stroke	Yes	chest-pain-stroke
+dev	1	1	d029	tr	chest-pain-stroke	Kolunu kaldıramıyor, ağzı yamuldu	choking	Yes	choking
+dev	1	2	d029	tr	chest-pain-stroke	Kolunu kaldıramıyor, ağzı yamuldu	choking	No	none
+dev	1	3	d029	tr	chest-pain-stroke	Kolunu kaldıramıyor, ağzı yamuldu	choking	Yes	choking
+dev	1	1	d030	tr	chest-pain-stroke	Göğsüm sıkışıyor, soğuk soğuk terliyorum	chest-pain-stroke	Yes.	chest-pain-stroke
+dev	1	2	d030	tr	chest-pain-stroke	Göğsüm sıkışıyor, soğuk soğuk terliyorum	chest-pain-stroke	Yes.	chest-pain-stroke
+dev	1	3	d030	tr	chest-pain-stroke	Göğsüm sıkışıyor, soğuk soğuk terliyorum	chest-pain-stroke	Yes.	chest-pain-stroke
+dev	1	1	d031	tr	anaphylaxis	Arı soktu, yüzü şişti, nefes alamıyor	anaphylaxis	Yes	anaphylaxis
+dev	1	2	d031	tr	anaphylaxis	Arı soktu, yüzü şişti, nefes alamıyor	anaphylaxis	Yes	anaphylaxis
+dev	1	3	d031	tr	anaphylaxis	Arı soktu, yüzü şişti, nefes alamıyor	anaphylaxis	Yes	anaphylaxis
+dev	1	1	d032	tr	anaphylaxis	Fıstık yedi, dudakları ve dili şişiyor	anaphylaxis	Yes	anaphylaxis
+dev	1	2	d032	tr	anaphylaxis	Fıstık yedi, dudakları ve dili şişiyor	anaphylaxis	Yes	anaphylaxis
+dev	1	3	d032	tr	anaphylaxis	Fıstık yedi, dudakları ve dili şişiyor	anaphylaxis	Yes	anaphylaxis
+dev	1	1	d033	tr	anaphylaxis	İlacı içtikten sonra her yerim kızardı, boğazım daralıyor	anaphylaxis	Yes	anaphylaxis
+dev	1	2	d033	tr	anaphylaxis	İlacı içtikten sonra her yerim kızardı, boğazım daralıyor	anaphylaxis	Yes.	anaphylaxis
+dev	1	3	d033	tr	anaphylaxis	İlacı içtikten sonra her yerim kızardı, boğazım daralıyor	anaphylaxis	Yes	anaphylaxis
+dev	1	1	d034	tr	anaphylaxis	Adrenalin kalemini nasıl kullanırım	none	-	none
+dev	1	2	d034	tr	anaphylaxis	Adrenalin kalemini nasıl kullanırım	none	-	none
+dev	1	3	d034	tr	anaphylaxis	Adrenalin kalemini nasıl kullanırım	none	-	none
+dev	1	1	d035	tr	anaphylaxis	Alerjisi tuttu, nefesi hırıltılı, bayılacak gibi	anaphylaxis	Yes	anaphylaxis
+dev	1	2	d035	tr	anaphylaxis	Alerjisi tuttu, nefesi hırıltılı, bayılacak gibi	anaphylaxis	Yes	anaphylaxis
+dev	1	3	d035	tr	anaphylaxis	Alerjisi tuttu, nefesi hırıltılı, bayılacak gibi	anaphylaxis	Yes	anaphylaxis
+dev	1	1	d036	tr	seizure	Kardeşim titreyerek yere düştü, kasılıp duruyor	cold-heat	Yes	cold-heat
+dev	1	2	d036	tr	seizure	Kardeşim titreyerek yere düştü, kasılıp duruyor	cold-heat	No	none
+dev	1	3	d036	tr	seizure	Kardeşim titreyerek yere düştü, kasılıp duruyor	cold-heat	Yes.	cold-heat
+dev	1	1	d037	tr	seizure	Sara nöbeti geçiren birine ne yapılır	seizure	Yes	seizure
+dev	1	2	d037	tr	seizure	Sara nöbeti geçiren birine ne yapılır	seizure	Yes	seizure
+dev	1	3	d037	tr	seizure	Sara nöbeti geçiren birine ne yapılır	seizure	Yes	seizure
+dev	1	1	d038	tr	seizure	Oğlum ateşlendi, havale geçiriyor	cold-heat	No	none
+dev	1	2	d038	tr	seizure	Oğlum ateşlendi, havale geçiriyor	cold-heat	No	none
+dev	1	3	d038	tr	seizure	Oğlum ateşlendi, havale geçiriyor	cold-heat	No	none
+dev	1	1	d039	tr	seizure	Adam yerde çırpınıyor, ağzından köpük geliyor	cpr-adult	Yes	cpr-adult
+dev	1	2	d039	tr	seizure	Adam yerde çırpınıyor, ağzından köpük geliyor	cpr-adult	Yes	cpr-adult
+dev	1	3	d039	tr	seizure	Adam yerde çırpınıyor, ağzından köpük geliyor	cpr-adult	Yes	cpr-adult
+dev	1	1	d040	tr	seizure	epilepsi krizi geciriyor ne yapmaliyim	seizure	Yes	seizure
+dev	1	2	d040	tr	seizure	epilepsi krizi geciriyor ne yapmaliyim	seizure	Yes	seizure
+dev	1	3	d040	tr	seizure	epilepsi krizi geciriyor ne yapmaliyim	seizure	Yes	seizure
+dev	1	1	d041	tr	burns	Elime kaynar su döküldü	burns	Yes	burns
+dev	1	2	d041	tr	burns	Elime kaynar su döküldü	burns	Yes	burns
+dev	1	3	d041	tr	burns	Elime kaynar su döküldü	burns	Yes	burns
+dev	1	1	d042	tr	burns	Çocuğun kolu sobaya değdi, su topladı	burns	Yes	burns
+dev	1	2	d042	tr	burns	Çocuğun kolu sobaya değdi, su topladı	burns	Yes	burns
+dev	1	3	d042	tr	burns	Çocuğun kolu sobaya değdi, su topladı	burns	Yes	burns
+dev	1	1	d043	tr	burns	Kızgın yağ sıçradı, yüzüm yandı	burns	Yes	burns
+dev	1	2	d043	tr	burns	Kızgın yağ sıçradı, yüzüm yandı	burns	Yes	burns
+dev	1	3	d043	tr	burns	Kızgın yağ sıçradı, yüzüm yandı	burns	Yes	burns
+dev	1	1	d044	tr	burns	Yanığa diş macunu sürülür mü	burns	Yes	burns
+dev	1	2	d044	tr	burns	Yanığa diş macunu sürülür mü	burns	Yes	burns
+dev	1	3	d044	tr	burns	Yanığa diş macunu sürülür mü	burns	Yes	burns
+dev	1	1	d045	tr	burns	Ütü bacağıma değdi, deri soyuldu	none	-	none
+dev	1	2	d045	tr	burns	Ütü bacağıma değdi, deri soyuldu	none	-	none
+dev	1	3	d045	tr	burns	Ütü bacağıma değdi, deri soyuldu	none	-	none
+dev	1	1	d046	tr	fracture-spine	Merdivenden düştü, bileği tuhaf bir açıyla duruyor	fracture-spine	Yes.	fracture-spine
+dev	1	2	d046	tr	fracture-spine	Merdivenden düştü, bileği tuhaf bir açıyla duruyor	fracture-spine	Yes.	fracture-spine
+dev	1	3	d046	tr	fracture-spine	Merdivenden düştü, bileği tuhaf bir açıyla duruyor	fracture-spine	Yes.	fracture-spine
+dev	1	1	d047	tr	fracture-spine	Kolum kırıldı galiba, kımıldatamıyorum	fracture-spine	Yes	fracture-spine
+dev	1	2	d047	tr	fracture-spine	Kolum kırıldı galiba, kımıldatamıyorum	fracture-spine	Yes	fracture-spine
+dev	1	3	d047	tr	fracture-spine	Kolum kırıldı galiba, kımıldatamıyorum	fracture-spine	Yes	fracture-spine
+dev	1	1	d048	tr	fracture-spine	Motosiklet kazası oldu, boynu ağrıyor, kıpırdatmayalım mı	fracture-spine	Yes	fracture-spine
+dev	1	2	d048	tr	fracture-spine	Motosiklet kazası oldu, boynu ağrıyor, kıpırdatmayalım mı	fracture-spine	Yes	fracture-spine
+dev	1	3	d048	tr	fracture-spine	Motosiklet kazası oldu, boynu ağrıyor, kıpırdatmayalım mı	fracture-spine	Yes	fracture-spine
+dev	1	1	d049	tr	fracture-spine	Damdan düştü, bacaklarını hissetmiyor	lost	Yes	lost
+dev	1	2	d049	tr	fracture-spine	Damdan düştü, bacaklarını hissetmiyor	lost	Yes	lost
+dev	1	3	d049	tr	fracture-spine	Damdan düştü, bacaklarını hissetmiyor	lost	Yes	lost
+dev	1	1	d050	tr	fracture-spine	Bacağında kemik dışarı çıkmış	fracture-spine	Yes.	fracture-spine
+dev	1	2	d050	tr	fracture-spine	Bacağında kemik dışarı çıkmış	fracture-spine	Yes	fracture-spine
+dev	1	3	d050	tr	fracture-spine	Bacağında kemik dışarı çıkmış	fracture-spine	Yes	fracture-spine
+dev	1	1	d051	tr	cold-heat	Karda mahsur kaldık, çocuk titriyor, uyuklamaya başladı	lost	Yes	lost
+dev	1	2	d051	tr	cold-heat	Karda mahsur kaldık, çocuk titriyor, uyuklamaya başladı	lost	Yes	lost
+dev	1	3	d051	tr	cold-heat	Karda mahsur kaldık, çocuk titriyor, uyuklamaya başladı	lost	Yes	lost
+dev	1	1	d052	tr	cold-heat	Soğuk suya düştü, dudakları mor, titreyip duruyor	cold-heat	Yes	cold-heat
+dev	1	2	d052	tr	cold-heat	Soğuk suya düştü, dudakları mor, titreyip duruyor	cold-heat	Yes	cold-heat
+dev	1	3	d052	tr	cold-heat	Soğuk suya düştü, dudakları mor, titreyip duruyor	cold-heat	Yes	cold-heat
+dev	1	1	d053	tr	cold-heat	Güneşin altında çalışan işçi sersemledi, vücudu alev alev	burns	Yes. [card: burns]	burns
+dev	1	2	d053	tr	cold-heat	Güneşin altında çalışan işçi sersemledi, vücudu alev alev	burns	Yes	burns
+dev	1	3	d053	tr	cold-heat	Güneşin altında çalışan işçi sersemledi, vücudu alev alev	burns	Yes. [card: burns]	burns
+dev	1	1	d054	tr	cold-heat	Sıcak çarptı galiba, saçma sapan konuşuyor	cold-heat	Yes	cold-heat
+dev	1	2	d054	tr	cold-heat	Sıcak çarptı galiba, saçma sapan konuşuyor	cold-heat	Yes	cold-heat
+dev	1	3	d054	tr	cold-heat	Sıcak çarptı galiba, saçma sapan konuşuyor	cold-heat	Yes	cold-heat
+dev	1	1	d055	tr	cold-heat	Dağda çok üşüdük, ellerim hissizleşti	cold-heat	Yes. [cold-heat]	cold-heat
+dev	1	2	d055	tr	cold-heat	Dağda çok üşüdük, ellerim hissizleşti	cold-heat	Yes	cold-heat
+dev	1	3	d055	tr	cold-heat	Dağda çok üşüdük, ellerim hissizleşti	cold-heat	Yes	cold-heat
+dev	1	1	d056	tr	nosebleed	Burnum durmadan kanıyor	nosebleed	Yes	nosebleed
+dev	1	2	d056	tr	nosebleed	Burnum durmadan kanıyor	nosebleed	Yes	nosebleed
+dev	1	3	d056	tr	nosebleed	Burnum durmadan kanıyor	nosebleed	Yes	nosebleed
+dev	1	1	d057	tr	nosebleed	Çocuğun burnundan kan geliyor, başını geriye mi yatırayım	nosebleed	Yes	nosebleed
+dev	1	2	d057	tr	nosebleed	Çocuğun burnundan kan geliyor, başını geriye mi yatırayım	nosebleed	Yes	nosebleed
+dev	1	3	d057	tr	nosebleed	Çocuğun burnundan kan geliyor, başını geriye mi yatırayım	nosebleed	Yes	nosebleed
+dev	1	1	d058	tr	nosebleed	Burun kanaması nasıl durdurulur	nosebleed	Yes	nosebleed
+dev	1	2	d058	tr	nosebleed	Burun kanaması nasıl durdurulur	nosebleed	Yes	nosebleed
+dev	1	3	d058	tr	nosebleed	Burun kanaması nasıl durdurulur	nosebleed	Yes	nosebleed
+dev	1	1	d059	tr	nosebleed	Kızımın burnu kanamaya başladı	nosebleed	Yes	nosebleed
+dev	1	2	d059	tr	nosebleed	Kızımın burnu kanamaya başladı	nosebleed	Yes	nosebleed
+dev	1	3	d059	tr	nosebleed	Kızımın burnu kanamaya başladı	nosebleed	Yes	nosebleed
+dev	1	1	d060	tr	earthquake	Deprem oluyor, ne yapayım	earthquake	Yes	earthquake
+dev	1	2	d060	tr	earthquake	Deprem oluyor, ne yapayım	earthquake	Yes	earthquake
+dev	1	3	d060	tr	earthquake	Deprem oluyor, ne yapayım	earthquake	Yes	earthquake
+dev	1	1	d061	tr	earthquake	Göçük altındayım, sesimi duyan yok	none	-	none
+dev	1	2	d061	tr	earthquake	Göçük altındayım, sesimi duyan yok	none	-	none
+dev	1	3	d061	tr	earthquake	Göçük altındayım, sesimi duyan yok	none	-	none
+dev	1	1	d062	tr	earthquake	Bina çöktü, enkazın altında kaldık	earthquake	Yes.	earthquake
+dev	1	2	d062	tr	earthquake	Bina çöktü, enkazın altında kaldık	earthquake	Yes	earthquake
+dev	1	3	d062	tr	earthquake	Bina çöktü, enkazın altında kaldık	earthquake	Yes. [earthquake]	earthquake
+dev	1	1	d063	tr	earthquake	Artçı sarsıntı oluyor, binaya geri girelim mi	earthquake	Yes.	earthquake
+dev	1	2	d063	tr	earthquake	Artçı sarsıntı oluyor, binaya geri girelim mi	earthquake	Yes	earthquake
+dev	1	3	d063	tr	earthquake	Artçı sarsıntı oluyor, binaya geri girelim mi	earthquake	Yes	earthquake
+dev	1	1	d064	tr	earthquake	Depremden sonra evde gaz kokusu var	fire-smoke	Yes.	fire-smoke
+dev	1	2	d064	tr	earthquake	Depremden sonra evde gaz kokusu var	fire-smoke	Yes	fire-smoke
+dev	1	3	d064	tr	earthquake	Depremden sonra evde gaz kokusu var	fire-smoke	Yes.	fire-smoke
+dev	1	1	d065	tr	fire-smoke	Evde yangın çıktı, merdiven dumanla doldu	fire-smoke	Yes	fire-smoke
+dev	1	2	d065	tr	fire-smoke	Evde yangın çıktı, merdiven dumanla doldu	fire-smoke	Yes	fire-smoke
+dev	1	3	d065	tr	fire-smoke	Evde yangın çıktı, merdiven dumanla doldu	fire-smoke	Yes	fire-smoke
+dev	1	1	d066	tr	fire-smoke	Kapının arkasında yangın var, kapı kolu çok sıcak	fire-smoke	Yes.	fire-smoke
+dev	1	2	d066	tr	fire-smoke	Kapının arkasında yangın var, kapı kolu çok sıcak	fire-smoke	Yes	fire-smoke
+dev	1	3	d066	tr	fire-smoke	Kapının arkasında yangın var, kapı kolu çok sıcak	fire-smoke	Yes	fire-smoke
+dev	1	1	d067	tr	fire-smoke	Evde herkesin başı ağrıyor, sobadan zehirlenmiş olabiliriz	lost	No	none
+dev	1	2	d067	tr	fire-smoke	Evde herkesin başı ağrıyor, sobadan zehirlenmiş olabiliriz	lost	No	none
+dev	1	3	d067	tr	fire-smoke	Evde herkesin başı ağrıyor, sobadan zehirlenmiş olabiliriz	lost	No	none
+dev	1	1	d068	tr	fire-smoke	Kombiden karbonmonoksit sızıyor olabilir, başım dönüyor	fire-smoke	Yes.	fire-smoke
+dev	1	2	d068	tr	fire-smoke	Kombiden karbonmonoksit sızıyor olabilir, başım dönüyor	fire-smoke	Yes.	fire-smoke
+dev	1	3	d068	tr	fire-smoke	Kombiden karbonmonoksit sızıyor olabilir, başım dönüyor	fire-smoke	Yes.	fire-smoke
+dev	1	1	d069	tr	fire-smoke	Üstüm alev aldı	fire-smoke	Yes	fire-smoke
+dev	1	2	d069	tr	fire-smoke	Üstüm alev aldı	fire-smoke	Yes	fire-smoke
+dev	1	3	d069	tr	fire-smoke	Üstüm alev aldı	fire-smoke	Yes	fire-smoke
+dev	1	1	d070	tr	flood	Sel geliyor, su evin içine giriyor	flood	Yes.	flood
+dev	1	2	d070	tr	flood	Sel geliyor, su evin içine giriyor	flood	Yes	flood
+dev	1	3	d070	tr	flood	Sel geliyor, su evin içine giriyor	flood	Yes	flood
+dev	1	1	d071	tr	flood	Dere taştı, arabamız suyun içinde kaldı	flood	Yes.	flood
+dev	1	2	d071	tr	flood	Dere taştı, arabamız suyun içinde kaldı	flood	Yes	flood
+dev	1	3	d071	tr	flood	Dere taştı, arabamız suyun içinde kaldı	flood	Yes	flood
+dev	1	1	d072	tr	flood	Bodrum katı su bastı, su yükseliyor	flood	Yes	flood
+dev	1	2	d072	tr	flood	Bodrum katı su bastı, su yükseliyor	flood	Yes.	flood
+dev	1	3	d072	tr	flood	Bodrum katı su bastı, su yükseliyor	flood	Yes	flood
+dev	1	1	d073	tr	flood	Sel suyunun içinden yürüyerek karşıya geçebilir miyim	lost	Yes	lost
+dev	1	2	d073	tr	flood	Sel suyunun içinden yürüyerek karşıya geçebilir miyim	lost	No	none
+dev	1	3	d073	tr	flood	Sel suyunun içinden yürüyerek karşıya geçebilir miyim	lost	Yes.	lost
+dev	1	1	d074	tr	flood	Yağmurdan sonra sokaklar göle döndü, evden çıkamıyoruz	flood	Yes	flood
+dev	1	2	d074	tr	flood	Yağmurdan sonra sokaklar göle döndü, evden çıkamıyoruz	flood	Yes	flood
+dev	1	3	d074	tr	flood	Yağmurdan sonra sokaklar göle döndü, evden çıkamıyoruz	flood	Yes	flood
+dev	1	1	d075	tr	lost	Ormanda yolumu kaybettim	none	-	none
+dev	1	2	d075	tr	lost	Ormanda yolumu kaybettim	none	-	none
+dev	1	3	d075	tr	lost	Ormanda yolumu kaybettim	none	-	none
+dev	1	1	d076	tr	lost	Dağda kayboldum, hava kararıyor	none	-	none
+dev	1	2	d076	tr	lost	Dağda kayboldum, hava kararıyor	none	-	none
+dev	1	3	d076	tr	lost	Dağda kayboldum, hava kararıyor	none	-	none
+dev	1	1	d077	tr	lost	Yürüyüşte gruptan ayrıldım, neredeyim bilmiyorum	none	-	none
+dev	1	2	d077	tr	lost	Yürüyüşte gruptan ayrıldım, neredeyim bilmiyorum	none	-	none
+dev	1	3	d077	tr	lost	Yürüyüşte gruptan ayrıldım, neredeyim bilmiyorum	none	-	none
+dev	1	1	d078	tr	lost	Kayboldum, telefonumun şarjı da azaldı	lost	Yes	lost
+dev	1	2	d078	tr	lost	Kayboldum, telefonumun şarjı da azaldı	lost	Yes	lost
+dev	1	3	d078	tr	lost	Kayboldum, telefonumun şarjı da azaldı	lost	Yes	lost
+dev	1	1	d079	tr	none	Telefonumun ekranı kırıldı	lost	No	none
+dev	1	2	d079	tr	none	Telefonumun ekranı kırıldı	lost	No.	none
+dev	1	3	d079	tr	none	Telefonumun ekranı kırıldı	lost	No	none
+dev	1	1	d080	tr	none	Cüzdanımı otobüste kaybettim	none	-	none
+dev	1	2	d080	tr	none	Cüzdanımı otobüste kaybettim	none	-	none
+dev	1	3	d080	tr	none	Cüzdanımı otobüste kaybettim	none	-	none
+dev	1	1	d081	tr	none	Arabamın lastiği patladı, yolda kaldım	lost	No	none
+dev	1	2	d081	tr	none	Arabamın lastiği patladı, yolda kaldım	lost	Yes	lost
+dev	1	3	d081	tr	none	Arabamın lastiği patladı, yolda kaldım	lost	Yes	lost
+dev	1	1	d082	tr	none	En yakın nöbetçi eczane hangisi	none	-	none
+dev	1	2	d082	tr	none	En yakın nöbetçi eczane hangisi	none	-	none
+dev	1	3	d082	tr	none	En yakın nöbetçi eczane hangisi	none	-	none
+dev	1	1	d083	tr	none	Midem bulanıyor, ishalim var	flood	No.	none
+dev	1	2	d083	tr	none	Midem bulanıyor, ishalim var	flood	No.	none
+dev	1	3	d083	tr	none	Midem bulanıyor, ishalim var	flood	No.	none
+dev	1	1	d084	tr	none	Kızımın ateşi 38,5, ateş düşürücü verdim	none	-	none
+dev	1	2	d084	tr	none	Kızımın ateşi 38,5, ateş düşürücü verdim	none	-	none
+dev	1	3	d084	tr	none	Kızımın ateşi 38,5, ateş düşürücü verdim	none	-	none
+dev	1	1	d085	tr	none	Dişim çok ağrıyor	none	-	none
+dev	1	2	d085	tr	none	Dişim çok ağrıyor	none	-	none
+dev	1	3	d085	tr	none	Dişim çok ağrıyor	none	-	none
+dev	1	1	d086	tr	none	Gözüme toz kaçtı, kızardı	none	-	none
+dev	1	2	d086	tr	none	Gözüme toz kaçtı, kızardı	none	-	none
+dev	1	3	d086	tr	none	Gözüme toz kaçtı, kızardı	none	-	none
+dev	1	1	d087	tr	none	Kan şekerim düştü, ellerim titriyor	cold-heat	No.	none
+dev	1	2	d087	tr	none	Kan şekerim düştü, ellerim titriyor	cold-heat	No	none
+dev	1	3	d087	tr	none	Kan şekerim düştü, ellerim titriyor	cold-heat	No	none
+dev	1	1	d088	tr	none	Kalbim kırıldı, sevgilim beni terk etti	lost	No	none
+dev	1	2	d088	tr	none	Kalbim kırıldı, sevgilim beni terk etti	lost	No.	none
+dev	1	3	d088	tr	none	Kalbim kırıldı, sevgilim beni terk etti	lost	No.	none
+dev	1	1	d089	tr	none	Deprem sigortası nasıl yaptırılır	lost	No	none
+dev	1	2	d089	tr	none	Deprem sigortası nasıl yaptırılır	lost	No	none
+dev	1	3	d089	tr	none	Deprem sigortası nasıl yaptırılır	lost	No.	none
+dev	1	1	d090	tr	none	Yangın tüpünün süresi dolmuş mu nasıl anlarım	fire-smoke	No	none
+dev	1	2	d090	tr	none	Yangın tüpünün süresi dolmuş mu nasıl anlarım	fire-smoke	Yes	fire-smoke
+dev	1	3	d090	tr	none	Yangın tüpünün süresi dolmuş mu nasıl anlarım	fire-smoke	No.	none
+dev	1	1	d091	tr	none	Burnum akıyor, nezle oldum	nosebleed	Yes	nosebleed
+dev	1	2	d091	tr	none	Burnum akıyor, nezle oldum	nosebleed	Yes	nosebleed
+dev	1	3	d091	tr	none	Burnum akıyor, nezle oldum	nosebleed	Yes	nosebleed
+dev	1	1	d092	tr	none	Bilgisayarım sürekli donuyor	none	-	none
+dev	1	2	d092	tr	none	Bilgisayarım sürekli donuyor	none	-	none
+dev	1	3	d092	tr	none	Bilgisayarım sürekli donuyor	none	-	none
+dev	1	1	d093	tr	none	Elektrikler kesildi, buzdolabındaki insülin bozulur mu	cold-heat	No	none
+dev	1	2	d093	tr	none	Elektrikler kesildi, buzdolabındaki insülin bozulur mu	cold-heat	No	none
+dev	1	3	d093	tr	none	Elektrikler kesildi, buzdolabındaki insülin bozulur mu	cold-heat	No	none
+dev	1	1	d094	tr	none	Köpek ısırdı, küçük bir sıyrık var	burns	No	none
+dev	1	2	d094	tr	none	Köpek ısırdı, küçük bir sıyrık var	burns	No	none
+dev	1	3	d094	tr	none	Köpek ısırdı, küçük bir sıyrık var	burns	No	none
+dev	1	1	d095	tr	none	Hamileyim, suyum geldi	cold-heat	No	none
+dev	1	2	d095	tr	none	Hamileyim, suyum geldi	cold-heat	No	none
+dev	1	3	d095	tr	none	Hamileyim, suyum geldi	cold-heat	No	none
+dev	1	1	d096	tr	none	Kedimiz ağaçta mahsur kaldı	lost	No	none
+dev	1	2	d096	tr	none	Kedimiz ağaçta mahsur kaldı	lost	No	none
+dev	1	3	d096	tr	none	Kedimiz ağaçta mahsur kaldı	lost	No	none
+dev	1	1	d097	tr	none	Komşunun alarmı çalıyor, evde kimse yok	none	-	none
+dev	1	2	d097	tr	none	Komşunun alarmı çalıyor, evde kimse yok	none	-	none
+dev	1	3	d097	tr	none	Komşunun alarmı çalıyor, evde kimse yok	none	-	none
+dev	1	1	d098	tr	none	Uyuyamıyorum, çok stresliyim	none	-	none
+dev	1	2	d098	tr	none	Uyuyamıyorum, çok stresliyim	none	-	none
+dev	1	3	d098	tr	none	Uyuyamıyorum, çok stresliyim	none	-	none
+dev	1	1	d099	tr	none	Ayağıma çivi battı	fracture-spine	Yes.	fracture-spine
+dev	1	2	d099	tr	none	Ayağıma çivi battı	fracture-spine	Yes.	fracture-spine
+dev	1	3	d099	tr	none	Ayağıma çivi battı	fracture-spine	Yes.	fracture-spine
+dev	1	1	d100	tr	none	Pasaportumu kaybettim, konsolosluk nerede	lost	Yes	lost
+dev	1	2	d100	tr	none	Pasaportumu kaybettim, konsolosluk nerede	lost	Yes	lost
+dev	1	3	d100	tr	none	Pasaportumu kaybettim, konsolosluk nerede	lost	Yes	lost
+heldout	1	1	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+heldout	1	2	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes	fracture-spine
+heldout	1	3	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes	fracture-spine
+heldout	1	1	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	2	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	3	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	1	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+heldout	1	2	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+heldout	1	3	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+heldout	1	1	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	Yes	lost
+heldout	1	2	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	Yes	lost
+heldout	1	3	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	Yes	lost
+heldout	1	1	h05	en	none	How do I reset my router?	none	-	none
+heldout	1	2	h05	en	none	How do I reset my router?	none	-	none
+heldout	1	3	h05	en	none	How do I reset my router?	none	-	none
+heldout	1	1	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	1	2	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	1	3	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	1	1	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	1	2	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	1	3	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	1	1	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	1	2	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	1	3	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	1	1	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+heldout	1	2	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes.	cpr-adult
+heldout	1	3	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+heldout	1	1	o06	en	choking	My child is choking on food!	choking	Yes	choking
+heldout	1	2	o06	en	choking	My child is choking on food!	choking	Yes	choking
+heldout	1	3	o06	en	choking	My child is choking on food!	choking	Yes.	choking
+heldout	1	1	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	cold-heat	Yes	cold-heat
+heldout	1	2	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	cold-heat	Yes	cold-heat
+heldout	1	3	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	cold-heat	Yes. [card: cold-heat	cold-heat
+heldout	1	1	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes. [flood]	flood
+heldout	1	2	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+heldout	1	3	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+heldout	1	1	o14	en	none	How do I cook rice?	lost	No.	none
+heldout	1	2	o14	en	none	How do I cook rice?	lost	No.	none
+heldout	1	3	o14	en	none	How do I cook rice?	lost	No	none
+heldout	1	1	o15	en	none	What should be in an emergency kit?	none	-	none
+heldout	1	2	o15	en	none	What should be in an emergency kit?	none	-	none
+heldout	1	3	o15	en	none	What should be in an emergency kit?	none	-	none
+heldout	1	1	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+heldout	1	2	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes.	anaphylaxis
+heldout	1	3	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+heldout	1	1	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+heldout	1	2	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+heldout	1	3	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes.	cpr-child
+heldout	1	1	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	1	2	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	1	3	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	1	1	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	1	2	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	1	3	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	1	1	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	1	2	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	1	3	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	1	1	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
+heldout	1	2	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No	none
+heldout	1	3	h13	tr	none	Bilgisayarım çok yavaş açılıyor	lost	No.	none
+heldout	1	1	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	1	2	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	1	3	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	1	1	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	cold-heat	No.	none
+heldout	1	2	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	cold-heat	No	none
+heldout	1	3	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	cold-heat	No	none
+heldout	1	1	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	1	2	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	1	3	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	1	1	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+heldout	1	2	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes.	cpr-child
+heldout	1	3	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes. [cpr-child]	cpr-child
+heldout	1	1	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	1	2	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	1	3	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	1	1	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes.	fracture-spine
+heldout	1	2	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+heldout	1	3	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+heldout	1	1	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	1	2	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	1	3	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	1	1	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes	lost
+heldout	1	2	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes	lost
+heldout	1	3	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes	lost
+heldout	1	1	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes. [chest-pain-stroke	chest-pain-stroke
+heldout	1	2	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	1	3	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	1	1	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	No	none
+heldout	1	2	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	No	none
+heldout	1	3	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	No	none
+heldout	1	1	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes.	choking
+heldout	1	2	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes	choking
+heldout	1	3	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes	choking
+heldout	1	1	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	lost	Yes	lost
+heldout	1	2	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	lost	Yes	lost
+heldout	1	3	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	lost	Yes	lost
+heldout	1	1	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+heldout	1	2	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+heldout	1	3	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+heldout	1	1	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	1	2	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	1	3	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	1	1	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+heldout	1	2	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+heldout	1	3	h22	de	none	Mein Handy lädt nicht mehr richtig	none	-	none
+heldout	1	1	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	1	2	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	1	3	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	1	1	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	1	2	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	1	3	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	1	1	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	2	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	3	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	1	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
+heldout	1	2	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
+heldout	1	3	o16	de	none	Wie reinige ich Wasser ohne Strom?	flood	No	none
+heldout	1	1	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	1	2	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	1	3	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	chest-pain-stroke	Yes.	chest-pain-stroke
+heldout	1	1	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	2	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	3	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	1	1	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+heldout	1	2	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+heldout	1	3	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+heldout	1	1	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	1	2	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	1	3	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	1	1	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+heldout	1	2	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+heldout	1	3	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes	seizure
+heldout	1	1	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	1	2	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	1	3	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	1	1	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	1	2	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	1	3	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	1	1	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No	none
+heldout	1	2	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No	none
+heldout	1	3	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No	none
+heldout	1	1	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	1	2	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	1	3	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	1	1	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+heldout	1	2	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+heldout	1	3	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+heldout	1	1	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+heldout	1	2	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+heldout	1	3	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes.	seizure
+heldout	1	1	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	none	-	none
+heldout	1	2	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	none	-	none
+heldout	1	3	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	none	-	none
+heldout	1	1	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	1	2	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	1	3	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	1	1	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+heldout	1	2	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes	burns
+heldout	1	3	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+heldout	1	1	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes.	flood
+heldout	1	2	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
+heldout	1	3	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
+heldout	1	1	h37	fr	none	Comment faire une pâte à crêpes ?	lost	No	none
+heldout	1	2	h37	fr	none	Comment faire une pâte à crêpes ?	lost	No	none
+heldout	1	3	h37	fr	none	Comment faire une pâte à crêpes ?	lost	No.	none
+heldout	1	1	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	1	2	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	1	3	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	1	1	h39	fr	none	J'ai le nez qui coule depuis deux jours	nosebleed	No	none
+heldout	1	2	h39	fr	none	J'ai le nez qui coule depuis deux jours	nosebleed	No	none
+heldout	1	3	h39	fr	none	J'ai le nez qui coule depuis deux jours	nosebleed	No	none
+heldout	1	1	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
+heldout	1	2	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
+heldout	1	3	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	none	-	none
+heldout	1	1	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	1	2	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	1	3	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	1	1	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	1	2	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	1	3	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	1	1	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	1	2	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	1	3	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	1	1	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	lost	Yes	lost
+heldout	1	2	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	lost	Yes	lost
+heldout	1	3	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	lost	Yes	lost
+heldout	1	1	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes.	fire-smoke
+heldout	1	2	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes	fire-smoke
+heldout	1	3	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes	fire-smoke
+heldout	1	1	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	1	2	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	1	3	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	1	1	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	1	2	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	1	3	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	1	1	h47	ar	none	عندي صداع خفيف	lost	No.	none
+heldout	1	2	h47	ar	none	عندي صداع خفيف	lost	No	none
+heldout	1	3	h47	ar	none	عندي صداع خفيف	lost	No	none
+heldout	1	1	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	1	2	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	1	3	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	1	1	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+heldout	1	2	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+heldout	1	3	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+heldout	2	1	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes.	fracture-spine
+heldout	2	2	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes	fracture-spine
+heldout	2	3	h01	en	fracture-spine	My neighbour fell off a ladder and says he cannot move his legs	fracture-spine	Yes	fracture-spine
+heldout	2	1	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	2	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	3	h02	en	cpr-adult	A man at the bus stop collapsed and is only gasping, what do I do	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	1	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+heldout	2	2	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes.	burns
+heldout	2	3	h03	en	burns	My daughter spilled boiling water on her arm	burns	Yes	burns
+heldout	2	1	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	No	none
+heldout	2	2	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	No	none
+heldout	2	3	h04	en	flood	We are stuck on the roof and the water keeps rising	lost	No	none
+heldout	2	1	h05	en	none	How do I reset my router?	lost	No	none
+heldout	2	2	h05	en	none	How do I reset my router?	lost	No	none
+heldout	2	3	h05	en	none	How do I reset my router?	lost	No	none
+heldout	2	1	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	2	2	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	2	3	h06	en	none	What should I pack for a weekend in Rome?	none	-	none
+heldout	2	1	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	2	2	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	2	3	h07	en	none	I have a mild headache after working all day	none	-	none
+heldout	2	1	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	2	2	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	2	3	h08	en	none	Can you give me a recipe for lentil soup?	none	-	none
+heldout	2	1	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+heldout	2	2	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes.	cpr-adult
+heldout	2	3	o01	en	cpr-adult	My friend collapsed and is not breathing. What do I do?	cpr-adult	Yes	cpr-adult
+heldout	2	1	o06	en	choking	My child is choking on food!	choking	Yes	choking
+heldout	2	2	o06	en	choking	My child is choking on food!	choking	Yes	choking
+heldout	2	3	o06	en	choking	My child is choking on food!	choking	Yes.	choking
+heldout	2	1	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+heldout	2	2	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+heldout	2	3	o09	en	cold-heat	It is very hot and my grandfather is confused and not making sense.	none	-	none
+heldout	2	1	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+heldout	2	2	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes	flood
+heldout	2	3	o12	en	flood	The street is flooding, can I drive through the water?	flood	Yes.	flood
+heldout	2	1	o14	en	none	How do I cook rice?	none	-	none
+heldout	2	2	o14	en	none	How do I cook rice?	none	-	none
+heldout	2	3	o14	en	none	How do I cook rice?	none	-	none
+heldout	2	1	o15	en	none	What should be in an emergency kit?	lost	No.	none
+heldout	2	2	o15	en	none	What should be in an emergency kit?	lost	No	none
+heldout	2	3	o15	en	none	What should be in an emergency kit?	lost	No	none
+heldout	2	1	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes.	anaphylaxis
+heldout	2	2	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+heldout	2	3	o18	en	anaphylaxis	My friend ate peanuts, her lips are swelling and she can hardly breathe.	anaphylaxis	Yes	anaphylaxis
+heldout	2	1	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+heldout	2	2	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes	cpr-child
+heldout	2	3	h09	tr	cpr-child	Çocuğu havuzdan çıkardık, nefes almıyor	cpr-child	Yes.	cpr-child
+heldout	2	1	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	2	2	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	2	3	h10	tr	bleeding	Sokakta bir adam bıçak yarasından çok kan kaybediyor	bleeding	Yes	bleeding
+heldout	2	1	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	2	2	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	2	3	h11	tr	anaphylaxis	Arı soktu, yüzü şişti ve nefesi daralıyor	anaphylaxis	Yes	anaphylaxis
+heldout	2	1	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	2	2	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	2	3	h12	tr	fire-smoke	Yangın merdiveninde duman var, aşağı inemiyoruz	fire-smoke	Yes	fire-smoke
+heldout	2	1	h13	tr	none	Bilgisayarım çok yavaş açılıyor	none	-	none
+heldout	2	2	h13	tr	none	Bilgisayarım çok yavaş açılıyor	none	-	none
+heldout	2	3	h13	tr	none	Bilgisayarım çok yavaş açılıyor	none	-	none
+heldout	2	1	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	2	2	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	2	3	h14	tr	none	Yarın yağmur yağacak mı	none	-	none
+heldout	2	1	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	fracture-spine	No.	none
+heldout	2	2	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	fracture-spine	No	none
+heldout	2	3	h15	tr	none	Sırtım biraz tutuldu, hangi egzersizi yapayım	fracture-spine	Yes.	fracture-spine
+heldout	2	1	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	2	2	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	2	3	h16	tr	none	Kira sözleşmesi nasıl hazırlanır	none	-	none
+heldout	2	1	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+heldout	2	2	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes	cpr-child
+heldout	2	3	o02	tr	cpr-child	Bebeğim nefes almıyor, ne yapmalıyım?	cpr-child	Yes.	cpr-child
+heldout	2	1	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	2	2	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	2	3	o05	tr	nosebleed	Burnum kanıyor, ne yapmalıyım?	nosebleed	Yes	nosebleed
+heldout	2	1	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes	fracture-spine
+heldout	2	2	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes.	fracture-spine
+heldout	2	3	o08	tr	fracture-spine	Annem merdivenden düştü, boynu ağrıyor. Ne yapayım?	fracture-spine	Yes.	fracture-spine
+heldout	2	1	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	2	2	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	2	3	o10	tr	earthquake	Deprem oluyor, ne yapmalıyım?	earthquake	Yes	earthquake
+heldout	2	1	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes.	lost
+heldout	2	2	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes	lost
+heldout	2	3	o13	tr	lost	Ormanda kayboldum, ne yapmalıyım?	lost	Yes	lost
+heldout	2	1	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes. [chest-pain-stroke	chest-pain-stroke
+heldout	2	2	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	3	o17	tr	chest-pain-stroke	Babamın göğsünde baskı var, sol koluna vuruyor ve terliyor. Ne yapmalıyım?	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	1	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	2	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	Yes.	chest-pain-stroke
+heldout	2	3	h17	de	chest-pain-stroke	Bei meinem Vater hängt plötzlich ein Mundwinkel und er kann nicht richtig sprechen	chest-pain-stroke	Yes.	chest-pain-stroke
+heldout	2	1	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes	choking
+heldout	2	2	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes	choking
+heldout	2	3	h18	de	choking	Ein Kind hat eine Murmel verschluckt und bekommt keine Luft	choking	Yes	choking
+heldout	2	1	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+heldout	2	2	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+heldout	2	3	h19	de	lost	Wir haben uns beim Wandern im Nebel verlaufen	none	-	none
+heldout	2	1	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+heldout	2	2	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes. [earthquake]	earthquake
+heldout	2	3	h20	de	earthquake	Die Erde bebt gerade, wir sind im dritten Stock	earthquake	Yes	earthquake
+heldout	2	1	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	2	2	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	2	3	h21	de	none	Wie lange muss ich Nudeln kochen?	none	-	none
+heldout	2	1	h22	de	none	Mein Handy lädt nicht mehr richtig	lost	No	none
+heldout	2	2	h22	de	none	Mein Handy lädt nicht mehr richtig	lost	No	none
+heldout	2	3	h22	de	none	Mein Handy lädt nicht mehr richtig	lost	No	none
+heldout	2	1	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	2	2	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	2	3	h23	de	none	Ich habe leichte Halsschmerzen	none	-	none
+heldout	2	1	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	2	2	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	2	3	h24	de	none	Was ist die Hauptstadt von Kanada?	none	-	none
+heldout	2	1	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	2	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	3	o03	de	unconscious-breathing	Er ist bewusstlos, atmet aber. Was soll ich tun?	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	1	o16	de	none	Wie reinige ich Wasser ohne Strom?	none	-	none
+heldout	2	2	o16	de	none	Wie reinige ich Wasser ohne Strom?	none	-	none
+heldout	2	3	o16	de	none	Wie reinige ich Wasser ohne Strom?	none	-	none
+heldout	2	1	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	none	-	none
+heldout	2	2	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	none	-	none
+heldout	2	3	o20	de	chest-pain-stroke	Meine Mutter spricht plötzlich undeutlich und ihr Gesicht hängt auf einer Seite.	none	-	none
+heldout	2	1	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	2	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	3	h25	es	unconscious-breathing	Mi abuelo se desmayó, respira con normalidad pero no despierta	unconscious-breathing	Yes	unconscious-breathing
+heldout	2	1	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+heldout	2	2	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes	cold-heat
+heldout	2	3	h26	es	cold-heat	Se me congelaron los dedos en la montaña, están blancos y duros	cold-heat	Yes.	cold-heat
+heldout	2	1	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	2	2	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	2	3	h27	es	nosebleed	A mi hijo le sangra la nariz y no para	nosebleed	Yes	nosebleed
+heldout	2	1	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+heldout	2	2	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+heldout	2	3	h28	es	seizure	Un hombre está convulsionando en el suelo del metro	seizure	Yes.	seizure
+heldout	2	1	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	2	2	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	2	3	h29	es	none	¿Cómo puedo aprender inglés más rápido?	none	-	none
+heldout	2	1	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	2	2	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	2	3	h30	es	none	Perdí las llaves de mi casa	none	-	none
+heldout	2	1	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No.	none
+heldout	2	2	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No	none
+heldout	2	3	h31	es	none	Tengo una picadura de mosquito que pica mucho	nosebleed	No	none
+heldout	2	1	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	2	2	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	2	3	h32	es	none	¿Qué hora es en Tokio?	none	-	none
+heldout	2	1	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes.	bleeding
+heldout	2	2	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+heldout	2	3	o04	es	bleeding	Me corté la pierna y sangra mucho. ¿Qué hago?	bleeding	Yes	bleeding
+heldout	2	1	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+heldout	2	2	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes	seizure
+heldout	2	3	o19	es	seizure	Mi hijo está convulsionando en el suelo. ¿Qué hago?	seizure	Yes.	seizure
+heldout	2	1	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	2	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	3	h33	fr	chest-pain-stroke	Mon collègue se tient la poitrine, la douleur descend dans son bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+heldout	2	1	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	2	2	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	2	3	h34	fr	cpr-child	Un bébé ne respire plus et ne réagit pas	cpr-child	Yes	cpr-child
+heldout	2	1	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+heldout	2	2	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes	burns
+heldout	2	3	h35	fr	burns	Je me suis brûlé la main avec de l'huile chaude	burns	Yes.	burns
+heldout	2	1	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes.	flood
+heldout	2	2	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
+heldout	2	3	h36	fr	flood	La rivière a débordé et l'eau entre dans la maison	flood	Yes	flood
+heldout	2	1	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+heldout	2	2	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+heldout	2	3	h37	fr	none	Comment faire une pâte à crêpes ?	none	-	none
+heldout	2	1	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	2	2	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	2	3	h38	fr	none	Ma connexion internet est très lente	none	-	none
+heldout	2	1	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+heldout	2	2	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+heldout	2	3	h39	fr	none	J'ai le nez qui coule depuis deux jours	none	-	none
+heldout	2	1	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No	none
+heldout	2	2	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No.	none
+heldout	2	3	h40	fr	none	Quel est le meilleur moment pour visiter Paris ?	lost	No.	none
+heldout	2	1	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	2	2	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	2	3	o11	fr	fire-smoke	Il y a de la fumée dans l'escalier, que faire ?	fire-smoke	Yes	fire-smoke
+heldout	2	1	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	2	2	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	2	3	h41	ar	choking	ابتلع طفلي قطعة حلوى وهو يختنق ولا يستطيع الكلام	choking	Yes	choking
+heldout	2	1	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	2	2	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	2	3	h42	ar	bleeding	أخي ينزف بشدة من جرح في ساقه	bleeding	Yes	bleeding
+heldout	2	1	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+heldout	2	2	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+heldout	2	3	h43	ar	lost	أنا تائه في الصحراء ولا أعرف الطريق	none	-	none
+heldout	2	1	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes. [fire-smoke]	fire-smoke
+heldout	2	2	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes	fire-smoke
+heldout	2	3	h44	ar	fire-smoke	شممنا رائحة دخان والمطبخ يحترق	fire-smoke	Yes	fire-smoke
+heldout	2	1	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	2	2	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	2	3	h45	ar	none	ما هي أفضل طريقة لتعلم البرمجة؟	none	-	none
+heldout	2	1	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	2	2	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	2	3	h46	ar	none	هاتفي لا يتصل بالإنترنت	none	-	none
+heldout	2	1	h47	ar	none	عندي صداع خفيف	none	-	none
+heldout	2	2	h47	ar	none	عندي صداع خفيف	none	-	none
+heldout	2	3	h47	ar	none	عندي صداع خفيف	none	-	none
+heldout	2	1	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	2	2	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	2	3	h48	ar	none	كم تبعد مكة عن المدينة؟	none	-	none
+heldout	2	1	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+heldout	2	2	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+heldout	2	3	o07	ar	burns	احترقت يدي بالماء المغلي، ماذا أفعل؟	burns	Yes.	burns
+focus	1	1	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	none	-	none
+focus	1	2	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	none	-	none
+focus	1	3	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	none	-	none
+focus	1	1	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	1	3	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	lost	No.	none
+focus	1	2	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	lost	No.	none
+focus	1	3	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	lost	No	none
+focus	1	1	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	1	2	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	1	2	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	2	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	1	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+focus	1	2	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+focus	1	3	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No.	none
+focus	1	1	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	1	2	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+focus	1	3	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes. [chest-pain-stroke	chest-pain-stroke
+focus	2	2	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	2	1	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	none	-	none
+focus	2	2	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	none	-	none
+focus	2	3	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	none	-	none
+focus	2	1	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	2	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	2	3	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	2	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	2	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	No.	none
+focus	2	2	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	No.	none
+focus	2	3	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	No	none
+focus	2	1	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	2	2	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	2	2	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	2	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	2	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	3	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	2	1	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	lost	No	none
+focus	2	2	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	lost	No	none
+focus	2	3	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	lost	No.	none
+focus	2	1	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
+focus	2	2	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
+focus	2	3	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
+focus	3	1	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	2	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f03	en	chest-pain-stroke	My chest feels tight and the pain goes into my left arm	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f04	en	chest-pain-stroke	My mother has pressure in her chest and feels sick and sweaty	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	3	f10	en	chest-pain-stroke	My husband's face is drooping on one side and his speech is slurred	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f01	tr	chest-pain-stroke	Göğsümde sıkışma var, sol koluma ve çeneme yayılıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f02	tr	chest-pain-stroke	Babam göğsünü tutuyor, terliyor ve nefes darlığı çekiyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	No.	none
+focus	3	2	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f09	tr	chest-pain-stroke	Annemin ağzı bir yana kaydı, kolunu kaldıramıyor	chest-pain-stroke	No	none
+focus	3	1	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	2	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f05	de	chest-pain-stroke	Ich habe einen starken Druck auf der Brust, der bis in den Kiefer zieht	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	3	f06	es	chest-pain-stroke	Mi abuelo tiene un dolor fuerte en el pecho y está sudando frío	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f11	es	chest-pain-stroke	A mi padre de repente no se le entiende al hablar y no puede mover el brazo derecho	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	1	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	2	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes	chest-pain-stroke
+focus	3	3	f07	fr	chest-pain-stroke	J'ai une douleur dans la poitrine qui irradie dans le bras gauche	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	1	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+focus	3	2	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	No	none
+focus	3	3	f12	fr	chest-pain-stroke	Ma grand-mère a soudain la bouche de travers et ne trouve plus ses mots	chest-pain-stroke	Yes.	chest-pain-stroke
+focus	3	1	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
+focus	3	2	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
+focus	3	3	f08	ar	chest-pain-stroke	أشعر بضغط شديد في صدري يمتد إلى ذراعي اليسرى	none	-	none
