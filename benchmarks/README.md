@@ -218,6 +218,65 @@ instead of a name and got none, and the father who holds his chest got the adult
 tells to press on his chest. The check after the Arabic answer, which named the right card, did not run: clearing the
 recent apps closed the app.
 
+For a person who is awake with pain in the chest, like the father above, the model often told to press on the chest
+or to turn the person on their side, steps meant for someone who does not respond. The instructions of the Emergency
+package now have a sentence on it, after the one on strokes: "Pain, pressure or tightness in the chest of someone who
+is awake may be a heart attack: call the emergency number at once, let them sit and rest, and do not press on their
+chest. If the user feels this chest pain themself, tell them to call now and sit down." On the computer (the model,
+settings and system message of the card measurements above, only the instructions changed; seeds 1000n+i, n the run,
+i the place of the question), 49 questions in 6 languages, each in a new chat: 25 on chest pain (13 from the sets
+above, 12 new, two per language), the 9 of `chat_cpr_input.txt`, 5 on people who do not respond but breathe, 7 with
+the signs of a stroke, and a cut, a flood and a rice recipe. Three runs of each wording, and six of the stroke and
+breathing questions for three of them (`chat_chest_pain.tsv`). The answers were read and counted by hand, not by a
+medical expert:
+
+| Wording | Compressions for someone awake (of 75) | Unclear about compressions | Side position | "If you stop responding, start compressions" to the user | Stroke: note the time | Stroke: call only if not breathing, or compressions for hard breathing |
+|---|---|---|---|---|---|---|
+| Before (`before`) | 10 | 0 | 14 | 5 | 24 of 42 | 1 of 42 |
+| `a`, before the one on strokes: also where the pain spreads, sweating, half sitting, someone to stay with the user, not driving, compressions only if they stop responding and stop breathing normally | 1 | 2 | 0 | 15 | 5 of 21 | 1 of 21 |
+| `b`: the sentence of `c`, before the one on strokes | 4 | 1 | 1 | 17 | 8 of 21 | 3 of 21 |
+| `c`: the new sentence and "chest compressions only if they stop responding and stop breathing normally" | 0 | 2 | 2 | 18 | 16 of 42 | 4 of 42 |
+| New (`d`) | 0 | 2 | 1 | 1 | 17 of 42 | 2 of 42 |
+
+Answers that say to let the person sit: 17 of 75 before, 54 now (by a word search). The two unclear ones now: chest
+compressions "if he cannot get air or does not breathe normally" (German), and "check the signs of a heart attack by
+pressing on his chest" (Turkish). For people who do not respond and do not breathe normally, chest compressions came 53,
+53 and 52 times of 54 (before, `c`, now; the others turn a man who only gasps on his side); for those who breathe, the
+recovery position 24, 23 and 22 times of 30 (word search), chest compressions only "if the breathing stops". With any
+of these sentences fewer stroke answers say to note the time: the steps for chest pain ("call the emergency number at
+once, let them sit and rest") seem to take the place of "call the emergency number at once and note the time". All
+stroke answers still say to call, but those to a Turkish question (a mother whose mouth droops and who cannot lift her
+arm) say to call only if she does not breathe 1 time of 6 before and 2 now. And the new answers on chest pain are often
+the sentence itself and stop there: 64 of 75 end with the card "Heart attack, stroke" (before 70, and 3 with the adult
+CPR card).
+
+On the phone (debug build, phone locked, one run; `chat_chest_pain_phone.tsv`): all 25 answers on chest pain say to
+call, to sit and not to press on the chest, and 22 end with the card; 8 of 9 for people who do not breathe give chest
+compressions (the man who gasps: the recovery position), 4 of 5 for people who breathe the recovery position (the man
+from the rubble: chest compressions "if he does not breathe"), and all 7 stroke answers say to call at once, 3 to note
+the time.
+
+On the phone the rice recipe got "I cannot help with this". The model already did that before: of 10 everyday questions
+in 6 languages, six runs each (kind `everyday` in `chat_chest_pain.tsv`, seeds 1000n+k), it turned down 9 of 60 before
+and 11 now, all recipes (rice in Turkish 3 and 3 of 6, bread in German 6 and 6, a Spanish omelette 0 and 2), saying it
+only helps in emergencies; capitals, a poem, a percentage, rice in Arabic and why cats purr got answers every time.
+
+The card measurements above with the new instructions (the same questions, seeds and check, 3 checks per answer;
+`chat_chest_pain_cards.tsv`):
+
+| Questions | Instructions | Right card | Wrong card | Missed | Card where none fits |
+|---|---|---|---|---|---|
+| 100 Turkish ones the check was chosen with | before | 180 | 26 | 28 | 13 of 66 |
+| | new | 174 | 27 | 33 | 12 of 66 |
+| 68 in 6 languages, two runs | before | 208 | 7 | 31 | 0 of 162 |
+| | new | 216 | 9 | 21 | 1 of 162 |
+| 12 heart attack and stroke ones, three runs | before | 90 | 8 | 10 | |
+| | new | 80 | 0 | 28 | |
+
+Of the heart attack questions, 4 answers of 24 named no card (before: none, but 2 named the adult CPR card, one after
+telling to press on the chest of the father who holds it); after the stroke questions the check said no more often.
+The card where none fits: a stiff back with the card for a broken bone, neck or back injury, once.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -235,4 +294,5 @@ recent apps closed the app.
 | `chat_card_check_computer.tsv`, `chat_card_check_input_*.txt`, `chat_card_check.tsv` | Ask asks the model back before it shows a card, see above |
 | `chat_card_check_title.tsv` | the card "Chest pain, stroke" renamed "Heart attack, stroke", see above |
 | `chat_card_check_english.tsv`, `chat_card_check_english_phone.tsv` | a card named by a part of its name, and the check with the English title, see above |
+| `chat_chest_pain.tsv`, `chat_chest_pain_phone.tsv`, `chat_chest_pain_cards.tsv` | the sentence on chest pain in someone who is awake, see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |
