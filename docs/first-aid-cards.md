@@ -25,7 +25,7 @@ says that they have not reviewed or endorsed it.
 | Unconscious but breathing (`unconscious-breathing`) | RCUK 2025, St John Ambulance |
 | Severe bleeding (`bleeding`) | RCUK 2025, WHO, OGL |
 | Choking (`choking`) | RCUK 2025, OGL |
-| Heart attack, stroke (`chest-pain-stroke`) | St John Ambulance, OGL |
+| Heart attack, stroke (`chest-pain-stroke`) | St John Ambulance, CDC, OGL |
 | Severe allergic reaction (`anaphylaxis`) | OGL |
 | Seizure (`seizure`) | OGL |
 | Burns (`burns`) | OGL |
@@ -48,7 +48,9 @@ says that they have not reviewed or endorsed it.
   service pages on nosebleeds, anaphylaxis, heart attack, stroke and seizures, and for example
   https://www.gov.uk/government/publications/make-your-home-safe-from-fire and
   https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do.
-- **CDC**: US Centers for Disease Control and Prevention, earthquake, flood and carbon monoxide safety pages. Use of
+- **CDC**: US Centers for Disease Control and Prevention, earthquake, flood and carbon monoxide safety pages, and the
+  signs of stroke (https://www.cdc.gov/stroke/signs-symptoms/index.html): the source of "note the time the signs
+  started", which we did not find on the St John and NHS stroke pages (they say it is time to call). Use of
   this material does not imply endorsement by CDC or the US government.
 - **USGS**: https://www.usgs.gov/faqs/what-should-i-do-during-earthquake
 - **NWS**: https://www.weather.gov/safety/flood-turn-around-dont-drown
@@ -74,13 +76,18 @@ says that they have not reviewed or endorsed it.
     leaves them out to stay short. Enough?
 11. The model's instructions in the Emergency package (`manifest.json`, `instructions`) also give first steps: not
     responding and not breathing normally (call, chest compressions 100–120 a minute); not responding but breathing
-    (call, recovery position, keep checking the breathing); face, arm or speech signs of a stroke (call, note the
-    time); awake with pain, pressure or tightness in the chest (call, let them sit and rest, do not press on their
-    chest; a user who feels it: call now and sit down). Are these right as first steps, and is anything missing that
-    the model must always say? A longer text on chest pain (where the pain spreads, sweating, half sitting, someone to
-    stay with the user, not driving) harmed the stroke answers more than this one in our tests, so the model is not
-    told these.
+    (call, recovery position, keep checking the breathing); face or mouth, arm or speech signs of a stroke (the first
+    two steps of the answer: call at once, then note the time the signs started; while waiting, keep them comfortable
+    and supported, reassure them, and give them nothing to eat or drink); awake with pain, pressure or tightness in
+    the chest (call, let them sit and rest, do not press on their chest; a user who feels it: call now and sit down).
+    Are these right as first steps, and is anything missing that the model must always say? A longer text on chest
+    pain (where the pain spreads, sweating, half sitting, someone to stay with the user, not driving) harmed the
+    stroke answers more than this one in our tests, so the model is not told these.
 12. Suspected heart attack: the card says one 300 mg aspirin, chewed, for an adult who is not allergic; the model's
     instructions do not mention aspirin, so that the model does not offer it for a stroke too. Should they?
+13. Stroke in someone who is awake: the model sometimes adds the recovery position, as for someone who does not respond
+    but breathes (in 22 of 114 answers in our tests; 35 before the instructions said to keep them comfortable and
+    supported and to reassure them). St John says to keep them comfortable and supported; the card gives the recovery
+    position only if they stop responding. Is the recovery position wrong for them, or harmless?
 
 Not written yet: low blood sugar, poisoning, snake bite, childbirth.

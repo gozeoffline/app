@@ -13,6 +13,6 @@
 - Jangan beri makan atau minum, dan **jangan beri aspirin**.
 - Jika tidak merespons tetapi bernapas normal: miringkan tubuhnya (posisi pemulihan).
 
-**Sumber:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Sumber:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Ditulis dengan kata-kata kami sendiri berdasarkan sumber-sumber ini. Mereka tidak memeriksa atau menyetujui kartu ini.

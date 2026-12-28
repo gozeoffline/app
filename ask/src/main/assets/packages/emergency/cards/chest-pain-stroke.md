@@ -13,6 +13,6 @@
 - Give nothing to eat or drink, and **no aspirin**.
 - If they become unresponsive but breathe normally: turn them on their side (recovery position).
 
-**Sources:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Sources:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Written in our own words from these sources. They have not reviewed or endorsed this card.

@@ -13,6 +13,6 @@
 - Usimpe chakula wala kinywaji, na **usimpe aspirini**.
 - Akiacha kuitikia lakini anapumua kawaida: mlaze kwa ubavu (mkao wa kupona).
 
-**Vyanzo:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Vyanzo:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Imeandikwa kwa maneno yetu wenyewe kutokana na vyanzo hivi. Havijakagua wala kuidhinisha kadi hii.

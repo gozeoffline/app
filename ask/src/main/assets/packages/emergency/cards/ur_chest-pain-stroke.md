@@ -13,6 +13,6 @@
 - کھانے پینے کو کچھ نہ دیں، اور **اسپرین بھی نہیں**۔
 - اگر جواب دینا بند کر دے مگر ٹھیک سے سانس لے: کروٹ پر لٹائیں (ریکوری پوزیشن)۔
 
-**ماخذ:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**ماخذ:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 ان ماخذ کی بنیاد پر اپنے الفاظ میں لکھا گیا ہے۔ ان اداروں نے اس کارڈ کو نہ جانچا ہے نہ منظور کیا ہے۔

@@ -24,6 +24,15 @@ Notable changes for users and for developers who use the services. The format fo
   the side position from 14 to one. Answers about a stroke say to note the time a little less often (17 of 42 instead
   of 24), and the button for the card "Heart attack, stroke" comes a little less often (64 of 75 answers name it
   instead of 70).
+- Ask: for the signs of a stroke, the model is told that the first two steps of the answer must be to call the
+  emergency number at once and to note the time the signs started, and that while waiting the person should be kept
+  comfortable and supported, reassured and given nothing to eat or drink. Before, answers in other languages than
+  English often left out the time, and some Turkish answers said to call only if the person did not breathe. In a test
+  of 19 stroke questions in six languages, six answers each, 106 answers of 114 said to note the time instead of 38,
+  and none made the call wait instead of 5. The cost: in other situations too, more answers end without naming a card,
+  so the button of a card comes less often. For 12 questions on a heart attack or a stroke it came 53 times of 108
+  instead of 80; for 68 questions in 6 languages the right card came 198 times of 246 instead of 216, and a wrong one
+  never instead of 9 times. The card "Heart attack, stroke" now also names the CDC among its sources.
 
 ### Fixed
 

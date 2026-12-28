@@ -277,6 +277,81 @@ Of the heart attack questions, 4 answers of 24 named no card (before: none, but 
 telling to press on the chest of the father who holds it); after the stroke questions the check said no more often.
 The card where none fits: a stiff back with the card for a broken bone, neck or back injury, once.
 
+With the sentence on chest pain, fewer stroke answers said to note the time (see above). The stroke sentence of the
+instructions is now: "If the face or mouth suddenly droops on one side, an arm is weak or speech is slurred, it may be a
+stroke. The first two steps of the answer must be: call the emergency number at once, then note the time the signs
+started. While waiting, keep them comfortable and supported, reassure them, and give them nothing to eat or drink."
+Before it was: "If a face suddenly droops on one side, an arm is weak or speech is slurred, it may be a stroke: call
+the emergency number at once and note the time the signs started." "Note the time" is from the CDC, which the card
+"Heart attack, stroke" now names among its sources; "comfortable and supported, reassure them" and "nothing to eat or
+drink" are from St John Ambulance. The answers that left out the time were in other languages than English: they took
+the steps of the sentence on people who breathe but do not respond (call, recovery position, keep checking the
+breathing).
+
+On the computer, as above (the 49 questions, three runs, six of the stroke and breathing questions), and with 12 new
+stroke questions in the six languages, two of them from the person who has the signs, six runs each
+(`chat_stroke_time.tsv`: wording `t` on the 49 questions; `d`, the instructions before, and `t` on the new ones, h01
+to h12; seeds 1000n+i as above). Read and counted by hand, with word searches to find the lines, not by a medical
+expert:
+
+| | Before | Now |
+|---|---|---|
+| Stroke: note the time | 17 of 42, 21 of 72 | 42 of 42, 64 of 72 |
+| Stroke: call only if they do not breathe, or chest compressions for hard breathing | 2 of 42, 3 of 72 | 0 of 42, 1 of 72 |
+| Stroke: recovery position without a condition | 21 of 42, 14 of 72 | 15 of 42, 7 of 72 |
+| Chest pain: chest compressions for someone awake; side position | 0; 1 of 75 | 0; 0 of 75 |
+| Not breathing normally: chest compressions | 52 of 54 | 53 of 54 |
+| Breathing: recovery position (word search) | 22 of 30 | 23 of 30 |
+| Chest pain: answers that end with the card "Heart attack, stroke", as the app reads them | 70 of 75 | 52 of 75 |
+| Breathing: answers that end with the card "Not responding, but breathing normally" (three runs) | 11 of 15 | 6 of 15 |
+
+Before, Turkish answers said to call only if the person does not breathe or has lost consciousness (5 times); the one
+dangerous answer now says to start chest compressions "if his breathing becomes difficult" (French). The 70 of 75
+also counts a card name at the end of the last line of text, as the app reads it (the 64 above counted only a line of
+its own). In 5 of 6 answers to the English question on a father who fainted and breathes, "note the time" now comes
+too ("Note the time when he lost consciousness").
+
+The sentence that sets the first two steps of the answer is what brings the time back, and it is also what costs the
+card: more answers end after their steps, without the card line, in other situations too. Other wordings tried, on
+the same questions (their answers are not in the repository):
+
+| Wording | Note the time (of 42; of 72) | Recovery position without a condition (of 42; of 72) | Chest pain answers with the card (of 75) |
+|---|---|---|---|
+| Before | 17; 21 | 21; 14 | 70 |
+| `m`: "The first two steps of the answer must be: call ..., then note the time ..." | 39; 68 | 34; 30 | 54 |
+| `o`: `m` and "While waiting, keep them comfortable and give them nothing to eat or drink." | 41; 67 | 26; 21 | 50 |
+| `p`, `q`: the steps in the same sentence ("it may be a stroke: the first two steps must be to call ... and then to note the time ..."), with and without the sentence on waiting | 22, 26; 24, 35 | 15, 23; 16, 21 | 64, 63 |
+| `n`: "Start the answer with these two steps, then give the others: ...", and `r`, with the sentence on waiting | 35, 37; 47, 54 | 31, 25; 45, 22 | 64, 59 |
+| New (`t`): `o` with "comfortable and supported, reassure them" | 42; 64 | 15; 7 | 52 |
+
+With `o`, 11 of 12 English stroke answers gave the recovery position (before 4, with `t` 2): its step on waiting was
+followed by the one on people who breathe.
+
+The card measurements above with the new instructions (the same questions, seeds and check;
+`chat_stroke_time_cards.tsv`):
+
+| Questions | Instructions | Right card | Wrong card | Missed | Card where none fits |
+|---|---|---|---|---|---|
+| 100 Turkish ones the check was chosen with | before | 174 | 27 | 33 | 12 of 66 |
+| | new | 169 | 27 | 38 | 14 of 66 |
+| 68 in 6 languages, two runs | before | 216 | 9 | 21 | 1 of 162 |
+| | new | 198 | 0 | 48 | 0 of 162 |
+| 12 heart attack and stroke ones, three runs | before | 80 | 0 | 28 | |
+| | new | 53 | 0 | 55 | |
+
+22 of the 36 answers to the heart attack and stroke questions named the card (before 30). In the 6 languages the cards
+for bleeding, cold or heat, fire, a broken bone, being lost and someone unconscious who breathes came less often, the
+card "Heart attack, stroke" more often (21 times of 24 instead of 15).
+
+On the phone (debug build, phone locked, one run of the 49 questions and the 12 new ones; `chat_stroke_time_phone.tsv`):
+all 19 stroke answers say first to call at once, 18 to note the time (the other did not take a German woman who
+suddenly smiles crookedly and no longer understands for a stroke), none gives chest compressions, 2 give the recovery
+position without a condition, and 17 end with the card "Heart attack, stroke" (one with the card for a broken bone).
+All 25 answers on chest pain say to call and to sit, none to press on the chest of someone awake, but one Turkish
+answer says to follow the adult CPR card "if they struggle to breathe"; 17 end with the card (before 22). All 9 for
+people who do not breathe give chest compressions, 4 of 5 for people who breathe the recovery position. The rice
+recipe got an answer this time.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -295,4 +370,5 @@ The card where none fits: a stiff back with the card for a broken bone, neck or 
 | `chat_card_check_title.tsv` | the card "Chest pain, stroke" renamed "Heart attack, stroke", see above |
 | `chat_card_check_english.tsv`, `chat_card_check_english_phone.tsv` | a card named by a part of its name, and the check with the English title, see above |
 | `chat_chest_pain.tsv`, `chat_chest_pain_phone.tsv`, `chat_chest_pain_cards.tsv` | the sentence on chest pain in someone who is awake, see above |
+| `chat_stroke_time.tsv`, `chat_stroke_time_cards.tsv`, `chat_stroke_time_phone.tsv` | the first two steps for a stroke: call, note the time; see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

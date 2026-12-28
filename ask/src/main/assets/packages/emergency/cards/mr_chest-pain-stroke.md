@@ -13,6 +13,6 @@
 - खायला-प्यायला काही देऊ नका, आणि **ॲस्पिरिनही नाही**.
 - प्रतिसाद देणे थांबले पण नीट श्वास घेत असल्यास: कुशीवर वळवा (रिकव्हरी स्थिती).
 
-**स्रोत:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**स्रोत:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 या स्रोतांच्या आधारे आमच्या शब्दांत लिहिले आहे. या स्रोतांनी हे कार्ड तपासलेले किंवा मान्य केलेले नाही.

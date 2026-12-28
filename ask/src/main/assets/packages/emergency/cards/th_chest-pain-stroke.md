@@ -13,6 +13,6 @@
 - อย่าให้กินหรือดื่มอะไร และ**ห้ามให้แอสไพริน**
 - ถ้าไม่ตอบสนองแล้วแต่หายใจปกติ: จัดให้นอนตะแคง (ท่าพักฟื้น)
 
-**แหล่งที่มา:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**แหล่งที่มา:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 เขียนด้วยถ้อยคำของเราเองจากแหล่งที่มาเหล่านี้ แหล่งที่มาไม่ได้ตรวจหรือรับรองบัตรนี้

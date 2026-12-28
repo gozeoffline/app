@@ -13,6 +13,6 @@
 - Huwag bigyan ng pagkain o inumin, at **walang aspirin**.
 - Kung hindi na siya tumutugon pero humihinga nang normal: ihiga siya nang patagilid (recovery position).
 
-**Mga pinagkunan:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Mga pinagkunan:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Isinulat sa sarili naming mga salita batay sa mga pinagkunang ito. Hindi nila sinuri o inendorso ang kard na ito.

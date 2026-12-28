@@ -13,6 +13,6 @@
 - Yiyecek ya da içecek vermeyin, **aspirin de vermeyin**.
 - Cevap vermez olur ama normal nefes alırsa: yan yatırın (koma pozisyonu).
 
-**Kaynaklar:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Kaynaklar:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Bu kaynaklara dayanarak kendi sözlerimizle yazıldı. Kaynaklar bu kartı incelemedi ya da onaylamadı.

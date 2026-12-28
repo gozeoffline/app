@@ -13,6 +13,6 @@
 - Не давайте ні їсти, ні пити і **жодного аспірину**.
 - Якщо перестала реагувати, але дихає нормально: покладіть на бік (відновлювальне положення).
 
-**Джерела:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Джерела:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Написано власними словами за цими джерелами. Вони не перевіряли й не схвалювали цю картку.

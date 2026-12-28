@@ -13,6 +13,6 @@
 - Tiştekî xwarin an vexwarinê nede, û **aspîrîn jî nede**.
 - Heke êdî bersiv nede lê bi awayê normal bêhn bistîne: wî li ser aliyê wî razîne (rewşa vejînê).
 
-**Çavkanî:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Çavkanî:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Li gorî van çavkaniyan bi gotinên xwe hatiye nivîsandin. Wan ev kart venekiriye û nepejirandiye.

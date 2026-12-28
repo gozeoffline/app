@@ -13,6 +13,6 @@
 - తినడానికి, తాగడానికి ఏమీ ఇవ్వకండి, **ఆస్పిరిన్ కూడా వద్దు**.
 - స్పందించడం ఆగిపోయినా సాధారణంగా శ్వాస తీసుకుంటే: పక్కకు తిప్పి పడుకోబెట్టండి (రికవరీ పొజిషన్).
 
-**ఆధారాలు:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**ఆధారాలు:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 ఈ ఆధారాల ఆధారంగా మా సొంత మాటల్లో రాసినది. ఇవి ఈ కార్డును పరిశీలించలేదు, ఆమోదించలేదు.

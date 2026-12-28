@@ -13,6 +13,6 @@
 - Não dê nada para comer ou beber, e **nada de aspirina**.
 - Se parar de responder mas respirar normalmente: vire a pessoa de lado (posição de recuperação).
 
-**Fontes:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Fontes:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Escrito com nossas próprias palavras a partir destas fontes. Elas não revisaram nem endossaram este cartão.

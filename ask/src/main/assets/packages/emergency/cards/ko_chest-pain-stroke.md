@@ -13,6 +13,6 @@
 - 먹을 것이나 마실 것을 주지 말고, **아스피린도 주지 마세요**.
 - 반응이 없어졌지만 정상적으로 숨을 쉬면: 옆으로 눕히세요 (회복 자세).
 
-**출처:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**출처:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 이 출처들을 바탕으로 우리 말로 작성했습니다. 출처 기관은 이 카드를 검토하거나 승인하지 않았습니다.

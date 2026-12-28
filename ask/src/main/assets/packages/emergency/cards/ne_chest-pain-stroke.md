@@ -13,6 +13,6 @@
 - खान वा पिउन केही नदिनुहोस्, र **एस्पिरिन पनि नदिनुहोस्**।
 - प्रतिक्रिया दिन छाड्यो तर सामान्य सास फेर्छ भने: कोल्टे पार्नुहोस् (रिकभरी पोजिसन)।
 
-**स्रोतहरू:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**स्रोतहरू:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 यी स्रोतहरूका आधारमा हाम्रै शब्दमा लेखिएको हो। यी स्रोतहरूले यो कार्ड जाँचेका वा स्वीकृत गरेका छैनन्।
