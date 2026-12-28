@@ -409,8 +409,43 @@ def pin_findings():
     return found
 
 
+# llama.cpp advisories for a part of it that Goze does not build, and that part. Such an advisory does not block a release
+# while the gate can see that the part is not built: no build file turns it on (check 7) and no native library in the
+# package contains its code (check 12). Otherwise it counts as serious again.
+NOT_BUILT = {
+    "CVE-2026-155920": "ggml-rpc",  # rpc_server::deserialize_tensor, the server of the RPC backend
+    "CVE-2026-158483": "ggml-rpc",
+}
+# Part: (a build file turns it on, its code in a native library)
+PARTS = {"ggml-rpc": (re.compile(r"(?i)GGML_RPC\b[^\n]*\b(?:ON|TRUE|YES|1)\b"),
+                      re.compile(rb"ggml_backend_rpc|rpc_server|RPC_CMD_"))}
+BUILD_FILES = ("goze/src/main/cpp/CMakeLists.txt", "goze/build.gradle", "fdroid/core.goze.yml")
+
+
+def advisory_split(ids, build_text):
+    """llama.cpp advisory ids, the build files' text -> (serious, not built)."""
+    serious, not_built = [], []
+    for i in ids:
+        part = NOT_BUILT.get(i)
+        if part and not PARTS[part][0].search(build_text):
+            not_built.append(f"not built: llama.cpp {i} ({part})")
+        else:
+            serious.append(f"llama.cpp: {i}")
+    return serious, not_built
+
+
+def part_code_findings(name, data):
+    """A native library with the code of a part that NOT_BUILT says is not built."""
+    found = []
+    for part, (_, code) in PARTS.items():
+        if code.search(data):
+            ids = ", ".join(sorted(i for i, p in NOT_BUILT.items() if p == part))
+            found.append(f"{name}: contains {part} code" + (f", so {ids} apply" if ids else ""))
+    return found
+
+
 def vulnerabilities():
-    """(critical or high, others, error)"""
+    """(critical or high, notes, error)"""
     exe = tool("osv-scanner")
     if not exe:
         return [], [], missing("osv-scanner")
@@ -425,13 +460,18 @@ def vulnerabilities():
                 score = g.get("max_severity")  # no score: treated as serious until someone has looked at it
                 line = f"{p['package']['name']} {p['package']['version']}: {g['ids'][0]} ({score or 'no score'})"
                 (serious if float(score or 10) >= 7 else others).append(line)
+    others = [f"medium/low: {o}" for o in others]
     error = None
     try:
         body = json.dumps({"commit": llama_pin()[0]}).encode()
         # Fixed address; only the public llama.cpp commit is sent.
         # nosemgrep: python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected
         with urllib.request.urlopen("https://api.osv.dev/v1/query", body, timeout=30) as q:
-            serious += [f"llama.cpp: {v['id']}" for v in json.load(q).get("vulns") or []]
+            ids = [v["id"] for v in json.load(q).get("vulns") or []]
+        build = "\n".join(read(f) for f in BUILD_FILES if (ROOT / f).is_file())
+        found, not_built = advisory_split(ids, build)
+        serious += found
+        others += not_built
     except (OSError, ValueError) as e:
         error = f"llama.cpp advisories could not be read ({type(e).__name__})"
     return sorted(set(serious)), sorted(set(others)), error
@@ -439,7 +479,7 @@ def vulnerabilities():
 
 def check_dependencies(report):
     serious, others, error = vulnerabilities()
-    report.outcome("7 Known vulnerabilities", serious, error, [f"medium/low: {o}" for o in others])
+    report.outcome("7 Known vulnerabilities", serious, error, others)
     report.outcome("7 Pinned sources", pin_findings())
 
 
@@ -575,6 +615,8 @@ def apk_findings(apk, patterns):
             if LOCAL_PATH.search(data) or any(h in data for h in here):
                 found.append(f"{n}: path of the build machine")
             found += [f"{n}: {h}" for h in private_hits(data.decode("latin-1"), patterns)]
+            if n.endswith(".so"):
+                found += part_code_findings(n, data)
             if n.endswith(".so") and any(s.startswith(".debug") or s == ".symtab" for s in elf_sections(data)):
                 found.append(f"{n}: debug symbols")
             if n.endswith(".dex") and re.search(rb"(Check|Benchmark)Activity", data):
