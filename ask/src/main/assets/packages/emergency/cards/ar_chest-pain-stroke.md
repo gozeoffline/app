@@ -13,6 +13,6 @@
 - لا تعطه أي طعام أو شراب، و**لا أسبرين**.
 - إن توقف عن الاستجابة لكنه يتنفس بشكل طبيعي: اقلبه على جنبه (وضعية الإفاقة).
 
-**المصادر:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**المصادر:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 كُتبت بكلماتنا الخاصة اعتمادًا على هذه المصادر. لم تراجع هذه المصادر هذه البطاقة ولم تعتمدها.

@@ -13,6 +13,6 @@
 - هیچ خوراکی یا نوشیدنی ندهید، و **آسپرین هم ندهید**.
 - اگر دیگر پاسخ نداد اما عادی نفس می‌کشد: او را به پهلو بخوابانید (وضعیت بهبود).
 
-**منابع:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**منابع:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 با کلمات خودمان و بر پایهٔ این منابع نوشته شده است. این منابع این کارت را بررسی یا تأیید نکرده‌اند.

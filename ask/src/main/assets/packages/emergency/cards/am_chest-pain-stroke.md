@@ -13,6 +13,6 @@
 - ምንም የሚበላ ወይም የሚጠጣ አይስጡ፣ **አስፕሪንም አይስጡ**።
 - ምላሽ መስጠት ቢያቆምም በተለመደው መንገድ ከተነፈሰ፦ በጎኑ ያስተኙት (የማገገሚያ አቀማመጥ)።
 
-**ምንጮች:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**ምንጮች:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 በእነዚህ ምንጮች ላይ ተመሥርቶ በራሳችን ቃላት የተጻፈ ነው። ምንጮቹ ይህን ካርድ አልመረመሩም ወይም አላጸደቁም።

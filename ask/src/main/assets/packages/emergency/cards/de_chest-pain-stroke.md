@@ -13,6 +13,6 @@
 - Nichts zu essen oder zu trinken geben und **kein Aspirin**.
 - Reagiert sie nicht mehr, atmet aber normal: auf die Seite drehen (stabile Seitenlage).
 
-**Quellen:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Quellen:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Mit eigenen Worten nach diesen Quellen geschrieben. Die Quellen haben diese Karte weder geprüft noch gebilligt.

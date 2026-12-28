@@ -13,6 +13,6 @@
 - هیڅ خوراک یا څښاک مه ورکوئ، او **اسپرین هم نه**.
 - که نور ځواب نه ورکوي خو په عادي ډول ساه اخلي: پر اړخ یې واړوئ (د رغېدو حالت).
 
-**سرچینې:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**سرچینې:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 د دغو سرچینو پر بنسټ زموږ په خپلو خبرو لیکل شوی. دغو سرچینو دا کارت نه دی کتلی او نه یې تایید کړی.

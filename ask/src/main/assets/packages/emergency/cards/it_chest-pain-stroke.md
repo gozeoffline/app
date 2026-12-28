@@ -13,6 +13,6 @@
 - Non date nulla da mangiare o da bere, e **niente aspirina**.
 - Se non risponde più ma respira normalmente: mettetelo su un fianco (posizione laterale di sicurezza).
 
-**Fonti:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Fonti:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Scritto con parole nostre sulla base di queste fonti. Le fonti non hanno controllato né approvato questa scheda.

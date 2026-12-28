@@ -13,6 +13,6 @@
 - 食べ物や飲み物は与えず、**アスピリンも与えません**。
 - 反応がなくなったが普段どおりの呼吸があれば: 横向きに寝かせます（回復体位）。
 
-**出典:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**出典:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 これらの出典をもとに、私たち自身の言葉で書いたものです。出典の機関はこのカードを確認も承認もしていません。

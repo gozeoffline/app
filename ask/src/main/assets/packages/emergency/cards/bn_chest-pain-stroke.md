@@ -13,6 +13,6 @@
 - খাবার বা পানীয় কিছু দেবেন না, এবং **অ্যাসপিরিনও নয়**।
 - সাড়া দেওয়া বন্ধ করলেও স্বাভাবিকভাবে শ্বাস নিলে: পাশ ফিরিয়ে শোয়ান (রিকভারি পজিশন)।
 
-**উৎস:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**উৎস:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 এই উৎসগুলোর ভিত্তিতে আমাদের নিজের ভাষায় লেখা। উৎসগুলো এই কার্ড যাচাই বা অনুমোদন করেনি।

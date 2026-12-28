@@ -13,6 +13,6 @@
 - Не давайте ни есть, ни пить и **никакого аспирина**.
 - Если перестал реагировать, но дышит нормально: поверните на бок (восстановительное положение).
 
-**Источники:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Источники:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Написано своими словами по этим источникам. Они не проверяли и не одобряли эту карточку.

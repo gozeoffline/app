@@ -13,6 +13,6 @@
 - சாப்பிடவோ குடிக்கவோ எதுவும் கொடுக்காதீர்கள், **ஆஸ்பிரினும் வேண்டாம்**.
 - பதிலளிப்பது நின்றாலும் இயல்பாக மூச்சுவிட்டால்: ஒருபக்கமாகப் படுக்கவையுங்கள் (மீட்பு நிலை).
 
-**ஆதாரங்கள்:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**ஆதாரங்கள்:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 இந்த ஆதாரங்களை அடிப்படையாகக் கொண்டு எங்கள் சொந்த வார்த்தைகளில் எழுதப்பட்டது. இவை இந்த அட்டையைச் சரிபார்க்கவோ அங்கீகரிக்கவோ இல்லை.

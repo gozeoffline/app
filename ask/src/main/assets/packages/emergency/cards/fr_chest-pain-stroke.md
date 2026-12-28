@@ -13,6 +13,6 @@
 - Ne donnez rien à manger ni à boire, et **pas d'aspirine**.
 - Si elle ne réagit plus mais respire normalement : mettez-la sur le côté (position latérale de sécurité).
 
-**Sources:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Sources:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Rédigé avec nos propres mots à partir de ces sources. Elles n'ont ni vérifié ni approuvé cette fiche.

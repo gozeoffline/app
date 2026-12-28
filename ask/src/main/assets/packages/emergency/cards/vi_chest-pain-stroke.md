@@ -13,6 +13,6 @@
 - Không cho ăn uống gì, và **không cho aspirin**.
 - Nếu không còn phản ứng nhưng thở bình thường: cho nằm nghiêng (tư thế hồi phục).
 
-**Nguồn:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Nguồn:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Được viết bằng lời của chúng tôi dựa trên các nguồn này. Các nguồn chưa xem xét hay xác nhận thẻ này.

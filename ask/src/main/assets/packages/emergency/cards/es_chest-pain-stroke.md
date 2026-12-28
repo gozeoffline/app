@@ -13,6 +13,6 @@
 - No le dé nada de comer ni de beber, y **nada de aspirina**.
 - Si deja de responder pero respira con normalidad: póngalo de lado (posición lateral de seguridad).
 
-**Fuentes:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**Fuentes:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 Escrito con nuestras propias palabras a partir de estas fuentes. No han revisado ni respaldado esta tarjeta.

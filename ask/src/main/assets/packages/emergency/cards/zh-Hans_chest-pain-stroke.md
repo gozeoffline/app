@@ -13,6 +13,6 @@
 - 不要给任何吃的或喝的，**也不要给阿司匹林**。
 - 如果失去反应但呼吸正常：让其侧卧（复原卧位）。
 
-**来源:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**来源:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 根据这些来源用我们自己的话写成。这些来源没有审阅或认可这张卡片。

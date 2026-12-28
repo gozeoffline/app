@@ -13,6 +13,6 @@
 - खाने-पीने को कुछ न दें, और **एस्पिरिन भी नहीं**।
 - अगर जवाब देना बंद कर दे लेकिन सामान्य साँस ले: करवट पर लिटाएँ (रिकवरी पोज़िशन)।
 
-**स्रोत:** St John Ambulance; UK public sector information licensed under the Open Government Licence v3.0.
+**स्रोत:** St John Ambulance; US Centers for Disease Control and Prevention; UK public sector information licensed under the Open Government Licence v3.0.
 
 इन स्रोतों के आधार पर अपने शब्दों में लिखा गया है। इन्होंने इस कार्ड की जाँच या पुष्टि नहीं की है।
