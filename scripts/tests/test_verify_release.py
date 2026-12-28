@@ -7,6 +7,7 @@ import struct
 import subprocess
 import tempfile
 import unittest
+import zipfile
 import zlib
 from contextlib import redirect_stdout
 from pathlib import Path
@@ -97,6 +98,28 @@ class Content(unittest.TestCase):
     def test_unpinned_action(self):
         self.assertTrue(vr.action_findings("a.yml", "  - uses: actions/checkout@v4"))
         self.assertEqual([], vr.action_findings("a.yml", "  - uses: actions/checkout@" + "a" * 40 + " # v4"))
+
+
+class Advisories(unittest.TestCase):
+    def test_part_that_is_not_built_does_not_block(self):
+        serious, notes = vr.advisory_split(["CVE-2026-155920", "CVE-2099-1"], "set(GGML_CPU_ALL_VARIANTS ON)\n")
+        self.assertEqual(serious, ["llama.cpp: CVE-2099-1"])
+        self.assertEqual(notes, ["not built: llama.cpp CVE-2026-155920 (ggml-rpc)"])
+
+    def test_part_turned_on_blocks_again(self):
+        for build in ("set(GGML_RPC ON)", "cmakeArgs += ['-DGGML_RPC=ON']", "-DGGML_RPC:BOOL=TRUE"):
+            self.assertEqual(vr.advisory_split(["CVE-2026-158483"], build), (["llama.cpp: CVE-2026-158483"], []), build)
+
+    def test_part_code_in_the_package_blocks_again(self):
+        found = vr.part_code_findings("lib/arm64-v8a/libggml.so", bytes(64) + b"ggml_backend_rpc_init\0")
+        self.assertEqual(found, ["lib/arm64-v8a/libggml.so: contains ggml-rpc code, so CVE-2026-155920, "
+                                 "CVE-2026-158483 apply"])
+        self.assertEqual(vr.part_code_findings("lib/arm64-v8a/libggml.so", bytes(64) + b"ggml_backend_cpu_init\0"), [])
+        with tempfile.TemporaryDirectory() as d:
+            apk = Path(d) / "a.apk"
+            with zipfile.ZipFile(apk, "w") as z:
+                z.writestr("lib/arm64-v8a/libggml-rpc.so", bytes(64) + b"rpc_server\0")
+            self.assertTrue(any("contains ggml-rpc code" in f for f in vr.apk_findings(apk, [])))
 
 
 class Outcome(unittest.TestCase):
