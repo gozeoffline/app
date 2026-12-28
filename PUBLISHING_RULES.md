@@ -56,6 +56,11 @@ of the project owner, recorded in the pull request that needs it.
 The gate reports each check as **PASS**, **FAIL**, **NOT VERIFIED** or **NOT APPLICABLE**. A check that could not run is
 NOT VERIFIED and blocks the release like a failure. There is no option to skip a check.
 
+A security advisory for a part of a dependency that Goze does not build, such as the server of llama.cpp's RPC backend
+(ggml-rpc), is listed in `NOT_BUILT` in `scripts/verify-release.py` with that part. It does not block a release only
+while the gate can see that the part is not built: no build file turns it on (check 7) and no native library in the
+package contains its code (check 12). Otherwise it counts as serious again.
+
 Git hooks can be bypassed, and a scan on the server runs only after the data has already left your machine. That is why
 the same rules are checked in both places.
 
