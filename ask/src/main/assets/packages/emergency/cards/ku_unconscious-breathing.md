@@ -1,3 +1,5 @@
+**Bêhnstendina hêdî û bi deng (wek axînê) ne bêhnstendina normal e.** Heke ne bawer î, wisa tevbigere ku dil sekiniye.
+
 - Hejmara acîl a herêma xwe bigere.
 - Heke birîn tune be, **wî li ser aliyê wî razîne** (rewşa vejînê):
 1. Li kêleka wî li ser çokan rûne û lingên wî rast bike.

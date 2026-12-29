@@ -1,3 +1,5 @@
+**Ang mabagal at maingay na paghingal ay hindi normal na paghinga.** Kung hindi sigurado, ituring na tumigil ang puso.
+
 - Tawagan ang lokal na numero para sa emergency.
 - Kung walang pinsala, **ihiga siya nang patagilid** (recovery position):
 1. Lumuhod sa tabi niya at ituwid ang kanyang mga binti.

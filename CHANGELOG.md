@@ -47,6 +47,13 @@ Notable changes for users and for developers who use the services. The format fo
   wallet, a phone or a passport in 6 languages, the card came 5 times of 72 instead of 47 (24 of these without the
   question above); for a person who has lost their way it still came every time. On a phone, in one run, none of the 12
   got the card, and 6 questions on a person who has lost their way got it every time.
+- Ask: the first-aid card "Not responding, but breathing normally" now starts with the warning of the card for an
+  adult who is not breathing normally: slow, noisy gasps are not normal breathing, and if you are not sure, act as if
+  the heart has stopped. The model sometimes takes gasps for normal breathing. In a test on a computer with 26
+  questions in six languages about a person who collapsed and only gasps, snores or takes a breath every few seconds,
+  six answers each, 42 answers of 156 said to turn the person on their side and did not say to start chest
+  compressions, and more than half of the time they came with the button of this card. Changes to the model's
+  instructions and to the cards' titles did not fix this in every language. The answers have not changed.
 
 ### Fixed
 

@@ -1,3 +1,5 @@
+**Respirações lentas e ruidosas (gasping) não são respiração normal.** Na dúvida, aja como se o coração tivesse parado.
+
 - Ligue para o número de emergência local.
 - Se não houver lesão, **vire a pessoa de lado** (posição de recuperação):
 1. Ajoelhe-se ao lado e estique as pernas dela.

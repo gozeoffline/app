@@ -1,3 +1,5 @@
+**Kuvuta pumzi polepole kwa kelele si kupumua kawaida.** Ukiwa na shaka, chukulia kwamba moyo umesimama.
+
 - Piga namba ya dharura ya eneo lako.
 - Kama hakuna jeraha, **mlaze kwa ubavu** (mkao wa kupona):
 1. Piga magoti kando yake na unyooshe miguu yake.

@@ -1,3 +1,5 @@
+**Langsame, geräuschvolle Schnappatmung ist keine normale Atmung.** Im Zweifel handeln Sie, als ob das Herz stillsteht.
+
 - Rufen Sie die örtliche Notrufnummer an.
 - Wenn keine Verletzung vorliegt, **auf die Seite drehen** (stabile Seitenlage):
 1. Knien Sie sich neben die Person und strecken Sie ihre Beine.

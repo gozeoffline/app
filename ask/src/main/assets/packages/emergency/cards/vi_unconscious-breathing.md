@@ -1,3 +1,5 @@
+**Thở ngáp chậm, có tiếng không phải là thở bình thường.** Nếu không chắc, hãy coi như tim đã ngừng.
+
 - Gọi số khẩn cấp tại nơi bạn ở.
 - Nếu không bị thương, **cho nằm nghiêng** (tư thế hồi phục):
 1. Quỳ bên cạnh và duỗi thẳng chân người đó.

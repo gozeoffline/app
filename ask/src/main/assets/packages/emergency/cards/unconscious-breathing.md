@@ -1,3 +1,5 @@
+**Slow, noisy gasps are not normal breathing.** If you are not sure, act as if the heart has stopped.
+
 - Call your local emergency number.
 - If there is no injury, **turn them on their side** (recovery position):
 1. Kneel beside them and straighten their legs.
