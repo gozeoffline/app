@@ -1,3 +1,5 @@
+**Respiri lenti e rumorosi (boccheggiare) non sono un respiro normale.** Nel dubbio, agite come se il cuore si fosse fermato.
+
 - Chiamate il numero di emergenza locale.
 - Se non ci sono ferite, **mettetelo su un fianco** (posizione laterale di sicurezza):
 1. Inginocchiatevi accanto e distendetegli le gambe.

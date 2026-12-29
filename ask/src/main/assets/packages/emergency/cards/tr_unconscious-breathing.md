@@ -1,3 +1,5 @@
+**Yavaş, hırıltılı, iç çeker gibi nefes normal nefes değildir.** Emin değilseniz kalbi durmuş sayın.
+
 - Bulunduğunuz yerin acil numarasını arayın.
 - Yaralanma yoksa **yan yatırın** (koma pozisyonu):
 1. Yanına diz çökün, bacaklarını düzeltin.

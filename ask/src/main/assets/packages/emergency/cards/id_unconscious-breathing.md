@@ -1,3 +1,5 @@
+**Napas megap-megap yang lambat dan berbunyi bukan napas normal.** Jika ragu, anggap jantungnya berhenti.
+
 - Telepon nomor darurat setempat.
 - Jika tidak ada cedera, **miringkan tubuhnya** (posisi pemulihan):
 1. Berlutut di sampingnya dan luruskan kakinya.

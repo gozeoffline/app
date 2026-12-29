@@ -1,3 +1,5 @@
+**Des respirations lentes et bruyantes (gasps) ne sont pas une respiration normale.** En cas de doute, agissez comme si le cœur s'était arrêté.
+
 - Appelez le numéro d'urgence local.
 - S'il n'y a pas de blessure, **mettez-la sur le côté** (position latérale de sécurité) :
 1. Agenouillez-vous à côté et allongez ses jambes.

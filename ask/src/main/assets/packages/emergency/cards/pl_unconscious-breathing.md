@@ -1,3 +1,5 @@
+**Wolne, głośne westchnienia (oddech agonalny) to nie jest prawidłowy oddech.** W razie wątpliwości działaj tak, jakby serce stanęło.
+
 - Zadzwoń pod lokalny numer alarmowy.
 - Jeśli nie ma urazu, **ułóż na boku** (pozycja bezpieczna):
 1. Uklęknij obok i wyprostuj nogi poszkodowanego.

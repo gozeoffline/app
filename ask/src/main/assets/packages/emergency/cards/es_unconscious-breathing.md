@@ -1,3 +1,5 @@
+**Las bocanadas lentas y ruidosas no son respiración normal.** Si duda, actúe como si el corazón se hubiera parado.
+
 - Llame al número de emergencias local.
 - Si no hay lesiones, **póngalo de lado** (posición lateral de seguridad):
 1. Arrodíllese a su lado y estírele las piernas.
