@@ -38,12 +38,15 @@ Notable changes for users and for developers who use the services. The format fo
   instructions above. In tests on a computer, three runs each: for 12 questions on a heart attack or a stroke the right
   card came 92 times of 108 instead of 53, for 25 questions on chest pain every time (225 of 225, before 156), for 68
   questions in 6 languages 219 times of 246 instead of 198. A wrong card came 4 times instead of never: a man who
-  collapsed and only gasps got the card for someone who breathes normally, as before the stroke instructions. After an
-  answer without a card, the button can come a few seconds later.
+  collapsed and only gasps got the card for someone who breathes normally, as before the stroke instructions. On a
+  phone, in one run, the right card came for 31 of 35 questions instead of 27. When an answer names no card, the
+  button comes only after one or two short questions to the model (on a locked test phone about 12 seconds each); the
+  answer can be read meanwhile.
 - Ask: the English title of the card "Lost" is now "Lost your way". Questions about a lost thing often got this card,
   also after the check, which names the card by its English title. In a test with 12 questions about lost keys, a
   wallet, a phone or a passport in 6 languages, the card came 5 times of 72 instead of 47 (24 of these without the
-  question above); for a person who has lost their way it still came every time.
+  question above); for a person who has lost their way it still came every time. On a phone, in one run, none of the 12
+  got the card, and 6 questions on a person who has lost their way got it every time.
 
 ### Fixed
 
