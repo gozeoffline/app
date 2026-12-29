@@ -63,6 +63,8 @@ Notable changes for users and for developers who use the services. The format fo
   card by its English title, which the model understood better than some translations. In tests, a Turkish question
   with the signs of a stroke got the card 5 times in 9 instead of never; in Turkish a few more wrong cards and cards
   where none fits came through (13 times in 66 instead of 11), in 6 languages as rarely as before.
+- Ask: a first-aid card that was open while the app's language changed then said "Card not found; the package may
+  have been removed." It now shows the same card in the new language.
 
 ## [0.5] - 2026-12-21
 

@@ -1,6 +1,8 @@
 package core.goze.ask;
 
 import android.app.Activity;
+import android.content.Context;
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
@@ -16,16 +18,21 @@ import core.goze.theme.Theme;
 
 /** A ready information card of a package: Markdown, shown without a model and without internet. */
 public class CardActivity extends Activity {
-    static final String PACKAGE = "package", FILE = "file";
+    static final String PACKAGE = "package", FILE = "file", NAME = "name";
+
+    /** Opens a card. Its name, without the language, finds the same card if the app's language changes meanwhile. */
+    static Intent intent(Context c, AskPackage pack, AskPackage.Card card) {
+        return new Intent(c, CardActivity.class).putExtra(PACKAGE, pack.id).putExtra(FILE, card.file)
+                .putExtra(NAME, CardLink.name(card, AppLanguage.active(c).tag));
+    }
 
     @Override
     protected void onCreate(Bundle saved) {
         Ui.activity(this);
         super.onCreate(saved);
         AskPackage p = PackageStore.find(this, getIntent().getStringExtra(PACKAGE));
-        String file = getIntent().getStringExtra(FILE);
-        AskPackage.Card card = null;
-        if (p != null) for (AskPackage.Card k : p.cards) if (k.file.equals(file)) card = k;
+        AskPackage.Card card = p == null ? null : CardLink.find(p.cards, getIntent().getStringExtra(FILE),
+                getIntent().getStringExtra(NAME), AppLanguage.active(this).tag);
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
