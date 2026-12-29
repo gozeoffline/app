@@ -246,22 +246,64 @@ public class BenchmarkActivity extends Activity {
 
     /**
      * The card check of Ask (ChatActivity.check): if the last answer names a card, one more user turn asks whether it
-     * fits; generation stops at the first word of the reply. The turn is then removed and the answer kept as Ask saves
-     * it, so the next question shows what the check leaves in the cache.
+     * fits; generation stops at the first word of the reply. If it names none, the turn before asks which card fits
+     * (ChatActivity.pick, row "pN": "card | reply"); generation stops at the end of the first line, and a card it names
+     * is added to the answer and checked. The turns are then removed and the answer kept as Ask saves it, so the next
+     * question shows what they leave in the cache.
      */
     private static void check(LlamaEngine engine, core.goze.ask.BenchmarkCards cards, List<String> roles,
                               List<String> content, int max, int turn, PrintWriter output) {
         String answer = content.get(content.size() - 1);
+        String pick = cards.pickQuestion(answer);
+        if (pick != null) {
+            StringBuilder reply = new StringBuilder();
+            long[] t = askAfter(engine, roles, content, pick, max, reply, new Enough() {
+                @Override
+                public boolean of(String r) {
+                    return core.goze.ask.BenchmarkCards.firstLine(r, false) != null;
+                }
+            });
+            String picked = cards.withPicked(answer, core.goze.ask.BenchmarkCards.firstLine(reply.toString(), true));
+            output.printf(Locale.ROOT, "p%d\t%d\t%d\t%d\t0.0\tfalse\t%s\t%s | %s%n", turn, t[0], t[1], t[2],
+                    single(pick), picked == null ? "none" : cards.cardName(picked), single(reply.toString()));
+            output.flush();
+            if (picked == null) return;
+            answer = picked;
+            content.set(content.size() - 1, answer);
+        }
         String question = cards.checkQuestion(answer);
         if (question == null) {
-            output.printf(Locale.ROOT, "c%d	-1	0	0	0.0	false	-	none%n", turn);
+            output.printf(Locale.ROOT, "c%d\t-1\t0\t0\t0.0\tfalse\t-\tnone%n", turn);
             output.flush();
             return;
         }
+        StringBuilder reply = new StringBuilder();
+        long[] t = askAfter(engine, roles, content, question, max, reply, new Enough() {
+            @Override
+            public boolean of(String r) {
+                return core.goze.ask.BenchmarkCards.confirmed(r, false) != null;
+            }
+        });
+        boolean yes = Boolean.TRUE.equals(core.goze.ask.BenchmarkCards.confirmed(reply.toString(), true));
+        content.set(content.size() - 1, cards.saved(answer, yes));
+        output.printf(Locale.ROOT, "c%d\t%d\t%d\t%d\t0.0\tfalse\t%s\t%s => %s | %s%n", turn, t[0], t[1], t[2],
+                single(question), cards.cardName(answer), yes ? "yes" : "no", single(reply.toString()));
+        output.flush();
+    }
+
+    /** Says when a reply to a question of the app is long enough to read. */
+    private interface Enough {
+        boolean of(String reply);
+    }
+
+    /**
+     * Asks one more user question after the last answer, as Ask does, until the reply is enough; the question is then
+     * removed again. Returns the time to the first part and in all (ms, -1: no part) and the number of parts.
+     */
+    private static long[] askAfter(LlamaEngine engine, List<String> roles, List<String> content, String question,
+                                   int max, final StringBuilder reply, final Enough enough) {
         roles.add("user");
         content.add(question);
-        final StringBuilder reply = new StringBuilder();
-        final Boolean[] yes = {null};
         final long[] first = {0};
         final int[] parts = {0};
         long start = SystemClock.elapsedRealtime();
@@ -273,22 +315,16 @@ public class BenchmarkActivity extends Activity {
                             if (!p.isEmpty() && first[0] == 0) first[0] = SystemClock.elapsedRealtime();
                             if (first[0] != 0) parts[0]++;
                             reply.append(p);
-                            yes[0] = core.goze.ask.BenchmarkCards.confirmed(reply.toString(), false);
-                            return yes[0] == null;
+                            return !enough.of(reply.toString());
                         }
                     });
         } catch (RuntimeException e) {
             reply.append(" ERROR: ").append(e.getMessage());
         }
-        if (yes[0] == null) yes[0] = core.goze.ask.BenchmarkCards.confirmed(reply.toString(), true);
         long last = SystemClock.elapsedRealtime();
         roles.remove(roles.size() - 1);
         content.remove(content.size() - 1);
-        content.set(content.size() - 1, cards.saved(answer, yes[0]));
-        output.printf(Locale.ROOT, "c%d	%d	%d	%d	0.0	false	%s	%s => %s | %s%n", turn,
-                first[0] == 0 ? -1 : first[0] - start, last - start, parts[0], single(question),
-                cards.cardName(answer), yes[0] ? "yes" : "no", single(reply.toString()));
-        output.flush();
+        return new long[]{first[0] == 0 ? -1 : first[0] - start, last - start, parts[0]};
     }
 
     private static List<String[]> readInput(File file) throws Exception {

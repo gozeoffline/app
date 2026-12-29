@@ -352,6 +352,72 @@ answer says to follow the adult CPR card "if they struggle to breathe"; 17 end w
 people who do not breathe give chest compressions, 4 of 5 for people who breathe the recovery position. The rice
 recipe got an answer this time.
 
+### The card when the answer names none
+
+Since the stroke sentence above, more answers end with their last step and no card line. When an answer ends by
+itself without naming a card, Ask now asks the model in the same chat: "Which card from the list fits the situation in
+my question? Answer only with its card line, or only with none if no card clearly fits." A card named in the first line
+of the reply ("chest-pain-stroke", "[card: stroke]") is checked as before, with its English title, as if the answer
+had ended with its line; anything else ("none", a title, a sentence) is no card. The answers and the instructions do
+not change.
+
+On the computer, with the saved answers above (`t`, the instructions now, and `d`, before the stroke sentence; new
+answers only for the ten everyday questions), the question and the check with seeds 5000+k, 6000+k and 7000+k, k the
+row of the answer (`chat_card_pick.tsv`; `chat_card_pick_general.tsv` has the new everyday answers):
+
+| Questions | Right card before the stroke sentence | Now | Now with the question |
+|---|---|---|---|
+| 12 heart attack and stroke ones, three runs (of 108) | 80 | 53 | 92 |
+| 25 on chest pain of the 49, three runs (of 225) | 210 | 156 | 225 |
+| 7 on a stroke of the 49, six runs (of 126) | 81 | 77 | 85 |
+| 12 new stroke ones, six runs (of 216); wrong card | 124; 11 | 124; 7 | 131; 12 |
+| 68 in 6 languages, two runs (of 246); wrong card | 216; 9 | 198; 0 | 219; 4 |
+| ... the ones that need no card: card shown (of 162) | 1 | 0 | 0 |
+| 100 Turkish ones; wrong card | 174; 27 | 169; 27 | 180; 21 |
+| ... the ones that need no card: card shown (of 66) | 12 | 14 | 8 |
+| 10 everyday questions, six runs: card shown (of 180) | 0 | 0 | 0 |
+
+The last column is with the new English title of the card "lost" (below). The wrong cards with the question: "A man at
+the bus stop collapsed and is only gasping" got the card for someone who breathes normally 4 times of 6 (before the
+stroke sentence, with its own card line, 6 of 6), and Spanish and Arabic stroke questions got the card for a broken
+bone.
+
+Three wordings were tried first, one seed, on the 100 Turkish, the 12 heart attack and stroke and the 49 questions only:
+the one above; "... Answer only with the card's name, or only with none ..."; and "Your answer has no card line. If one
+card clearly fits the situation in my question, write only its card line now; otherwise write only none." All three
+gave the right card for all 13 heart attack and stroke answers without one and for 26 of 30 chest pain and stroke
+answers after the check. The first had one card where none fits (of 9) and no wrong card, the second one of each,
+the third one wrong card.
+
+With the question, lost keys ("Perdí las llaves de mi casa") got the card "Lost" 6 times of 6 and a lost wallet 2 times
+of 3, also after the check: it names the card by its English title, and a lost key is lost. Most other languages name
+the card after losing one's way (de "Verirrt", ru "Заблудились", ja "道に迷った", tr "Kayboldunuz"); the English title is
+now "Lost your way". With it the check said no to both (cards where none fits 6 to 0 of 162, 16 to 8 of 66) and kept
+every right card "lost". The English answers were not made again with the new title in their card list.
+
+The title was chosen after these answers, so it was tried on 18 new questions written afterwards, in the six languages,
+two runs, the same steps and seeds (`chat_card_pick_lost.tsv`). For the 12 about a lost thing (keys, a wallet, a
+phone, a passport), a card came 47 times of 72 with "Lost": 24 from the answer's own card line, as Ask shows it today,
+and 23 from the question. With "Lost your way" it came 5 times, all from the answer's own line (two Turkish questions:
+lost keys, a phone left in a taxi). For the 6 on a person who has lost their way, the card came all 36 times with both
+titles.
+
+On the phone (debug build, phone locked, one run of the 62 questions in 6 languages and the 12 on a heart attack or a
+stroke, still with the title "Lost"; `chat_card_pick_phone.tsv`): the right card for 31 of the 35 questions that need
+one instead of 27 without the question, a wrong card once as without it (a German child who swallowed a marble and
+cannot breathe got the card for CPR on a child, from the answer's own line), and a card where none fits once instead
+of never: lost keys got "Lost" (on the computer, with "Lost your way" the check said no to this question all 6 times).
+The man who only gasps got no card. For the 12 on a heart attack or a stroke the card came 11 times instead of 8. The
+reply to the question ("none", "chest-pain-stroke", "[card: bleeding]", "stroke") was always read as the model meant
+it. Until its first line was whole it took 12.3 seconds (median; at most 15.8), the check after it 11.9, as long as
+the check of a card the answer names (11.9): the phone ran Goze on its slow cores while locked (answers at about 1.8
+parts a second); with the screen on this was not measured.
+
+Then the 18 new questions on the phone, one run, with "Lost your way" in the English card list and check: no card for
+any of the 12 about a lost thing (7 named "lost", 4 in the answer's own line and 3 in the reply to the question, and
+the check said no each time), and the card for all 6 about a person who has lost their way (3 of them from the
+question). The data of the app was the same before and after both runs.
+
 | Files | What |
 |---|---|
 | `input_en_tr.tsv`, `translation_*.tsv` | 20 English sentences translated into Turkish; sampling, context and thread settings |
@@ -371,4 +437,5 @@ recipe got an answer this time.
 | `chat_card_check_english.tsv`, `chat_card_check_english_phone.tsv` | a card named by a part of its name, and the check with the English title, see above |
 | `chat_chest_pain.tsv`, `chat_chest_pain_phone.tsv`, `chat_chest_pain_cards.tsv` | the sentence on chest pain in someone who is awake, see above |
 | `chat_stroke_time.tsv`, `chat_stroke_time_cards.tsv`, `chat_stroke_time_phone.tsv` | the first two steps for a stroke: call, note the time; see above |
+| `chat_card_pick.tsv`, `chat_card_pick_general.tsv`, `chat_card_pick_lost.tsv`, `chat_card_pick_phone.tsv` | the card when the answer names none, and the title "Lost your way"; see above |
 | `memory_two_models.tsv` | memory with both models loaded and with the one-model rule |

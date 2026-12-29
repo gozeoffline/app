@@ -38,6 +38,22 @@ public final class BenchmarkCards {
         return c == null ? null : CardLink.name(c, languageTag);
     }
 
+    /** The question Ask asks after an answer that names no card (ChatActivity.pick), or null when it names one. */
+    public String pickQuestion(String answer) {
+        return cards.isEmpty() || CardLink.card(answer, cards, languageTag) != null ? null : CardLink.pickQuestion();
+    }
+
+    /** The first line of a reply to the pick question, or null while it may still grow. */
+    public static String firstLine(String reply, boolean complete) {
+        return CardLink.firstLine(reply, complete);
+    }
+
+    /** The answer with the line of the card a reply line to the pick question names, as Ask checks it; or null. */
+    public String withPicked(String answer, String line) {
+        AskPackage.Card c = CardLink.picked(line, cards, languageTag);
+        return c == null ? null : CardLink.withLine(answer, c, cards, languageTag);
+    }
+
     /** The question Ask asks after the answer, or null when the answer names no card. */
     public String checkQuestion(String answer) {
         AskPackage.Card c = CardLink.card(answer, cards, languageTag);

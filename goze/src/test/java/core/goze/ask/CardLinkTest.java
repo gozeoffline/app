@@ -134,6 +134,50 @@ public class CardLinkTest {
         assertNull(CardLink.confirmed("No", false));
     }
 
+    @Test
+    public void theReplyToThePickIsReadAtTheEndOfItsFirstLine() {
+        assertNull(CardLink.firstLine("", false));
+        assertNull(CardLink.firstLine(" \n ", false));
+        assertNull(CardLink.firstLine("[card: cho", false));
+        assertNull(CardLink.firstLine("none", false)); // may still grow
+        assertEquals("[card: choking]", CardLink.firstLine("[card: choking]\nBecause", false));
+        assertEquals("[card: choking]", CardLink.firstLine("\n [card: choking] \nBecause", false));
+        assertEquals("none", CardLink.firstLine("none", true));
+        assertEquals("", CardLink.firstLine(" \n ", true));
+        StringBuilder words = new StringBuilder();
+        for (int i = 0; i < 30; i++) words.append("word ");
+        assertEquals(words.toString().trim(), CardLink.firstLine(words.toString(), false)); // too long for a card line
+    }
+
+    @Test
+    public void thePickNamesACardByItsNameOrItsLine() {
+        assertSame(choking, CardLink.picked("choking", cards, "tr"));
+        assertSame(choking, CardLink.picked("[card: choking]", cards, "tr"));
+        assertSame(burns, CardLink.picked("**burns**.", cards, "tr"));
+        assertSame(burns, CardLink.picked("`[card: tr_burns]`", cards, "tr"));
+        assertSame(burns, CardLink.picked("Card: burns", cards, "tr"));
+        assertNull(CardLink.picked("none", cards, "tr"));
+        assertNull(CardLink.picked("None.", cards, "tr"));
+        assertNull(CardLink.picked("[card: none]", cards, "tr"));
+        assertNull(CardLink.picked("Yanık", cards, "tr")); // a title, not a name
+        assertNull(CardLink.picked("The card is burns.", cards, "tr"));
+        assertNull(CardLink.picked("[card: flood]", cards, "tr")); // not in the list
+        assertNull(CardLink.picked("", cards, "tr"));
+        assertNull(CardLink.picked("[]", cards, "tr"));
+        assertNull(CardLink.picked("[", cards, "tr"));
+    }
+
+    @Test
+    public void aPickedCardIsAddedAsTheModelWritesIt() {
+        String a = CardLink.withLine("1. Öne eğin.\n\n[No card fits]", choking, cards, "tr");
+        assertEquals("1. Öne eğin.\n\n[card: choking]", a);
+        assertSame(choking, CardLink.card(a, cards, "tr"));
+        assertEquals("1. Öne eğin.", CardLink.text(a, cards, "tr"));
+        assertEquals("Soğutun.\n\n[card: burns]", CardLink.withLine("Soğutun.", burns, cards, "tr"));
+        String q = CardLink.pickQuestion();
+        assertTrue(q, q.contains("none"));
+    }
+
     @Test(timeout = 2000)
     public void longRunsOfBlanksStayFast() {
         StringBuilder b = new StringBuilder("[");
