@@ -12,7 +12,8 @@ import java.util.Locale;
  * The model also names cards that do not fit (a lost wallet: "lost"), so the app asks it back before showing the
  * button ({@link #checkQuestion}). It sometimes shortens a name ("stroke" for chest-pain-stroke): a whole part of the
  * name of one card counts as that card. Of 52 card lines naming no card in the measurements, that reads 6, all "stroke",
- * all the right card.
+ * all the right card. When the instructions set the steps of an answer (a stroke), the model often ends with the last
+ * step and no card line: then the app asks it which card fits ({@link #pickQuestion}) and checks that card too.
  * The answer comes from the model, so it is read from the end in one pass, without regular expressions.
  */
 final class CardLink {
@@ -63,6 +64,18 @@ final class CardLink {
     }
 
     /**
+     * The question asked in the same chat after an answer that named no card: the model often ends a list of steps
+     * without the card line. A card it names in the reply ({@link #picked}) is then checked ({@link #checkQuestion}).
+     * On a computer, with saved answers (benchmarks/chat_card_pick.tsv, three seeds): the right card for 12 heart attack
+     * and stroke questions 92 times of 108 instead of 53, for 68 questions in 6 languages 219 times of 246 instead of
+     * 198, with a wrong card 4 times instead of never and none where no card fits (0 of 162).
+     */
+    static String pickQuestion() {
+        return "Which card from the list fits the situation in my question? Answer only with its card line, or only"
+                + " with none if no card clearly fits.";
+    }
+
+    /**
      * The cards, each with the title of the top-level card of the same name as its English title ({@link
      * AskPackage.Card#englishTitle}); a card without such a top-level card keeps its own title.
      */
@@ -98,6 +111,48 @@ final class CardLink {
         if (length == 4) return false; // longer than "yes"
         if (end == n && !complete) return null;
         return length == 3 && reply.regionMatches(true, start, "yes", 0, 3);
+    }
+
+    /**
+     * The first line of a reply to {@link #pickQuestion}, without the blanks around it, once it is whole: a line break
+     * has come, the reply has ended or the line is already too long to be a card line. Null while it may still grow.
+     */
+    static String firstLine(String reply, boolean complete) {
+        int n = reply.length();
+        int start = 0;
+        while (start < n && Character.isWhitespace(reply.charAt(start))) start++;
+        int end = reply.indexOf('\n', start);
+        if (end < 0) {
+            if (!complete && n - start <= 2 * MAX) return null;
+            end = n;
+        }
+        return reply.substring(start, Math.max(start, trimmedEnd(reply, end)));
+    }
+
+    /**
+     * The card a line of the reply to {@link #pickQuestion} names: "chest-pain-stroke", "[card: stroke]", "**burns**."
+     * Null for "none" and for anything else, so a reply that is not understood costs a card and never shows a wrong one.
+     */
+    static AskPackage.Card picked(String line, List<AskPackage.Card> cards, String languageTag) {
+        int start = 0;
+        int end = line.length();
+        while (start < end && isAround(line.charAt(start))) start++;
+        while (end > start && isAround(line.charAt(end - 1))) end--;
+        if (end - start >= 2 && line.charAt(start) == '[' && line.charAt(end - 1) == ']') {
+            start++;
+            end--;
+        }
+        return end - start > MAX ? null : named(line.substring(start, end), cards, languageTag);
+    }
+
+    /** The answer with the card line of card at its end, as the model writes it; a last line in brackets goes. */
+    static String withLine(String answer, AskPackage.Card card, List<AskPackage.Card> cards, String languageTag) {
+        return text(answer, cards, languageTag) + "\n\n[card: " + name(card, languageTag) + "]";
+    }
+
+    /** What a model puts around a word: blanks, bold, code, quotes, a full stop. */
+    private static boolean isAround(char ch) {
+        return Character.isWhitespace(ch) || ch == '*' || ch == '`' || ch == '"' || ch == '\'' || ch == '.';
     }
 
     /** The card the answer names, or null. Only a card of the list counts. */

@@ -91,6 +91,11 @@ public class ChatActivity extends Activity {
     /** The card the finished answer named, while the model is asked whether it fits (see check); else null. */
     private AskPackage.Card checking;
     private final StringBuilder checkReply = new StringBuilder();
+    /** The answer with the card line being checked: saved as it is only if the model says yes. */
+    private String checked;
+    /** The finished answer named no card and the model is asked which card fits (see pick). */
+    private boolean picking;
+    private final StringBuilder pickReply = new StringBuilder();
     private Ui.TopBar top;
     private VoiceInput tts;
     /** The request that processes the system instructions ahead of time (see warmUp); its answer is not used. */
@@ -272,6 +277,11 @@ public class ChatActivity extends Activity {
                 @Override
                 public void run() {
                     if (!requestId.equals(activeRequest)) return;
+                    if (picking) {
+                        pickReply.append(text);
+                        readPick(false);
+                        return;
+                    }
                     if (checking != null) {
                         checkReply.append(text);
                         Boolean yes = CardLink.confirmed(checkReply.toString(), false);
@@ -295,7 +305,8 @@ public class ChatActivity extends Activity {
                 @Override
                 public void run() {
                     if (!requestId.equals(activeRequest)) return;
-                    if (checking == null) finish(truncated ? getString(R.string.ask_answer_truncated) : null);
+                    if (picking) readPick(true);
+                    else if (checking == null) finish(truncated ? getString(R.string.ask_answer_truncated) : null);
                     else endCheck(Boolean.TRUE.equals(CardLink.confirmed(checkReply.toString(), true)));
                 }
             });
@@ -308,7 +319,8 @@ public class ChatActivity extends Activity {
                 @Override
                 public void run() {
                     if (!requestId.equals(activeRequest)) return;
-                    if (checking != null) endCheck(false);
+                    if (picking) endPick(null);
+                    else if (checking != null) endCheck(false);
                     else finish(errorText(code));
                 }
             });
@@ -478,34 +490,71 @@ public class ChatActivity extends Activity {
     }
 
     /**
-     * Ends the answer being written. If it ended by itself and names a card, the model is first asked whether the card
-     * fits (see check); otherwise the answer is saved. note: text for the status line.
+     * Ends the answer being written. If it ended by itself, the model is first asked whether the card it names fits
+     * (see check) or, if it names none, which card fits (see pick); otherwise the answer is saved. note: text for the
+     * status line.
      */
     private void finish(String note) {
         if (activeRequest == null) return;
         String c = answer.toString().trim();
-        if (checking != null) { // the check was stopped or the service is gone: the answer stays, without the card
+        if (checking != null || picking) { // stopped or the service is gone: the answer stays, without a card
             save(shown(c), null);
             return;
         }
         AskPackage.Card card = CardLink.card(c, pack.cards, AppLanguage.active(this).tag);
-        if (card == null) {
-            save(c, note);
-        } else if (note == null && service != null && store.title(activeChat) != null) {
+        boolean ask = note == null && service != null && !c.isEmpty() && store.title(activeChat) != null;
+        if (card != null && ask) {
             check(c, card);
+        } else if (card == null && ask && !pack.cards.isEmpty()) {
+            pick(c);
         } else {
-            save(shown(c), note);
+            save(card == null ? c : shown(c), note);
         }
     }
 
     /**
-     * Asks the model, in the same chat, whether the card its answer named fits the question ({@link
+     * Asks the model, in the same chat, which card fits the question when its answer c named none ({@link
+     * CardLink#pickQuestion}): the model often ends a list of steps without the card line. The card it names is then
+     * checked like one named in the answer (see check).
+     */
+    private void pick(String c) {
+        picking = true;
+        pickReply.setLength(0);
+        if (!askAfter(c, CardLink.pickQuestion())) endPick(null);
+    }
+
+    /** Reads the reply to the pick; once its first line is whole, the pick ends. complete: the reply has ended. */
+    private void readPick(boolean complete) {
+        String line = CardLink.firstLine(pickReply.toString(), complete);
+        if (line != null) endPick(CardLink.picked(line, pack.cards, AppLanguage.active(this).tag));
+    }
+
+    /** The reply to the pick: the card it names is checked with its card line added; without one the answer is saved. */
+    private void endPick(AskPackage.Card card) {
+        cancelActive(); // the first line is enough
+        picking = false;
+        String c = answer.toString().trim();
+        if (card == null) {
+            save(c, null);
+        } else {
+            check(CardLink.withLine(c, card, pack.cards, AppLanguage.active(this).tag), card);
+        }
+    }
+
+    /**
+     * Asks the model, in the same chat, whether the card its answer c names fits the question ({@link
      * CardLink#checkQuestion}). The answer is saved when the first word of the reply has come. The answer is already
      * on the screen; the card button appears after the reply.
      */
     private void check(String c, AskPackage.Card card) {
         checking = card;
+        checked = c;
         checkReply.setLength(0);
+        if (!askAfter(c, CardLink.checkQuestion(card))) endCheck(false);
+    }
+
+    /** Sends the last request again with its answer c and one more question of the app; false if it could not. */
+    private boolean askAfter(String c, String question) {
         activeRequest = UUID.randomUUID().toString();
         int n = sentRoles.length;
         String[] roles = Arrays.copyOf(sentRoles, n + 2);
@@ -513,30 +562,36 @@ public class ChatActivity extends Activity {
         roles[n] = "assistant";
         contents[n] = c;
         roles[n + 1] = "user";
-        contents[n + 1] = CardLink.checkQuestion(card);
+        contents[n + 1] = question;
         try {
             requestForeground();
             service.chat(activeRequest, roles, contents, result);
+            return true;
         } catch (RemoteException | RuntimeException e) {
-            endCheck(false);
+            return false;
         }
     }
 
     /** The reply to the check: saves the answer, with its card line only if the model said yes. */
     private void endCheck(boolean yes) {
+        cancelActive(); // the first word is enough
+        save(yes ? checked : shown(checked), null);
+    }
+
+    private void cancelActive() {
         try {
-            if (service != null) service.cancel(activeRequest); // the first word is enough
+            if (service != null) service.cancel(activeRequest);
         } catch (RemoteException ignored) {
             // the service has stopped
         }
-        String c = answer.toString().trim();
-        save(yes ? c : shown(c), null);
     }
 
     /** Saves the answer unless empty, shows it, then starts the next request. note: text for the status line. */
     private void save(String c, String note) {
         activeRequest = null;
         checking = null;
+        checked = null;
+        picking = false;
         boolean visible = answerView != null && chatId == activeChat;
         long id = 0;
         if (!c.isEmpty() && store.title(activeChat) != null) { // the chat may have been deleted meanwhile

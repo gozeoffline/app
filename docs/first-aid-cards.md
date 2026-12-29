@@ -35,7 +35,7 @@ says that they have not reviewed or endorsed it.
 | Earthquake (`earthquake`) | CDC, USGS, AFAD |
 | Fire, smoke, carbon monoxide (`fire-smoke`) | CDC, OGL |
 | Flood (`flood`) | NWS, CDC, RCUK 2025, OGL |
-| Lost (`lost`) | NPS |
+| Lost your way (`lost`) | NPS |
 
 - **ERC**: European Resuscitation Council Guidelines 2025, Adult Basic Life Support (doi 10.1016/j.resuscitation.2025.110771).
 - **RCUK 2025**: Resuscitation Council UK, 2025 guidelines: adult basic life support, paediatric basic life support, first
