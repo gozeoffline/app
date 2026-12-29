@@ -770,8 +770,7 @@ public class ChatActivity extends Activity {
                 b.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        startActivity(new Intent(ChatActivity.this, CardActivity.class)
-                                .putExtra(CardActivity.PACKAGE, pack.id).putExtra(CardActivity.FILE, card.file));
+                        startActivity(CardActivity.intent(ChatActivity.this, pack, card));
                     }
                 });
                 LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
@@ -848,8 +847,7 @@ public class ChatActivity extends Activity {
         b.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(ChatActivity.this, CardActivity.class)
-                        .putExtra(CardActivity.PACKAGE, pack.id).putExtra(CardActivity.FILE, card.file));
+                startActivity(CardActivity.intent(ChatActivity.this, pack, card));
             }
         });
         LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,

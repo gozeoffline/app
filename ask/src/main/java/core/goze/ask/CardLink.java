@@ -79,6 +79,18 @@ final class CardLink {
      * The cards, each with the title of the top-level card of the same name as its English title ({@link
      * AskPackage.Card#englishTitle}); a card without such a top-level card keeps its own title.
      */
+    /**
+     * The card a card screen shows: the one with this file, or else the one with this name ({@link #name}). The name
+     * keeps the card when the app's language changes while the screen is open: the files of a translation have the
+     * language in their names. Null when the package has no such card (any more).
+     */
+    static AskPackage.Card find(List<AskPackage.Card> cards, String file, String name, String languageTag) {
+        for (AskPackage.Card c : cards) if (c.file.equals(file)) return c;
+        if (name == null || name.isEmpty()) return null;
+        for (AskPackage.Card c : cards) if (name(c, languageTag).equals(name)) return c;
+        return null;
+    }
+
     static List<AskPackage.Card> withEnglishTitles(List<AskPackage.Card> cards, List<AskPackage.Card> topLevel,
             String languageTag) {
         List<AskPackage.Card> out = new ArrayList<>(cards.size());

@@ -16,6 +16,24 @@ public class CardLinkTest {
     private final List<AskPackage.Card> cards = Arrays.asList(burns, choking);
 
     @Test
+    public void aCardScreenKeepsItsCardWhenTheLanguageChanges() {
+        List<AskPackage.Card> arabic = Arrays.asList(new AskPackage.Card("A", "cards/ar_cpr-adult.md"),
+                new AskPackage.Card("B", "cards/ar_unconscious-breathing.md"));
+        // opened in English, made again in Arabic
+        assertEquals("cards/ar_unconscious-breathing.md",
+                CardLink.find(arabic, "cards/unconscious-breathing.md", "unconscious-breathing", "ar").file);
+        // the same language: its file
+        assertEquals("cards/ar_cpr-adult.md", CardLink.find(arabic, "cards/ar_cpr-adult.md", "cpr-adult", "ar").file);
+        // opened in Turkish, made again in English (the top-level cards)
+        List<AskPackage.Card> english = Arrays.asList(new AskPackage.Card("Burns", "cards/burns.md"));
+        assertEquals("cards/burns.md", CardLink.find(english, "cards/tr_burns.md", "burns", "en").file);
+        // a card the package no longer has; a screen opened without a name keeps the old rule
+        assertNull(CardLink.find(english, "cards/tr_choking.md", "choking", "en"));
+        assertNull(CardLink.find(english, "cards/tr_burns.md", null, "en"));
+        assertNull(CardLink.find(english, "cards/tr_burns.md", "", "en"));
+    }
+
+    @Test
     public void namesLeaveOutFolderExtensionAndLanguage() {
         assertEquals("burns", CardLink.name(burns, "tr"));
         assertEquals("tr_burns", CardLink.name(burns, "de"));
