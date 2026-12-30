@@ -5,6 +5,8 @@ Notable changes for users and for developers who use the services. The format fo
 
 ## [Unreleased]
 
+## [0.6] - 2026-12-30
+
 ### Changed
 
 - Translate uses a larger file of the same translation model, Hy-MT3 1.8B Q8_0 (1.91 GB instead of 1.35 GB): in 575 test

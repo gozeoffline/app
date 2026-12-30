@@ -1,13 +1,11 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml without these comment lines; the rest is in
-# the form `fdroid rewritemeta` writes and passes `fdroid lint` (fdroidserver master 08c94c9, 2026-12-22). `fdroid build
-# --on-server --test` built v0.5 from it in the fdroidserver buildserver image the way fdroiddata CI runs it (2026-12-22).
-# $$llama.cpp$$ is replaced only in commands, not in gradleprops: prebuild writes it to gradle.properties.
-# fdroiddata wants git submodules, not srclibs. v0.5 has no submodule; from the first tag that has third_party/llama.cpp,
-# the build entry uses `submodules: true` and drops srclibs and the gradle.properties line (CMake finds the submodule).
-# `commit` is the full hash of the tag, as fdroiddata asks.
-# Before submitting: add fdroid/srclibs/llama.cpp.yml to fdroiddata as srclibs/llama.cpp.yml (fdroiddata had none on
-# 2026-12-17). llama.cpp is built from source at the commit pinned in goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT);
-# goze/build.gradle asks for the SDK's CMake 3.22.1.
+# the form `fdroid rewritemeta` writes. `fdroid build --on-server --test` in the fdroidserver buildserver image, run the
+# way fdroiddata CI runs it, built `main` at e0ad09e with this build entry (2026-12-23); its APK was the same, byte for
+# byte, as the one of the release gate.
+# llama.cpp is built from source from the git submodule third_party/llama.cpp, at the commit pinned in
+# goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT); fdroiddata wants git submodules, not srclibs. goze/build.gradle asks
+# for the SDK's CMake 3.22.1.
+# `commit` is the full hash of the tag, as fdroiddata asks; until the tag exists it names the tag.
 Categories:
   - AI Chat
   - Translation & Dictionary
@@ -22,20 +20,17 @@ RepoType: git
 Repo: https://github.com/gozeoffline/app.git
 
 Builds:
-  - versionName: '0.5'
-    versionCode: 5
-    commit: 5fe6592f129e3c3e4c6c5dc469f7db452cab8349
+  - versionName: '0.6'
+    versionCode: 6
+    commit: v0.6
     subdir: goze
+    submodules: true
     gradle:
       - yes
-    srclibs:
-      - llama.cpp@0a59041a37667478c8dd35f5b37ed264455372ef
-    prebuild:
-      - sdkmanager 'cmake;3.22.1'
-      - echo "goze.llamaSrc=$$llama.cpp$$" > ../gradle.properties
+    prebuild: sdkmanager 'cmake;3.22.1'
     ndk: 27.0.12077973
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: '0.5'
-CurrentVersionCode: 5
+CurrentVersion: '0.6'
+CurrentVersionCode: 6

@@ -1,0 +1,4 @@
+• Çevir, modelinin daha büyük dosyasını kullanıyor (Hy-MT3 Q8_0): anlamı yanlış çeviriler azaldı; yaklaşık 0,5 GB daha çok bellek ister.
+• Sor: uyanık birinde göğüs ağrısında ara, oturtup dinlendir, göğsüne basma; inmede hemen ara, sonra saati not et.
+• Sor: ilk yardım kartının düğmesi yalnız model kartın uyduğunu doğrularsa çıkar; cevap kart adı vermezse Goze uyan kartı sorar.
+• Açık kart, uygulamanın dili değişince yeni dilde görünür.
