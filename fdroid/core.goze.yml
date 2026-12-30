@@ -1,11 +1,11 @@
 # F-Droid build recipe (draft). Goes to fdroiddata as metadata/core.goze.yml without these comment lines; the rest is in
-# the form `fdroid rewritemeta` writes. `fdroid build --on-server --test` in the fdroidserver buildserver image, run the
-# way fdroiddata CI runs it, built `main` at e0ad09e with this build entry (2026-12-23); its APK was the same, byte for
-# byte, as the one of the release gate.
+# the form `fdroid rewritemeta` writes, and `fdroid lint` passes on it. `fdroid build --on-server --test` in the
+# fdroidserver buildserver image, run the way fdroiddata CI runs it, built tag v0.6 with this build entry (2026-12-30);
+# its APK was the same, byte for byte, as the one of the release gate for that tag.
 # llama.cpp is built from source from the git submodule third_party/llama.cpp, at the commit pinned in
 # goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT); fdroiddata wants git submodules, not srclibs. goze/build.gradle asks
 # for the SDK's CMake 3.22.1.
-# `commit` is the full hash of the tag, as fdroiddata asks; until the tag exists it names the tag.
+# `commit` is the full hash of the tag, as fdroiddata asks.
 Categories:
   - AI Chat
   - Translation & Dictionary
@@ -22,7 +22,7 @@ Repo: https://github.com/gozeoffline/app.git
 Builds:
   - versionName: '0.6'
     versionCode: 6
-    commit: v0.6
+    commit: 18865f52122510c77f4eff802d4f4d1d8d139bd6
     subdir: goze
     submodules: true
     gradle:
