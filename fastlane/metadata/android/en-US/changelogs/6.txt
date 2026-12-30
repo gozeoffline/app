@@ -1,0 +1,4 @@
+• Translate uses a larger file of its model (Hy-MT3 Q8_0): fewer translations with a wrong meaning; it needs about 0.5 GB more memory.
+• Ask: for chest pain in someone who is awake, call and let them sit and rest, no chest compressions; for a stroke, call at once, then note the time.
+• Ask: the button of a first-aid card appears only when the model confirms that the card fits; when an answer names no card, Goze asks for one.
+• An open card follows a change of the app's language.
