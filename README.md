@@ -142,9 +142,9 @@ without dot-product instructions and uses them where they exist. Don't add a fix
 | `theme/` | All visual styling: colors, type, spacing, emblems, the web page theme |
 | `contract/` | AIDL contract for other apps |
 | `packages/` | Ask package format and example |
-| `docs/` | [Architecture](docs/architecture.md) and the reasons behind it, [localization](docs/localization.md), [checks on a phone](docs/device-checks.md) |
+| `docs/` | [Architecture](docs/architecture.md) and the reasons behind it, [localization](docs/localization.md), [checks on a phone](docs/device-checks.md), [releasing](docs/releasing.md) |
 | `benchmarks/` | Raw speed, memory and quality measurements |
-| `scripts/`, `.githooks/` | Release gate, translation tools and Git hooks |
+| `scripts/`, `.githooks/` | Release gate, the check of a signed APK, translation tools and Git hooks |
 
 ## Languages
 
