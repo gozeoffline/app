@@ -1,10 +1,13 @@
 """Tests of the language checks: the project passes, and each kind of mistake is found in a copy of it."""
 import importlib.util
 import json
+import os
 import shutil
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 spec = importlib.util.spec_from_file_location("verify_i18n", ROOT / "scripts/verify-i18n.py")
@@ -14,6 +17,26 @@ spec.loader.exec_module(vi)
 FOLDERS = [*vi.RES, "theme/java", "ask/src/main/java", "goze/src/main/java", "translate/src/main/java", "theme/res",
            "translate/src/main/assets", "ask/src/main/assets", "docs"]
 FILES = [vi.POLICY, "PUBLISHING_RULES.md", "CONTRIBUTING.md", "goze/build.gradle", "goze/src/main/AndroidManifest.xml"]
+
+
+def first(data):
+    return data["categories"][0]["phrases"]
+
+
+def last(data):
+    return data["categories"][-1]["phrases"]
+
+
+def retire_last(data):
+    """Removes the last phrase the right way: its number goes to retiredNumbers."""
+    gone = last(data).pop()
+    data["retiredNumbers"].append({"number": gone["number"], "id": gone["id"]})
+
+
+def add(data):
+    """Adds a phrase the right way: it takes nextNumber."""
+    last(data).append(dict(last(data)[0], id="new", number=data["nextNumber"]))
+    data["nextNumber"] += 1
 
 
 class Project(unittest.TestCase):
@@ -111,6 +134,74 @@ class Project(unittest.TestCase):
         self.finds(vi.check_content, "de is marked as reviewed")
         self.change(vi.GUIDE, "|---|---|---|---|\n", "|---|---|---|---|\n| de | emergency phrases | A. Person, nurse | 2026-12-14 |\n")
         self.assertEqual([], vi.check_content(self.root))
+
+    def phrases(self, change):
+        """The copy gets the phrases of the project after change(data)."""
+        data = json.loads((ROOT / vi.PHRASES).read_text(encoding="utf-8"))
+        change(data)
+        (self.root / vi.PHRASES).write_text(json.dumps(data), encoding="utf-8")
+
+    def test_phrase_numbers(self):
+        mistakes = [
+            (lambda d: first(d)[0].pop("number"), "injured: needs a number from 1 to 65"),
+            (lambda d: first(d)[1].update(number=True), "doctor: needs a number"),
+            (lambda d: first(d)[1].update(number="2"), "doctor: needs a number"),
+            (lambda d: first(d)[1].update(number=1), "doctor: number 1 is also the number of injured"),
+            (lambda d: last(d).pop(), "number 65 belongs to nothing"),
+            (lambda d: last(d).append(dict(last(d)[0], id="new", number=66)), "new: needs a number from 1 to 65"),
+            (lambda d: d.update(nextNumber=65), "thanks: needs a number from 1 to 64"),
+            (lambda d: d.update(nextNumber=65537), "nextNumber (1 to 65536)"),
+            (lambda d: d.pop("retiredNumbers"), "retiredNumbers (a list) are needed"),
+            (lambda d: d["retiredNumbers"].append({"number": 65, "id": "gone"}), "number 65 is also the number of"),
+            (lambda d: d["retiredNumbers"].append({"number": 7}), "retiredNumbers: 7 needs the id of its phrase"),
+        ]
+        for change, text in mistakes:
+            with self.subTest(text):
+                self.phrases(change)
+                self.finds(vi.check_content, text)
+        for change in (retire_last, add):
+            self.phrases(change)
+            self.assertEqual([], vi.check_content(self.root))
+
+    def test_released_numbers_stay(self):
+        released = json.loads((ROOT / vi.PHRASES).read_text(encoding="utf-8"))
+        swap = lambda d: (first(d)[0].update(number=2), first(d)[1].update(number=1))  # noqa: E731
+        with mock.patch.object(vi, "released_phrases", return_value=("v9.9", released)):
+            self.phrases(swap)
+            self.finds(vi.check_content, "number 1 was injured in v9.9, now doctor")
+            self.phrases(lambda d: (last(d).pop(), d.update(nextNumber=65)))
+            self.finds(vi.check_content, "nextNumber was 66 in v9.9")
+            self.phrases(lambda d: (last(d).pop(), last(d).append(dict(last(d)[0], id="new", number=65))))
+            self.finds(vi.check_content, "number 65 was thanks in v9.9, now new")
+            for change in (retire_last, add):
+                self.phrases(change)
+                self.assertEqual([], vi.check_content(self.root))
+        before = {k: v for k, v in released.items() if k != "nextNumber"}
+        with mock.patch.object(vi, "released_phrases", return_value=("v0.6", before)):
+            self.phrases(swap)  # no release had numbers yet: they may still change
+            self.assertEqual([], vi.check_content(self.root))
+
+    def test_released_phrases_come_from_the_newest_release(self):
+        self.assertIsNone(vi.released_phrases(self.root))  # not a Git repository
+        config = self.root / "gitconfig"
+        config.write_text("", encoding="utf-8")
+        env = dict(os.environ, GIT_CONFIG_GLOBAL=str(config), GIT_CONFIG_NOSYSTEM="1")
+
+        def git(*args):
+            subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.invalid", *args],
+                           cwd=self.root, env=env, check=True, capture_output=True)
+
+        git("init", "-q")
+        git("add", vi.PHRASES)
+        git("commit", "-q", "-m", "phrases")
+        self.assertIsNone(vi.released_phrases(self.root))  # no release yet
+        git("tag", "v1.0")
+        self.phrases(lambda d: d.update(nextNumber=99))
+        git("commit", "-q", "-a", "-m", "more")
+        git("tag", "v1.1")
+        self.phrases(lambda d: d.update(nextNumber=100))  # the working tree is not a release
+        tag, data = vi.released_phrases(self.root)
+        self.assertEqual(("v1.1", 99), (tag, data["nextNumber"]))
 
     def test_card_with_other_numbers_or_missing(self):
         cards = (self.root / vi.PACKAGE).parent / "cards"

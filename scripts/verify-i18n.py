@@ -29,6 +29,7 @@ POLICY = "INTERNATIONALIZATION_RULES.md"
 GUIDE = "docs/localization.md"
 DEVICE = "docs/device-checks.md"
 STORE = "fastlane/metadata/android"
+PHRASE_NUMBERS = 65535  # a phrase number fits in two bytes; 0 stays free for "no phrase"
 
 # Android looks for Indonesian, Hebrew and Yiddish under their old codes.
 OLD_FOLDERS = {"id": "in", "he": "iw", "yi": "ji"}
@@ -189,8 +190,60 @@ def check_texts(root):
     return found + [f"{k}: used in the app but has no English text" for k in sorted(used)]
 
 
+def released_phrases(root):
+    """(tag, phrases) of the newest release in the history of HEAD; None outside Git or before the first release."""
+    if not (root / ".git").exists():
+        return None
+    tag = subprocess.run(["git", "describe", "--tags", "--abbrev=0", "--match", "v*", "HEAD"], cwd=root,
+                         capture_output=True, text=True, check=False)
+    if tag.returncode:
+        return None
+    shown = subprocess.run(["git", "show", f"{tag.stdout.strip()}:{PHRASES}"], cwd=root, capture_output=True,
+                           check=False)
+    return (tag.stdout.strip(), json.loads(shown.stdout)) if shown.returncode == 0 else None
+
+
+def phrase_numbers(phrases):
+    """[(number, phrase id)] of the phrases and of the numbers of removed phrases."""
+    retired = phrases.get("retiredNumbers")
+    retired = [r if isinstance(r, dict) else {} for r in retired] if isinstance(retired, list) else []
+    return ([(p.get("number"), p["id"]) for c in phrases["categories"] for p in c["phrases"]]
+            + [(r.get("number"), r.get("id")) for r in retired])
+
+
+def check_numbers(root, phrases):
+    """A phrase keeps its number for good, and no number is given twice: a message can name a phrase by it."""
+    def whole(n, low, high):
+        return isinstance(n, int) and not isinstance(n, bool) and low <= n <= high
+
+    following = phrases.get("nextNumber")
+    if not whole(following, 1, PHRASE_NUMBERS + 1) or not isinstance(phrases.get("retiredNumbers"), list):
+        return [f"{PHRASES}: nextNumber (1 to {PHRASE_NUMBERS + 1}) and retiredNumbers (a list) are needed"]
+    found, owner = [], {}
+    for number, name in phrase_numbers(phrases):
+        if not isinstance(name, str):
+            found.append(f"{PHRASES}: retiredNumbers: {number} needs the id of its phrase")
+        elif not whole(number, 1, following - 1):
+            found.append(f"{PHRASES}: {name}: needs a number from 1 to {following - 1} (below nextNumber)")
+        elif number in owner:
+            found.append(f"{PHRASES}: {name}: number {number} is also the number of {owner[number]}")
+        else:
+            owner[number] = name
+    found += [f"{PHRASES}: number {n} belongs to nothing: a removed phrase goes to retiredNumbers"
+              for n in range(1, following) if n not in owner]
+    released = released_phrases(root)
+    if released and isinstance(released[1].get("nextNumber"), int):
+        tag, old = released
+        found += [f"{PHRASES}: number {n} was {name} in {tag}, now {owner[n]}"
+                  for n, name in phrase_numbers(old) if n in owner and owner[n] != name]
+        if following < old["nextNumber"]:
+            found.append(f"{PHRASES}: nextNumber was {old['nextNumber']} in {tag}: numbers are not given again")
+    return found
+
+
 def check_content(root):
-    """Emergency phrases and the built-in package have every language, and nothing claims a review it did not get."""
+    """Emergency phrases and the built-in package have every language, each phrase keeps its number, and nothing
+    claims a review it did not get."""
     found = []
     tags = [x.tag for x in registry(root)]
     phrases = load(root, PHRASES)
@@ -198,6 +251,7 @@ def check_content(root):
         for name, text in [("title of " + c["id"], c["title"])] + [(p["id"], p["text"]) for p in c["phrases"]]:
             found += [f"{PHRASES}: {name}: {t} is missing" for t in tags if not text.get(t, "").strip()]
             found += [f"{PHRASES}: {name}: {t} is not a language of Goze" for t in text if t not in tags]
+    found += check_numbers(root, phrases)
     package = load(root, PACKAGE)
     translations = package.get("translations", {})
     found += [f"{PACKAGE}: {t} is not a language of Goze" for t in translations if t not in tags]
