@@ -67,6 +67,12 @@ Indonesian is `values-in`, because Android looks for its old code.
 When an English text changes its meaning, change all its translations in the same pull request. The checks cannot
 notice this.
 
+Each emergency phrase has a `number` that stays with it for good, so that a phrase can be named by its number in any
+language. A new phrase takes `nextNumber`, and `nextNumber` goes up by one. A removed phrase goes to `retiredNumbers`
+with its number and id, and its number is never given again. When the meaning of a phrase changes, it takes a new
+number and the old one is retired; a better wording of the same meaning keeps its number. The checks refuse a missing
+or repeated number, a number that belongs to nothing, and a number that the latest release gave to another phrase.
+
 For a new language translate all texts, the emergency phrases and the built-in package, then add the language to
 `AppLocale.ALL` and `locales_config.xml` at its place in the order. If it has the script of none of the existing
 languages, check on a phone that the letters are drawn.

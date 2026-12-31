@@ -1,10 +1,12 @@
 {
   "schema": 1,
   "id": "core.goze.phrases.emergency",
-  "note": "Phrases for talking to rescue and medical teams, in every language of AppLocale.ALL. The English text is the source. 'reviewed' lists the languages whose phrases a qualified person has checked; a review is recorded in docs/localization.md. Text in the other languages was translated by a large AI model and the app labels it as machine translation. If an English text changes, update its translations too. A language missing here is translated on the phone by the offline model. Coverage: scripts/verify-i18n.py.",
+  "note": "Phrases for talking to rescue and medical teams, in every language of AppLocale.ALL. The English text is the source. 'reviewed' lists the languages whose phrases a qualified person has checked; a review is recorded in docs/localization.md. Text in the other languages was translated by a large AI model and the app labels it as machine translation. If an English text changes, update its translations too. A language missing here is translated on the phone by the offline model. Each phrase keeps its number for good: a new phrase takes nextNumber, which then goes up by one; a removed phrase goes to retiredNumbers, so that its number is never given again; when the meaning of a phrase changes, it takes a new number and the old one is retired. Coverage: scripts/verify-i18n.py.",
   "reviewed": [
     "en"
   ],
+  "nextNumber": 66,
+  "retiredNumbers": [],
   "categories": [
     {
       "id": "medical",
@@ -43,6 +45,7 @@
       "phrases": [
         {
           "id": "injured",
+          "number": 1,
           "text": {
             "en": "I am injured.",
             "zh-Hans": "我受伤了。",
@@ -78,6 +81,7 @@
         },
         {
           "id": "doctor",
+          "number": 2,
           "text": {
             "en": "I need a doctor.",
             "zh-Hans": "我需要医生。",
@@ -113,6 +117,7 @@
         },
         {
           "id": "breathe",
+          "number": 3,
           "text": {
             "en": "I have trouble breathing.",
             "zh-Hans": "我呼吸困难。",
@@ -148,6 +153,7 @@
         },
         {
           "id": "bleeding",
+          "number": 4,
           "text": {
             "en": "I am bleeding.",
             "zh-Hans": "我在流血。",
@@ -183,6 +189,7 @@
         },
         {
           "id": "pain_here",
+          "number": 5,
           "text": {
             "en": "It hurts here.",
             "zh-Hans": "我这里疼。",
@@ -218,6 +225,7 @@
         },
         {
           "id": "diabetic",
+          "number": 6,
           "text": {
             "en": "I have diabetes.",
             "zh-Hans": "我有糖尿病。",
@@ -253,6 +261,7 @@
         },
         {
           "id": "allergy",
+          "number": 7,
           "text": {
             "en": "I am allergic to some medicines.",
             "zh-Hans": "我对某些药物过敏。",
@@ -288,6 +297,7 @@
         },
         {
           "id": "pregnant",
+          "number": 8,
           "text": {
             "en": "I am pregnant.",
             "zh-Hans": "我怀孕了。",
@@ -323,6 +333,7 @@
         },
         {
           "id": "medication",
+          "number": 9,
           "text": {
             "en": "I take medication every day.",
             "zh-Hans": "我每天都要服药。",
@@ -358,6 +369,7 @@
         },
         {
           "id": "unconscious",
+          "number": 10,
           "text": {
             "en": "This person is unconscious.",
             "zh-Hans": "这个人失去了意识。",
@@ -393,6 +405,7 @@
         },
         {
           "id": "call_ambulance",
+          "number": 11,
           "text": {
             "en": "Please call an ambulance.",
             "zh-Hans": "请叫救护车。",
@@ -428,6 +441,7 @@
         },
         {
           "id": "chest_pain",
+          "number": 12,
           "text": {
             "en": "I have chest pain.",
             "zh-Hans": "我胸口疼。",
@@ -463,6 +477,7 @@
         },
         {
           "id": "hit_head",
+          "number": 13,
           "text": {
             "en": "I hit my head.",
             "zh-Hans": "我撞到头了。",
@@ -498,6 +513,7 @@
         },
         {
           "id": "legs_numb",
+          "number": 14,
           "text": {
             "en": "I can't feel my legs.",
             "zh-Hans": "我的腿没有知觉。",
@@ -533,6 +549,7 @@
         },
         {
           "id": "broken_bone",
+          "number": 15,
           "text": {
             "en": "I may have a broken bone.",
             "zh-Hans": "我可能骨折了。",
@@ -568,6 +585,7 @@
         },
         {
           "id": "burn",
+          "number": 16,
           "text": {
             "en": "I have a burn.",
             "zh-Hans": "我烧伤了。",
@@ -603,6 +621,7 @@
         },
         {
           "id": "smoke",
+          "number": 17,
           "text": {
             "en": "I have breathed in smoke.",
             "zh-Hans": "我吸入了浓烟。",
@@ -638,6 +657,7 @@
         },
         {
           "id": "not_breathing",
+          "number": 18,
           "text": {
             "en": "This person is not breathing.",
             "zh-Hans": "这个人没有呼吸了。",
@@ -710,6 +730,7 @@
       "phrases": [
         {
           "id": "may_i_help",
+          "number": 19,
           "text": {
             "en": "May I help you?",
             "zh-Hans": "我可以帮您吗？",
@@ -745,6 +766,7 @@
         },
         {
           "id": "you_injured",
+          "number": 20,
           "text": {
             "en": "Are you injured?",
             "zh-Hans": "您受伤了吗？",
@@ -780,6 +802,7 @@
         },
         {
           "id": "where_hurts",
+          "number": 21,
           "text": {
             "en": "Where does it hurt? Please point.",
             "zh-Hans": "哪里疼？请指给我看。",
@@ -815,6 +838,7 @@
         },
         {
           "id": "you_breathe",
+          "number": 22,
           "text": {
             "en": "Do you have trouble breathing?",
             "zh-Hans": "您呼吸困难吗？",
@@ -850,6 +874,7 @@
         },
         {
           "id": "you_bleeding",
+          "number": 23,
           "text": {
             "en": "Are you bleeding? Please point.",
             "zh-Hans": "您在流血吗？请指给我看。",
@@ -885,6 +910,7 @@
         },
         {
           "id": "you_unconscious",
+          "number": 24,
           "text": {
             "en": "Did you lose consciousness?",
             "zh-Hans": "您刚才昏过去了吗？",
@@ -920,6 +946,7 @@
         },
         {
           "id": "move_legs",
+          "number": 25,
           "text": {
             "en": "Can you move your legs?",
             "zh-Hans": "您的腿能动吗？",
@@ -955,6 +982,7 @@
         },
         {
           "id": "you_walk",
+          "number": 26,
           "text": {
             "en": "Can you walk?",
             "zh-Hans": "您能走路吗？",
@@ -990,6 +1018,7 @@
         },
         {
           "id": "medicine_allergy",
+          "number": 27,
           "text": {
             "en": "Are you allergic to any medicine?",
             "zh-Hans": "您对什么药物过敏吗？",
@@ -1025,6 +1054,7 @@
         },
         {
           "id": "regular_medicine",
+          "number": 28,
           "text": {
             "en": "Do you take medicine regularly?",
             "zh-Hans": "您平时需要经常服药吗？",
@@ -1060,6 +1090,7 @@
         },
         {
           "id": "you_pregnant",
+          "number": 29,
           "text": {
             "en": "Are you pregnant?",
             "zh-Hans": "您怀孕了吗？",
@@ -1095,6 +1126,7 @@
         },
         {
           "id": "anyone_else",
+          "number": 30,
           "text": {
             "en": "Is anyone else here?",
             "zh-Hans": "这里还有其他人吗？",
@@ -1130,6 +1162,7 @@
         },
         {
           "id": "how_many",
+          "number": 31,
           "text": {
             "en": "How many people? Show me with your fingers.",
             "zh-Hans": "有几个人？请用手指告诉我。",
@@ -1165,6 +1198,7 @@
         },
         {
           "id": "calling_ambulance",
+          "number": 32,
           "text": {
             "en": "I am calling an ambulance.",
             "zh-Hans": "我正在叫救护车。",
@@ -1200,6 +1234,7 @@
         },
         {
           "id": "help_coming",
+          "number": 33,
           "text": {
             "en": "Help is coming.",
             "zh-Hans": "救援马上就来。",
@@ -1235,6 +1270,7 @@
         },
         {
           "id": "wait_here",
+          "number": 34,
           "text": {
             "en": "Please wait here.",
             "zh-Hans": "请在这里等。",
@@ -1270,6 +1306,7 @@
         },
         {
           "id": "come_with_me",
+          "number": 35,
           "text": {
             "en": "Please come with me.",
             "zh-Hans": "请跟我来。",
@@ -1305,6 +1342,7 @@
         },
         {
           "id": "must_leave",
+          "number": 36,
           "text": {
             "en": "It is not safe here. We must leave.",
             "zh-Hans": "这里不安全，我们必须离开。",
@@ -1377,6 +1415,7 @@
       "phrases": [
         {
           "id": "stuck",
+          "number": 37,
           "text": {
             "en": "I am trapped and can't get out.",
             "zh-Hans": "我被困住了，出不去。",
@@ -1412,6 +1451,7 @@
         },
         {
           "id": "trapped",
+          "number": 38,
           "text": {
             "en": "There are people trapped under the rubble.",
             "zh-Hans": "有人被困在废墟下。",
@@ -1447,6 +1487,7 @@
         },
         {
           "id": "voice_here",
+          "number": 39,
           "text": {
             "en": "I hear a voice here.",
             "zh-Hans": "我听到这里有人的声音。",
@@ -1482,6 +1523,7 @@
         },
         {
           "id": "help_here",
+          "number": 40,
           "text": {
             "en": "We need help here.",
             "zh-Hans": "我们这里需要帮助。",
@@ -1517,6 +1559,7 @@
         },
         {
           "id": "child_missing",
+          "number": 41,
           "text": {
             "en": "A child is missing.",
             "zh-Hans": "有个孩子失踪了。",
@@ -1552,6 +1595,7 @@
         },
         {
           "id": "gas",
+          "number": 42,
           "text": {
             "en": "There is a smell of gas.",
             "zh-Hans": "这里有煤气味。",
@@ -1587,6 +1631,7 @@
         },
         {
           "id": "fire",
+          "number": 43,
           "text": {
             "en": "There is a fire.",
             "zh-Hans": "着火了。",
@@ -1622,6 +1667,7 @@
         },
         {
           "id": "unsafe",
+          "number": 44,
           "text": {
             "en": "This building is not safe.",
             "zh-Hans": "这栋楼不安全。",
@@ -1694,6 +1740,7 @@
       "phrases": [
         {
           "id": "water",
+          "number": 45,
           "text": {
             "en": "We need drinking water.",
             "zh-Hans": "我们需要饮用水。",
@@ -1729,6 +1776,7 @@
         },
         {
           "id": "food",
+          "number": 46,
           "text": {
             "en": "We need food.",
             "zh-Hans": "我们需要食物。",
@@ -1764,6 +1812,7 @@
         },
         {
           "id": "warm",
+          "number": 47,
           "text": {
             "en": "We need blankets and warm clothes.",
             "zh-Hans": "我们需要毯子和保暖衣物。",
@@ -1799,6 +1848,7 @@
         },
         {
           "id": "shelter",
+          "number": 48,
           "text": {
             "en": "We need a place to stay.",
             "zh-Hans": "我们需要住的地方。",
@@ -1834,6 +1884,7 @@
         },
         {
           "id": "baby",
+          "number": 49,
           "text": {
             "en": "We need baby food and diapers.",
             "zh-Hans": "我们需要婴儿食品和尿布。",
@@ -1869,6 +1920,7 @@
         },
         {
           "id": "toilet",
+          "number": 50,
           "text": {
             "en": "Where is the toilet?",
             "zh-Hans": "厕所在哪里？",
@@ -1904,6 +1956,7 @@
         },
         {
           "id": "charge",
+          "number": 51,
           "text": {
             "en": "Where can I charge my phone?",
             "zh-Hans": "哪里可以给手机充电？",
@@ -1976,6 +2029,7 @@
       "phrases": [
         {
           "id": "family",
+          "number": 52,
           "text": {
             "en": "I am looking for my family.",
             "zh-Hans": "我在找我的家人。",
@@ -2011,6 +2065,7 @@
         },
         {
           "id": "elderly",
+          "number": 53,
           "text": {
             "en": "This person is elderly and needs help.",
             "zh-Hans": "这位是老人，需要帮助。",
@@ -2046,6 +2101,7 @@
         },
         {
           "id": "cannot_walk",
+          "number": 54,
           "text": {
             "en": "This person cannot walk.",
             "zh-Hans": "这个人不能走路。",
@@ -2081,6 +2137,7 @@
         },
         {
           "id": "documents",
+          "number": 55,
           "text": {
             "en": "I have lost my documents.",
             "zh-Hans": "我的证件丢了。",
@@ -2116,6 +2173,7 @@
         },
         {
           "id": "assembly",
+          "number": 56,
           "text": {
             "en": "Where is the assembly area?",
             "zh-Hans": "紧急集合点在哪里？",
@@ -2151,6 +2209,7 @@
         },
         {
           "id": "hospital",
+          "number": 57,
           "text": {
             "en": "Where is the hospital?",
             "zh-Hans": "医院在哪里？",
@@ -2223,6 +2282,7 @@
       "phrases": [
         {
           "id": "yes",
+          "number": 58,
           "text": {
             "en": "Yes.",
             "zh-Hans": "是。",
@@ -2258,6 +2318,7 @@
         },
         {
           "id": "no",
+          "number": 59,
           "text": {
             "en": "No.",
             "zh-Hans": "不。",
@@ -2293,6 +2354,7 @@
         },
         {
           "id": "not_understand",
+          "number": 60,
           "text": {
             "en": "I don't understand.",
             "zh-Hans": "我听不懂。",
@@ -2328,6 +2390,7 @@
         },
         {
           "id": "say_again",
+          "number": 61,
           "text": {
             "en": "Please say that again.",
             "zh-Hans": "请再说一遍。",
@@ -2363,6 +2426,7 @@
         },
         {
           "id": "slowly",
+          "number": 62,
           "text": {
             "en": "Please speak slowly.",
             "zh-Hans": "请说慢一点。",
@@ -2398,6 +2462,7 @@
         },
         {
           "id": "write",
+          "number": 63,
           "text": {
             "en": "Please write it down.",
             "zh-Hans": "请写下来。",
@@ -2433,6 +2498,7 @@
         },
         {
           "id": "interpreter",
+          "number": 64,
           "text": {
             "en": "I need an interpreter.",
             "zh-Hans": "我需要翻译。",
@@ -2468,6 +2534,7 @@
         },
         {
           "id": "thanks",
+          "number": 65,
           "text": {
             "en": "Thank you.",
             "zh-Hans": "谢谢。",
