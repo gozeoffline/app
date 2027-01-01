@@ -10,8 +10,7 @@ Notable changes for users and for developers who use the services. The format fo
 - Ask: official Goze packages can be added from a file like any other package. They carry a signature that Goze checks
   against the keys built into the app, and they are shown as Goze packages instead of "Independent". A package whose
   signature does not match its files, or that is signed with a key this version does not know, is refused. Packages
-  without a signature work as before. This version has no key yet, so no package is official until a version with the
-  key comes out.
+  without a signature work as before. The key of official packages has the id `2398ef8c32a38b31`.
 
 ## [0.6] - 2026-12-30
 

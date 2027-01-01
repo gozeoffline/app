@@ -129,7 +129,8 @@ java ask/src/main/java/core/goze/ask/PackageSignature.java sign FOLDER PACKAGE.z
   --keystore goze-packages.p12 --alias packages
 ```
 
-`key` shows the public key, which a new version of the app lists in `OFFICIAL_KEYS` in `PackageSignature.java`. `sign`
+The key of official Goze packages has the id `2398ef8c32a38b31`. `key` shows the id and the public key of a keystore;
+a new version of the app lists the public keys it trusts in `OFFICIAL_KEYS` in `PackageSignature.java`. `sign`
 writes a zip with the files of the folder and `signature.txt`; the folder must hold only `manifest.json` and
 `cards/*.md`. Official packages use ids that start with `core.goze.`. Anyone can check a package, with the keys of the
 app or with a public key given in hex:
