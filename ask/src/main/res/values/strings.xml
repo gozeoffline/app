@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">This file is not a Goze package (it must be a zip).</string>
     <string name="package_error_no_manifest">manifest.json was not found in the package.</string>
     <string name="package_error_reserved_id">Ids starting with \"%1$s\" are reserved for official Goze packages.</string>
+    <string name="package_error_signature">The signature of this package does not match: it was changed after signing, or this version of Goze does not know its key. Get the package again from where it is published, or update Goze.</string>
+    <string name="package_error_built_in">This package is built into Goze and is updated with the app.</string>
     <string name="package_error_other_publisher">A package from another publisher (%1$s) is installed with this id. Remove it first.</string>
     <string name="package_error_save">Could not save the package.</string>
     <string name="package_error_read">Could not read the package (%1$s).</string>

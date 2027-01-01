@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">このファイルは Goze パッケージではありません（zip である必要があります）。</string>
     <string name="package_error_no_manifest">パッケージに manifest.json が見つかりません。</string>
     <string name="package_error_reserved_id">「%1$s」で始まる ID は Goze の公式パッケージ用に予約されています。</string>
+    <string name="package_error_signature">このパッケージの署名が一致しません。署名後に変更されたか、このバージョンの Goze がその鍵を知りません。公開元からパッケージを取得し直すか、Goze を更新してください。</string>
+    <string name="package_error_built_in">このパッケージは Goze に組み込まれており、アプリと一緒に更新されます。</string>
     <string name="package_error_other_publisher">この ID で別の発行者（%1$s）のパッケージがインストールされています。先に削除してください。</string>
     <string name="package_error_save">パッケージを保存できません。</string>
     <string name="package_error_read">パッケージを読み込めません（%1$s）。</string>

@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">File ini bukan paket Goze (harus berupa zip).</string>
     <string name="package_error_no_manifest">manifest.json tidak ditemukan dalam paket.</string>
     <string name="package_error_reserved_id">ID yang diawali “%1$s” dicadangkan untuk paket resmi Goze.</string>
+    <string name="package_error_signature">Tanda tangan paket ini tidak cocok: paket diubah setelah ditandatangani, atau versi Goze ini tidak mengenal kuncinya. Ambil lagi paket dari tempat paket itu diterbitkan, atau perbarui Goze.</string>
+    <string name="package_error_built_in">Paket ini sudah ada di dalam Goze dan diperbarui bersama aplikasi.</string>
     <string name="package_error_other_publisher">Paket dari penerbit lain (%1$s) sudah terpasang dengan ID ini. Hapus dulu.</string>
     <string name="package_error_save">Paket tidak dapat disimpan.</string>
     <string name="package_error_read">Paket tidak dapat dibaca (%1$s).</string>

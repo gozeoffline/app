@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">ไฟล์นี้ไม่ใช่แพ็กเกจ Goze (ต้องเป็นไฟล์ zip)</string>
     <string name="package_error_no_manifest">ไม่พบ manifest.json ในแพ็กเกจ</string>
     <string name="package_error_reserved_id">รหัสที่ขึ้นต้นด้วย “%1$s” สงวนไว้สำหรับแพ็กเกจทางการของ Goze</string>
+    <string name="package_error_signature">ลายเซ็นของแพ็กเกจนี้ไม่ตรงกัน: แพ็กเกจถูกแก้ไขหลังจากลงนาม หรือ Goze รุ่นนี้ไม่รู้จักกุญแจของแพ็กเกจ รับแพ็กเกจใหม่อีกครั้งจากที่ที่เผยแพร่ หรืออัปเดต Goze</string>
+    <string name="package_error_built_in">แพ็กเกจนี้มาพร้อมกับ Goze และอัปเดตไปพร้อมกับแอป</string>
     <string name="package_error_other_publisher">มีแพ็กเกจของผู้เผยแพร่รายอื่น (%1$s) ติดตั้งด้วยรหัสนี้อยู่ ลบออกก่อน</string>
     <string name="package_error_save">บันทึกแพ็กเกจไม่ได้</string>
     <string name="package_error_read">อ่านแพ็กเกจไม่ได้ (%1$s)</string>

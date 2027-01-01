@@ -24,7 +24,8 @@ cards/
   second_card.md
 ```
 
-- Only `manifest.json` and `cards/*.md` are accepted. A package with any other file (images, code…) is rejected.
+- Only `manifest.json`, `cards/*.md` and, in an official package, `signature.txt` are accepted. A package with any
+  other file (images, code…) is rejected.
 - Everything may sit inside one top-level folder (this is what Windows "Compressed folder" produces).
 - Card file names: letters, digits, `-`, `_`; at most 64 characters; extension `.md`.
 - Unpacked size at most 2 MB and 64 files; each card at most 64 KB.
@@ -90,9 +91,52 @@ are shown as written. Cards are never sent to the model; they are shown as they 
 
 ## Trust
 
-Packages added from outside are labelled "Independent · not reviewed by Goze". Official Goze packages will later be
-published signed; until signature checking exists, only the package built into the app is official. A package cannot
-run code, read files or reach the internet (Goze Ask has no network access).
+Packages added from outside are labelled "Independent · not reviewed by Goze". Official Goze packages are signed: Goze
+shows a package as a Goze package only if its signature matches its files and one of the keys built into the app, and it
+refuses a package whose signature does not match. An id that starts with `core.goze.` needs such a signature. The
+package built into the app is official too, and its id cannot be used by another package. A package cannot run code,
+read files or reach the internet (Goze Ask has no network access).
+
+## Official packages
+
+An official package has `signature.txt` beside `manifest.json`:
+
+```
+Goze package signature 1
+key 0123456789abcdef
+signature 3045…
+```
+
+`key` is the first 16 hex digits of the SHA-256 of the public key that signed (its X.509 SubjectPublicKeyInfo).
+`signature` is an ECDSA signature (P-256 curve, SHA-256, DER, in hex) of this text:
+
+```
+Goze package signature 1
+<SHA-256 of the file, in hex>  <path of the file in the package>
+```
+
+with one such line for each file other than `signature.txt`, in the order of their paths (`cards/…` before
+`manifest.json`), each line ending with a line feed. A file that is changed, added, removed or renamed after signing
+breaks the signature.
+
+Signing needs a JDK (17 or later) and the key in a PKCS12 keystore. The password is asked for in the terminal:
+
+```sh
+keytool -genkeypair -keyalg EC -groupname secp256r1 -storetype PKCS12 -keystore goze-packages.p12 -alias packages \
+  -dname "CN=Goze packages" -validity 36500
+java ask/src/main/java/core/goze/ask/PackageSignature.java key --keystore goze-packages.p12 --alias packages
+java ask/src/main/java/core/goze/ask/PackageSignature.java sign FOLDER PACKAGE.zip \
+  --keystore goze-packages.p12 --alias packages
+```
+
+`key` shows the public key, which a new version of the app lists in `OFFICIAL_KEYS` in `PackageSignature.java`. `sign`
+writes a zip with the files of the folder and `signature.txt`; the folder must hold only `manifest.json` and
+`cards/*.md`. Official packages use ids that start with `core.goze.`. Anyone can check a package, with the keys of the
+app or with a public key given in hex:
+
+```sh
+java ask/src/main/java/core/goze/ask/PackageSignature.java verify PACKAGE.zip [--key HEX]
+```
 
 Example: [example/](example/). To make the zip, compress the folder's **contents** (or the folder itself).
 

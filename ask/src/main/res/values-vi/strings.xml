@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Tệp này không phải gói Goze (phải là tệp zip).</string>
     <string name="package_error_no_manifest">Không tìm thấy manifest.json trong gói.</string>
     <string name="package_error_reserved_id">Mã định danh bắt đầu bằng “%1$s” được dành cho gói chính thức của Goze.</string>
+    <string name="package_error_signature">Chữ ký của gói này không khớp: gói đã bị thay đổi sau khi ký, hoặc phiên bản Goze này không biết khóa của nó. Hãy tải lại gói từ nơi phát hành, hoặc cập nhật Goze.</string>
+    <string name="package_error_built_in">Gói này có sẵn trong Goze và được cập nhật cùng ứng dụng.</string>
     <string name="package_error_other_publisher">Một gói của nhà phát hành khác (%1$s) đã được cài với mã định danh này. Hãy gỡ nó trước.</string>
     <string name="package_error_save">Không lưu được gói.</string>
     <string name="package_error_read">Không đọc được gói (%1$s).</string>

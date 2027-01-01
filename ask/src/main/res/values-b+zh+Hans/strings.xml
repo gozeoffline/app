@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">此文件不是 Goze 数据包（必须是 zip 文件）。</string>
     <string name="package_error_no_manifest">数据包中找不到 manifest.json。</string>
     <string name="package_error_reserved_id">以“%1$s”开头的标识符保留给 Goze 官方数据包。</string>
+    <string name="package_error_signature">此数据包的签名不匹配：它在签名后被修改过，或者此版本 Goze 不认识它的密钥。请从发布处重新获取该数据包，或更新 Goze。</string>
+    <string name="package_error_built_in">此数据包内置于 Goze，随应用一起更新。</string>
     <string name="package_error_other_publisher">已安装另一发布者（%1$s）使用此标识符的数据包。请先将其移除。</string>
     <string name="package_error_save">无法保存数据包。</string>
     <string name="package_error_read">无法读取数据包（%1$s）。</string>

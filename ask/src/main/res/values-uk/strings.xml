@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Цей файл не є пакетом Goze (це має бути zip).</string>
     <string name="package_error_no_manifest">У пакеті не знайдено manifest.json.</string>
     <string name="package_error_reserved_id">Ідентифікатори, що починаються з «%1$s», зарезервовано для офіційних пакетів Goze.</string>
+    <string name="package_error_signature">Підпис цього пакета не збігається: його змінили після підписання, або ця версія Goze не знає його ключа. Завантажте пакет знову звідти, де його опубліковано, або оновіть Goze.</string>
+    <string name="package_error_built_in">Цей пакет вбудовано в Goze, і він оновлюється разом із застосунком.</string>
     <string name="package_error_other_publisher">З цим ідентифікатором встановлено пакет іншого видавця (%1$s). Спершу видаліть його.</string>
     <string name="package_error_save">Не вдалося зберегти пакет.</string>
     <string name="package_error_read">Не вдалося прочитати пакет (%1$s).</string>

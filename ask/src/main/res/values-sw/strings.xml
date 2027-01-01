@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Faili hii si kifurushi cha Goze (lazima iwe zip).</string>
     <string name="package_error_no_manifest">manifest.json haikupatikana kwenye kifurushi.</string>
     <string name="package_error_reserved_id">Vitambulisho vinavyoanza na “%1$s” vimetengwa kwa vifurushi rasmi vya Goze.</string>
+    <string name="package_error_signature">Sahihi ya kifurushi hiki hailingani: kilibadilishwa baada ya kutiwa sahihi, au toleo hili la Goze halitambui ufunguo wake. Pata kifurushi tena kutoka mahali kinapochapishwa, au sasisha Goze.</string>
+    <string name="package_error_built_in">Kifurushi hiki kimo ndani ya Goze na husasishwa pamoja na programu.</string>
     <string name="package_error_other_publisher">Kifurushi cha mchapishaji mwingine (%1$s) kimesakinishwa kwa kitambulisho hiki. Kiondoe kwanza.</string>
     <string name="package_error_save">Kifurushi hakikuweza kuhifadhiwa.</string>
     <string name="package_error_read">Kifurushi hakikuweza kusomwa (%1$s).</string>

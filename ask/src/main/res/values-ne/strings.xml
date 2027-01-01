@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">यो फाइल Goze प्याकेज होइन (zip हुनुपर्छ)।</string>
     <string name="package_error_no_manifest">प्याकेजमा manifest.json भेटिएन।</string>
     <string name="package_error_reserved_id">“%1$s” बाट सुरु हुने पहिचानकर्ताहरू Goze का आधिकारिक प्याकेजका लागि आरक्षित छन्।</string>
+    <string name="package_error_signature">यो प्याकेजको हस्ताक्षर मेल खाँदैन: हस्ताक्षरपछि यसलाई परिवर्तन गरिएको छ, वा Goze को यो संस्करणले यसको कुञ्जी चिन्दैन। प्याकेज प्रकाशित हुने ठाउँबाट फेरि लिनुहोस्, वा Goze अद्यावधिक गर्नुहोस्।</string>
+    <string name="package_error_built_in">यो प्याकेज Goze भित्रै आउँछ र एपसँगै अद्यावधिक हुन्छ।</string>
     <string name="package_error_other_publisher">यो पहिचानकर्तामा अर्को प्रकाशक (%1$s) को प्याकेज स्थापित छ। पहिले त्यसलाई हटाउनुहोस्।</string>
     <string name="package_error_save">प्याकेज सुरक्षित गर्न सकिएन।</string>
     <string name="package_error_read">प्याकेज पढ्न सकिएन (%1$s)।</string>

@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Bu dosya bir Goze paketi değil (zip olmalı).</string>
     <string name="package_error_no_manifest">Pakette manifest.json bulunamadı.</string>
     <string name="package_error_reserved_id">\"%1$s\" ile başlayan kimlikler Goze\'nin resmî paketlerine ayrılmıştır.</string>
+    <string name="package_error_signature">Bu paketin imzası tutmuyor: imzalandıktan sonra değiştirilmiş ya da Goze\'nin bu sürümü imzanın anahtarını tanımıyor. Paketi yayımlandığı yerden yeniden alın ya da Goze\'yi güncelleyin.</string>
+    <string name="package_error_built_in">Bu paket Goze\'nin içinde gelir ve uygulamayla birlikte güncellenir.</string>
     <string name="package_error_other_publisher">Bu kimlikle başka yayıncının paketi kurulu (%1$s). Önce onu kaldırın.</string>
     <string name="package_error_save">Paket kaydedilemedi.</string>
     <string name="package_error_read">Paket okunamadı (%1$s).</string>

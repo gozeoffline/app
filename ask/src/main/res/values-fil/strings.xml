@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Hindi Goze package ang file na ito (dapat zip).</string>
     <string name="package_error_no_manifest">Hindi nahanap ang manifest.json sa package.</string>
     <string name="package_error_reserved_id">Nakalaan sa opisyal na mga package ng Goze ang mga ID na nagsisimula sa “%1$s”.</string>
+    <string name="package_error_signature">Hindi tugma ang lagda ng package na ito: binago ito matapos lagdaan, o hindi kilala ng bersyong ito ng Goze ang susi nito. Kunin muli ang package mula sa pinaglathalaan nito, o i-update ang Goze.</string>
+    <string name="package_error_built_in">Kasama na sa Goze ang package na ito at naa-update ito kasabay ng app.</string>
     <string name="package_error_other_publisher">May naka-install na package mula sa ibang publisher (%1$s) na may ganitong ID. Alisin muna ito.</string>
     <string name="package_error_save">Hindi ma-save ang package.</string>
     <string name="package_error_read">Hindi mabasa ang package (%1$s).</string>

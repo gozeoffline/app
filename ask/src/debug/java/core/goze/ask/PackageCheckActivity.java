@@ -9,12 +9,16 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.security.PublicKey;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 
 /**
  * Debug builds only: imports the packages files/check/*.zip, writes the result to files/check/result.txt and removes
  * what it added (the selected package does not change). Also compares the instructions of the built-in package with the
- * prompt saved in old_prompt.txt.
+ * prompt saved in old_prompt.txt. Public keys in files/check/keys.txt (hex, one per line) count as official here
+ * besides the app's, so that signed packages can be tried with a test key.
  * <pre>adb shell am start -n core.goze/core.goze.ask.PackageCheckActivity</pre>
  */
 public class PackageCheckActivity extends Activity {
@@ -40,6 +44,16 @@ public class PackageCheckActivity extends Activity {
                         + " The app (not you)";
                 s.append("prompt_same=").append(e.startsWith(on)).append('\n');
             }
+            List<PublicKey> keys = new ArrayList<>(PackageSignature.officialKeys());
+            File keyFile = new File(directory, "keys.txt");
+            if (keyFile.isFile()) {
+                try (InputStream in = new FileInputStream(keyFile)) {
+                    for (String line : AskPackage.read(in, 1 << 16).split("\n")) {
+                        if (!line.trim().isEmpty()) keys.add(PackageSignature.publicKey(line.trim()));
+                    }
+                }
+                s.append("test_keys=").append(keys.size() - PackageSignature.officialKeys().size()).append('\n');
+            }
             File[] zips = directory.listFiles();
             if (zips != null) {
                 Arrays.sort(zips);
@@ -47,15 +61,16 @@ public class PackageCheckActivity extends Activity {
                     if (!z.getName().endsWith(".zip")) continue;
                     s.append(z.getName()).append(": ");
                     try (InputStream in = new FileInputStream(z)) {
-                        AskPackage p = PackageStore.importFrom(this, in);
-                        s.append("ADDED ").append(p.id).append(" cards=").append(p.cards.size());
+                        AskPackage p = PackageStore.importFrom(this, in, keys);
+                        s.append("ADDED ").append(p.id).append(" official=").append(p.official)
+                                .append(" origin=").append(p.origin(this)).append(" cards=").append(p.cards.size());
                         if (!p.cards.isEmpty()) {
                             String m = p.cardText(this, p.cards.get(0));
                             s.append(" first_card_length=").append(m.length());
                         }
-                        s.append(" listed=").append(PackageStore.find(this, p.id) != null);
+                        s.append(" listed=").append(PackageStore.find(this, p.id, keys) != null);
                         PackageStore.remove(this, p.id);
-                        s.append(" removed=").append(PackageStore.find(this, p.id) == null);
+                        s.append(" removed=").append(PackageStore.find(this, p.id, keys) == null);
                     } catch (AskPackage.PackageException h) {
                         s.append("REJECTED ").append(h.getMessage());
                     }

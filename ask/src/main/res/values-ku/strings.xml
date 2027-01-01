@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Ev pel ne pakêta Goze ye (divê zip be).</string>
     <string name="package_error_no_manifest">Di pakêtê de manifest.json nehat dîtin.</string>
     <string name="package_error_reserved_id">Nasnameyên ku bi “%1$s” dest pê dikin ji bo pakêtên fermî yên Goze hatine veqetandin.</string>
+    <string name="package_error_signature">Îmzeya vê pakêtê li hev nayê: piştî îmzekirinê hatiye guhertin, an ev guhertoya Goze mifteya wê nas nake. Pakêtê dîsa ji cihê ku lê tê weşandin bistîne, an Goze nû bike.</string>
+    <string name="package_error_built_in">Ev pakêt di nav Goze de tê û bi sepanê re tê nûkirin.</string>
     <string name="package_error_other_publisher">Bi vê nasnameyê pakêteke weşanxaneyeke din (%1$s) saz e. Pêşî wê rake.</string>
     <string name="package_error_save">Pakêt nehat tomarkirin.</string>
     <string name="package_error_read">Pakêt nehat xwendin (%1$s).</string>

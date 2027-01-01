@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">هذا الملف ليس حزمة Goze (يجب أن يكون ملف zip).</string>
     <string name="package_error_no_manifest">لم يُعثر على manifest.json في الحزمة.</string>
     <string name="package_error_reserved_id">المعرّفات التي تبدأ بـ \"%1$s\" محجوزة لحزم Goze الرسمية.</string>
+    <string name="package_error_signature">توقيع هذه الحزمة غير مطابق: فقد عُدِّلت بعد توقيعها، أو أن هذا الإصدار من Goze لا يعرف مفتاحها. احصل على الحزمة مجددًا من المكان الذي نُشرت فيه، أو حدّث Goze.</string>
+    <string name="package_error_built_in">هذه الحزمة مدمجة في Goze وتُحدَّث مع التطبيق.</string>
     <string name="package_error_other_publisher">توجد حزمة من ناشر آخر (%1$s) مثبّتة بهذا المعرّف. أزلها أولًا.</string>
     <string name="package_error_save">تعذّر حفظ الحزمة.</string>
     <string name="package_error_read">تعذّرت قراءة الحزمة (%1$s).</string>
