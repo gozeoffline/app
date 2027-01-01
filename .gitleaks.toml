@@ -35,3 +35,10 @@ description = "Address at a personal mail provider"
 regex = '''(?i)\b([a-z0-9._%+-]+@(?:gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail|yandex|gmx)\.(?:com|net|org|me|ru|de|com\.tr))\b'''
 secretGroup = 1
 keywords = ["@"]
+
+[[allowlists]]
+# The SHA-256 of the public certificate that signs the release APKs. It is published in the README and the release
+# notes, and F-Droid needs it in the recipe (AllowedAPKSigningKeys). It is not a secret.
+description = "SHA-256 of the public release signing certificate"
+targetRules = ["generic-api-key"]
+regexes = ['''^a6a9f4be51e0d418b36e46f76bf63d3bf4894a4c2d32e291309210677233a304$''']

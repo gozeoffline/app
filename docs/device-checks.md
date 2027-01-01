@@ -56,8 +56,12 @@ the debug build of the tag `v0.5`. On A7 the phone's languages were changed in A
 
 The release build of version 0.6 (`assembleRelease` on Windows, signed with a test key) was also tried on A16 in airplane
 mode: first-run language screen, home, Ask, a card, Ask settings, Translate with the test engine, Emergency talk and
-Face to face, Models and sharing, Arabic and Turkish. No crash. The APK that is published is the one of the release gate
-on GitHub, signed afterwards; it was not tried here.
+Face to face, Models and sharing, Arabic and Turkish. No crash. The APK that is published, the one of the release gate
+on GitHub signed afterwards, was installed on A16 in airplane mode on 2027-01-01, after the copy signed with a test key
+was removed: first-run language screen (the emulator's language, Finnish, is not one of Goze's), notification
+permission, home, Ask, a card, Ask settings, Translate, text shared to Translate, the text selection menu with the test
+engine, Emergency talk, Face to face, Models and sharing, and home in Arabic. No crash, no ANR; the package is not
+debuggable.
 
 Not covered: TalkBack on Android 7–12, Android 8–15 in this version, real models (A16 is x86_64 and runs none; the
 changes to the prompt and the cards were measured on a computer and on a phone), and two real phones sharing models.
