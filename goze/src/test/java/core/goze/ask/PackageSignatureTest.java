@@ -198,6 +198,8 @@ public class PackageSignatureTest {
         }
         Set<String> ids = new HashSet<>();
         for (PublicKey p : PackageSignature.officialKeys()) assertTrue(ids.add(PackageSignature.keyId(p)));
+        // The key of the official packages; changing it makes every official package unusable.
+        assertTrue(ids.contains("2398ef8c32a38b31"));
     }
 
     @Test

@@ -62,7 +62,11 @@ final class PackageSignature {
      * Keys whose signature makes a package official: the X.509 SubjectPublicKeyInfo of an EC P-256 key, in hex. A key
      * comes with a version of the app; removing one makes the packages it signed unusable.
      */
-    private static final String[] OFFICIAL_KEYS = {};
+    private static final String[] OFFICIAL_KEYS = {
+        // key id 2398ef8c32a38b31, "CN=Goze packages, O=The Goze authors", made on 2 January 2027
+        "3059301306072a8648ce3d020106082a8648ce3d03010703420004695953dd24ec45ba005cf086af288ecffcb43a1291626cf5db1ac0ff"
+                + "07e1936db8e8a6e6f9c5d6999320e1494ea4eddb6c74b444374cba3eebea59d5f8855637",
+    };
 
     enum Status {
         /** No signature.txt: an independent package. */
