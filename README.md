@@ -53,6 +53,16 @@ One app; its parts share the same on-device models:
 - Memory: both models loaded take about 4 GB. On phones with less than 7 GB of RAM Goze keeps only one model
   loaded at a time and swaps when you switch between Ask and Translate.
 
+## Install
+
+Download `goze-X.Y.apk` from [Releases](https://github.com/gozeoffline/app/releases) and open it on the phone; Android
+asks you to allow installing apps from the app you opened it with. Then get the models: see [Models](#models).
+
+Releases are signed with the certificate whose SHA-256 is
+`a6a9f4be51e0d418b36e46f76bf63d3bf4894a4c2d32e291309210677233a304`.
+[Checking a release](docs/releasing.md#checking-a-release) shows how to check that an APK is the one GitHub Actions
+built from its tag.
+
 ## Models
 
 The models are not inside the APK. Goze uses [llama.cpp](https://github.com/ggml-org/llama.cpp) with GGUF files:

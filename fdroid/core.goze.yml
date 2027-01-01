@@ -6,6 +6,9 @@
 # goze/src/main/cpp/CMakeLists.txt (LLAMA_COMMIT); fdroiddata wants git submodules, not srclibs. goze/build.gradle asks
 # for the SDK's CMake 3.22.1.
 # `commit` is the full hash of the tag, as fdroiddata asks.
+# Binaries and AllowedAPKSigningKeys: F-Droid builds the tag and compares its APK with the signed APK of the GitHub
+# release; when the two differ only in the signature, it publishes the release's APK, signed by the Goze authors.
+# Without its signature block, the signed APK of 0.6 is the release gate's APK (scripts/verify-signed-apk.py).
 Categories:
   - AI Chat
   - Translation & Dictionary
@@ -18,6 +21,7 @@ AutoName: Goze
 
 RepoType: git
 Repo: https://github.com/gozeoffline/app.git
+Binaries: https://github.com/gozeoffline/app/releases/download/v%v/goze-%v.apk
 
 Builds:
   - versionName: '0.6'
@@ -29,6 +33,8 @@ Builds:
       - yes
     prebuild: sdkmanager 'cmake;3.22.1'
     ndk: 27.0.12077973
+
+AllowedAPKSigningKeys: a6a9f4be51e0d418b36e46f76bf63d3bf4894a4c2d32e291309210677233a304
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
