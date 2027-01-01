@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">این فایل بستهٔ Goze نیست (باید zip باشد).</string>
     <string name="package_error_no_manifest">manifest.json در بسته پیدا نشد.</string>
     <string name="package_error_reserved_id">شناسه‌هایی که با «%1$s» شروع می‌شوند برای بسته‌های رسمی Goze رزرو شده‌اند.</string>
+    <string name="package_error_signature">امضای این بسته مطابقت ندارد: پس از امضا تغییر کرده است، یا این نسخهٔ Goze کلید آن را نمی‌شناسد. بسته را دوباره از جایی که منتشر می‌شود دریافت کنید، یا Goze را به‌روز کنید.</string>
+    <string name="package_error_built_in">این بسته درون Goze است و همراه با برنامه به‌روز می‌شود.</string>
     <string name="package_error_other_publisher">بسته‌ای از ناشر دیگری (%1$s) با این شناسه نصب است. اول آن را حذف کنید.</string>
     <string name="package_error_save">بسته ذخیره نشد.</string>
     <string name="package_error_read">بسته خوانده نشد (%1$s).</string>

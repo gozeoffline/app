@@ -15,6 +15,7 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
+import java.security.PublicKey;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -23,19 +24,23 @@ import java.util.regex.Pattern;
 /**
  * An Ask package (schema 1): data that defines what Ask is for; it contains no code. Format: packages/README.md.
  * Contents: identity, welcome text, instructions added for the model, suggested questions and cards that can be read
- * without a model. Built-in packages come from the app itself (assets) and are official; those added from outside count
- * as "Independent".
+ * without a model. Built-in packages come from the app itself (assets) and are official, and so are those added from
+ * outside with a signature of one of the app's keys ({@link PackageSignature}); the others count as "Independent".
  */
 final class AskPackage {
     static final int SCHEMA = 1;
     static final Pattern ID = Pattern.compile("[a-z][a-z0-9]*(\\.[a-z0-9_-]+){1,5}");
+    /** Ids of official packages; a package added from outside may have one only if it is signed. */
+    static final String OFFICIAL_PREFIX = "core.goze.";
     private static final int MAX_CARD = 64 * 1024;
-    static final Pattern CARD_FILE = Pattern.compile("cards/[A-Za-z0-9_-]{1,64}\\.md");
+    static final Pattern CARD_FILE = PackageSignature.CARD_FILE;
     /** What this version can offer to a package. */
     private static final String[] CAPABILITIES = {"chat"};
 
     final String id, name, description, publisher, version, license;
     final boolean builtIn;
+    /** Built into the app, or signed with one of its keys. */
+    final boolean official;
     final String welcomeTitle, welcomeText, instructions;
     final List<String> suggestions;
     final List<Card> cards;
@@ -78,21 +83,22 @@ final class AskPackage {
      * A translation that breaks a limit (a card title too long in one language) must not make the package unusable in
      * that language: then the package's own texts are used.
      */
-    private static AskPackage of(JSONObject j, boolean builtIn, File directory, String asset, Context c)
-            throws PackageException {
+    private static AskPackage of(JSONObject j, boolean builtIn, boolean official, File directory, String asset,
+            Context c) throws PackageException {
         JSONObject localized = localize(j, c);
-        if (localized == j) return new AskPackage(j, j, builtIn, directory, asset, c);
+        if (localized == j) return new AskPackage(j, j, builtIn, official, directory, asset, c);
         try {
-            return new AskPackage(localized, j, builtIn, directory, asset, c);
+            return new AskPackage(localized, j, builtIn, official, directory, asset, c);
         } catch (PackageException e) {
-            return new AskPackage(j, j, builtIn, directory, asset, c);
+            return new AskPackage(j, j, builtIn, official, directory, asset, c);
         }
     }
 
     /** j: the texts shown (translated or top-level); topLevel: the top-level texts, for the cards' English titles. */
-    private AskPackage(JSONObject j, JSONObject topLevel, boolean builtIn, File directory, String asset, Context c)
-            throws PackageException {
+    private AskPackage(JSONObject j, JSONObject topLevel, boolean builtIn, boolean official, File directory,
+            String asset, Context c) throws PackageException {
         this.builtIn = builtIn;
+        this.official = official;
         this.directory = directory;
         this.asset = asset;
         int schema = j.optInt("schema", 0);
@@ -212,14 +218,32 @@ final class AskPackage {
 
     static AskPackage builtIn(Context c, String asset) throws PackageException, IOException {
         try (InputStream g = c.getAssets().open(asset + "/manifest.json")) {
-            return of(json(c, g), true, null, asset, c);
+            return of(json(c, g), true, true, null, asset, c);
         }
     }
 
     static AskPackage fromDirectory(Context c, File directory) throws PackageException, IOException {
-        try (InputStream g = new FileInputStream(new File(directory, "manifest.json"))) {
-            return of(json(c, g), false, directory, null, c);
+        return fromDirectory(c, directory, PackageSignature.officialKeys());
+    }
+
+    /**
+     * A package added from outside. A signature that does not match its files or the keys makes it unusable, and an id
+     * that starts with {@link #OFFICIAL_PREFIX} needs a matching signature.
+     */
+    static AskPackage fromDirectory(Context c, File directory, List<PublicKey> keys)
+            throws PackageException, IOException {
+        PackageSignature.Status status = PackageSignature.check(directory, keys);
+        if (status == PackageSignature.Status.INVALID || status == PackageSignature.Status.UNKNOWN_KEY) {
+            throw new PackageException(c.getString(R.string.package_error_signature));
         }
+        AskPackage p;
+        try (InputStream g = new FileInputStream(new File(directory, "manifest.json"))) {
+            p = of(json(c, g), false, status == PackageSignature.Status.OFFICIAL, directory, null, c);
+        }
+        if (!p.official && p.id.startsWith(OFFICIAL_PREFIX)) {
+            throw new PackageException(c.getString(R.string.package_error_reserved_id, OFFICIAL_PREFIX));
+        }
+        return p;
     }
 
     private static JSONObject json(Context c, InputStream g) throws PackageException, IOException {
@@ -248,7 +272,7 @@ final class AskPackage {
 
     /** Origin shown in the settings: official or not, and whose it is. */
     String origin(Context c) {
-        return builtIn ? c.getString(R.string.package_origin_official, version)
+        return official ? c.getString(R.string.package_origin_official, version)
                 : c.getString(R.string.package_origin_independent, publisher, version);
     }
 

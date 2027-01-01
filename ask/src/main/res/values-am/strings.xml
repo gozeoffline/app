@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">ይህ ፋይል የGoze ጥቅል አይደለም (zip መሆን አለበት)።</string>
     <string name="package_error_no_manifest">በጥቅሉ ውስጥ manifest.json አልተገኘም።</string>
     <string name="package_error_reserved_id">በ«%1$s» የሚጀምሩ መለያዎች ለGoze ይፋዊ ጥቅሎች የተያዙ ናቸው።</string>
+    <string name="package_error_signature">የዚህ ጥቅል ፊርማ አይዛመድም፤ ከተፈረመ በኋላ ተቀይሯል፣ ወይም ይህ የGoze ስሪት ቁልፉን አያውቀውም። ጥቅሉን ከሚታተምበት ቦታ እንደገና ያግኙ፣ ወይም Gozeን ያዘምኑ።</string>
+    <string name="package_error_built_in">ይህ ጥቅል ከGoze ጋር አብሮ የሚመጣ ሲሆን ከመተግበሪያው ጋር ይዘምናል።</string>
     <string name="package_error_other_publisher">በዚህ መለያ የሌላ አሳታሚ (%1$s) ጥቅል ተጭኗል። መጀመሪያ እሱን ያስወግዱ።</string>
     <string name="package_error_save">ጥቅሉን ማስቀመጥ አልተቻለም።</string>
     <string name="package_error_read">ጥቅሉን ማንበብ አልተቻለም (%1$s)።</string>

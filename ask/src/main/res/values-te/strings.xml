@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">ఈ ఫైల్ Goze ప్యాకేజీ కాదు (zip అయి ఉండాలి).</string>
     <string name="package_error_no_manifest">ప్యాకేజీలో manifest.json కనుగొనబడలేదు.</string>
     <string name="package_error_reserved_id">“%1$s” తో ప్రారంభమయ్యే ఐడెంటిఫైయర్‌లు Goze అధికారిక ప్యాకేజీలకు ప్రత్యేకించబడ్డాయి.</string>
+    <string name="package_error_signature">ఈ ప్యాకేజీ సంతకం సరిపోలడం లేదు: సంతకం చేసిన తర్వాత ఇది మార్చబడింది, లేదా Goze యొక్క ఈ వెర్షన్‌కు దీని కీ తెలియదు. ప్యాకేజీని అది ప్రచురించబడే చోటు నుండి మళ్ళీ పొందండి, లేదా Goze ను అప్‌డేట్ చేయండి.</string>
+    <string name="package_error_built_in">ఈ ప్యాకేజీ Goze లోనే ఉంటుంది, యాప్‌తో పాటు అప్‌డేట్ అవుతుంది.</string>
     <string name="package_error_other_publisher">ఈ ఐడెంటిఫైయర్‌తో వేరే ప్రచురణకర్త (%1$s) ప్యాకేజీ ఇన్‌స్టాల్ అయి ఉంది. ముందు దాన్ని తీసివేయండి.</string>
     <string name="package_error_save">ప్యాకేజీని సేవ్ చేయలేకపోయింది.</string>
     <string name="package_error_read">ప్యాకేజీని చదవలేకపోయింది (%1$s).</string>

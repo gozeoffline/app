@@ -14,6 +14,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.security.PublicKey;
 import java.text.Collator;
 import java.util.Collections;
 import java.util.Comparator;
@@ -31,10 +32,6 @@ import java.util.zip.ZipInputStream;
 final class PackageStore {
     static final String BUILT_IN = "core.goze.emergency";
     private static final String BUILT_IN_PATH = "packages/emergency";
-    /**
-     * "core.goze." is reserved for official Goze packages; not accepted from outside until signatures can be verified.
-     */
-    private static final String OFFICIAL_PREFIX = "core.goze.";
     private static final long MAX_SIZE = 2L * 1024 * 1024;
     private static final int MAX_FILES = 64;
 
@@ -85,12 +82,17 @@ final class PackageStore {
     }
 
     static AskPackage find(Context c, String id) {
+        return find(c, id, PackageSignature.officialKeys());
+    }
+
+    /** keys: the keys that make a package official; other than the app's only in debug checks. */
+    static AskPackage find(Context c, String id, List<PublicKey> keys) {
         if (id == null) return null;
         if (BUILT_IN.equals(id)) return builtIn(c);
         File d = new File(root(c), id);
         if (!AskPackage.ID.matcher(id).matches() || !d.isDirectory()) return null;
         try {
-            return AskPackage.fromDirectory(c, d);
+            return AskPackage.fromDirectory(c, d, keys);
         } catch (PackageException | IOException e) {
             return null;
         }
@@ -112,12 +114,17 @@ final class PackageStore {
         if (id.equals(prefs(c).getString(StoredNames.SELECTED_PACKAGE, BUILT_IN))) select(c, BUILT_IN);
     }
 
-    /**
-     * Adds a package from a zip (or updates a package of the same publisher). The zip contains manifest.json and .md
-     * files under "cards/" (all of it may be inside one top folder); other files, paths that leave the folder and
-     * anything above 2 MB are rejected.
-     */
     static AskPackage importFrom(Context c, InputStream input) throws PackageException {
+        return importFrom(c, input, PackageSignature.officialKeys());
+    }
+
+    /**
+     * Adds a package from a zip (or updates a package of the same publisher). The zip contains manifest.json, .md files
+     * under "cards/" and, in an official package, signature.txt (all of it may be inside one top folder); other files,
+     * paths that leave the folder and anything above 2 MB are rejected, and so is a signature that does not match.
+     * keys: the keys that make a package official; other than the app's only in debug checks.
+     */
+    static AskPackage importFrom(Context c, InputStream input, List<PublicKey> keys) throws PackageException {
         File temporary = new File(c.getCacheDir(), "package-" + System.nanoTime());
         try {
             if (!temporary.mkdirs()) throw new PackageException(c.getString(R.string.package_error_folder));
@@ -143,7 +150,8 @@ final class PackageStore {
                 }
                 if (commonParent == null) commonParent = top1;
                 boolean suitable = top1.equals(commonParent) && !top1.equals("../") && !top1.equals("./")
-                        && (path.equals("manifest.json") || AskPackage.CARD_FILE.matcher(path).matches());
+                        && (path.equals("manifest.json") || path.equals(PackageSignature.FILE)
+                        || AskPackage.CARD_FILE.matcher(path).matches());
                 if (!suitable) {
                     throw new PackageException(c.getString(R.string.package_error_file_not_allowed, name));
                 }
@@ -173,12 +181,11 @@ final class PackageStore {
             if (!new File(temporary, "manifest.json").isFile()) {
                 throw new PackageException(c.getString(R.string.package_error_no_manifest));
             }
-            AskPackage p = AskPackage.fromDirectory(c, temporary);
-            if (p.id.startsWith(OFFICIAL_PREFIX)) {
-                throw new PackageException(c.getString(R.string.package_error_reserved_id, OFFICIAL_PREFIX));
-            }
+            AskPackage p = AskPackage.fromDirectory(c, temporary, keys);
+            // A folder with this id would never be read: the built-in package answers to it.
+            if (BUILT_IN.equals(p.id)) throw new PackageException(c.getString(R.string.package_error_built_in));
             File targetDirectory = new File(root(c), p.id);
-            AskPackage old = find(c, p.id);
+            AskPackage old = find(c, p.id, keys);
             if (old != null && !old.publisher.equals(p.publisher)) {
                 throw new PackageException(c.getString(R.string.package_error_other_publisher, old.publisher));
             }
@@ -189,7 +196,7 @@ final class PackageStore {
             if (!temporary.renameTo(targetDirectory)) {
                 throw new PackageException(c.getString(R.string.package_error_save));
             }
-            return AskPackage.fromDirectory(c, targetDirectory);
+            return AskPackage.fromDirectory(c, targetDirectory, keys);
         } catch (IOException e) {
             throw new PackageException(c.getString(R.string.package_error_read, e.getMessage()));
         } finally {

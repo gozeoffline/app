@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">இந்தக் கோப்பு Goze தொகுப்பு அல்ல (zip ஆக இருக்க வேண்டும்).</string>
     <string name="package_error_no_manifest">தொகுப்பில் manifest.json கிடைக்கவில்லை.</string>
     <string name="package_error_reserved_id">“%1$s” எனத் தொடங்கும் அடையாளங்கள் Goze-இன் அதிகாரப்பூர்வ தொகுப்புகளுக்காக ஒதுக்கப்பட்டவை.</string>
+    <string name="package_error_signature">இந்தத் தொகுப்பின் கையொப்பம் பொருந்தவில்லை: கையொப்பமிட்ட பிறகு இது மாற்றப்பட்டுள்ளது, அல்லது Goze-இன் இந்தப் பதிப்புக்கு இதன் சாவி தெரியாது. தொகுப்பு வெளியிடப்படும் இடத்திலிருந்து அதை மீண்டும் பெறவும், அல்லது Goze-ஐப் புதுப்பிக்கவும்.</string>
+    <string name="package_error_built_in">இந்தத் தொகுப்பு Goze-உடனேயே வருகிறது, செயலியுடன் சேர்ந்து புதுப்பிக்கப்படுகிறது.</string>
     <string name="package_error_other_publisher">இந்த அடையாளத்துடன் வேறொரு வெளியீட்டாளரின் (%1$s) தொகுப்பு நிறுவப்பட்டுள்ளது. முதலில் அதை அகற்றவும்.</string>
     <string name="package_error_save">தொகுப்பைச் சேமிக்க முடியவில்லை.</string>
     <string name="package_error_read">தொகுப்பைப் படிக்க முடியவில்லை (%1$s).</string>

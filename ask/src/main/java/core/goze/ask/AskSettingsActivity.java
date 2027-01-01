@@ -265,7 +265,7 @@ public class AskSettingsActivity extends Activity {
         m.append("\n\n").append(getString(p.instructions.isEmpty() ? R.string.package_contents
                 : R.string.package_contents_with_instructions,
                 p.suggestions.size(), p.cards.size()));
-        m.append("\n\n").append(getString(R.string.package_not_reviewed));
+        if (!p.official) m.append("\n\n").append(getString(R.string.package_not_reviewed));
         Ui.show(Ui.dialog(this)
                 .setTitle(getString(R.string.package_added, p.name))
                 .setMessage(m)

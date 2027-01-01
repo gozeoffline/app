@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">دا فایل د Goze بسته نه ده (باید zip وي).</string>
     <string name="package_error_no_manifest">په بسته کې manifest.json ونه موندل شو.</string>
     <string name="package_error_reserved_id">هغه پېژندونه چې په «%1$s» پیلېږي د Goze رسمي بستو ته ځانګړي دي.</string>
+    <string name="package_error_signature">د دې بستې لاسلیک سمون نه خوري: له لاسلیک وروسته بدله شوې، یا د Goze دا نسخه یې کیلي نه پېژني. بسته بیا له هغه ځایه ترلاسه کړئ چې هلته خپرېږي، یا Goze تازه کړئ.</string>
+    <string name="package_error_built_in">دا بسته په Goze کې شامله ده او له اپلیکېشن سره تازه کېږي.</string>
     <string name="package_error_other_publisher">په دې پېژند د بل خپروونکي (%1$s) بسته نصب ده. لومړی یې لرې کړئ.</string>
     <string name="package_error_save">بسته خوندي نشوه.</string>
     <string name="package_error_read">بسته ونه لوستل شوه (%1$s).</string>

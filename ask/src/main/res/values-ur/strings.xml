@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">یہ فائل Goze پیکج نہیں ہے (zip ہونی چاہیے)۔</string>
     <string name="package_error_no_manifest">پیکج میں manifest.json نہیں ملا۔</string>
     <string name="package_error_reserved_id">“%1$s” سے شروع ہونے والے شناخت کنندہ Goze کے سرکاری پیکجز کے لیے مخصوص ہیں۔</string>
+    <string name="package_error_signature">اس پیکج کا دستخط مطابقت نہیں رکھتا: دستخط کے بعد اسے بدلا گیا ہے، یا Goze کا یہ ورژن اس کی کلید نہیں پہچانتا۔ پیکج وہیں سے دوبارہ حاصل کریں جہاں یہ شائع ہوتا ہے، یا Goze اپ ڈیٹ کریں۔</string>
+    <string name="package_error_built_in">یہ پیکج Goze میں شامل ہے اور ایپ کے ساتھ اپ ڈیٹ ہوتا ہے۔</string>
     <string name="package_error_other_publisher">اس شناخت کنندہ کے ساتھ کسی دوسرے ناشر (%1$s) کا پیکج انسٹال ہے۔ پہلے اسے ہٹائیں۔</string>
     <string name="package_error_save">پیکج محفوظ نہیں ہو سکا۔</string>
     <string name="package_error_read">پیکج پڑھا نہیں جا سکا (%1$s)۔</string>

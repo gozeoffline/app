@@ -59,6 +59,8 @@
     <string name="package_error_not_zip">Ce fichier n\'est pas un paquet Goze (il doit s\'agir d\'un zip).</string>
     <string name="package_error_no_manifest">manifest.json est introuvable dans le paquet.</string>
     <string name="package_error_reserved_id">Les identifiants commençant par « %1$s » sont réservés aux paquets officiels de Goze.</string>
+    <string name="package_error_signature">La signature de ce paquet ne correspond pas : il a été modifié après sa signature, ou cette version de Goze ne connaît pas sa clé. Récupérez de nouveau le paquet là où il est publié, ou mettez Goze à jour.</string>
+    <string name="package_error_built_in">Ce paquet est intégré à Goze et se met à jour avec l\'application.</string>
     <string name="package_error_other_publisher">Un paquet d\'un autre éditeur (%1$s) est installé avec cet identifiant. Supprimez-le d\'abord.</string>
     <string name="package_error_save">Impossible d\'enregistrer le paquet.</string>
     <string name="package_error_read">Impossible de lire le paquet (%1$s).</string>
